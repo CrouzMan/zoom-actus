@@ -22,18 +22,21 @@ def wiki(titre):
         return dict(img=p["thumbnail"]["source"],credit=", ".join(x for x in(t("Artist")[:50] or "auteur inconnu",t("LicenseShortName"),"Wikimedia Commons") if x),lien=i["descriptionurl"],illus=1)
     except Exception as e: print("   wiki",titre,type(e).__name__,e);return None
 def choisir(h):
+    """Toutes les photos possibles, la meilleure d'abord."""
     L=[dict(img=a["img"],credit=a["media"]) for a in h["arts"] if a.get("img")]
     m,w=PHOTO.get(h["label"],("",""))
     if m: L+=[dict(img=c["img"],credit=c["media"],titre=c["titre"]) for c in C if c.get("img") and re.search(m,c["titre"],re.I)][:4]
-    for x in L:
-        if valide(x["img"]): return x
-    return (wiki(w) if w else None) or (L[0] if L else None)
+    L=[x for x in L if valide(x["img"])]
+    return L+[y for t in w.split("|") if t and (y:=wiki(t))]
 if __name__=="__main__":
     p=os.path.join(R,"data.js");s=open(p,encoding="utf-8").read();i=s.index("{");E=json.loads(s[i:s.rindex("}")+1])
     C=json.load(open(os.path.join(R,"collecte","articles.json"),encoding="utf-8"))["articles"]
     H=[h for t in E["tabs"] for h in t["themes"]]
     with ThreadPoolExecutor(6) as ex:
-        for h,x in zip(H,ex.map(choisir,H)):
+        pris=set()
+        for h,X in zip(H,ex.map(choisir,H)):
+            x=next((x for x in X if x["img"] not in pris),X[0] if X else None)  # pas deux fois la même photo
+            if x: pris.add(x["img"])
             for k in("img","credit","lien","illus"): h.pop(k,None)
             if x: h.update({k:v for k,v in x.items() if k!="titre"})
             print("PHOTO",h["label"],"|",x and (x["credit"],x.get("titre",""),x["img"][-60:]))

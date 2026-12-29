@@ -28,7 +28,7 @@ def chercher(site):
     # taille la plus proche de 180 px
     for _,u in sorted(L,key=lambda x:abs(x[0]-180))[:3]:
         if u.startswith("https://") and (b:=image(u)): return site,b,"site"
-    b=image("https://www.google.com/s2/favicons?sz=128&domain="+quote(site))
+    b=image("https://www.google.com/s2/favicons?sz=128&domain="+quote(site)) or image("https://www.google.com/s2/favicons?sz=64&domain=www."+quote(site)) or image(f"https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=128&url=https://www.{site}")
     if b: return site,b,"google"
     try: b,_=get(f"https://icons.duckduckgo.com/ip3/{site}.ico")
     except Exception: return site,None,"aucun"
