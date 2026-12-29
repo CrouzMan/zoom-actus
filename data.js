@@ -990,7 +990,11 @@ const EDITION={
        "site": "stephanelarue.com",
        "acc": 0
       }
-     ]
+     ],
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "NASA, Public domain, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+     "illus": 1
     }
    ]
   },
@@ -1125,7 +1129,11 @@ const EDITION={
        "site": "actu.orange.fr",
        "acc": 1
       }
-     ]
+     ],
+     "img": "https://upload.wikimedia.org/wikipedia/commons/1/11/Le_jour_de_l%27inauguration_officielle_de_l%27H%C3%B4pital_Purpan_de_Toulouse%2C_en_f%C3%A9vrier_1940.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credit": "Bulletin municipal de la ville de Toulouse/Vié/Cha, Public domain, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:Le_jour_de_l%27inauguration_officielle_de_l%27H%C3%B4pital_Purpan_de_Toulouse,_en_f%C3%A9vrier_1940.jpg",
+     "illus": 1
     },
     {
      "label": "Présidentielle 2027",
@@ -1574,7 +1582,11 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2
       }
-     ]
+     ],
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mi79_renov%C3%A9_bourg_la_reine.jpg/960px-Mi79_renov%C3%A9_bourg_la_reine.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "Niran91, CC BY-SA 4.0, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:Mi79_renov%C3%A9_bourg_la_reine.jpg",
+     "illus": 1
     },
     {
      "label": "Grippe aviaire",
@@ -1702,7 +1714,11 @@ const EDITION={
        "site": "my-angers.info",
        "acc": 0
       }
-     ]
+     ],
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ploemeur_-_Mairie.jpg/960px-Ploemeur_-_Mairie.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "Pymouss, CC BY-SA 3.0, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:Ploemeur_-_Mairie.jpg",
+     "illus": 1
     },
     {
      "label": "Autoroute A69",
@@ -1756,7 +1772,11 @@ const EDITION={
        "site": "capital.fr",
        "acc": 0
       }
-     ]
+     ],
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%28Castres%29_Maisons_sur_l%27Ago%C3%BBt_vues_du_pont_Neuf_vers_le_pont_Henri_Sizaire.jpg/960px-%28Castres%29_Maisons_sur_l%27Ago%C3%BBt_vues_du_pont_Neuf_vers_le_pont_Henri_Sizaire.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "Didier Descouens, CC BY-SA 4.0, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:(Castres)_Maisons_sur_l%27Ago%C3%BBt_vues_du_pont_Neuf_vers_le_pont_Henri_Sizaire.jpg",
+     "illus": 1
     },
     {
      "label": "Vivre-ensemble",
@@ -2145,7 +2165,11 @@ const EDITION={
        "site": "laclepublique.fr",
        "acc": 0
       }
-     ]
+     ],
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mars_Valles_Marineris_EDIT.jpg/960px-Mars_Valles_Marineris_EDIT.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "Mars_Valles_Marineris.jpeg : NASA picture derivati, Public domain, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:Mars_Valles_Marineris_EDIT.jpg",
+     "illus": 1
     },
     {
      "label": "Sept Deniers",

@@ -1,5 +1,5 @@
 {
-"date": 1798544516,
+"date": 1798544604,
 "articles": [
 {
 "titre": "Israël veut apporter son « expertise dans le traitement des traumatismes infantiles » à l’Unicef malgré le meurtre d’un enfant par jour à Gaza",
@@ -48,6 +48,16 @@
 "google": true
 },
 {
+"titre": "\"Garantir la sécurité du public\" : ce célèbre jardin de Toulouse va bientôt fermer ses portes, voici pourquoi",
+"media": "Actu.fr",
+"zone": "T",
+"date": 1798544259,
+"lien": "https://actu.fr/occitanie/toulouse_31555/garantir-la-securite-du-public-ce-celebre-jardin-de-toulouse-va-bientot-fermer-ses-portes-voici-pourquoi_65228482.html",
+"google": false,
+"desc": "En janvier 2027, la nouvelle année sera synonyme de travaux au jardin japonais de Toulouse. Le temps de ceux-ci, le parc sera fermé aux visiteurs, soit pendant quelques jours.",
+"img": "https://static.actu.fr/uploads/2026/12/26062024-img-1004-1024x557.jpg"
+},
+{
 "titre": "« Garantir la parfaite information du patient » : certaines ordonnances vont changer à partir du 1er janvier, de quoi s’agit-il ?",
 "media": "Ouest-France",
 "zone": "F",
@@ -66,6 +76,16 @@
 "google": false,
 "desc": "Le Conseil de sécurité des Nations Unies se réunit en urgence mardi après-midi, à la demande de la Russie et de la Chine, pour débattre du bombardement dans la nuit de dimanche à lundi du port de La Havane.",
 "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/86e5affdeb691b10447e1d8f2fc0e94807c0cb63dd86442aebda5dc486305252.jpg"
+},
+{
+"titre": "Le plan Vigipirate maintenu à son niveau intermédiaire \"vigilance renforcée\" jusqu'à la présidentielle",
+"media": "franceinfo",
+"zone": "F",
+"date": 1798544186,
+"lien": "https://www.franceinfo.fr/societe/armee-securite-defense/le-plan-vigipirate-maintenu-a-son-niveau-intermediaire-vigilance-renforcee-jusqu-a-la-presidentielle_8348513.html#xtor=RSS-3-[lestitres]",
+"google": false,
+"desc": "\"Le travail d'analyse de la menace conduit par nos services ne justifie pas, à ce jour, de relever ces niveaux d'alerte\", a justifié Sébastien Lecornu.",
+"img": "https://www.franceinfo.fr/pictures/H6SeSrq0VscnEK224iTT3DRimk4/0x224:7008x4166/432x243/filters:format(jpg)/2026/12/29/6b339b297d523919859387.jpg"
 },
 {
 "titre": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
@@ -106,6 +126,32 @@
 "google": false,
 "desc": "La menace de nouvelles frappes de Washington plane sur Cuba après que Donald Trump a assuré qu'il pourrait aller \"jusqu'au bout\" contre l'île communiste, autour de laquelle ont continué de voler des avions de guerre américains dans la nuit de lundi à mardi.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-cR85CcnEM-lnZE1mO-kxbgxx6M=/0x0:1280x720/800x0/images/Frappes-americaines-le-jour-d-apres-a-Cuba-2408313.jpg"
+},
+{
+"titre": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798543980,
+"lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUUNyUFpPdnE2bHJkeGlzRExqVTNVMHJNUnBUVW4za213NER3V0VFYzJJdi1hSWNFM0lmTm1wZ05UOXJFcUNMMF80UHZyRDJMZVBDeVZQTzhyNllMVXdrdzdGY0JTYkVsZnVjTFNOSllOdFBmR3JyZ1Z6WVNMWnJaTEZnZHBzamJuel9JVjR1Z2ZxVGNNZTRjT3FDVUY2eFd1R2hZbzA5RHJRVDNIWFdJWS15U2NNaUdYQVZmYTZ4dFRrREw1N2pmeW5fdUxMWWluVl8yTTRtQ0VCb3ZDOUZVTTh0ZVBzNkFtbGNIY1VoU2JUZmMzX2dyWFViNnVEelBZQ3VyZ0ZBa3lONTU1VlhCTmNDSE9rUm43dHk0dzUzajAtZFVILTZ1NzRyeEVTOXluTm9B?oc=5",
+"google": true,
+"groupe": [
+[
+"Guerre en Ukraine : trois morts dans des frappes russes, Zelensky alerte à l’approche de la trêve",
+"Le Figaro"
+],
+[
+"« Attaqués cinq fois, remis en service cinq fois » : la course contre la montre des électriciens ukrainiens face aux frappes russes",
+"Les Echos"
+],
+[
+"EN DIRECT Guerre en Ukraine : Kiev redoute des bombardements massifs juste avant le Nouvel an…",
+"20 Minutes"
+],
+[
+"Ukraine – Attaques meurtrières à la veille de la trêve de Noël",
+"La France aux États-Unis"
+]
+]
 },
 {
 "titre": "\"Cuba ne représente aucune menace pour aucun pays de monde\"",
@@ -233,6 +279,16 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNmVlODdmODcyOGU0NTk0MTQzY2NlM2NiMjA1NzI0NTA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a904d2e474e4cda0456e1f863e495037ca8e09334eaec57708009babd4762091"
 },
 {
+"titre": "Disparition de Mathis en 2011 à Caen : son père renvoyé devant la cour d'assises pour meurtre sur mineur",
+"media": "franceinfo",
+"zone": "F",
+"date": 1798543496,
+"lien": "https://www.franceinfo.fr/societe/justice/proces-jouanneau/disparition-de-mathis-en-2011-a-caen-son-pere-renvoye-devant-la-cour-d-assises-pour-meurtre-sur-mineur_8348516.html#xtor=RSS-3-[lestitres]",
+"google": false,
+"desc": "Sylvain Jouanneau a déjà été condamné, en 2015, à 20 ans de réclusion criminelle pour enlèvement et séquestration. Le parquet de Caen avait requis, en avril, un procès devant la cour d'assises du Calvados.",
+"img": "https://www.franceinfo.fr/pictures/s5MwKdUzdSrOlIv_cBoODZbACA0/0x325:4509x2861/432x243/filters:format(jpg)/2026/12/29/6b3397c0ddaf6712422870.jpg"
+},
+{
 "titre": "DIRECT. Frappes américaines sur Cuba : réunion d’urgence de l’ONU à 16 h... Le point à la mi-journée",
 "media": "La Croix",
 "zone": "",
@@ -269,12 +325,12 @@
 "Le Figaro"
 ],
 [
-"Pourquoi Poutine et Xi Jinping ont toutes les raisons de se réjouir des frappes sur Cuba",
-"Le Point"
+"Après des mois de pression, les États-Unis bombardent le port de La Havane",
+"Mediapart"
 ],
 [
-"Cuba : un coup de force américain inacceptable",
-"Le Monde.fr"
+"Menaces sur Cuba, un narcotrafiquant disparaît et mort de la doyenne",
+"20 Minutes"
 ]
 ]
 },
@@ -898,16 +954,16 @@
 "Le Figaro"
 ],
 [
+"Disparition de Joy Valentin, le père s'exprime après la découverte du corps dans le canal",
+"France 3 Régions"
+],
+[
 "« Ce vide que tu laisses ne pourra jamais être comblé » : l'émouvant hommage de la famille de Joy Valentin",
 "Le Dauphiné Libéré"
 ],
 [
 "Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident",
 "Le Monde.fr"
-],
-[
-"Disparition de Joy Valentin, le père s'exprime après la découverte du corps dans le canal",
-"France 3 Régions"
 ]
 ]
 },
@@ -1727,32 +1783,6 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1B03a2zXmQXj8PBaWw6QtAtoJ48=/7x131:2039x1274/800x0/images/Cyber-2325821.jpg"
 },
 {
-"titre": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
-"media": "Le Monde.fr",
-"zone": "I",
-"date": 1798537759,
-"lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUUNyUFpPdnE2bHJkeGlzRExqVTNVMHJNUnBUVW4za213NER3V0VFYzJJdi1hSWNFM0lmTm1wZ05UOXJFcUNMMF80UHZyRDJMZVBDeVZQTzhyNllMVXdrdzdGY0JTYkVsZnVjTFNOSllOdFBmR3JyZ1Z6WVNMWnJaTEZnZHBzamJuel9JVjR1Z2ZxVGNNZTRjT3FDVUY2eFd1R2hZbzA5RHJRVDNIWFdJWS15U2NNaUdYQVZmYTZ4dFRrREw1N2pmeW5fdUxMWWluVl8yTTRtQ0VCb3ZDOUZVTTh0ZVBzNkFtbGNIY1VoU2JUZmMzX2dyWFViNnVEelBZQ3VyZ0ZBa3lONTU1VlhCTmNDSE9rUm43dHk0dzUzajAtZFVILTZ1NzRyeEVTOXluTm9B?oc=5",
-"google": true,
-"groupe": [
-[
-"Guerre en Ukraine : trois morts dans des frappes russes, Zelensky alerte à l’approche de la trêve",
-"Le Figaro"
-],
-[
-"« Attaqués cinq fois, remis en service cinq fois » : la course contre la montre des électriciens ukrainiens face aux frappes russes",
-"Les Echos"
-],
-[
-"EN DIRECT Guerre en Ukraine : Kiev redoute des bombardements massifs juste avant le Nouvel an…",
-"20 Minutes"
-],
-[
-"Ukraine – Attaques meurtrières à la veille de la trêve de Noël",
-"La France aux États-Unis"
-]
-]
-},
-{
 "titre": "Disparition de Joy : identification, confirmation de la piste accidentelle, échanges avec un tiers... Ce que l’autopsie et l'analyse des effets personnels pourraient révéler",
 "media": "La Dépêche",
 "zone": "",
@@ -2066,12 +2096,12 @@
 "La Libre.be"
 ],
 [
-"Vol escorté, passagers évacués, piste fermée, SWAT mobilisé… Que s’est-il passé sur le vol Air France lors de son arrivée à Miami ? (vidéo)",
-"Sudinfo"
-],
-[
 "États-Unis : Un Boeing 777 d'Air France reliant Paris à Miami immobilisé à son arrivée après une « menace potentielle",
 "Yahoo Actualités"
+],
+[
+"Vol escorté, passagers évacués, piste fermée, SWAT mobilisé… Que s’est-il passé sur le vol Air France lors de son arrivée à Miami ? (vidéo)",
+"Sudinfo"
 ],
 [
 "Commentez sur l'article \"Actu Paris - À quelques minutes de l'atterrissage à Paris, les choses se compliquent pour un avion en provenance des États-Unis\"",
@@ -2545,16 +2575,16 @@
 "RMC"
 ],
 [
-"SNCF : des retards de TGV entre Paris et le Sud-Est ce mardi 29 décembre",
-"Europe 1"
+"Bloqué toute la nuit, un TGV Paris-Toulon arrivent avec huit heures de retard",
+"Le HuffPost"
 ],
 [
 "SNCF : un TGV en panne bloqué toute la nuit, le trafic perturbé mardi entre Paris et le Sud-Est",
 "Le Figaro"
 ],
 [
-"Bloqué toute la nuit, un TGV Paris-Toulon arrivent avec huit heures de retard",
-"Le HuffPost"
+"SNCF : des retards de TGV vers le Sud-Est en raison de la panne d’un train entre Le Creusot et Mâcon",
+"Le Monde.fr"
 ]
 ]
 },
@@ -3712,20 +3742,20 @@
 "google": true,
 "groupe": [
 [
-"Un paracétamol français, ça change quoi concrètement pour les patients ?",
-"20 Minutes"
+"Doliprane et Dafalgan au paracétamol français : 6 centimes de plus par boîte à l'été 2027, sans hausse pour le patient",
+"JeChange"
 ],
 [
 "\"Très heureux et très fier du travail accompli\", se félicite le dirigeant du fabricant français du principe actif après un accord signé sur le paracétamol",
 "franceinfo"
 ],
 [
-"Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027",
-"Le Monde.fr"
+"Où sont fabriqués les médicaments en France ? Notre carte interactive",
+"20 Minutes"
 ],
 [
-"Humour. Le dessin du jour. La migraine pour 2027",
-"L'Est Républicain"
+"C’est la concrétisation d’un projet de relocalisation à 100 millions d’euros : le paracétamol «made in France» arrivera en pharmacie en juillet 2027",
+"L'Usine Nouvelle"
 ]
 ]
 },
@@ -4080,12 +4110,12 @@
 "google": true,
 "groupe": [
 [
-"De retour avec l'UBB, Matthieu Jalibert a déjà montré pourquoi Bordeaux avait tant besoin de lui",
-"L'Équipe"
-],
-[
 "« Quand il anime comme ça, on devient tous les meilleurs entraîneurs » : retour attendu, retour réussi pour Matthieu Jalibert avec l’UBB",
 "Sud Ouest"
+],
+[
+"De retour avec l'UBB, Matthieu Jalibert a déjà montré pourquoi Bordeaux avait tant besoin de lui",
+"L'Équipe"
 ],
 [
 "Top 14 - L'Union Bordeaux Bègles se bonifie et humilie Castres, nouvelle lanterne rouge",
@@ -4165,7 +4195,7 @@
 {
 "titre": "Le narcotrafiquant Mouez Kattoursi, remis en liberté suite à une erreur des magistrats, a disparu depuis le 24 décembre",
 "media": "Sud Ouest",
-"zone": "",
+"zone": "F",
 "date": 1798525758,
 "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYU1vRVlwRlMtc0xrUXBCYkNyZzNvc1psT3BfWXdsSk5vVklNT1ZZbkhiNXViNGdmVWgxb0NkX0xjNEtXWnB4aFlZMXRCbmVCMFZaLThVNTlwVVZ6LWNfOXRaeTRndWxBbkNoREgyTzFpNFNoYlp3MFdPNFUycWZVZ1hyVkFKQUlMZnJBN0MzYmxTSlZOV0xjanBZNkxTRTZtOWJhS2prR3cyejEtWGtBOG9nbDY1OVFmbnhLVlF4UU5DTDRnbXRvM0E1MURPWXVTaUJDdi1vZ2JZT1JuV2JOTWF5eVplMGlBdVo1OWw2WTkyMllYY19aRnd0eVBZTUlTNEJyUUx1Y0hRRjg?oc=5",
 "google": true,
@@ -4950,12 +4980,12 @@
 "google": true,
 "groupe": [
 [
-"« Nous présentons nos excuses aux coureurs » : le décalage de l’élection présidentielle plonge les organisateurs du marathon d’Annecy dans l’embarras",
-"Le Dauphiné Libéré"
-],
-[
 "La course à la présidentielle des petits candidats",
 "franceinfo"
+],
+[
+"« Nous présentons nos excuses aux coureurs » : le décalage de l’élection présidentielle plonge les organisateurs du marathon d’Annecy dans l’embarras",
+"Le Dauphiné Libéré"
 ],
 [
 "Elections présidentielles : changement de dates",
@@ -9451,11 +9481,7 @@
 "groupe": [
 [
 "Le Bangladesh s'\"inquiète\" d'un possible rôle de l'Inde dans le retour avorté de Hasina",
-"Orange Actualités"
-],
-[
-"Le Bangladesh accuse l'Inde d'avoir facilité l'apparition d'Hasina à la frontière",
-"France 24"
+"Courrier international"
 ],
 [
 "Bangladesh : les citoyens empêchent le retour de la dictatrice Sheikh Hasina",
@@ -9464,6 +9490,10 @@
 [
 "«Qu’elle vienne»: menacée d’exécution au Bangladesh, la «Bégum de fer» filmée à un poste-frontière avec l’Inde",
 "Le Figaro"
+],
+[
+"Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»",
+"RFI"
 ]
 ]
 },
@@ -11771,16 +11801,16 @@
 "Actu.fr"
 ],
 [
-"Somme : un jeune de 17 ans meurt dans un accident de chasse",
-"Orange Actualités"
+"Mineur de 17 ans tué à la chasse dans la Somme : enquête ouverte, piste accidentelle... Ce que l’on sait",
+"CNews"
 ],
 [
 "Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille",
 "franceinfo"
 ],
 [
-"Les sauvaginiers de la Somme durement éprouvés: quand la haine en ligne piétine le deuil",
-"Chassons.com"
+"Somme : un jeune de 17 ans meurt dans un accident de chasse",
+"Orange Actualités"
 ]
 ]
 },
@@ -11897,7 +11927,7 @@
 "Savoie News"
 ],
 [
-"Un choc frontal mortel dans un tunnel en Savoie : une jeune femme de 26 ans meurt sur le coup, quatre personnes grièvement blessées",
+"Un choc frontal mortel dans un tunnel : une jeune femme de 26 ans meurt sur le coup, quatre personnes grièvement blessées",
 "Midi Libre"
 ]
 ]
