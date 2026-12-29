@@ -1,6 +1,6 @@
 # Feuille de route de Zoom Actus
 
-Version actuelle : v1.8 (29 décembre 2026).
+Version actuelle : v1.9 (29 décembre 2026).
 
 ## À décider
 - [ ] **Édition du matin automatique** : thèmes, classement et résumés renouvelés chaque jour vers 7 h (utilise une partie du forfait Claude)
@@ -37,6 +37,7 @@ Version actuelle : v1.8 (29 décembre 2026).
 - Réglage « animations réduites » (l'application suit déjà celui de l'iPhone)
 
 ## Déjà fait
+- v1.9 : zoom en plongée dans la photo (relief 3D en option), blocs plus bas, photos en paysage
 - v1.8 : onglets en blocs, photos encadrées et numérotées, highlight recentré, résumés plus grands
 - v1.7 : blocs compacts, bouton de mise à jour, articles renouvelés 5 fois par jour, menu accessible depuis les thèmes, articles lus grisés, pastilles
 - v1.6 : météo dans les onglets, L'essentiel en une minute, ouverture directe des articles, ondes de verre

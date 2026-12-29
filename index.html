@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-version="1.8" data-id="__ID__"><head><meta charset="utf-8">
+<html lang="fr" data-version="1.9" data-id="__ID__"><head><meta charset="utf-8">
 <script>try{const m=JSON.parse(localStorage.getItem("zoom-actu"));if(m.look?m.look==="light"||m.look==="auto"&&matchMedia("(prefers-color-scheme:light)").matches:m.light)document.documentElement.classList.add("light")}catch{}</script>
 <title>Zoom Actus</title>
 <meta name="claude:search" content="Application d'actualités pour iPhone, en français, avec de vrais articles de presse. On parcourt des thèmes numérotés par importance (International, France, Local), puis on glisse vers la gauche pour zoomer vers le résumé et les articles, et vers la droite pour revenir. Les sujets inédits sont signalés par une lueur. Interface sombre et colorée, avec bandeaux illustrés. Proche d'un agrégateur comme Google Actualités.">
@@ -53,6 +53,8 @@ i,em{font-style:normal}
 .panel::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--dim,0);pointer-events:none;z-index:3}
 .anim .panel{transition:transform .56s cubic-bezier(.16,1,.3,1),opacity .36s ease-out,border-radius .5s}
 .anim.tap .panel{transition:transform .72s cubic-bezier(.65,0,.12,1),opacity .5s cubic-bezier(.5,0,.4,1),border-radius .7s;transition-delay:.13s}
+.anim.pl .panel{--t:.62s;--lag:0s;transition:transform var(--t) cubic-bezier(.6,0,.16,1) var(--lag),clip-path var(--t) cubic-bezier(.6,0,.16,1) var(--lag),opacity var(--od,.3s) linear calc(var(--ol,0s) + var(--lag))}
+.anim.pl.tap .panel{--t:.74s;--lag:.13s}
 .ring{position:absolute;z-index:8;width:var(--d);height:var(--d);margin:calc(var(--d)/-2);border-radius:50%;pointer-events:none;
  background:radial-gradient(closest-side,transparent 74%,#ffffff24 80%,#ffffff05 86%,#ffffff38 93%,transparent 99%);
  -webkit-backdrop-filter:blur(5px) brightness(1.14) saturate(1.35);backdrop-filter:blur(5px) brightness(1.14) saturate(1.35);
@@ -79,9 +81,9 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 @keyframes rise{from{transform:translateY(26px) scale(.97);opacity:0}}
 .row,.art,.next,.cta{transition:scale .3s var(--spring)}
 .row:active,.art:active,.next:active,.cta:active{scale:.975}
-.row{position:relative;display:flex;align-items:stretch;width:100%;min-height:104px;padding:9px;background:var(--up);border-radius:18px;margin-bottom:9px}
-.row>.ph{width:98px;flex:none;border-radius:11px}
-.num{position:absolute;z-index:1;left:9px;top:9px;min-width:27px;height:25px;padding:0 7px;display:grid;place-items:center;border-radius:11px 0 11px 0;background:#12131ccc;color:#fff;font-size:14px;font-weight:700}
+.row{position:relative;display:flex;align-items:stretch;width:100%;min-height:92px;padding:9px;background:var(--up);border-radius:18px;margin-bottom:9px}
+.row>.ph{width:114px;flex:none;border-radius:11px}
+.num{position:absolute;z-index:1;left:9px;top:9px;min-width:27px;height:25px;padding:0 7px;display:grid;place-items:center;border-radius:11px 0 11px 0;background:#12131ccc;color:#fff;font-size:14px;font-weight:700}.light .num{background:#fff;color:#666a7b}
 .top2::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#12131cb0,transparent 62%),linear-gradient(transparent 25%,#12131cd9)}
 #p1 .sc{padding-top:6px}
 /* pastille de nouveauté, comme sur les icônes de l'iPhone */
@@ -91,12 +93,10 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .name i{font-size:26px;line-height:1;font-weight:800;letter-spacing:-1px}
 .name b{text-shadow:0 1px 6px #000a;font-size:15px;font-weight:700}
 .txt{flex:1;display:flex;flex-direction:column;justify-content:center;padding:2px 4px 2px 13px}
-.row strong{display:block;font-weight:600;font-size:17.500px;line-height:1.17;letter-spacing:-.025em;text-wrap:pretty}
-.row small{display:flex;align-items:center;gap:7px;color:var(--low);font-size:13px;margin-top:7px}
-.row small em{margin-left:auto;color:var(--tx);font-weight:600}
+.row strong{display:block;font-weight:600;font-size:17px;line-height:1.17;letter-spacing:-.025em;text-wrap:pretty}
+.row small{color:var(--tx);font-size:13px;font-weight:600;margin-top:5px}
 .logo{width:21px;height:21px;border-radius:6px;display:grid;place-items:center;font:700 12px/1 Figtree,sans-serif;color:#fff;flex:none;position:relative;overflow:hidden}
 .logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.logo.ok{background:#fff!important;color:transparent}
-.stack{display:flex}.stack .logo{border:2px solid var(--up);margin-left:-6px}.stack .logo:first-child{margin-left:-2px}
 .row.seen strong{color:var(--low)}
 .hold{outline:2px solid var(--ac);outline-offset:-2px}
 /* sujet inédit */
@@ -158,11 +158,12 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .anim .hero{transition:transform .6s var(--spring)}
 .top2 .name{left:var(--gut);bottom:9px}.top2 .name i{font-size:42px}.top2 .name b{font-size:18px}
 h2{font-weight:700;font-size:clamp(23px,6.4vw,29px);line-height:1.09;letter-spacing:-.035em;margin:11px 0 9px;text-wrap:balance}
-.sum{color:var(--soft);font-size:17.500px;line-height:1.36}
+#c2 h2{font-size:clamp(20px,5.600vw,25px);margin:11px 0 7px}
+.sum,.pts li{font-size:17.500px;line-height:1.25;letter-spacing:-.018em}.sum{color:var(--soft)}
 mark{color:var(--ink);font-weight:600;background:linear-gradient(color-mix(in srgb,var(--hl) 62%,transparent),color-mix(in srgb,var(--hl) 62%,transparent)) 0 94%/100% 24% no-repeat;padding:0 1px;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:hl .7s .35s ease-out backwards}
 @keyframes hl{from{background-size:0 24%}}
 .pts{margin-top:9px}
-.pts li{position:relative;padding:3px 0 3px 17px;font-size:16.500px;line-height:1.3;color:var(--mid)}
+.pts li{position:relative;padding:3px 0 3px 17px;color:var(--mid)}
 .pts li::before{content:"";position:absolute;left:1px;top:10px;width:7px;height:7px;border-radius:2px;background:var(--ac)}
 h3{font-weight:700;font-size:16px;margin:17px 0 8px}
 .art{display:block;width:100%;background:var(--up);border-radius:16px;padding:11px 12px;margin-bottom:8px}

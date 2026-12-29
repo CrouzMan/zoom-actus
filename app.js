@@ -14,7 +14,7 @@ document.addEventListener('error',e=>{if(e.target.tagName==='IMG'){const p=e.tar
 const HUES={'Le Monde':'#24384f','Le Figaro':'#1d5fa8','Libération':'#c3122b','franceinfo':'#a87b00','Le Parisien':'#0d7fb8','BFM':'#0b4ea2','RFI':'#b5232c','France 24':'#0a86b8','20 Minutes':'#2465b5','Les Echos':'#a3312f','Ouest-France':'#c42a30','La Dépêche':'#b3282d','Actu.fr':'#c8472d','L\'Humanité':'#a81e2c','TF1 Info':'#26408f','France 3 Régions':'#1c6ec0','La Croix':'#2b6d8f','Mediapart':'#96272d'};
 const hue=n=>HUES[n]||`hsl(${[...n].reduce((x,c)=>(x*31+c.charCodeAt(0))%360,7)} 38% 36%)`;
 // Mémoire locale : onglet, thèmes déjà ouverts et réglages
-let mem={tab:0,seen:[],known:false,look:'dark',size:1,start:-1,max:0,free:false,follow:[],hide:[],calm:[],lus:[],model:'best_match',off:[]};
+let mem={tab:0,seen:[],known:false,look:'dark',zoom:'plongee',size:1,start:-1,max:0,free:false,follow:[],hide:[],calm:[],lus:[],model:'best_match',off:[]};
 try{const m=JSON.parse(localStorage.getItem('zoom-actu')||'{}');if(m.light&&!m.look)m.look='light';delete m.light;Object.assign(mem,m)}catch{}
 const save=()=>{try{localStorage.setItem('zoom-actu',JSON.stringify(mem))}catch{}};
 const GEAR=$('gear').innerHTML,VERSION=document.documentElement.dataset.version,CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -37,7 +37,6 @@ const quand=(o,s=EDITION.at)=>new Date(s*1000).toLocaleString('fr-FR',{weekday:'
 let level=0,tab=mem.start>=0?mem.start:mem.tab;if(!(tab>=0&&tab<4))tab=0;
 let theme=null,W=null,jour=0;
 const MAJ=EDITION.maj||EDITION.at;$('day').textContent=quand({hour:'2-digit',minute:'2-digit'},MAJ);
-const logos=h=>`<span class="stack">${h.articles.slice(0,3).map(logo).join('')}</span>`;
 const PASTILLE=h=>`<span class="past" role="button" data-calm="${fr(h.label)}" aria-label="Nouveau sujet, toucher pour retirer la marque"></span>`;
 const code=x=>{let n=5381;for(const c of x.media+x.title)n=(n*33^c.charCodeAt(0))>>>0;return n.toString(36)};
 const BADGE=h=>`<span class="new" role="button" data-calm="${fr(h.label)}" aria-label="Retirer la marque Nouveau sujet">Nouveau sujet<svg width="9" height="9" viewBox="0 0 9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m1 1 7 7M8 1 1 8"/></svg></span>`;
@@ -45,7 +44,7 @@ $('tabs').innerHTML='<span class="pill" id="pill"></span>'+tabs.map((t,i)=>`<but
 const BAS=`<div class="bas"><button data-set>${GEAR}Réglages</button><span>Zoom Actus v${VERSION}</span></div>`;
 $('mtabs').innerHTML='<span class="pill"></span>'+[...tabs.map(t=>t.name),''].map((n,i)=>`<button tabindex="-1" class="${i===3?'wt':''}">${n}</button>`).join('');
 const dots=()=>tabs.forEach((t,i)=>$('t'+i).querySelector('.dot').hidden=!t.themes.some(h=>h.fresh));
-const lists=()=>{tabs.forEach((t,i)=>$('l'+i).innerHTML=(t.themes.length?t.themes.map(h=>`<button class="row${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}">${themePic(h)}<span class="num">${h.r+1}</span><span class="txt"><strong>${fr(h.lead)}</strong><small>${logos(h)}${h.reach} média${h.reach>1?'s':''}${h.suivi?'<em>Suivi</em>':''}</small></span>${h.fresh?PASTILLE(h):''}</button>`).join(''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Textes rédigés le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS);dots()};
+const lists=()=>{tabs.forEach((t,i)=>$('l'+i).innerHTML=(t.themes.length?t.themes.map(h=>`<button class="row${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}">${themePic(h)}<span class="num">${h.r+1}</span><span class="txt"><strong>${fr(h.lead)}</strong>${h.suivi?'<small>Suivi</small>':''}</span>${h.fresh?PASTILLE(h):''}</button>`).join(''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Textes rédigés le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS);dots()};
 lists();
 
 // Barres d'onglets (actualités et réglages) : même pastille, même sélection par appui maintenu
@@ -90,16 +89,42 @@ wdraw();wload();
 const STACK={news:['p1','p2'].map($),wx:['p1','w2'].map($),ess:['p1','e1','p2'].map($)};let mode='news',panels=STACK.news;
 const org=[0,'50% 40%','50% 40%','50% 50%'],opener=[];
 function use(k){if(mode===k)return;mode=k;panels=STACK[k];for(const el of Object.values(STACK).flat())if(!panels.includes(el)){el.style.opacity=0;el.inert=true}draw(level)}
-// Zoom en perspective : le niveau suivant arrive du fond, le précédent passe derrière l'œil
-function draw(p){panels.forEach((el,i)=>{const d=Math.max(-1,Math.min(1,i-p)),k=Math.abs(d),s=el.style;
- if(d>0){s.transformOrigin=org[i];s.transform=`perspective(1000px) translate3d(${d*26}%,0,${-d*1500}px) rotateY(${-d*42}deg)`;s.opacity=Math.min(1,(1-d)*3);s.borderRadius=Math.min(1,d*5)*36+'px'}
- else{if(d<0)s.transformOrigin=org[i+1];s.transform=`perspective(1000px) translate3d(${-6*k}%,0,${k*560}px) rotateY(${k*18}deg)`;s.opacity=1-k**3;s.borderRadius='0px'}
+// Plongée : la caméra fonce dans la photo du bloc, qui grandit jusqu'à devenir celle de la page. Les deux niveaux partagent la même caméra.
+// VUE[i] = passage entre les niveaux i-1 et i : centre de départ a, centre d'arrivée b, taille de départ w × h, grossissement S
+const VUE=[];
+const visible=r=>r.width>4&&r.bottom>50&&r.top<innerHeight-10;
+function source(i){ // l'élément du niveau i-1 d'où sort le niveau i
+ const P=panels[i]?.id,R=$(panels[i-1].id);
+ return P==='p2'&&theme?R.querySelector(`[data-${i>1?'es':'theme-id'}="${theme.t}-${theme.r}"]`):P==='w2'?R.querySelector(`[data-day="${jour}"]`):P==='e1'?document.querySelector('[data-home]'):opener[i]}
+function cadre(i,src){
+ if(mem.zoom!=='plongee'||i<1)return;
+ stage.classList.remove('anim','tap');
+ const A=panels[i-1],B=panels[i],T=[A.style.transform,B?.style.transform],f=stage.getBoundingClientRect(),W=f.width,H=f.height;
+ A.style.transform='none';if(B)B.style.transform='none';
+ let e=src||source(i);if(e&&!src&&e.closest('.sc')&&!e.closest('[hidden]')&&!visible(e.getBoundingClientRect())){const c=e.closest('.sc'),u=e.getBoundingClientRect(),v=c.getBoundingClientRect();c.scrollTop+=(u.top+u.height/2-v.top-v.height/2)/(+mem.size||1)}
+ e=e&&(e.querySelector('.ph,.wi,svg')||e);
+ let r=e?.getBoundingClientRect();if(!r||!visible(r))r={left:W*.35,top:H*.35,width:W*.3,height:W*.2};
+ const t=B?.querySelector('.hero,.wtop .wi')?.getBoundingClientRect(),ok=t&&visible(t);
+ VUE[i]={W,H,w:r.width,h:r.height,a:[r.left+r.width/2-f.left,r.top+r.height/2-f.top],b:ok?[t.left+t.width/2-f.left,t.top+t.height/2-f.top]:[W/2,H*.4],S:Math.max(2.4,Math.min(5,(ok?t.width:W)/r.width))};
+ A.style.transform=T[0];if(B)B.style.transform=T[1];draw(level);stage.offsetWidth}
+// Fondus calés sur le mouvement : la page apparaît au début de la plongée et ne s'efface qu'à la fin du retour
+function fondus(was,n){panels.forEach((el,i)=>{const[d,l]=n===was?[.2,0]:n>was?(i>=n?[.26,.1]:[.01,.62]):(i<=n?[.01,0]:[.24,.32]);el.style.setProperty('--od',d+'s');el.style.setProperty('--ol',l+'s')})}
+function plonge(p){panels.forEach((el,i)=>{const d=Math.max(-1,Math.min(1,i-p)),s=el.style,V=VUE[d>0?i:i+1];s.transformOrigin='0 0';s.setProperty('--z',1);s.setProperty('--dim',d<0?-d*.35:0);s.borderRadius='0px';
+ if(!d||!V){s.transform='translate(0px,0px) scale(1)';s.clipPath='inset(0px 0px 0px 0px round 0px)';s.opacity=d?0:1;return}
+ const{a,b,S,W,H,w,h}=V,e=d>0?1-d:-d,k=S**e,t=(k-1)/(S-1),C=[0,1].map(j=>a[j]+(b[j]-a[j])*t),c=d>0?b:a,z=d>0?k/S:k;
+ s.transform=`translate(${(C[0]-c[0]*z).toFixed(2)}px,${(C[1]-c[1]*z).toFixed(2)}px) scale(${z.toFixed(4)})`;
+ if(d>0){const m=x=>(Math.max(0,x)*(1-t)).toFixed(1)+'px';s.clipPath=`inset(${m(b[1]-h*S/2)} ${m(W-b[0]-w*S/2)} ${m(H-b[1]-h*S/2)} ${m(b[0]-w*S/2)} round ${(11*S*(1-t)).toFixed(1)}px)`;s.opacity=Math.max(0,Math.min(1,e*3.2-.15))}
+ else{s.clipPath='inset(0px 0px 0px 0px round 0px)';s.opacity=e>=1?0:1}})}
+// Relief (en option) : le niveau suivant arrive du fond en pivotant, le précédent passe derrière l'œil
+function draw(p){const pl=mem.zoom==='plongee';stage.classList.toggle('pl',pl);if(pl)return plonge(p);panels.forEach((el,i)=>{const d=Math.max(-1,Math.min(1,i-p)),k=Math.abs(d),s=el.style;
+ if(d>0){s.clipPath='';s.transformOrigin=org[i];s.transform=`perspective(1000px) translate3d(${d*26}%,0,${-d*1500}px) rotateY(${-d*42}deg)`;s.opacity=Math.min(1,(1-d)*3);s.borderRadius=Math.min(1,d*5)*36+'px'}
+ else{s.clipPath='';if(d<0)s.transformOrigin=org[i+1];s.transform=`perspective(1000px) translate3d(${-6*k}%,0,${k*560}px) rotateY(${k*18}deg)`;s.opacity=1-k**3;s.borderRadius='0px'}
  s.setProperty('--z',1+Math.max(d,0)*.6);s.setProperty('--dim',d<0?k*.6:0)})}
 // Onde sur l'eau : des anneaux de verre s'élargissent juste avant le zoom (ou se resserrent au retour)
 function ring(o,out){if(CALM)return;const[x,y]=(o||'50% 50%').split(' '),f=[{transform:'scale(.06)',opacity:0},{transform:'scale(.35)',opacity:1,offset:.18},{transform:'scale(1)',opacity:0}];
  [[1,0],[.74,90],[.5,180]].forEach(([k,delay])=>{const r=document.createElement('i');r.className='ring';r.style.cssText=`left:${x};top:${y};--d:${Math.round(stage.clientHeight*1.5*k)}px`;stage.append(r);r.animate(out?[...f].reverse().map((x,i)=>({...x,offset:[0,.7,1][i]})):f,{duration:760,delay,easing:'cubic-bezier(.2,.6,.35,1)',fill:'backwards'}).onfinish=()=>r.remove()})}
 function settle(n,focus,tap){
- const was=level;stage.classList.toggle('tap',!!tap);stage.classList.add('anim');level=n;if(tap&&n!==was)ring(org[Math.max(n,was)],n<was);draw(n);
+ const was=level;if(n<was&&(tap||!stage.classList.contains('suit')))cadre(was);stage.classList.remove('suit');fondus(was,n);stage.classList.toggle('tap',!!tap);stage.classList.add('anim');level=n;if(tap&&n!==was)ring(org[Math.max(n,was)],n<was);draw(n);
  panels.forEach((el,i)=>el.inert=i!==n);
  if(n>0){if(!mem.known){mem.known=true;$('hint').style.opacity=0}if(panels[n].id==='p2')mark();save()}
  if(focus)(n<was&&opener[n+1]?.isConnected?opener[n+1]:panels[n].querySelector('.back')||$('t'+tab)).focus({preventScroll:true})}
@@ -113,13 +138,13 @@ function prepare(el){ // remplit le niveau suivant à partir du bloc touché ; '
  else if(P==='e1'&&D.es&&D.es!=='wx'){theme=null;th(D.es)}
  else if(P==='p2'&&D.art)ok='open';
  else ok=false;
- if(ok){opener[level+1]=el;const b=el.getBoundingClientRect(),f=stage.getBoundingClientRect(),c=(a,z)=>Math.round(Math.max(0,Math.min(1,a/z))*100)+'%';org[level+1]=`${'home'in D?c(b.left+b.width/2-f.left,f.width):'50%'} ${c(b.top+b.height/2-f.top,f.height)}`;draw(level)}
+ if(ok){opener[level+1]=el;const b=el.getBoundingClientRect(),f=stage.getBoundingClientRect(),c=(a,z)=>Math.round(Math.max(0,Math.min(1,a/z))*100)+'%';org[level+1]=`${'home'in D?c(b.left+b.width/2-f.left,f.width):'50%'} ${c(b.top+b.height/2-f.top,f.height)}`;stage.classList.remove('anim','tap');cadre(level+1,'home'in D?null:el);draw(level)}
  return ok}
 // Article : le zoom continue puis la page du média s'ouvre ; au retour, l'écran est remis en place
 let vol=0;
 function atterrir(){clearTimeout(vol);vol=0;busy=false;stage.classList.remove('anim','tap');draw(level)}
 function launch(a,tap){
- if(busy)return;busy=true;stage.classList.toggle('tap',!!tap);stage.classList.add('anim');if(tap)ring(org[level+1]);draw(level+1);toast(`Ouverture sur ${fr(a.media)}…`);
+ if(busy)return;busy=true;fondus(level,level+1);stage.classList.toggle('tap',!!tap);stage.classList.add('anim');if(tap)ring(org[level+1]);draw(level+1);toast(`Ouverture sur ${fr(a.media)}…`);
  if(!mem.lus.includes(code(a))){mem.lus=[...mem.lus,code(a)].slice(-500);save()}
  const b=$('c2').querySelector(`[data-art="${a.i}"]`);b?.classList.add('lu');b?.querySelector('.past')?.remove();
  try{sessionStorage.setItem('retour',theme.key)}catch{}
@@ -174,7 +199,7 @@ stage.addEventListener('pointermove',e=>{
   if(Math.abs(dx)<9||Math.abs(dx)<Math.abs(dy)*1.15)return;
   release();g.lock=true;g.x=e.clientX;if(g.el&&'suite'in g.el.dataset&&dx<0&&(at()==='w2'||tabs[theme.t].themes.length>1))g.nav=g.suite=true;g.fwd=!g.S&&!g.nav&&dx<0&&prepare(g.el);
   if(g.fwd||g.nav&&!g.suite)g.el?.classList.add('hold');
-  if(!g.nav)stage.classList.remove('anim');
+  if(!g.nav){stage.classList.remove('anim');if(!g.S){if(!g.fwd&&dx>0&&level)cadre(level);stage.classList.add('suit')}}
   if(g.nav)ring('50% 62%',dx>0);else if(g.fwd||!g.S&&dx>0&&level)ring(org[g.fwd?level+1:level],!g.fwd);
   try{stage.setPointerCapture(e.pointerId)}catch{}
   return}
@@ -234,7 +259,7 @@ const seg=(k,L)=>`<div class="card seg" style="grid-template-columns:repeat(${L.
 const words=k=>`<div class="mots">${mem[k].map((w,i)=>`<button data-del="${k}" data-i="${i}" aria-label="Supprimer ${fr(w)}">${fr(w)}<i>×</i></button>`).join('')}</div>`;
 const mots=(k,t,p,n)=>`<h3>${t}</h3><form class="card mot" data-k="${k}"><input type="text" aria-label="${t}" placeholder="${p}" maxlength="40" enterkeyhint="done" autocomplete="off"><button>Ajouter</button></form><div id="m-${k}">${words(k)}</div><p class="note">${n}</p>`;
 function fillSet(){
- $('s0').innerHTML=`<h3>Apparence</h3>${seg('look',[['auto','Auto'],['dark','Sombre'],['light','Clair']])}<p class="note">Auto suit le réglage de ton iPhone.</p><h3>Taille du texte</h3>${seg('size',[[.92,'Petit'],[1,'Normal'],[1.12,'Grand'],[1.25,'Très grand']])}<p class="note">Tes choix sont enregistrés sur cet iPhone, sans compte.</p>`+BAS;
+ $('s0').innerHTML=`<h3>Apparence</h3>${seg('look',[['auto','Auto'],['dark','Sombre'],['light','Clair']])}<p class="note">Auto suit le réglage de ton iPhone.</p><h3>Effet de zoom</h3>${seg('zoom',[['plongee','Plongée'],['relief','Relief 3D']])}<p class="note">Plongée : la photo du bloc grandit jusqu’à devenir la page.</p><h3>Taille du texte</h3>${seg('size',[[.92,'Petit'],[1,'Normal'],[1.12,'Grand'],[1.25,'Très grand']])}<p class="note">Tes choix sont enregistrés sur cet iPhone, sans compte.</p>`+BAS;
  $('s1').innerHTML=`<h3>Onglet à l’ouverture</h3>${seg('start',[[-1,'Dernier vu'],...tabs.map((t,i)=>[i,t.name]),[3,'Météo']])}<h3>Nombre de thèmes par onglet</h3>${seg('max',[[5,'5'],[10,'10'],[0,'Tous']])}<h3>Articles</h3><div class="card"><label class="so"><b>Masquer les « Parfois payant »</b><input type="checkbox" role="switch" data-sw="free"${mem.free?' checked':''}></label></div>${mots('follow','Mots-clés à suivre','Exemple : Airbus','Les thèmes concernés portent la mention « Suivi » et restent affichés même si tu limites le nombre de thèmes.')}${mots('hide','Mots-clés à masquer','Exemple : football','Les thèmes et articles concernés disparaissent.')}<h3>Bouton de mise à jour</h3>${cle()?'<div class="card"><div class="so"><b>Clé enregistrée</b><button class="lien" data-oubli>Supprimer</button></div></div>':`<form class="card mot" data-cle><input type="password" aria-label="Clé GitHub" placeholder="Coller la clé GitHub" autocomplete="off"><button>Enregistrer</button></form>`}<p class="note">Cette clé permet au bouton en haut à droite de lancer la mise à jour des articles. Elle reste sur cet iPhone et n’est envoyée qu’à GitHub. <a href="https://github.com/settings/personal-access-tokens/new?name=Zoom+Actus&description=Bouton+de+mise+a+jour&target_name=CrouzMan&expires_in=365&actions=write" target="_blank" rel="noopener noreferrer">Créer la clé</a></p>`+BAS;
  $('s2').innerHTML=`<h3>Modèle de prévision</h3><div class="card">${WX.MODELS.map(([v,n,d])=>`<label class="so"><span class="md"><b>${n}</b><small>${d}</small></span><input type="radio" name="model" data-model="${v}"${mem.model===v?' checked':''}></label>`).join('')}</div><p class="note">Quand un modèle ne va pas jusqu’au bout, le mode automatique prend le relais. Pour obtenir la météo, l’application interroge Open-Meteo, un service gratuit.</p>`+BAS;
  $('s3').innerHTML=`<div class="sh"><h3 id="cnt"></h3><button id="all">Tout réactiver</button></div><div class="card">${SOURCES.map(([n,s])=>`<label class="so">${logo({media:n,site:s})}<span class="md"><b>${fr(n)}</b>${today[s]?`<small>${today[s]} article${today[s]>1?'s':''} dans cette édition</small>`:''}</span><input type="checkbox" role="switch" data-site="${fr(s)}"${mem.off.includes(s)?'':' checked'}></label>`).join('')}</div><p class="note">Une source désactivée disparaît des articles proposés. Si un thème n’a plus aucun article, il est masqué. Les résumés, eux, ne changent pas.</p>`+BAS;count()}
@@ -257,7 +282,7 @@ $('set').addEventListener('click',e=>{
  else if('set'in D){TL.set.set(0);$('s0').scrollTop=0}
  else if('oubli'in D){cle('');fillSet()}
  else if(D.stab)TL.set.set(+D.stab);
- else if(D.opt){mem[D.opt]=D.opt==='look'?D.val:+D.val;save();paint();b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ else if(D.opt){mem[D.opt]=isNaN(D.val)?D.val:+D.val;save();paint();if(D.opt==='zoom'){stage.classList.remove('anim','tap');draw(level)}b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
  else if(D.del){mem[D.del].splice(+D.i,1);save();$('m-'+D.del).innerHTML=words(D.del)}
  else if(b.id==='all'){mem.off=[];save();$('s3').querySelectorAll('[data-site]').forEach(x=>x.checked=true);count()}});
 $('set').addEventListener('submit',e=>{e.preventDefault();if('cle'in e.target.dataset){const v=e.target.querySelector('input').value.trim();if(!/^(github_pat_|gh[a-z]_)\w+$/.test(v))return toast('Cette clé ne ressemble pas à une clé GitHub');cle(v);const y=$('s1').scrollTop;fillSet();$('s1').scrollTop=y;return toast('Clé enregistrée')}const k=e.target.dataset.k,i=e.target.querySelector('input'),w=i.value.trim();if(norm(w).trim()&&!mem[k].some(x=>norm(x)===norm(w))){mem[k].push(w);save();$('m-'+k).innerHTML=words(k)}i.value=''});
