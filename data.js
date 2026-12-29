@@ -68,7 +68,8 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/28/1246/0/7475/3737/644/322/60/0/b22c4be_ftp-1-xzganwlyvs9k-afp-e3jd9nr.jpg"
+     "img": "https://img.lemde.fr/2026/12/28/1246/0/7475/3737/644/322/60/0/b22c4be_ftp-1-xzganwlyvs9k-afp-e3jd9nr.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Guerre en Ukraine",
@@ -135,7 +136,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg"
+     "img": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Missile en Finlande",
@@ -203,7 +205,8 @@ const EDITION={
        "img": "https://focus.huffingtonpost.fr/2026/12/28/165/0/4011/2256/0/0/60/0/f992692_upload-1-yci5cdelvhgb-afp-20261228-e3hg2qj-v1-highres-russiaslovakiadiplomacy.jpg"
       }
      ],
-     "img": "https://s.rfi.fr/media/display/55317724-02f6-11f2-bf46-b345180e84f4/w:1024/p:16x9/2026-12-28T190226Z-2137738708-RC25HPAVTP5U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-FINLAND-PUTIN.jpg"
+     "img": "https://s.rfi.fr/media/display/55317724-02f6-11f2-bf46-b345180e84f4/w:1024/p:16x9/2026-12-28T190226Z-2137738708-RC25HPAVTP5U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-FINLAND-PUTIN.jpg",
+     "credit": "RFI"
     },
     {
      "label": "Soudan",
@@ -268,7 +271,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://s.france24.com/media/display/e94be21e-02dd-11f2-a509-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZE364-v1-MidRes-SudanEthiopiaConflict.jpg"
+     "img": "https://s.france24.com/media/display/e94be21e-02dd-11f2-a509-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZE364-v1-MidRes-SudanEthiopiaConflict.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Guerre à Gaza",
@@ -333,7 +337,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg"
+     "img": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Iran et États-Unis",
@@ -396,7 +401,9 @@ const EDITION={
        "site": "rtbf.be",
        "acc": 1
       }
-     ]
+     ],
+     "img": "https://s.rfi.fr/media/display/6969a38c-0356-11f2-88c0-c96e65c7c051/w:1024/p:16x9/Le-pr%C3%A9sident-Donald-Trump-participe-%C3%A0-une-visioconf%C3%A9rence-avec-des-militaires-depuis-le-domaine-de-Mar-a-Lago-%C3%A0-Palm-Beach-en-Floride-ce-jeudi-24-d%C3%A9cembre-2026.jpg",
+     "credit": "RFI"
     },
     {
      "label": "Liban",
@@ -459,7 +466,9 @@ const EDITION={
        "site": "lefigaro.fr",
        "acc": 2
       }
-     ]
+     ],
+     "img": "https://i.la-croix.com/x/2026/12/28/2623692-des-pompiers-tentent-d-eteindre-un-incendie-apres-.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Leverkusen",
@@ -522,7 +531,11 @@ const EDITION={
        "site": "fr.euronews.com",
        "acc": 1
       }
-     ]
+     ],
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/LEV_Rathaus_Galerie_2010.jpg/960px-LEV_Rathaus_Galerie_2010.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "A.Savin, CC BY-SA 3.0, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:LEV_Rathaus_Galerie_2010.jpg",
+     "illus": 1
     },
     {
      "label": "Israël",
@@ -587,7 +600,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://s.rfi.fr/media/display/d642793c-02f9-11f2-8292-b345180e84f4/w:1024/p:16x9/2026-12-27T113734Z-274721190-RC20GPAFP3D1-RTRMADP-3-ISRAEL-PROTESTS-1.jpg"
+     "img": "https://s.rfi.fr/media/display/d642793c-02f9-11f2-8292-b345180e84f4/w:1024/p:16x9/2026-12-27T113734Z-274721190-RC20GPAFP3D1-RTRMADP-3-ISRAEL-PROTESTS-1.jpg",
+     "credit": "RFI"
     },
     {
      "label": "Élection en Serbie",
@@ -652,7 +666,8 @@ const EDITION={
        "img": "https://i.la-croix.com/x/2026/12/28/2623126-le-president-elu-de-serbie-radomir-saicic-celebre-.jpg"
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/12/28/2623126-le-president-elu-de-serbie-radomir-saicic-celebre-.jpg"
+     "img": "https://i.la-croix.com/x/2026/12/28/2623126-le-president-elu-de-serbie-radomir-saicic-celebre-.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Bangladesh",
@@ -718,7 +733,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/28/181/0/6648/3324/644/322/60/0/cdd2a21_ftp-1-nzy5lrqxbpzo-08fa3fbb33aa430892dad80c4b7e4676-1-91ff2b8c113b4ba3aca58d4c7746a0dc.jpg"
+     "img": "https://img.lemde.fr/2026/12/28/181/0/6648/3324/644/322/60/0/cdd2a21_ftp-1-nzy5lrqxbpzo-08fa3fbb33aa430892dad80c4b7e4676-1-91ff2b8c113b4ba3aca58d4c7746a0dc.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Tchad",
@@ -781,7 +797,9 @@ const EDITION={
        "site": "bfmtv.com",
        "acc": 1
       }
-     ]
+     ],
+     "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/28/ba6ebd9a6375675192e5ae9d369cce82327bd81471528085d83fce6baf6b3c0f.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Drame à Yaoundé",
@@ -844,7 +862,9 @@ const EDITION={
        "site": "leparisien.fr",
        "acc": 2
       }
-     ]
+     ],
+     "img": "https://s.rfi.fr/media/display/2af3e478-02d9-11f2-9ef9-216aed18483f/w:1024/p:16x9/IMG-6685.jpeg",
+     "credit": "RFI"
     },
     {
      "label": "Taïwan",
@@ -906,7 +926,9 @@ const EDITION={
        "site": "beninwebtv.bj",
        "acc": 0
       }
-     ]
+     ],
+     "img": "https://i.la-croix.com/x/2026/12/29/2623675-sur-truth-social-donald-trump-a-publie-n-oubliez-p.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Station spatiale",
@@ -968,7 +990,11 @@ const EDITION={
        "site": "stephanelarue.com",
        "acc": 0
       }
-     ]
+     ],
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "NASA, Public domain, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+     "illus": 1
     }
    ]
   },
@@ -1039,7 +1065,8 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/1280x720_crop/2026/12/28/33a43b7ab047fbf0092f2be56dd66d3c69b26154ab5eacf83047bb04ed2bd497.jpg"
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/28/546/0/7796/3898/644/322/60/0/9359a9c_ftp-1-urhx9jnepuj6-afp-e3h92g2.jpg"
+     "img": "https://img.lemde.fr/2026/12/28/546/0/7796/3898/644/322/60/0/9359a9c_ftp-1-urhx9jnepuj6-afp-e3h92g2.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Virus de l'hiver",
@@ -1168,7 +1195,8 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/17/377/0/3000/1500/644/322/60/0/bdd2b73_upload-1-dsee7hrincc0-asurp-hommagekolinka-107897.jpg"
+     "img": "https://img.lemde.fr/2026/12/17/377/0/3000/1500/644/322/60/0/bdd2b73_upload-1-dsee7hrincc0-asurp-hommagekolinka-107897.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "La Grande-Motte",
@@ -1234,7 +1262,8 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://img.lemde.fr/2024/10/24/187/0/2250/1125/644/322/60/0/d05c97a_1729786778834-frame-161.jpg"
+     "img": "https://img.lemde.fr/2024/10/24/187/0/2250/1125/644/322/60/0/d05c97a_1729786778834-frame-161.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Justice",
@@ -1291,7 +1320,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/EjMeGt3Rw7BmtNQoTzvA3j0Pgy0/0x246:4926x3015/432x243/filters:format(jpg)/2022/02/12/phpgONJCN.jpg"
+     "img": "https://www.franceinfo.fr/pictures/EjMeGt3Rw7BmtNQoTzvA3j0Pgy0/0x246:4926x3015/432x243/filters:format(jpg)/2022/02/12/phpgONJCN.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "1er janvier 2027",
@@ -1354,7 +1384,9 @@ const EDITION={
        "site": "info.gouv.fr",
        "acc": 0
       }
-     ]
+     ],
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTY3YmUzZTk0ZDNlZGU3Mjg4MTcyYjQ3YjkzY2ZkMTk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0cbed7f606485df2ebb6351a9f0ad5020f06b564ff95ba4a8127bb36f4a7e835",
+     "credit": "Ouest-France"
     },
     {
      "label": "Météo",
@@ -1417,7 +1449,9 @@ const EDITION={
        "site": "lamontagne.fr",
        "acc": 2
       }
-     ]
+     ],
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjRiOGQxMTE1N2NhOTdmZDA5YWFhOTYyOTMzOWYwYWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0c6b2224b04d61586ee1e27e3b63666580a165f7803d0edfd09a3bc6b2a89572",
+     "credit": "Ouest-France"
     },
     {
      "label": "Médicaments",
@@ -1480,7 +1514,9 @@ const EDITION={
        "site": "lefigaro.fr",
        "acc": 2
       }
-     ]
+     ],
+     "img": "https://s.rfi.fr/media/display/234ace8c-87b9-11ef-8368-005056bfb2b6/w:1024/p:16x9/2024-10-11T084507Z_1155181588_RC2AW8AFVCZG_RTRMADP_3_SANOFI-FR-CONSUMER-HEALTH-CD-R.JPG",
+     "credit": "RFI"
     },
     {
      "label": "RER B",
@@ -1607,7 +1643,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/64hAiRHFS1oG__3kHgKsoNllipc/0x460:5000x3272/432x243/filters:format(jpg)/2026/12/28/6b32403aceb6b093866061.jpg"
+     "img": "https://www.franceinfo.fr/pictures/64hAiRHFS1oG__3kHgKsoNllipc/0x460:5000x3272/432x243/filters:format(jpg)/2026/12/28/6b32403aceb6b093866061.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Drame en Bretagne",
@@ -1669,7 +1706,11 @@ const EDITION={
        "site": "my-angers.info",
        "acc": 0
       }
-     ]
+     ],
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ploemeur_-_Mairie.jpg/960px-Ploemeur_-_Mairie.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "Pymouss, CC BY-SA 3.0, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:Ploemeur_-_Mairie.jpg",
+     "illus": 1
     },
     {
      "label": "Autoroute A69",
@@ -1789,7 +1830,8 @@ const EDITION={
        "img": "https://i.la-croix.com/x/2026/12/27/2622906-la-marche-citoyenne-partie-de-marseille-doit-rejoi.jpeg"
       }
      ],
-     "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-trappes-la-marche-contre-le-racisme-s-acheve-par-un-hommage-pengo-bossio-wangi.jpg"
+     "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-trappes-la-marche-contre-le-racisme-s-acheve-par-un-hommage-pengo-bossio-wangi.jpg",
+     "credit": "Mediapart"
     },
     {
      "label": "Cybersécurité",
@@ -1851,7 +1893,9 @@ const EDITION={
        "site": "midilibre.fr",
        "acc": 2
       }
-     ]
+     ],
+     "img": "https://img.lemde.fr/2026/12/29/157/0/6000/3000/644/322/60/0/e5f074a_upload-1-6m99rjzyh6it-afp-20260830-c6uz6ux-v1-highres-francefreemasonrypoliticsmonumenthistory.jpg",
+     "credit": "Le Monde"
     }
    ]
   },
@@ -1906,7 +1950,8 @@ const EDITION={
        "img": "https://france3-regions.franceinfo.fr/image/SX8XmWB93EPk8y64acoQVlMiKic/930x620/filters:format(webp)/regions/2026/12/28/6b32512756207075223547.jpg"
       }
      ],
-     "img": "https://static.actu.fr/uploads/2026/11/img-8456-1024x557.jpg"
+     "img": "https://static.actu.fr/uploads/2026/11/img-8456-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Samu 31",
@@ -1971,7 +2016,8 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3272d8eb06987d2e0d4201/standard/image.jpg?v=1"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3272d8eb06987d2e0d4201/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Transports",
@@ -1995,7 +2041,8 @@ const EDITION={
        "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg"
       }
      ],
-     "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg"
+     "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Saint-Lys",
@@ -2028,7 +2075,8 @@ const EDITION={
        "img": "https://static.actu.fr/uploads/2026/12/capture-decran-2026-12-28-181930-1024x557.png"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b32bda27284ba058b0dc18e/standard/image.jpg?v=1"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b32bda27284ba058b0dc18e/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Stockage de CO2",
@@ -2052,7 +2100,8 @@ const EDITION={
        "img": "https://static.actu.fr/uploads/2026/12/usine-lafarge-martres-tolosane-1024x557.jpg"
       }
      ],
-     "img": "https://static.actu.fr/uploads/2026/12/usine-lafarge-martres-tolosane-1024x557.jpg"
+     "img": "https://static.actu.fr/uploads/2026/12/usine-lafarge-martres-tolosane-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Intoxication",
@@ -2073,7 +2122,8 @@ const EDITION={
        "img": "https://static.actu.fr/uploads/2025/10/canalisation-gaz-rouen-grdf-pompiers-1024x557.jpg"
       }
      ],
-     "img": "https://static.actu.fr/uploads/2025/10/canalisation-gaz-rouen-grdf-pompiers-1024x557.jpg"
+     "img": "https://static.actu.fr/uploads/2025/10/canalisation-gaz-rouen-grdf-pompiers-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Espace",
@@ -2127,7 +2177,8 @@ const EDITION={
        "img": "https://static.actu.fr/uploads/2026/12/passerelle-sept-deniers-toulouse-hdz-arcadis-on-960x517-1-1024x557.jpg"
       }
      ],
-     "img": "https://static.actu.fr/uploads/2026/12/passerelle-sept-deniers-toulouse-hdz-arcadis-on-960x517-1-1024x557.jpg"
+     "img": "https://static.actu.fr/uploads/2026/12/passerelle-sept-deniers-toulouse-hdz-arcadis-on-960x517-1-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Nouvel An",
@@ -2191,7 +2242,8 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg"
+     "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Jardin japonais",
@@ -2212,7 +2264,8 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b328f8824fde9857e050af3/standard/image.jpg?v=1"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b328f8824fde9857e050af3/standard/image.jpg?v=1"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b328f8824fde9857e050af3/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     }
    ]
   }
