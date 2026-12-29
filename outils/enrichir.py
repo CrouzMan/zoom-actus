@@ -14,12 +14,15 @@ n=t=0
 for o in E["tabs"]:
     for h in o["themes"]:
         for a in h["arts"]:
-            t+=1;m=mots(a["title"]);best=(0,None)
+            t+=1;a.pop("desc",None);m=mots(a["title"]);best=(0,None)
             for k,c in P.get(a["media"].lower(),[]):
                 x=len(m&k)/max(1,len(m|k))
                 if x>best[0]: best=(x,c)
             if best[0]>=.6:
                 a["url"]=best[1]["lien"]
+                # chapô fourni par le média dans son flux, raccourci, s'il apprend autre chose que le titre
+                d=best[1].get("desc","")
+                if len(d)>40 and len(mots(d)-m)>4: a["desc"]=d if len(d)<=230 else d[:230].rsplit(" ",1)[0].rstrip(",;:. ")+"…"
                 if best[1].get("img"): a["img"]=best[1]["img"];n+=1
         h.pop("img",None)
         im=next((a["img"] for a in h["arts"] if a.get("img")),None)

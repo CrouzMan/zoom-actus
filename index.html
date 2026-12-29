@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-version="1.5" data-id="__ID__"><head><meta charset="utf-8">
+<html lang="fr" data-version="1.6" data-id="__ID__"><head><meta charset="utf-8">
 <script>try{const m=JSON.parse(localStorage.getItem("zoom-actu"));if(m.look?m.look==="light"||m.look==="auto"&&matchMedia("(prefers-color-scheme:light)").matches:m.light)document.documentElement.classList.add("light")}catch{}</script>
 <title>Zoom Actus</title>
 <meta name="claude:search" content="Application d'actualités pour iPhone, en français, avec de vrais articles de presse. On parcourt des thèmes numérotés par importance (International, France, Local), puis on glisse vers la gauche pour zoomer vers le résumé et les articles, et vers la droite pour revenir. Les sujets inédits sont signalés par une lueur. Interface sombre et colorée, avec bandeaux illustrés. Proche d'un agrégateur comme Google Actualités.">
@@ -34,12 +34,16 @@ i,em{font-style:normal}
 .tabs{transform-origin:0 0;transition:transform .32s var(--spring)}.held .tabs{transform:scale(var(--k,1.25))}
 #p1>header::after,#set>header::after{content:"";position:absolute;inset:100% 0 auto;height:0;background:var(--bg);border-radius:0 0 22px 22px;transition:height .25s}.held>header::after{height:22px!important}
 .held .tabs{z-index:1}.held .tabs button{color:var(--low)}.held .dot{opacity:0}
-.held .pill{background:var(--ac);animation:shake .075s linear infinite alternate}
-.held .tabs [aria-selected=true]{color:#10111a;font-weight:800;animation:pop .38s var(--spring),shake .075s linear infinite alternate}
+.held .pill{background:var(--ac);scale:1.1 1.16}
+.held .tabs [aria-selected=true]{color:#10111a;font-weight:800;scale:1.1;animation:pop .38s var(--spring)}
 @keyframes pop{from{transform:scale(.8)}}
-@keyframes shake{from{translate:calc(var(--drag,0px) - var(--amp,0px))}to{translate:calc(var(--drag,0px) + var(--amp,0px))}}
 #stage[data-tab="1"]{--ac:#7ab8ff;--deep:#1d4f91;--glow:#234a86}
 #stage[data-tab="2"]{--ac:#d9a3bd;--deep:#854a6b;--glow:#5d3250}
+#stage[data-tab="3"]{--ac:#5fd6c3;--deep:#12695f;--glow:#134f49}#stage[data-tab="3"] #hint{display:none}
+/* mêmes couleurs, posées sur un bloc plutôt que sur l'écran */
+.c0{--ac:#ff8f6b;--deep:#b8452a}.c1{--ac:#7ab8ff;--deep:#1d4f91}.c2{--ac:#d9a3bd;--deep:#854a6b}.c3{--ac:#5fd6c3;--deep:#12695f}
+.c0,.c1,.c2,.c3{--tx:var(--ac);--hl:var(--deep);--new:var(--ac)}
+.light :is(.c0,.c1,.c2,.c3){--tx:var(--deep);--hl:color-mix(in srgb,var(--ac) 60%,transparent)}
 .light #stage{--tx:var(--deep);--hl:color-mix(in srgb,var(--ac) 60%,transparent)}
 .light #p1>header{background:radial-gradient(120% 150% at 15% -40%,color-mix(in srgb,var(--ac) 60%,var(--bg)),transparent 75%) var(--bg)}
 .light .row,.light .art,.light .next,.light .card{box-shadow:0 1px 3px #1a1c2a1f}
@@ -49,8 +53,12 @@ i,em{font-style:normal}
 .panel{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden;background:var(--bg);box-shadow:0 0 50px #0009;will-change:transform,opacity}
 .panel::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--dim,0);pointer-events:none;z-index:3}
 .anim .panel{transition:transform .56s cubic-bezier(.16,1,.3,1),opacity .36s ease-out,border-radius .5s}
-.anim.tap .panel{transition:transform .72s cubic-bezier(.65,0,.12,1),opacity .5s cubic-bezier(.5,0,.4,1),border-radius .7s}
-.ring{position:absolute;z-index:8;width:110px;height:110px;margin:-55px;border-radius:50%;border:9px solid var(--ac);opacity:0;pointer-events:none}
+.anim.tap .panel{transition:transform .72s cubic-bezier(.65,0,.12,1),opacity .5s cubic-bezier(.5,0,.4,1),border-radius .7s;transition-delay:.13s}
+.ring{position:absolute;z-index:8;width:var(--d);height:var(--d);margin:calc(var(--d)/-2);border-radius:50%;pointer-events:none;
+ background:radial-gradient(closest-side,transparent 74%,#ffffff24 80%,#ffffff05 86%,#ffffff38 93%,transparent 99%);
+ -webkit-backdrop-filter:blur(5px) brightness(1.14) saturate(1.35);backdrop-filter:blur(5px) brightness(1.14) saturate(1.35);
+ -webkit-mask:radial-gradient(closest-side,transparent 72%,#000 82%,#000 92%,transparent 100%);mask:radial-gradient(closest-side,transparent 72%,#000 82%,#000 92%,transparent 100%)}
+.light .ring{background:radial-gradient(closest-side,transparent 74%,#ffffff80 80%,#1a274012 87%,#ffffffa0 93%,transparent 99%);-webkit-backdrop-filter:blur(5px) saturate(1.5) brightness(.97);backdrop-filter:blur(5px) saturate(1.5) brightness(.97)}
 .anim .panel::after{transition:opacity .36s}
 .sc{zoom:var(--fz,1);flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;padding:0 var(--gut) calc(24px + env(safe-area-inset-bottom,0px))}
 header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
@@ -63,7 +71,7 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .brand .lens{transform-origin:12px 12px;animation:lens .9s .25s var(--spring) both}@keyframes lens{from{transform:scale(.3)}}
 .tabs{position:relative;display:flex;gap:4px;padding:8px 0 9px}
 .tabs button{position:relative;min-height:40px;padding:0 14px;color:var(--mid);font-weight:600;border-radius:12px;transition:color .25s}
-.pill{position:absolute;left:0;top:8px;height:40px;border-radius:12px;background:var(--deep);transition:transform .45s var(--spring),width .45s var(--spring),background .3s}
+.pill{transform-origin:50% 50%;position:absolute;left:0;top:8px;height:40px;border-radius:12px;background:var(--deep);transition:transform .45s var(--spring),width .45s var(--spring),background .3s}
 .tabs [aria-selected=true]{color:#fff}
 .dot{position:absolute;top:8px;right:6px;width:7px;height:7px;border-radius:50%;background:#ff8f6b}
 #t1 .dot{background:#7ab8ff}#t2 .dot{background:#d9a3bd}[aria-selected=true] .dot{background:#fff!important}
@@ -109,7 +117,11 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .ban .ph,.top2 .ph{height:100%}.mid .ph{width:96px;height:62px;border-radius:10px;flex:none}.row.seen .ph{opacity:.55}
 .gear{width:40px;height:44px;margin:-6px -10px -6px -6px;display:grid;place-items:center;color:var(--mid);flex:none}
 .top{gap:9px}.top p{margin-left:auto;white-space:nowrap}h1{font:inherit;margin:0}.brand{min-height:44px;margin:-8px 0}
-.wx{display:flex;align-items:center;gap:3px;min-height:44px;margin:-6px 0;font-weight:700;font-size:16px}.wx .wi{width:31px;height:31px}
+.tabs{justify-content:space-between}.tabs button{padding:0 clamp(8px,2.900vw,14px);white-space:nowrap}.tabs .wt{display:flex;align-items:center;gap:4px;font-weight:700;padding:0 10px 0 6px}.wt .wi{width:28px;height:28px}
+.lo{color:var(--low);font-size:14px}.ds{display:block;color:var(--mid);font-size:14px;line-height:1.3;margin:-1px 0 8px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.es{display:flex;align-items:center;gap:13px;width:100%;padding:9px 12px 9px 9px;margin-bottom:7px;border-radius:16px;background:var(--up);font-size:16px;font-weight:600;line-height:1.2;transition:scale .3s var(--spring)}.es:active{scale:.975}
+.es .ph{width:74px;height:58px;border-radius:10px;flex:none}.es .wi{width:58px;height:50px;margin:0 8px}.es>span:last-child{flex:1}#ce h3{color:var(--tx);margin:16px 0 7px;font-size:17px}
+.maj{display:block;width:100%;min-height:46px;margin-top:14px;text-align:center;color:var(--mid);font-weight:600;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line)}
 .bas{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;color:var(--low);font-size:13px}
 .bas button{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 16px 0 12px;border-radius:14px;background:var(--up);color:var(--ink);font-weight:600;font-size:15px}
 /* réglages */
@@ -135,7 +147,6 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .back span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.back svg{flex:none}
 .nav p{color:var(--low);font-size:13px;flex:none}
 .top2{position:relative;height:122px;margin:0 calc(-1*var(--gut));overflow:hidden}
-#p3 .top2{height:150px;margin-bottom:12px}#p3 .top2::after{background:linear-gradient(transparent 70%,var(--bg))}
 .hero{width:100%;height:100%;transform:scale(var(--z,1))}
 .anim .hero{transition:transform .6s var(--spring)}
 .top2 .name{left:var(--gut);bottom:9px}.top2 .name i{font-size:42px}.top2 .name b{font-size:18px}
@@ -157,11 +168,11 @@ h3{font-weight:700;font-size:16px;margin:17px 0 8px}
 .next{position:relative;display:flex;flex-direction:column;justify-content:flex-end;width:100%;min-height:172px;margin-top:22px;border-radius:22px;overflow:hidden;color:#fff;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 45%,var(--deep)),var(--deep) 65%)}
 .next>.ph{position:absolute;inset:0 0 0 34%;-webkit-mask:linear-gradient(90deg,transparent,#000a 55%);mask:linear-gradient(90deg,transparent,#000a 55%)}
 .nb{position:absolute;right:8px;top:4px;opacity:.95}.nb .wi{width:112px;height:112px}
-.nt{position:relative;padding:44px 16px 12px;display:block;max-width:88%}.nt small{display:block;font-size:13px;font-weight:600;opacity:.9}.nt b{display:block;font-size:23px;line-height:1.1;font-weight:800;margin:2px 0 4px}.nt b i{margin-right:9px}.nt span{display:block;font-size:15px;line-height:1.2;text-shadow:0 1px 5px #0007}
+.nt{position:relative;padding:44px 16px 12px;display:block;max-width:88%}.nt small{display:block;font-size:13px;font-weight:600;opacity:.9}.nt b{display:block;font-size:23px;line-height:1.1;font-weight:800;margin:2px 0 4px}.nt span{display:block;font-size:15px;line-height:1.2;text-shadow:0 1px 5px #0007}
 .ng{position:relative;display:flex;justify-content:space-between;padding:10px 16px;font-size:13px;font-weight:600;background:#0000002e}
 /* météo */
-#w1,#w2{--ac:#5fd6c3;--deep:#12695f;--glow:#134f49;--tx:var(--ac);--hl:var(--deep)}.light :is(#w1,#w2){--tx:var(--deep)}
-:is(#w1,#w2)>header{background:radial-gradient(120% 170% at 85% -60%,var(--glow),transparent 75%)}.light :is(#w1,#w2)>header{background:none}
+#w2{--ac:#5fd6c3;--deep:#12695f;--glow:#134f49;--tx:var(--ac);--hl:var(--deep)}.light #w2{--tx:var(--deep)}
+#w2>header{background:radial-gradient(120% 170% at 85% -60%,var(--glow),transparent 75%)}.light #w2>header{background:none}
 .wi{width:32px;height:32px;display:block;flex:none}.wi.xl{width:118px;height:118px;margin:-6px 0 -6px -6px}
 .wtop{display:flex;align-items:center;gap:14px;padding:4px 0 6px}.wtop p{font-size:17px;font-weight:600}.wtop h2{margin:0 0 4px;font-size:25px}.wtop .lo{color:var(--low);font-size:14px;font-weight:400}
 .tp{font-size:66px;line-height:.95;font-weight:700;letter-spacing:-3px}.mm{color:var(--low)}.mm b{color:var(--ink);font-size:22px}
@@ -183,22 +194,20 @@ h3{font-weight:700;font-size:16px;margin:17px 0 8px}
 .mot{display:flex;align-items:center;padding:4px 4px 4px 14px}.mot input{flex:1;font:inherit;font-size:16px;min-height:44px;border:0;background:none;color:inherit;outline:0;user-select:text;-webkit-user-select:text}.mot input::placeholder{color:var(--low)}.mot button{min-height:44px;padding:0 14px;color:var(--tx);font-weight:700}
 .mots{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.mots:empty{display:none}.mots button{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px 0 14px;border-radius:99px;background:var(--deep);color:#fff;font-weight:600}.mots i{font-size:20px;line-height:1}
 .md{flex:1;padding:7px 0}.md b{display:block}.md small{white-space:normal;display:block;line-height:1.2;margin-top:2px}
-.foot{flex:none;padding:9px var(--gut) calc(12px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
 .cta{text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;border-radius:15px;background:var(--ac);color:#10111a;font-weight:700;font-size:16px}
 .cta svg{animation:nudge 1.8s ease-in-out infinite reverse}
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important}}
 </style></head><body>
 <main id="stage">
 <section class="panel" id="p1" aria-label="Thèmes du jour">
- <header><div class="top"><h1><button class="brand" data-home aria-label="Zoom Actus, revenir en haut et actualiser">Z<svg viewBox="0 0 42 24" fill="none" aria-hidden="true"><g class="lens"><circle cx="12" cy="12" r="9.5" stroke="var(--ac)" stroke-width="4.5"/><circle cx="12" cy="12" r="3" fill="var(--new)"/></g><circle cx="31" cy="12" r="9.5" stroke="currentColor" stroke-width="4.5"/></svg>m<span>Actus</span></button></h1><p id="day"></p><button class="wx" id="wx" data-wx></button><button class="gear" data-set aria-label="Réglages"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-2.8 1.2v.1a2 2 0 1 1-4 0V21a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.9l.1-.1A1.7 1.7 0 0 0 3 14h-.1a2 2 0 1 1 0-4H3a1.7 1.7 0 0 0 1.2-2.9L4.100 7a2 2 0 1 1 2.900-2.800l.1.1A1.7 1.7 0 0 0 10 3v-.1a2 2 0 1 1 4 0V3a1.7 1.7 0 0 0 2.900 1.200l.1-.1a2 2 0 1 1 2.800 2.900l-.1.1A1.7 1.7 0 0 0 21 10h.1a2 2 0 1 1 0 4H21a1.7 1.7 0 0 0-1.600 1z"/></svg></button></div>
+ <header><div class="top"><h1><button class="brand" data-home aria-label="Zoom Actus, voir l’essentiel en une minute">Z<svg viewBox="0 0 42 24" fill="none" aria-hidden="true"><g class="lens"><circle cx="12" cy="12" r="9.5" stroke="var(--ac)" stroke-width="4.5"/><circle cx="12" cy="12" r="3" fill="var(--new)"/></g><circle cx="31" cy="12" r="9.5" stroke="currentColor" stroke-width="4.5"/></svg>m<span>Actus</span></button></h1><p id="day"></p><button class="gear" data-set aria-label="Réglages"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-2.8 1.2v.1a2 2 0 1 1-4 0V21a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.9l.1-.1A1.7 1.7 0 0 0 3 14h-.1a2 2 0 1 1 0-4H3a1.7 1.7 0 0 0 1.2-2.9L4.100 7a2 2 0 1 1 2.900-2.800l.1.1A1.7 1.7 0 0 0 10 3v-.1a2 2 0 1 1 4 0V3a1.7 1.7 0 0 0 2.900 1.200l.1-.1a2 2 0 1 1 2.800 2.900l-.1.1A1.7 1.7 0 0 0 21 10h.1a2 2 0 1 1 0 4H21a1.7 1.7 0 0 0-1.600 1z"/></svg></button></div>
  <div class="tabs" role="tablist" id="tabs"></div></header>
- <div class="sc" id="l0" role="tabpanel"></div><div class="sc" id="l1" role="tabpanel" hidden></div><div class="sc" id="l2" role="tabpanel" hidden></div>
+ <div class="sc" id="l0" role="tabpanel"></div><div class="sc" id="l1" role="tabpanel" hidden></div><div class="sc" id="l2" role="tabpanel" hidden></div><div class="sc" id="l3" role="tabpanel" hidden></div>
  <div class="veil"></div>
  <div id="hint"><span><svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 6H1M6 1 1 6l5 5"/></svg>Glisse un thème vers la gauche pour zoomer</span></div>
 </section>
+<section class="panel" id="e1" aria-label="L’essentiel"><header class="nav"><button class="back" data-back><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1 1 9l8 8"/></svg><span>Actus</span></button></header><div class="sc" id="ce"></div></section>
 <section class="panel" id="p2" aria-label="Résumé du thème"><header class="nav"><button class="back" data-back><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1 1 9l8 8"/></svg><span id="b2"></span></button><p id="n2"></p></header><div class="sc" id="c2"></div></section>
-<section class="panel" id="p3" aria-label="Lecture de l'article"><header class="nav"><button class="back" data-back><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1 1 9l8 8"/></svg><span id="b3"></span></button><p id="n3"></p></header><div class="sc" id="c3"></div><div class="foot"><a class="cta" id="read" target="_blank" rel="noopener noreferrer">Lire l’article complet<svg width="9" height="15" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m1 1 8 8-8 8"/></svg></a></div></section>
-<section class="panel" id="w1" aria-label="Météo à Toulouse"><header class="nav"><button class="back" data-back><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1 1 9l8 8"/></svg><span>Actus</span></button><p>Toulouse</p></header><div class="sc" id="cw1"></div></section>
 <section class="panel" id="w2" aria-label="Météo du jour choisi"><header class="nav"><button class="back" data-back><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1 1 9l8 8"/></svg><span>Météo</span></button><p id="nw"></p></header><div class="sc" id="cw2"></div></section>
 <section id="set" role="dialog" aria-modal="true" aria-labelledby="st" inert><header><div class="nav"><h2 id="st">Réglages</h2><button class="back" data-close>Terminé</button></div><div class="tabs" role="tablist" id="stabs"><span class="pill"></span><button role="tab" id="st0" aria-controls="s0" data-stab="0">Affichage</button><button role="tab" id="st1" aria-controls="s1" data-stab="1">Actus</button><button role="tab" id="st2" aria-controls="s2" data-stab="2">Météo</button><button role="tab" id="st3" aria-controls="s3" data-stab="3">Sources</button></div></header><div class="sc" id="s0" role="tabpanel"></div><div class="sc" id="s1" role="tabpanel"></div><div class="sc" id="s2" role="tabpanel"></div><div class="sc" id="s3" role="tabpanel"></div><div class="veil"></div></section>
 <div id="toast" role="status"></div>

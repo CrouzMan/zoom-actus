@@ -1,0 +1,41 @@
+# Feuille de route de Zoom Actus
+
+Version actuelle : v1.6 (29 décembre 2026).
+
+## À décider
+- [ ] **Édition du matin automatique** : thèmes, classement et résumés renouvelés chaque jour vers 7 h (utilise une partie du forfait Claude)
+- [ ] Règle du « Nouveau sujet » : proposition, absent depuis 30 jours et repris par au moins 3 médias
+
+## Actus
+- [ ] Nouveaux articles ajoutés aux thèmes en cours de journée
+- [ ] Édition du soir, en option
+- [ ] Éditions des jours précédents
+- [ ] Évolution d'un sujet au fil des jours
+- [ ] Articles à lire plus tard
+- [ ] Partage d'un article ou d'un thème
+- [ ] Un sujet au hasard
+- [ ] Recherche dans les thèmes et les articles
+- [ ] Vraies photos dans les vignettes d'articles qui ont encore un dessin
+- [ ] Flux à corriger : Le Point, ICI, L'Opinion Indépendante, La Dépêche Toulouse, Le Parisien
+- [ ] Logos manquants : L'Opinion Indépendante, Mosaïque FM
+
+## Météo
+- [ ] Pluie dans l'heure
+- [ ] Qualité de l'air et pollens
+- [ ] Vigilance de Météo-France
+- [ ] Comparaison des modèles, pour juger de la fiabilité
+- [ ] Autres villes
+
+## Application
+- [ ] Lecture hors connexion de la dernière édition
+- [ ] Écoute de L'essentiel à voix haute
+- [ ] Notification quand l'édition du matin est prête
+
+## Écarté pour l'instant
+- Résumé de chaque article : la plupart des liens passent par Google Actualités et beaucoup de sites bloquent les programmes ou sont payants. Le chapô du média est affiché quand son flux le fournit.
+- Réglage « animations réduites » (l'application suit déjà celui de l'iPhone)
+
+## Déjà fait
+- v1.6 : météo dans les onglets, L'essentiel en une minute, ouverture directe des articles, ondes de verre
+- v1.5 : météo de Toulouse, réglages en onglets, zoom en perspective, bloc thème suivant
+- v1.4 : réglages, mode clair, choix des sources, photos des thèmes

@@ -34,18 +34,20 @@ const arrow='<svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke=
 
 
 const quand=o=>new Date(EDITION.at*1000).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',...o}),EDIT=quand({hour:'2-digit',minute:'2-digit'});
-let level=0,tab=tabs[mem.start>=0?mem.start:mem.tab]?(mem.start>=0?mem.start:mem.tab):0,theme=null,art=null,W=null,jour=0;
+let level=0,tab=mem.start>=0?mem.start:mem.tab;if(!(tab>=0&&tab<4))tab=0;
+let theme=null,W=null,jour=0;
 $('day').textContent=quand();
 const logos=h=>`<span class="stack">${h.articles.slice(0,3).map(logo).join('')}</span>`;
 const BADGE=h=>`<span class="new" role="button" data-calm="${fr(h.label)}" aria-label="Retirer la marque Nouveau sujet">Nouveau sujet<svg width="9" height="9" viewBox="0 0 9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m1 1 7 7M8 1 1 8"/></svg></span>`;
-$('tabs').innerHTML='<span class="pill" id="pill"></span>'+tabs.map((t,i)=>`<button role="tab" id="t${i}" aria-controls="l${i}" data-tab="${i}">${t.name}<span class="dot" title="Nouveau sujet"></span></button>`).join('');
+$('tabs').innerHTML='<span class="pill" id="pill"></span>'+tabs.map((t,i)=>`<button role="tab" id="t${i}" aria-controls="l${i}" data-tab="${i}">${t.name}<span class="dot" title="Nouveau sujet"></span></button>`).join('')+'<button role="tab" id="t3" aria-controls="l3" data-tab="3" class="wt"></button>';
+const BAS=`<div class="bas"><button data-set>${GEAR}Réglages</button><span>Zoom Actus v${VERSION}</span></div>`;
 const dots=()=>tabs.forEach((t,i)=>$('t'+i).querySelector('.dot').hidden=!t.themes.some(h=>h.fresh));
-const lists=()=>{tabs.forEach((t,i)=>$('l'+i).innerHTML=(t.themes.length?t.themes.map(h=>`<button class="row${h.r<3?' big':''}${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}"><span class="ban">${themePic(h)}<span class="name"><i>${h.r+1}</i><b>${fr(h.label)}</b></span>${h.fresh?BADGE(h):''}</span><span class="txt"><strong>${fr(h.lead)}</strong><small>${logos(h)}${h.reach} média${h.reach>1?'s':''}${h.suivi?'<em>Suivi</em>':''}</small></span></button>`).join(''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Édition du ${EDIT}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p><div class="bas"><button data-set>${GEAR}Réglages</button><span>Zoom Actus v${VERSION}</span></div>`);dots()};
+const lists=()=>{tabs.forEach((t,i)=>$('l'+i).innerHTML=(t.themes.length?t.themes.map(h=>`<button class="row${h.r<3?' big':''}${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}"><span class="ban">${themePic(h)}<span class="name"><i>${h.r+1}</i><b>${fr(h.label)}</b></span>${h.fresh?BADGE(h):''}</span><span class="txt"><strong>${fr(h.lead)}</strong><small>${logos(h)}${h.reach} média${h.reach>1?'s':''}${h.suivi?'<em>Suivi</em>':''}</small></span></button>`).join(''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Édition du ${EDIT}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS);dots()};
 lists();
 
 // Barres d'onglets (actualités et réglages) : même pastille, même sélection par appui maintenu
 const TL={
- news:{box:$('tabs'),root:$('p1'),n:3,get:()=>tab,set(i,w){tab=i;mem.tab=i;save();stage.dataset.tab=i;show('t','l',3,i);pill(TL.news,w)}},
+ news:{box:$('tabs'),root:$('p1'),n:4,get:()=>tab,set(i,w){tab=i;mem.tab=i;save();stage.dataset.tab=i;show('t','l',4,i);pill(TL.news,w)}},
  set:{box:$('stabs'),root:$('set'),n:4,cur:0,get:()=>TL.set.cur,set(i,w){TL.set.cur=i;show('st','s',4,i);pill(TL.set,w)}}};
 function show(t,l,n,i){for(let k=0;k<n;k++){$(l+k).hidden=k!==i;$(t+k).setAttribute('aria-selected',k===i);$(t+k).tabIndex=k===i?0:-1}}
 function pill(T,wrap){const p=T.box.querySelector('.pill'),b=T.box.querySelectorAll('button')[T.get()];
@@ -58,19 +60,20 @@ stage.addEventListener('scroll',e=>{if(!mem.known&&level===0)$('hint').style.opa
 
 function fillTheme(h){
  if(theme===h)return;theme=h;const list=tabs[h.t].themes,nx=list[(h.r+1)%list.length];
- $('b2').textContent=tabs[h.t].name;$('n2').textContent=`${h.r+1} sur ${list.length}`;
- $('c2').innerHTML=`<div class="top2">${themePic(h,'hero')}<span class="name"><i>${h.r+1}</i><b>${fr(h.label)}</b></span></div>${h.fresh?`<p class="alert">${BADGE(h)}Apparu ces dernières 48 heures</p>`:''}<h2>${fr(h.lead)}</h2><p class="sum">${fr(h.sum)}</p><ul class="pts">${h.pts.map(p=>`<li>${fr(p)}</li>`).join('')}</ul>${h.img&&h.credit?`<p class="credit">${h.illus?'Photo d’illustration':'Photo'} : ${h.lien?`<a href="${fr(h.lien)}" target="_blank" rel="noopener noreferrer">${fr(h.credit)}</a>`:fr(h.credit)}</p>`:''}<h3>${h.articles.length>1?h.articles.length+' articles':'Un article'} sur cette info</h3>${h.articles.map((a,i)=>`<button class="art" style="--i:${i+1}" data-art="${i}">${src(a)}<span class="mid"><strong>${fr(a.title)}</strong>${artPic(a)}</span>${meta(a)}</button>`).join('')}${list.length>1?`<button class="next" data-next>${themePic(nx)}<span class="nt"><small>${nx.r?'Thème suivant':'Retour au premier thème'}</small><b><i>${nx.r+1}</i>${fr(nx.label)}</b><span>${fr(nx.lead)}</span></span><span class="ng"><i>‹ Précédent</i><i>Suivant ›</i></span></button>`:''}`;
+ $('b2').textContent=mode==='ess'?'L’essentiel':tabs[h.t].name;$('p2').className='panel c'+h.t;$('n2').textContent=`${h.r+1} sur ${list.length}`;
+ $('c2').innerHTML=`<div class="top2">${themePic(h,'hero')}<span class="name"><i>${h.r+1}</i><b>${fr(h.label)}</b></span></div>${h.fresh?`<p class="alert">${BADGE(h)}Apparu ces dernières 48 heures</p>`:''}<h2>${fr(h.lead)}</h2><p class="sum">${fr(h.sum)}</p><ul class="pts">${h.pts.map(p=>`<li>${fr(p)}</li>`).join('')}</ul>${h.img&&h.credit?`<p class="credit">${h.illus?'Photo d’illustration':'Photo'} : ${h.lien?`<a href="${fr(h.lien)}" target="_blank" rel="noopener noreferrer">${fr(h.credit)}</a>`:fr(h.credit)}</p>`:''}<h3>${h.articles.length>1?h.articles.length+' articles':'Un article'} sur cette info</h3>${h.articles.map((a,i)=>`<button class="art" style="--i:${i+1}" data-art="${i}" role="link">${src(a)}<span class="mid"><strong>${fr(a.title)}</strong>${artPic(a)}</span>${a.desc?`<span class="ds">${fr(a.desc)}</span>`:''}${meta(a)}</button>`).join('')}${list.length>1?`<button class="next" data-next>${themePic(nx)}<span class="nt"><small>${nx.r?'Thème suivant':'Retour au premier thème'}</small><b>${nx.r+1}. ${fr(nx.label)}</b><span>${fr(nx.lead)}</span></span><span class="ng"><i>‹ Précédent</i><i>Suivant ›</i></span></button>`:''}`;
  $('c2').scrollTop=0}
-function fillArt(a){
- if(art===a)return;art=a;const h=theme;
- $('b3').textContent=fr(h.label).replace(/&#(\d+);/g,(_,n)=>String.fromCharCode(n));$('n3').textContent='';$('read').href=a.url;
- $('c3').innerHTML=`<div class="top2">${artPic(a,'hero')}</div>${src(a)}<h2>${fr(a.title)}</h2>${meta(a)}<h3>Le sujet en bref</h3><p class="sum">${fr(h.sum)}</p><ul class="pts">${h.pts.map(p=>`<li>${fr(p)}</li>`).join('')}</ul><p class="note">Ce résumé porte sur le sujet dans son ensemble, pas sur cet article en particulier.</p>`;
- $('c3').scrollTop=0}
+// « L'essentiel » : les trois premiers thèmes de chaque onglet, en une phrase
+function fillEss(){
+ const G=tabs.map((t,i)=>({t,i,L:t.themes.slice(0,3)})).filter(g=>g.L.length);
+ $('ce').innerHTML=`<h2>L’essentiel en une minute</h2><p class="lo">Édition du ${EDIT}</p>${G.map(({t,i,L})=>`<section class="c${i}"><h3>${t.name}</h3>${L.map(h=>`<button class="es" data-es="${h.t}-${h.r}">${themePic(h)}<span>${fr(h.lead)}</span></button>`).join('')}</section>`).join('')}${W?`<section class="c3"><h3>Météo à Toulouse</h3><button class="es" data-es="wx">${WX.icon(W.days[0].kind)}<span>${WX.TXT[W.days[0].kind]}, de ${WX.deg(W.days[0].min)} à ${WX.deg(W.days[0].max)}. ${W.days[0].say}</span></button></section>`:''}<button class="maj" data-maj>Chercher une édition plus récente</button>`;
+ $('ce').scrollTop=0}
 
 // Météo
 const age=()=>W?Date.now()-W.at:1/0;let wbusy=false;
-function wicon(){$('wx').innerHTML=W?`${WX.icon(W.days[0].kind)}<span>${WX.deg(W.cur.temp)}</span>`:WX.icon('part');$('wx').setAttribute('aria-label',W?`Météo à Toulouse : ${WX.TXT[W.days[0].kind]}, ${WX.deg(W.cur.temp)}`:'Météo à Toulouse')}
-function wdraw(){wicon();$('cw1').innerHTML=W?WX.home(W):`<div class="vide"><p>${wbusy?'Chargement de la météo…':'La météo est injoignable pour le moment.'}</p>${wbusy?'':'<button class="cta" data-wretry>Réessayer</button>'}</div>`;if(W&&W.days[jour])fillDay(jour)}
+function wdraw(){
+ $('t3').innerHTML=W?`${WX.icon(W.days[0].kind)}${WX.deg(W.cur.temp)}`:WX.icon('part');$('t3').setAttribute('aria-label',W?`Météo à Toulouse : ${WX.TXT[W.days[0].kind]}, ${WX.deg(W.cur.temp)}`:'Météo à Toulouse');pill(TL.news);
+ $('l3').innerHTML=(W?WX.home(W):`<div class="vide"><p>${wbusy?'Chargement de la météo…':'La météo est injoignable pour le moment.'}</p>${wbusy?'':'<button class="cta" data-wretry>Réessayer</button>'}</div>`)+BAS;if(W&&W.days[jour])fillDay(jour)}
 async function wload(force){
  if(wbusy||!force&&age()<18e5)return;wbusy=true;if(!W)wdraw();const model=mem.model;
  try{const raw=await WX.load(model);W=WX.build(raw);try{localStorage.setItem('zoom-meteo',JSON.stringify(raw))}catch{}}catch{}
@@ -79,8 +82,8 @@ function fillDay(i){jour=i;$('cw2').innerHTML=WX.day(W,i);$('nw').textContent=`$
 try{const raw=JSON.parse(localStorage.getItem('zoom-meteo'));if(raw&&Date.now()-raw.at<432e5)W=WX.build(raw)}catch{}
 wdraw();wload();
 
-// Navigation : deux piles de niveaux qui partent du même écran d'accueil
-const STACK={news:['p1','p2','p3'].map($),wx:['p1','w1','w2'].map($)};let mode='news',panels=STACK.news;
+// Navigation : trois piles de niveaux qui partent du même écran d'accueil
+const STACK={news:['p1','p2'].map($),wx:['p1','w2'].map($),ess:['p1','e1','p2'].map($)};let mode='news',panels=STACK.news;
 const org=[0,'50% 40%','50% 40%','50% 50%'],opener=[];
 function use(k){if(mode===k)return;mode=k;panels=STACK[k];for(const el of Object.values(STACK).flat())if(!panels.includes(el)){el.style.opacity=0;el.inert=true}draw(level)}
 // Zoom en perspective : le niveau suivant arrive du fond, le précédent passe derrière l'œil
@@ -88,32 +91,41 @@ function draw(p){panels.forEach((el,i)=>{const d=Math.max(-1,Math.min(1,i-p)),k=
  if(d>0){s.transformOrigin=org[i];s.transform=`perspective(1000px) translate3d(${d*26}%,0,${-d*1500}px) rotateY(${-d*42}deg)`;s.opacity=Math.min(1,(1-d)*3);s.borderRadius=Math.min(1,d*5)*36+'px'}
  else{if(d<0)s.transformOrigin=org[i+1];s.transform=`perspective(1000px) translate3d(${-6*k}%,0,${k*560}px) rotateY(${k*18}deg)`;s.opacity=1-k**3;s.borderRadius='0px'}
  s.setProperty('--z',1+Math.max(d,0)*.6);s.setProperty('--dim',d<0?k*.6:0)})}
-// Onde circulaire, clin d'œil aux deux O du logo
-function ring(o,out){if(CALM)return;const[x,y]=(o||'50% 50%').split(' '),f=[{transform:'scale(.1)',opacity:.95},{transform:'scale(5)',opacity:.45,offset:.6},{transform:'scale(9)',opacity:0}];
- [0,110].forEach((delay,i)=>{const r=document.createElement('i');r.className='ring';r.style.cssText=`left:${x};top:${y};${i?'border-color:#fff':''}`;stage.append(r);r.animate(out?[...f].reverse().map(({offset,...x})=>x):f,{duration:640,delay,easing:'cubic-bezier(.35,0,.25,1)',fill:'backwards'}).onfinish=()=>r.remove()})}
+// Onde sur l'eau : des anneaux de verre s'élargissent juste avant le zoom (ou se resserrent au retour)
+function ring(o,out){if(CALM)return;const[x,y]=(o||'50% 50%').split(' '),f=[{transform:'scale(.06)',opacity:0},{transform:'scale(.35)',opacity:1,offset:.18},{transform:'scale(1)',opacity:0}];
+ [[1,0],[.74,90],[.5,180]].forEach(([k,delay])=>{const r=document.createElement('i');r.className='ring';r.style.cssText=`left:${x};top:${y};--d:${Math.round(stage.clientHeight*1.5*k)}px`;stage.append(r);r.animate(out?[...f].reverse().map((x,i)=>({...x,offset:[0,.7,1][i]})):f,{duration:760,delay,easing:'cubic-bezier(.2,.6,.35,1)',fill:'backwards'}).onfinish=()=>r.remove()})}
 function settle(n,focus,tap){
- const was=level;stage.classList.toggle('tap',!!tap);stage.classList.add('anim');level=n;draw(n);if(n!==was)ring(org[Math.max(n,was)],n<was);
+ const was=level;stage.classList.toggle('tap',!!tap);stage.classList.add('anim');level=n;if(tap&&n!==was)ring(org[Math.max(n,was)],n<was);draw(n);
  panels.forEach((el,i)=>el.inert=i!==n);
- if(n>0){if(!mem.known){mem.known=true;$('hint').style.opacity=0}if(mode==='news')mark();save()}
+ if(n>0){if(!mem.known){mem.known=true;$('hint').style.opacity=0}if(panels[n].id==='p2')mark();save()}
  if(focus)(n<was&&opener[n+1]?.isConnected?opener[n+1]:panels[n].querySelector('.back')||$('t'+tab)).focus({preventScroll:true})}
 function mark(){if(!mem.seen.includes(theme.key))mem.seen=[...mem.seen,theme.key].slice(-150);document.querySelector(`[data-theme-id="${theme.t}-${theme.r}"]`)?.classList.add('seen')}
-function prepare(el){ // remplit le niveau suivant à partir du bloc touché
- if(level===2)return mode==='news';
- if(!el)return false;const D=el.dataset;let ok=true;
- if(level===0&&D.themeId){const[t,r]=D.themeId.split('-');use('news');fillTheme(tabs[t].themes[r])}
- else if(level===0&&'wx'in D){use('wx');wload()}
- else if(level===1&&D.art)fillArt(theme.articles[D.art]);
- else if(level===1&&D.day){fillDay(+D.day);$('cw2').scrollTop=0}
+const at=()=>panels[level].id;
+function prepare(el){ // remplit le niveau suivant à partir du bloc touché ; 'open' pour un article
+ if(!el)return false;const D=el.dataset,P=at(),th=s=>{const[t,r]=s.split('-');fillTheme(tabs[t].themes[r])};let ok=true;
+ if(P==='p1'&&D.themeId){{if(mode==='ess')theme=null;use('news')}th(D.themeId)}
+ else if(P==='p1'&&'home'in D){use('ess');fillEss();wload()}
+ else if(P==='p1'&&D.day&&W){use('wx');fillDay(+D.day);$('cw2').scrollTop=0}
+ else if(P==='e1'&&D.es&&D.es!=='wx'){theme=null;th(D.es)}
+ else if(P==='p2'&&D.art)ok='open';
  else ok=false;
- if(ok){opener[level+1]=el;const b=el.getBoundingClientRect(),f=stage.getBoundingClientRect(),c=(a,z)=>Math.round(Math.max(0,Math.min(1,a/z))*100)+'%';org[level+1]=`${'wx'in D?c(b.left+b.width/2-f.left,f.width):'50%'} ${c(b.top+b.height/2-f.top,f.height)}`;draw(level)}
+ if(ok){opener[level+1]=el;const b=el.getBoundingClientRect(),f=stage.getBoundingClientRect(),c=(a,z)=>Math.round(Math.max(0,Math.min(1,a/z))*100)+'%';org[level+1]=`${'home'in D?c(b.left+b.width/2-f.left,f.width):'50%'} ${c(b.top+b.height/2-f.top,f.height)}`;draw(level)}
  return ok}
+// Article : le zoom continue puis la page du média s'ouvre ; au retour, l'écran est remis en place
+let vol=0;
+function atterrir(){clearTimeout(vol);vol=0;busy=false;stage.classList.remove('anim','tap');draw(level)}
+function launch(a,tap){
+ if(busy)return;busy=true;stage.classList.toggle('tap',!!tap);stage.classList.add('anim');if(tap)ring(org[level+1]);draw(level+1);toast(`Ouverture sur ${fr(a.media)}…`);
+ try{sessionStorage.setItem('retour',theme.key)}catch{}
+ setTimeout(()=>{location.href=a.url;vol=setTimeout(atterrir,1800)},CALM?0:tap?420:260)}
+addEventListener('pageshow',e=>{if(e.persisted)atterrir()});
 // Bloc « suivant » : change de thème ou de jour sans changer de niveau
 let busy=false;
-function go(s){
+function go(s,k){
  if(busy)return;const el=panels[level].querySelector('.sc'),b=el.querySelector('.next'),P='perspective(900px) ',near={transform:P+'translateZ(420px) rotateY(16deg)',opacity:0},far={transform:P+'translateZ(-1100px) rotateY(-32deg)',opacity:0},cur={transform:el.style.transform||P+'translateZ(0) rotateY(0)',opacity:el.style.opacity||1};
- const swap=()=>{if(mode==='news'){const L=tabs[theme.t].themes;fillTheme(L[(theme.r+s+L.length)%L.length]);mark();save()}else fillDay((jour+s+W.days.length)%W.days.length);el.scrollTop=0;el.style.transform=el.style.opacity='';busy=false};
- if(CALM)return swap();busy=true;ring('50% 62%',s<0);
- el.animate([cur,s>0?near:far],{duration:210,easing:'cubic-bezier(.5,0,.9,.6)',fill:'forwards'}).finished.then(x=>{swap();x.cancel();el.animate([s>0?far:near,{transform:P+'translateZ(0) rotateY(0)',opacity:1}],{duration:460,easing:'cubic-bezier(.16,1,.3,1)'})})}
+ const swap=()=>{if(at()==='p2'){const L=tabs[theme.t].themes;fillTheme(L[(theme.r+s+L.length)%L.length]);mark();save()}else fillDay((jour+s+W.days.length)%W.days.length);el.scrollTop=0;el.style.transform=el.style.opacity='';busy=false};
+ if(CALM)return swap();busy=true;if(!k)ring('50% 62%',s<0);
+ el.animate([cur,s>0?near:far],{duration:210,delay:k?0:110,easing:'cubic-bezier(.5,0,.9,.6)',fill:'both'}).finished.then(x=>{swap();x.cancel();el.animate([s>0?far:near,{transform:P+'translateZ(0) rotateY(0)',opacity:1}],{duration:460,easing:'cubic-bezier(.16,1,.3,1)'})})}
 
 // Marque « Nouveau sujet » : un toucher la retire, avec retour possible
 let undo=null,tt=0;
@@ -129,20 +141,22 @@ const fr2=s=>{const t=document.createElement('i');t.innerHTML=fr(s);return t.tex
 let g=null,mute=-1e9,timer=0;
 // Appui maintenu : chaque pas de PAS px déplace la pastille, en boucle ; avant de lâcher, elle s'étire et tremble
 const HOLD=330,PAS=38;
-const strain=(T,m)=>{const a=Math.abs(m);T.box.style.setProperty('--drag',(Math.sign(m)*11*(1-Math.exp(-a/16))).toFixed(1)+'px');T.box.style.setProperty('--amp',(Math.max(0,Math.min(1,(a/PAS-.25)/.6))*2.4).toFixed(2)+'px')};
-function release(){clearTimeout(timer);for(const T of Object.values(TL)){T.root.classList.remove('held');strain(T,0)}}
+// La pastille seule oscille (le texte reste fixe), à peine, et de plus en plus vite près du point où elle lâche
+for(const T of Object.values(TL)){const p=T.box.querySelector('.pill');if(!CALM){T.osc=p.animate([{translate:'calc(var(--drag,0px) - var(--amp,0px))'},{translate:'calc(var(--drag,0px) + var(--amp,0px))'}],{duration:260,iterations:Infinity,direction:'alternate',easing:'ease-in-out'});T.osc.pause()}}
+const strain=(T,m)=>{const a=Math.abs(m),f=Math.max(0,Math.min(1,(a/PAS-.2)/.75)),S=T.box.style;S.setProperty('--drag',(Math.sign(m)*6*(1-Math.exp(-a/16))).toFixed(1)+'px');S.setProperty('--amp',(f?.35+f*.75:0).toFixed(2)+'px');T.osc?.updatePlaybackRate(1+f*f*6)};
+function release(){clearTimeout(timer);for(const T of Object.values(TL)){T.root.classList.remove('held');strain(T,0);T.osc?.cancel()}}
 function step(T,s){const to=T.get()+s,n=T.n;T.set((to+n)%n,to<0||to>=n?s:0)}
 function hold(){
  if(!g||g.lock)return;const T=g.T;g.held=true;g.x=g.px;
  try{stage.setPointerCapture(g.id)}catch{}
  const b=[...T.box.querySelectorAll('button')].pop();T.box.style.setProperty('--k',Math.min(1.35,(stage.clientWidth-28)/(b.offsetLeft+b.offsetWidth)).toFixed(3));
- T.root.classList.add('held')}
+ T.root.classList.add('held');T.osc?.play()}
 stage.addEventListener('touchmove',e=>{if(g?.held&&e.cancelable)e.preventDefault()},{passive:false});
 stage.addEventListener('contextmenu',e=>{if(g)e.preventDefault()});
 const inSet=()=>$('set').classList.contains('open');
 stage.addEventListener('pointerdown',e=>{
  release();g=null;if(!e.isPrimary||e.button||busy||e.target.closest('input[type=text],#toast'))return;
- const S=inSet(),el=S?null:e.target.closest('[data-theme-id],[data-art],[data-wx],[data-day],[data-next]');
+ const S=inSet(),el=S?null:e.target.closest('[data-theme-id],[data-art],[data-es],[data-day],[data-next]');
  g={id:e.pointerId,x:e.clientX,y:e.clientY,el,S,T:S?TL.set:TL.news,nav:!!el&&'next'in el.dataset,lock:false,px:e.clientX,pt:e.timeStamp,v:0};
  if((S||level===0)&&e.target.closest('.sc'))timer=setTimeout(hold,HOLD)});
 stage.addEventListener('pointermove',e=>{
@@ -154,13 +168,15 @@ stage.addEventListener('pointermove',e=>{
   if(Math.abs(dx)<9||Math.abs(dx)<Math.abs(dy)*1.15)return;
   release();g.lock=true;g.x=e.clientX;g.fwd=!g.S&&!g.nav&&dx<0&&prepare(g.el);
   if(g.fwd||g.nav)g.el?.classList.add('hold');
-  if(!g.nav)stage.classList.remove('anim');try{stage.setPointerCapture(e.pointerId)}catch{}
+  if(!g.nav)stage.classList.remove('anim');
+  if(g.nav)ring('50% 62%',dx>0);else if(g.fwd||!g.S&&dx>0&&level)ring(org[g.fwd?level+1:level],!g.fwd);
+  try{stage.setPointerCapture(e.pointerId)}catch{}
   return}
  track();
  let q=-(e.clientX-g.x)/stage.clientWidth;
  if(g.S){g.q=Math.min(0,q);$('set').style.transform=`translateX(${-g.q*100}%)`;return}
  if(g.nav){g.q=q;const c=panels[level].querySelector('.sc');c.style.transform=`perspective(900px) translateZ(${q*(q>0?260:420)}px) rotateY(${q*22}deg)`;c.style.opacity=1-Math.min(1,Math.abs(q))*.5;return}
- if(level===2&&q>0)q*=.3;const hi=g.fwd?1:0,lo=!g.fwd&&level>0?-1:0;
+ const hi=g.fwd?1:0,lo=!g.fwd&&level>0?-1:0;
  if(q>hi)q=hi+(q-hi)*.12;if(q<lo)q=lo+(q-lo)*.12;
  g.q=q;draw(level+q)});
 function end(e,cancel){
@@ -170,10 +186,9 @@ function end(e,cancel){
  mute=e.timeStamp;k.el?.classList.remove('hold');
  const v=e.timeStamp-k.pt>90?0:k.v,q=k.q||0;
  if(k.S){$('set').style.transform='';if(!cancel&&(q<-.3||q<-.04&&v>.35))closeSet();return}
- if(k.nav){if(!cancel&&(Math.abs(q)>.2||Math.abs(q)>.03&&v*q<-.01))go(q>0?1:-1);else{const c=panels[level].querySelector('.sc'),f=c.style.transform;c.style.transform=c.style.opacity='';if(f)c.animate([{transform:f},{transform:'perspective(900px) translateZ(0) rotateY(0)'}],{duration:300,easing:'cubic-bezier(.2,1.2,.4,1)'})}return}
- let n=level,open=false;
- if(!cancel){if(k.fwd&&level===2)open=q>.075||q>.015&&v<-.35;else if(k.fwd&&(q>.3&&v<.25||q>.03&&v<-.35))n++;else if(!k.fwd&&level>0&&(q<-.3&&v>-.25||q<-.03&&v>.35))n--}
- settle(n);if(open)$('read').click()}
+ if(k.nav){if(!cancel&&(Math.abs(q)>.2||Math.abs(q)>.03&&v*q<-.01))go(q>0?1:-1,true);else{const c=panels[level].querySelector('.sc'),f=c.style.transform;c.style.transform=c.style.opacity='';if(f)c.animate([{transform:f},{transform:'perspective(900px) translateZ(0) rotateY(0)'}],{duration:300,easing:'cubic-bezier(.2,1.2,.4,1)'})}return}
+ const plus=!cancel&&k.fwd&&(q>.3&&v<.25||q>.03&&v<-.35||k.fwd==='open'&&q>.16&&v<.1),moins=!cancel&&!k.fwd&&level>0&&(q<-.3&&v>-.25||q<-.03&&v>.35);
+ if(plus&&k.fwd==='open')launch(theme.articles[k.el.dataset.art]);else settle(level+(plus?1:moins?-1:0))}
 stage.addEventListener('pointerup',e=>end(e));
 stage.addEventListener('pointercancel',e=>end(e,true));
 stage.addEventListener('click',e=>{
@@ -183,38 +198,37 @@ stage.addEventListener('click',e=>{
  const kb=!e.detail,b=e.target.closest('button');if(!b)return;const D=b.dataset;
  if('set'in D)openSet(b);
  else if('undo'in D){$('toast').classList.remove('on');undo?.()}
- else if('home'in D)home();
+ else if('maj'in D)check(true).then(r=>{if(r!=='maj')toast(r==='ok'?'Tu as la dernière édition':'Impossible de vérifier pour le moment')});
+ else if(D.es==='wx'){settle(0,kb,true);TL.news.set(3)}
  else if('wretry'in D)wload(true);
  else if(D.tab)TL.news.set(+D.tab);
  else if('back'in D)settle(level-1,kb,true);
  else if('next'in D)go(1);
- else if(level<2&&prepare(b)){b.offsetWidth;settle(level+1,kb,true)}},true);
+ else avance(b,kb)},true);
+function avance(b,kb){const p=prepare(b);if(p==='open')launch(theme.articles[b.dataset.art],true);else if(p){b.offsetWidth;settle(level+1,kb,true)}}
 addEventListener('keydown',e=>{
  const f=document.activeElement;if(f?.matches('input[type=text]'))return;
  const T=f?.dataset.tab?TL.news:f?.dataset.stab?TL.set:null;
  if(T&&/^Arrow(Left|Right)$/.test(e.key)){step(T,e.key==='ArrowRight'?1:-1);T.box.querySelectorAll('button')[T.get()].focus();return}
  if(inSet()){if(e.key==='Escape')closeSet();return}
  if(f&&'next'in f.dataset&&/^Arrow(Left|Right)$/.test(e.key)){go(e.key==='ArrowRight'?1:-1);return}
- if(e.key==='ArrowRight'&&level<2&&prepare(f))settle(level+1,true,true);
+ if(e.key==='ArrowRight')avance(f,true);
  else if((e.key==='ArrowLeft'||e.key==='Escape')&&level)settle(level-1,true,true)});
 draw(0);for(const el of Object.values(STACK).flat())if(el!==panels[0]){el.inert=true;el.style.opacity=0}
 
-// Logo : remonte en haut, rafraîchit la météo et cherche une édition plus récente
-async function home(){
- $('l'+tab).scrollTo({top:0,behavior:CALM?'auto':'smooth'});ring('12% 4%');wload(true);
- const L=document.querySelector('.lens');L.style.animation='none';L.getBoundingClientRect();L.style.animation='';
- const r=await check(true);if(r!=='maj')toast(r==='ok'?`Édition à jour (${EDIT})`:'Impossible de vérifier pour le moment')}
+// Retour d'un article ouvert dans le même onglet : on retrouve le thème
+try{const k=sessionStorage.getItem('retour');sessionStorage.removeItem('retour');const h=k&&performance.getEntriesByType('navigation')[0]?.type==='back_forward'&&tabs.flatMap(t=>t.themes).find(h=>h.key===k);if(h){TL.news.set(h.t);fillTheme(h);settle(1);stage.classList.remove('anim')}}catch{}
 
 // Réglages : Affichage, Actus, Météo, Sources
 let from=null,avant='';
 const today={};EDITION.tabs.forEach(t=>t.themes.forEach(h=>h.arts.forEach(x=>today[x.site]=(today[x.site]||0)+1)));
 const count=()=>{const n=SOURCES.filter(s=>!mem.off.includes(s[1])).length;$('cnt').textContent=`${n} sources actives sur ${SOURCES.length}`;$('all').hidden=n===SOURCES.length};
-const seg=(k,L)=>`<div class="card seg" style="grid-template-columns:repeat(${L.length},1fr)">${L.map(([v,n])=>`<button data-opt="${k}" data-val="${v}" aria-pressed="${String(mem[k])===String(v)}">${n}</button>`).join('')}</div>`;
+const seg=(k,L)=>`<div class="card seg" style="grid-template-columns:repeat(${L.length>4?3:L.length},1fr)">${L.map(([v,n])=>`<button data-opt="${k}" data-val="${v}" aria-pressed="${String(mem[k])===String(v)}">${n}</button>`).join('')}</div>`;
 const words=k=>`<div class="mots">${mem[k].map((w,i)=>`<button data-del="${k}" data-i="${i}" aria-label="Supprimer ${fr(w)}">${fr(w)}<i>×</i></button>`).join('')}</div>`;
 const mots=(k,t,p,n)=>`<h3>${t}</h3><form class="card mot" data-k="${k}"><input type="text" aria-label="${t}" placeholder="${p}" maxlength="40" enterkeyhint="done" autocomplete="off"><button>Ajouter</button></form><div id="m-${k}">${words(k)}</div><p class="note">${n}</p>`;
 function fillSet(){
  $('s0').innerHTML=`<h3>Apparence</h3>${seg('look',[['auto','Auto'],['dark','Sombre'],['light','Clair']])}<p class="note">Auto suit le réglage de ton iPhone.</p><h3>Taille du texte</h3>${seg('size',[[.92,'Petit'],[1,'Normal'],[1.12,'Grand'],[1.25,'Très grand']])}<p class="note">Tes choix sont enregistrés sur cet iPhone, sans compte.</p><p class="note">Zoom Actus v${VERSION}</p>`;
- $('s1').innerHTML=`<h3>Onglet à l’ouverture</h3>${seg('start',[[-1,'Dernier vu'],...tabs.map((t,i)=>[i,t.name==='International'?'Inter.':t.name])])}<h3>Nombre de thèmes par onglet</h3>${seg('max',[[5,'5'],[10,'10'],[0,'Tous']])}<h3>Articles</h3><div class="card"><label class="so"><b>Masquer les « Parfois payant »</b><input type="checkbox" role="switch" data-sw="free"${mem.free?' checked':''}></label></div>${mots('follow','Mots-clés à suivre','Exemple : Airbus','Les thèmes concernés portent la mention « Suivi » et restent affichés même si tu limites le nombre de thèmes.')}${mots('hide','Mots-clés à masquer','Exemple : football','Les thèmes et articles concernés disparaissent.')}`;
+ $('s1').innerHTML=`<h3>Onglet à l’ouverture</h3>${seg('start',[[-1,'Dernier vu'],...tabs.map((t,i)=>[i,t.name]),[3,'Météo']])}<h3>Nombre de thèmes par onglet</h3>${seg('max',[[5,'5'],[10,'10'],[0,'Tous']])}<h3>Articles</h3><div class="card"><label class="so"><b>Masquer les « Parfois payant »</b><input type="checkbox" role="switch" data-sw="free"${mem.free?' checked':''}></label></div>${mots('follow','Mots-clés à suivre','Exemple : Airbus','Les thèmes concernés portent la mention « Suivi » et restent affichés même si tu limites le nombre de thèmes.')}${mots('hide','Mots-clés à masquer','Exemple : football','Les thèmes et articles concernés disparaissent.')}`;
  $('s2').innerHTML=`<h3>Modèle de prévision</h3><div class="card">${WX.MODELS.map(([v,n,d])=>`<label class="so"><span class="md"><b>${n}</b><small>${d}</small></span><input type="radio" name="model" data-model="${v}"${mem.model===v?' checked':''}></label>`).join('')}</div><p class="note">Quand un modèle ne va pas jusqu’au bout, le mode automatique prend le relais. Pour obtenir la météo, l’application interroge Open-Meteo, un service gratuit.</p>`;
  $('s3').innerHTML=`<div class="sh"><h3 id="cnt"></h3><button id="all">Tout réactiver</button></div><div class="card">${SOURCES.map(([n,s])=>`<label class="so">${logo({media:n,site:s})}<span class="md"><b>${fr(n)}</b>${today[s]?`<small>${today[s]} article${today[s]>1?'s':''} dans cette édition</small>`:''}</span><input type="checkbox" role="switch" data-site="${fr(s)}"${mem.off.includes(s)?'':' checked'}></label>`).join('')}</div><p class="note">Une source désactivée disparaît des articles proposés. Si un thème n’a plus aucun article, il est masqué. Les résumés, eux, ne changent pas.</p>`;count()}
 const etat=()=>JSON.stringify([mem.off,mem.free,mem.follow,mem.hide,mem.max]);
@@ -223,7 +237,7 @@ function openSet(b){
  $('set').inert=false;$('set').classList.add('open');panels[level].inert=true;pill(TL.set);$('set').querySelector('[data-close]').focus({preventScroll:true})}
 function closeSet(){
  $('set').classList.remove('open');$('set').inert=true;panels[level].inert=false;
- if(avant!==etat()){tabs=compose();theme=art=null;lists()}
+ if(avant!==etat()){tabs=compose();theme=null;lists()}
  (from?.isConnected?from:document.querySelector('.gear')).focus({preventScroll:true})}
 const sys=matchMedia('(prefers-color-scheme:light)');
 function paint(){const l=mem.look==='light'||mem.look==='auto'&&sys.matches;document.documentElement.classList.toggle('light',l);document.querySelector('[name=theme-color]').content=l?'#f2f2f6':'#12131c';stage.style.setProperty('--fz',mem.size);pill(TL.news);pill(TL.set)}
