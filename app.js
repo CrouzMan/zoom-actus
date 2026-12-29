@@ -45,7 +45,7 @@ $('tabs').innerHTML='<span class="pill" id="pill"></span>'+tabs.map((t,i)=>`<but
 const BAS=`<div class="bas"><button data-set>${GEAR}Réglages</button><span>Zoom Actus v${VERSION}</span></div>`;
 $('mtabs').innerHTML='<span class="pill"></span>'+[...tabs.map(t=>t.name),''].map((n,i)=>`<button tabindex="-1" class="${i===3?'wt':''}">${n}</button>`).join('');
 const dots=()=>tabs.forEach((t,i)=>$('t'+i).querySelector('.dot').hidden=!t.themes.some(h=>h.fresh));
-const lists=()=>{tabs.forEach((t,i)=>$('l'+i).innerHTML=(t.themes.length?t.themes.map(h=>`<button class="row${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}">${themePic(h)}<span class="txt"><strong>${h.r+1}. ${fr(h.lead)}</strong><small>${logos(h)}${h.reach} média${h.reach>1?'s':''}${h.suivi?'<em>Suivi</em>':''}</small></span>${h.fresh?PASTILLE(h):''}</button>`).join(''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Textes rédigés le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS);dots()};
+const lists=()=>{tabs.forEach((t,i)=>$('l'+i).innerHTML=(t.themes.length?t.themes.map(h=>`<button class="row${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}">${themePic(h)}<span class="num">${h.r+1}</span><span class="txt"><strong>${fr(h.lead)}</strong><small>${logos(h)}${h.reach} média${h.reach>1?'s':''}${h.suivi?'<em>Suivi</em>':''}</small></span>${h.fresh?PASTILLE(h):''}</button>`).join(''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Textes rédigés le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS);dots()};
 lists();
 
 // Barres d'onglets (actualités et réglages) : même pastille, même sélection par appui maintenu
@@ -152,10 +152,8 @@ for(const T of Object.values(TL)){const p=T.box.querySelector('.pill');if(!CALM)
 const strain=(T,m)=>{const a=Math.abs(m),f=Math.max(0,Math.min(1,(a/PAS-.2)/.75)),S=T.box.style;S.setProperty('--drag',(Math.sign(m)*1.5*(1-Math.exp(-a/16))).toFixed(1)+'px');S.setProperty('--amp',(f?.4+f*1.5:0).toFixed(2)+'px');T.osc?.updatePlaybackRate(1+f*f*6)};
 function release(){clearTimeout(timer);for(const T of Object.values(TL)){T.root.classList.remove('held');strain(T,0);T.osc?.cancel()}}
 function step(T,s){const to=T.get()+s,n=T.n;T.set((to+n)%n,to<0||to>=n?s:0)}
-// Safari n'offre pas la vibration aux sites : on bascule un interrupteur caché, que certaines versions d'iOS accompagnent d'un retour haptique
-function haptic(){try{navigator.vibrate?.(12);$('hap').click()}catch{}}
 function hold(){
- if(!g||g.lock)return;const T=g.T=g.S?TL.set:level?TL.menu:TL.news;if(T===TL.menu)T.set(at()==='w2'?3:at()==='p2'?theme.t:tab);g.held=true;haptic();g.x=g.px;
+ if(!g||g.lock)return;const T=g.T=g.S?TL.set:level?TL.menu:TL.news;if(T===TL.menu)T.set(at()==='w2'?3:at()==='p2'?theme.t:tab);g.held=true;g.x=g.px;
  try{stage.setPointerCapture(g.id)}catch{}
  const b=[...T.box.querySelectorAll('button')].pop();T.box.style.setProperty('--k',Math.min(1.35,(stage.clientWidth-28)/(b.offsetLeft+b.offsetWidth)).toFixed(3));
  T.root.classList.add('held');T.osc?.play()}

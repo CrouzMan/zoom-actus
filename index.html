@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-version="1.7" data-id="__ID__"><head><meta charset="utf-8">
+<html lang="fr" data-version="1.8" data-id="__ID__"><head><meta charset="utf-8">
 <script>try{const m=JSON.parse(localStorage.getItem("zoom-actu"));if(m.look?m.look==="light"||m.look==="auto"&&matchMedia("(prefers-color-scheme:light)").matches:m.light)document.documentElement.classList.add("light")}catch{}</script>
 <title>Zoom Actus</title>
 <meta name="claude:search" content="Application d'actualités pour iPhone, en français, avec de vrais articles de presse. On parcourt des thèmes numérotés par importance (International, France, Local), puis on glisse vers la gauche pour zoomer vers le résumé et les articles, et vers la droite pour revenir. Les sujets inédits sont signalés par une lueur. Interface sombre et colorée, avec bandeaux illustrés. Proche d'un agrégateur comme Google Actualités.">
@@ -34,7 +34,7 @@ i,em{font-style:normal}
 .tabs{transform-origin:0 0;transition:transform .32s var(--spring)}.held .tabs{transform:scale(var(--k,1.25))}
 #p1>header::after,#set>header::after{content:"";position:absolute;inset:100% 0 auto;height:0;background:var(--bg);border-radius:0 0 22px 22px;transition:height .25s}.held>header::after{height:22px!important}
 .held .tabs{z-index:1}.held .tabs button{color:var(--low)}.held .dot{opacity:0}
-.held .pill{background:var(--ac);scale:1.1 1.16}
+.held .pill{background:var(--ac);box-shadow:0 0 0 3px var(--ac)}
 .held .tabs [aria-selected=true]{color:#10111a;font-weight:800;scale:1.1;animation:pop .38s var(--spring)}
 @keyframes pop{from{transform:scale(.8)}}
 #stage[data-tab="1"]{--ac:#7ab8ff;--deep:#1d4f91;--glow:#234a86}
@@ -68,7 +68,7 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .brand svg{height:21px;width:37px;margin:3px 1px 0 1px;overflow:visible}
 .brand span{font-weight:500;margin-left:6px;color:var(--tx)}
 .brand .lens{transform-origin:12px 12px;animation:lens .9s .25s var(--spring) both}@keyframes lens{from{transform:scale(.3)}}
-.tabs{position:relative;display:flex;gap:4px;padding:8px 0 9px}
+.tabs{position:relative;isolation:isolate;display:flex;gap:6px;padding:8px 0 9px}
 .tabs button{position:relative;min-height:40px;padding:0 14px;color:var(--mid);font-weight:600;border-radius:12px;transition:color .25s}
 .pill{transform-origin:50% 50%;position:absolute;left:0;top:8px;height:40px;border-radius:12px;background:var(--deep);transition:transform .45s var(--spring),width .45s var(--spring),background .3s}
 .tabs [aria-selected=true]{color:#fff}
@@ -79,8 +79,9 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 @keyframes rise{from{transform:translateY(26px) scale(.97);opacity:0}}
 .row,.art,.next,.cta{transition:scale .3s var(--spring)}
 .row:active,.art:active,.next:active,.cta:active{scale:.975}
-.row{position:relative;display:flex;align-items:stretch;width:100%;min-height:106px;background:var(--up);border-radius:18px;margin-bottom:9px}
-.row>.ph{width:116px;flex:none;border-radius:18px 0 0 18px}
+.row{position:relative;display:flex;align-items:stretch;width:100%;min-height:104px;padding:9px;background:var(--up);border-radius:18px;margin-bottom:9px}
+.row>.ph{width:98px;flex:none;border-radius:11px}
+.num{position:absolute;z-index:1;left:9px;top:9px;min-width:27px;height:25px;padding:0 7px;display:grid;place-items:center;border-radius:11px 0 11px 0;background:#12131ccc;color:#fff;font-size:14px;font-weight:700}
 .top2::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#12131cb0,transparent 62%),linear-gradient(transparent 25%,#12131cd9)}
 #p1 .sc{padding-top:6px}
 /* pastille de nouveauté, comme sur les icônes de l'iPhone */
@@ -89,8 +90,8 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .name{position:absolute;z-index:1;left:12px;right:12px;bottom:6px;display:flex;align-items:baseline;gap:8px;color:#fff}
 .name i{font-size:26px;line-height:1;font-weight:800;letter-spacing:-1px}
 .name b{text-shadow:0 1px 6px #000a;font-size:15px;font-weight:700}
-.txt{flex:1;display:flex;flex-direction:column;justify-content:center;padding:11px 13px}
-.row strong{display:block;font-weight:700;font-size:18.500px;line-height:1.14;letter-spacing:-.03em;text-wrap:pretty}
+.txt{flex:1;display:flex;flex-direction:column;justify-content:center;padding:2px 4px 2px 13px}
+.row strong{display:block;font-weight:600;font-size:17.500px;line-height:1.17;letter-spacing:-.025em;text-wrap:pretty}
 .row small{display:flex;align-items:center;gap:7px;color:var(--low);font-size:13px;margin-top:7px}
 .row small em{margin-left:auto;color:var(--tx);font-weight:600}
 .logo{width:21px;height:21px;border-radius:6px;display:grid;place-items:center;font:700 12px/1 Figtree,sans-serif;color:#fff;flex:none;position:relative;overflow:hidden}
@@ -114,7 +115,10 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .ban .ph,.top2 .ph{height:100%}.mid .ph{width:96px;height:62px;border-radius:10px;flex:none}.row.seen .ph{opacity:.55}
 .gear{width:40px;height:44px;margin:-6px -10px -6px -6px;display:grid;place-items:center;color:var(--mid);flex:none}
 .top{gap:9px}.top p{margin-left:auto;white-space:nowrap}h1{font:inherit;margin:0}.brand{min-height:44px;margin:-8px 0}
-.tabs{justify-content:space-between}.tabs button{padding:0 clamp(8px,2.900vw,14px);white-space:nowrap}.tabs .wt{display:flex;align-items:center;gap:4px;font-weight:700;padding:0 10px 0 6px}.wt .wi{width:28px;height:28px}
+/* chaque onglet a son bloc, posé sous la pastille qui glisse */
+.tabs button{flex:1 1 auto;justify-content:center;text-align:center;padding:0 clamp(6px,2.300vw,12px);white-space:nowrap}.tabs button::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:12px;background:var(--up)}
+.tabs [aria-selected=true]::before{background:none}.light .tabs button[aria-selected=false]{color:#000}
+.tabs .wt{display:flex;align-items:center;gap:4px;font-weight:700;padding:0 10px 0 6px}.wt .wi{width:28px;height:28px}
 .lo{color:var(--low);font-size:14px}.ds{display:block;color:var(--mid);font-size:14px;line-height:1.3;margin:-1px 0 8px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .es{display:flex;align-items:center;gap:13px;width:100%;padding:9px 12px 9px 9px;margin-bottom:7px;border-radius:16px;background:var(--up);font-size:16px;font-weight:600;line-height:1.2;transition:scale .3s var(--spring)}.es:active{scale:.975}
 .es .ph{width:74px;height:58px;border-radius:10px;flex:none}.es .wi{width:58px;height:50px;margin:0 8px}.es>span:last-child{flex:1}#ce h3{color:var(--tx);margin:16px 0 7px;font-size:17px}
@@ -154,11 +158,11 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .anim .hero{transition:transform .6s var(--spring)}
 .top2 .name{left:var(--gut);bottom:9px}.top2 .name i{font-size:42px}.top2 .name b{font-size:18px}
 h2{font-weight:700;font-size:clamp(23px,6.4vw,29px);line-height:1.09;letter-spacing:-.035em;margin:11px 0 9px;text-wrap:balance}
-.sum{color:var(--soft);font-size:16px;line-height:1.36}
+.sum{color:var(--soft);font-size:17.500px;line-height:1.36}
 mark{color:var(--ink);font-weight:600;background:linear-gradient(color-mix(in srgb,var(--hl) 62%,transparent),color-mix(in srgb,var(--hl) 62%,transparent)) 0 94%/100% 24% no-repeat;padding:0 1px;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:hl .7s .35s ease-out backwards}
 @keyframes hl{from{background-size:0 24%}}
 .pts{margin-top:9px}
-.pts li{position:relative;padding:3px 0 3px 17px;color:var(--mid)}
+.pts li{position:relative;padding:3px 0 3px 17px;font-size:16.500px;line-height:1.3;color:var(--mid)}
 .pts li::before{content:"";position:absolute;left:1px;top:10px;width:7px;height:7px;border-radius:2px;background:var(--ac)}
 h3{font-weight:700;font-size:16px;margin:17px 0 8px}
 .art{display:block;width:100%;background:var(--up);border-radius:16px;padding:11px 12px;margin-bottom:8px}
@@ -202,10 +206,9 @@ h3{font-weight:700;font-size:16px;margin:17px 0 8px}
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{animation:none!important;transition:none!important}}
 </style></head><body>
 <template id="gear"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-2.8 1.2v.1a2 2 0 1 1-4 0V21a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.9l.1-.1A1.7 1.7 0 0 0 3 14h-.1a2 2 0 1 1 0-4H3a1.7 1.7 0 0 0 1.2-2.9L4.100 7a2 2 0 1 1 2.900-2.800l.1.1A1.7 1.7 0 0 0 10 3v-.1a2 2 0 1 1 4 0V3a1.7 1.7 0 0 0 2.900 1.200l.1-.1a2 2 0 1 1 2.800 2.900l-.1.1A1.7 1.7 0 0 0 21 10h.1a2 2 0 1 1 0 4H21a1.7 1.7 0 0 0-1.600 1z"/></svg></template>
-<label hidden id="hap"><input type="checkbox" switch tabindex="-1"></label>
 <main id="stage">
 <section class="panel" id="p1" aria-label="Thèmes du jour">
- <header><div class="top"><h1><button class="brand" data-home aria-label="Zoom Actus, voir l’essentiel en une minute">Z<svg viewBox="0 0 42 24" fill="none" aria-hidden="true"><g class="lens"><circle cx="12" cy="12" r="9.5" stroke="var(--ac)" stroke-width="4.5"/><circle cx="12" cy="12" r="3" fill="var(--new)"/></g><circle cx="31" cy="12" r="9.5" stroke="currentColor" stroke-width="4.5"/></svg>m<span>Actus</span></button></h1><p id="day"></p><button class="gear" id="maj" data-maj aria-label="Mettre à jour les articles"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.500 10A8.800 8.800 0 0 0 5 6.700L3.200 8.700M3.500 14A8.800 8.800 0 0 0 19 17.300l1.800-2"/><path d="M3 4v4.800h4.800M21 20v-4.800h-4.800"/></svg></button></div>
+ <header><div class="top"><h1><button class="brand" data-home aria-label="Zoom Actus, voir l’essentiel en une minute">Z<svg viewBox="0 0 42 24" fill="none" aria-hidden="true"><g class="lens"><circle cx="12" cy="12" r="9.5" stroke="var(--ac)" stroke-width="4.5"/><circle cx="12" cy="12" r="3" fill="var(--new)"/></g><circle cx="31" cy="12" r="9.5" stroke="currentColor" stroke-width="4.5"/></svg>m<span>Actus</span></button></h1><p id="day"></p><button class="gear" id="maj" data-maj aria-label="Mettre à jour les articles"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="matrix(-1 0 0 1 24 0)"><path d="M20.500 10A8.800 8.800 0 0 0 5 6.700L3.200 8.700M3.500 14A8.800 8.800 0 0 0 19 17.300l1.800-2"/><path d="M3 4v4.800h4.800M21 20v-4.800h-4.800"/></g></svg></button></div>
  <div class="tabs" role="tablist" id="tabs"></div></header>
  <div class="sc" id="l0" role="tabpanel"></div><div class="sc" id="l1" role="tabpanel" hidden></div><div class="sc" id="l2" role="tabpanel" hidden></div><div class="sc" id="l3" role="tabpanel" hidden></div>
  <div class="veil"></div>
