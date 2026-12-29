@@ -100,8 +100,7 @@ const EDITION={
        "at": 1798524977,
        "site": "franceinfo.fr",
        "acc": 1,
-       "img": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg",
-       "desc": "Les messages publiés sur Telegram par les deux parties ne détaillent ni les modalités de l'échange, ni les identités des personnes concernées."
+       "img": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg"
       },
       {
        "title": "Guerre en Ukraine : Poutine présente ses excuses à la Finlande, échange de prisonniers, visite slovaque à Moscou… Le point sur la nuit",
@@ -199,7 +198,7 @@ const EDITION={
        "site": "lesechos.fr",
        "acc": 2,
        "img": "https://media.lesechos.com/api/v1/images/view/6b32a71ccca776e50f0713fc/640x360/0220168793496-web-tete.jpg",
-       "desc": "Vladimir Poutine reconnaît qu'un missile russe a pénétré «par erreur» l'espace aérien de la Finlande la semaine dernière. Le président russe a exprimé ses regrets ce lundi lors d'une intervention télévisée."
+       "desc": "Vladimir Poutine reconnaît qu'un missile russe a pénétré « par erreur » l'espace aérien de la Finlande la semaine dernière. Le président russe a exprimé ses regrets ce lundi lors d'une intervention télévisée."
       },
       {
        "title": "Vladimir Poutine admet une rare « défaillance » après l’explosion d’un missile russe en Finlande",
@@ -411,8 +410,8 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://s.rfi.fr/media/display/6969a38c-0356-11f2-88c0-c96e65c7c051/w:1024/p:16x9/Le-pr%C3%A9sident-Donald-Trump-participe-%C3%A0-une-visioconf%C3%A9rence-avec-des-militaires-depuis-le-domaine-de-Mar-a-Lago-%C3%A0-Palm-Beach-en-Floride-ce-jeudi-24-d%C3%A9cembre-2026.jpg",
-     "credit": "RFI"
+     "img": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/75dc18c_upload-1-7xw1q9l5ze5i-frame-1192.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Liban",
@@ -941,8 +940,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/12/29/2623675-sur-truth-social-donald-trump-a-publie-n-oubliez-p.jpg",
-     "credit": "La Croix"
+     "img": "https://img.lemde.fr/2026/12/15/711/0/8532/4266/644/322/60/0/7e08239_ftp-1-0fzizgrxdvlv-8f87550a578e41e58ae8b19368697d76-0-6814682740d44a52937c09696b3a7f58.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Station spatiale",
@@ -1145,8 +1144,8 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/12/29/2624138-un-decret-paru-mardi-29-decembre-2026-au-journal-o.jpg",
-     "credit": "La Croix"
+     "img": "https://www.franceinfo.fr/pictures/7fa4TDz1fP0JCNYhyg7nIgukCHs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/29/6b33cf543d3b6083382563.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Présidentielle 2027",
@@ -1473,8 +1472,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjRiOGQxMTE1N2NhOTdmZDA5YWFhOTYyOTMzOWYwYWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0c6b2224b04d61586ee1e27e3b63666580a165f7803d0edfd09a3bc6b2a89572",
-     "credit": "Ouest-France"
+     "img": "https://www.franceinfo.fr/pictures/bRZFjeRG05hU99fXbviQwKt4YkU/0x0:1600x900/432x243/filters:format(jpg)/2026/12/29/6b33be314bd90467971553.jpeg",
+     "credit": "franceinfo"
     },
     {
      "label": "Médicaments",
@@ -1538,8 +1537,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://s.rfi.fr/media/display/234ace8c-87b9-11ef-8368-005056bfb2b6/w:1024/p:16x9/2024-10-11T084507Z_1155181588_RC2AW8AFVCZG_RTRMADP_3_SANOFI-FR-CONSUMER-HEALTH-CD-R.JPG",
-     "credit": "RFI"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kZc_WEICqOJgWNqs621g64nVmwI=/0x0:1280x720/800x0/images/Medicaments-des-relocalisations-au-compte-gouttes-2408429.jpg",
+     "credit": "BFM"
     },
     {
      "label": "RER B",
@@ -1602,10 +1601,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mi79_renov%C3%A9_bourg_la_reine.jpg/960px-Mi79_renov%C3%A9_bourg_la_reine.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "credit": "Niran91, CC BY-SA 4.0, Wikimedia Commons",
-     "lien": "https://commons.wikimedia.org/wiki/File:Mi79_renov%C3%A9_bourg_la_reine.jpg",
-     "illus": 1
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/d5b392616bd6aae1ad9f9c9681c6970a05a0e00c61d8253fe99a24bf65054ae1.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Grippe aviaire",
@@ -1930,8 +1927,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://s.rfi.fr/media/display/fc50458c-8b80-11ec-9237-005056bf30b7/w:1024/p:16x9/la-cyberattaque-la-veritable-force-de-frappe-de-la-coree-du-nord-1404309.png",
-     "credit": "RFI"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kA9JnUM2ZJ-fsTZea7HT-YNtPyU=/0x0:2048x1152/800x0/images/La-premiere-rame-a-grande-vitesse-de-Velvet-sur-le-site-d-Alstom-a-La-Rochelle-2273736.jpg",
+     "credit": "BFM"
     }
    ]
   },
