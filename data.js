@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798526575,
- "maj": 1798569971,
+ "maj": 1798571054,
  "tabs": [
   {
    "name": "International",
@@ -20,67 +20,67 @@ const EDITION={
      "reach": 30,
      "arts": [
       {
-       "title": "Frappes américaines sur Cuba: Kiev craint qu'elles ne \"détournent l'attention\" de la guerre en Ukraine, à la veille d'une possible \"attaque massive\"",
+       "title": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html",
+       "at": 1798570806,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Dans un entretien au « Monde », le sociologue Guillermo Grenier décrypte les inquiétudes de la communauté cubaine de Floride, qui souhaite un changement dans l’île, où la situation humanitaire est alarmante. Mais les…",
+       "img": "https://img.lemde.fr/2026/12/28/426/0/5109/2554/644/322/60/0/ff401a0_ftp-1-6fg2mpvx9pbj-a9e375e8d9eb468f8b53cdf4f1126a87-0-19fdd2d02ce2464399266a5660543d6b.jpg"
+      },
+      {
+       "title": "Menace militaire, la Russie, le Hamas… Donald Trump redouble d’excuses pour justifier le bombardement de Cuba",
+       "media": "L'Humanité",
+       "url": "https://www.humanite.fr/monde/cuba/menace-militaire-la-russie-le-hamas-donald-trump-redouble-dexcuses-pour-justifier-le-bombardement-de-cuba",
+       "at": 1798570800,
+       "site": "humanite.fr",
+       "acc": 2,
+       "desc": "Menace militaire, armement « incroyablement sophistiqué », risque de blocage du détroit de Floride, point d’appui stratégique pour l’Iran, la Russie ou encore le Hamas et le Hezbollah… Le président états-unien redouble…",
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p12-Trump_MER.jpg?w=1200"
+      },
+      {
+       "title": "TÉMOIGNAGES. « Au début, j’ai cru que c’était de l’orage » : à Cuba, ces habitants de La Havane racontent le choc des frappes américaines",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/temoignages-a-la-havane-apres-les-frappes-americaines-la-peur-des-uns-et-les-espoirs-des-autres-d32fa4d6-03ad-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798570752,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Les bombardements américains sur la capitale cubaine, lundi 28 décembre, font craindre à certains habitants une escalade militaire. D’autres, épuisés par des années de crise économique, espèrent que Washington ira jusqu’à…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNGQwNzQ1OTAwOWY1MzBjNWIyNDM2ODBiYWVjZGM0Yzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=23f1f8f9fcbeb1dae2d2570f1ba092bc093b0ff239e5121096d3b0d821cec956"
+      },
+      {
+       "title": "Frappes américaines sur Cuba: Nathalie Arthaud, candidate \"Lutte ouvrière\" à la présidentielle, dénonce \"l'impérialisme\" des États-Unis",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/ukraine/frappes-americaines-sur-cuba-kiev-craint-qu-elles-ne-detournent-l-attention-de-la-guerre-en-ukraine-a-la-veille-d-une-possible-attaque-massive_AD-202612290455.html",
-       "at": 1798569572,
+       "url": "https://www.bfmtv.com/international/video-frappes-americaines-sur-cuba-nathalie-arthaud-candidate-lutte-ouvriere-a-la-presidentielle-denonce-l-imperialisme-des-etats-unis_VN-202612290461.html",
+       "at": 1798570633,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Ce mardi 29 décembre, Andriï Sybiga, chef de la diplomatie ukrainienne, redoute que l'attaque américaine sur l'île de Cuba ne \"détourne l'attention\" de l'invasion russe. Dans le même temps, le président ukrainien alerte sur une…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg"
+       "desc": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains. Une réunion d'urgence du conseil…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fT_mS1fNn_7SBtWMWHkKvEWTz3Q=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Nathalie-Arthaud-candidate-Lutte-ouvriere-a-la-presidentielle-denonce-l-imperialisme-des-Etats-Unis-2408463.jpg"
       },
       {
-       "title": "EN DIRECT – Frappes américaines sur La Havane : Trump a «fait son devoir» selon les Etats-Unis, Cuba appelle l’ONU à «empêcher toute nouvelle agression»",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/",
-       "at": 1798569274,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Une réunion a commencé à 16 heures, à la demande de Cuba, de la Russie et de la Chine, pour débattre du bombardement dans la nuit de dimanche à lundi du port de La Havane."
-      },
-      {
-       "title": "«Nous n’avons pas de bouton d’arrêt» : les options limitées des démocrates pour empêcher une nouvelle attaque contre Cuba",
+       "title": "Qu’est-ce que le «GAESA», ce puissant conglomérat militaire qui contrôle des pans entiers de l’économie cubaine ?",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/nous-n-avons-pas-de-bouton-d-arret-les-options-limitees-des-democrates-pour-empecher-une-nouvelle-attaque-contre-cuba-20261229",
-       "at": 1798568798,
+       "url": "https://www.lefigaro.fr/conjoncture/qu-est-ce-que-le-gaesa-ce-puissant-conglomerat-militaire-qui-controle-des-pans-entiers-de-l-economie-cubaine-20261229",
+       "at": 1798570581,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "DÉCRYPTAGE - Les démocrates espèrent contrecarrer l’offensive de Trump contre la dictature castriste dès la prise de serment du nouveau Congrès dimanche.",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/546b48780079d700b236dab3f8aae4a6deab88aea5d7537d8569752504638e79.jpg"
+       "desc": "Du tourisme aux banques en passant par le commerce et la logistique, ce conglomérat contrôlé par l’armée cubaine est dans le viseur de Donald Trump depuis plusieurs mois.",
+       "img": "https://i.f1g.fr/media/cms/3000x1571_crop/2026/12/29/4bd08f154a0cd3dc77a701dd813e4c443f00b137a3e5ab1bad4227c075d972d1.jpg"
       },
       {
-       "title": "Guerre en Ukraine : Nouvel échange de prisonniers en vue, Kiev craint d’être relayée au second plan après Cuba",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4272642-20261229-guerre-ukraine-nouvel-echange-prisonniers-vue-kiev-craint-etre-relayee-second-plan-apres-cuba?at_medium=display&at_campaign=149",
-       "at": 1798568593,
-       "site": "20minutes.fr",
+       "title": "Poutine affiche son soutien à Cuba après les frappes américaines sur La Havane",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2026/12/29/poutine-affiche-son-soutien-a-cuba-apres-les-frappes-americaines-sur-la-havane",
+       "at": 1798569943,
+       "site": "fr.euronews.com",
        "acc": 1,
-       "desc": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce mardi, Donald Trump a confirmé qu’un nouvel échange de prisonniers se tiendra dans la semaine entre l’Ukraine et la Russie",
-       "img": "https://img.20mn.fr/kwx6mM5ZTey4bMy-F1G9Xyk/1200x768_russie-region-de-moscou-16-decembre-2026-un-avion-de-transport-strategique-ilyushin-il-76md-ramene-des-militaires-russes-chez-eux-apres-un-echange-de-prisonniers-avec-l-ukraine-valery-sharifulin-tass-sipa-etats-unis-76008085-bf-2612162007"
-      },
-      {
-       "title": "DIRECT. Frappes américaines sur Cuba : les États-Unis accusés de « compromettre la sécurité internationale »",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261229",
-       "at": 1798568548,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Une réunion d’urgence du conseil de sécurité de l’ONU se tient au lendemain du bombardement américain du port de La Havane sur ordre de Donald Trump et qui a détruit une installation militaire. Suivez l’actualité du mardi 29…",
-       "img": "https://i.la-croix.com/x/2026/12/29/2623912-le-president-cubain-miguel-diaz-canel-a-rejoint-un.jpg"
-      },
-      {
-       "title": "Après les frappes américaines sur La Havane, Cuba appelle l'ONU à \"empêcher toute nouvelle agression\" des Etats-Unis",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]",
-       "at": 1798568107,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Le Conseil de sécurité de l'ONU s'est réuni en urgence, au lendemain des frappes américaines contre l'île de Cuba.",
-       "img": "https://www.franceinfo.fr/pictures/XxS7B7dXM6tIi7PPBNZFqGNPT4Q/80x0:1545x824/432x243/filters:format(jpg)/2026/12/29/6b33df56d17e6909846705.png"
+       "desc": "Maria Zakharova, porte-parole du ministère russe des Affaires étrangères, a qualifié l'attaque contre La Havane d'\"acte d'agression non provoqué\"."
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg",
-     "credit": "BFM"
+     "img": "https://img.lemde.fr/2026/12/28/426/0/5109/2554/644/322/60/0/ff401a0_ftp-1-6fg2mpvx9pbj-a9e375e8d9eb468f8b53cdf4f1126a87-0-19fdd2d02ce2464399266a5660543d6b.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Guerre en Ukraine",
@@ -155,8 +155,8 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/3000x2175_crop/2026/12/29/ff261405b34bbc3dbe7557dad593d868c6759d50a621e9b4f39589984faa3ff2.jpg"
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/12/29/2623919-des-militaires-ukrainiens-circulant-sur-une-route-.jpg",
-     "credit": "La Croix"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Missile en Finlande",
@@ -1243,6 +1243,16 @@ const EDITION={
      "reach": 39,
      "arts": [
       {
+       "title": "Frappes américaines sur Cuba: Nathalie Arthaud, candidate \"Lutte ouvrière\" à la présidentielle, dénonce \"l'impérialisme\" des États-Unis",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/video-frappes-americaines-sur-cuba-nathalie-arthaud-candidate-lutte-ouvriere-a-la-presidentielle-denonce-l-imperialisme-des-etats-unis_VN-202612290461.html",
+       "at": 1798570633,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains. Une réunion d'urgence du conseil…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fT_mS1fNn_7SBtWMWHkKvEWTz3Q=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Nathalie-Arthaud-candidate-Lutte-ouvriere-a-la-presidentielle-denonce-l-imperialisme-des-Etats-Unis-2408463.jpg"
+      },
+      {
        "title": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale",
@@ -1291,20 +1301,10 @@ const EDITION={
        "acc": 2,
        "desc": "Emmanuel Macron n’exclut pas un retour à l’Élysée pour un mandat futur (possiblement dès 2032), malgré l’interdiction constitutionnelle d’un troisième mandat consécutif. Le président actuel affirme être dans le « déni »…",
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzQ4MWM1YWEyZjdkYzcxYTA5OGU2MGJiYmZhYTNiOGE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=268e8f4567b9c87009faff40ed4831562d40446c7a9d15bd477872f2c6b156bd"
-      },
-      {
-       "title": "Le plan Vigipirate maintenu à son niveau intermédiaire \"vigilance renforcée\" jusqu'à la présidentielle",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/armee-securite-defense/le-plan-vigipirate-maintenu-a-son-niveau-intermediaire-vigilance-renforcee-jusqu-a-la-presidentielle_8348513.html#xtor=RSS-3-[lestitres]",
-       "at": 1798544186,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "\"Le travail d'analyse de la menace conduit par nos services ne justifie pas, à ce jour, de relever ces niveaux d'alerte\", a justifié Sébastien Lecornu.",
-       "img": "https://www.franceinfo.fr/pictures/H6SeSrq0VscnEK224iTT3DRimk4/0x224:7008x4166/432x243/filters:format(jpg)/2026/12/29/6b339b297d523919859387.jpg"
       }
      ],
-     "img": "https://s.rfi.fr/media/display/48cf9e6a-03ab-11f2-bc40-b345180e84f4/w:1024/p:16x9/AP26352755856169.jpg",
-     "credit": "RFI"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fT_mS1fNn_7SBtWMWHkKvEWTz3Q=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Nathalie-Arthaud-candidate-Lutte-ouvriere-a-la-presidentielle-denonce-l-imperialisme-des-Etats-Unis-2408463.jpg",
+     "credit": "BFM"
     },
     {
      "label": "La Grande-Motte",
@@ -1319,6 +1319,26 @@ const EDITION={
      "fresh": 1,
      "reach": 53,
      "arts": [
+      {
+       "title": "Mort d’une fillette dans un manège à La Grande-Motte : trois personnes mises en examen, des interrogations sur la ceinture de sécurité",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/marseille/mort-d-une-fillette-dans-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-des-interrogations-sur-la-ceinture-de-securite-20261229",
+       "at": 1798570615,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Deux jours après la mort d’une fillette éjectée d’un manège dans la station balnéaire héraultaise, la gérante de l’attraction, son conjoint et une employée mineure sont poursuivis pour homicide involontaire. Les investigations…",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/de1bf3b3ffd4b63a7bdcd816a3dfaa973f76aeebfcf1f1464247b57b964be592.jpg"
+      },
+      {
+       "title": "Mort d’une fillette de 6 ans dans un manège à la Grande-Motte : trois personnes mises en examen pour homicide involontaire",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/faits-divers/mort-dune-fillette-de-6-ans-dans-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire-ab4b1d2e-03b7-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798570522,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Deux jours après la mort de la fillette, la gérante du manège, son conjoint et une employée mineure ont été mis en examen pour homicide involontaire, rapportent « BFMTV » et « Le Figaro » ce mardi 29 décembre.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTQ1ZDVmN2FjZGEyYzEzZTY2Y2RiZTJmNjU0NTMxYjE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=02ff8c01236ab872f002efc8ea901fbf020fe285416c4d9427a4e559f4723e80"
+      },
       {
        "title": "Mort d’une fillette dans un manège à la Grande-Motte: trois personnes, dont la gérante et son conjoint, mises en examen pour homicide involontaire",
        "media": "BFM",
@@ -1356,28 +1376,10 @@ const EDITION={
        "acc": 1,
        "desc": "Après la mort d’une fillette de 6 ans tombée d’une attraction dimanche à La Grande-Motte, dans l’Hérault, un spécialiste du contrôle des manèges répond à « 20 Minutes »",
        "img": "https://img.20mn.fr/Ec5DFwyzSmyvAVY_CEqezyk/1200x768_un-manege-de-chenille-le-meme-type-de-structure-dans-laquelle-la-fillette-etait-dimanche-a-la-grande-motte"
-      },
-      {
-       "title": "Un accident de manège meurtrier à La Grande-Motte, les habitants sous le choc",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/accident/un-accident-de-manege-meurtrier-a-la-grande-motte-les-habitants-sous-le-choc_8347190.html#xtor=RSS-3-%5Bfrance%5D",
-       "at": 1798475114,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Une petite fille de 7 ans, est décédée, dimanche 27 décembre, après être tombée d'un manège pour enfants dans une fête foraine de La Grande-Motte (Hérault). Une enquête pour homicide involontaire est ouverte.",
-       "img": "https://www.franceinfo.fr/pictures/S0ZbjV2cEvC01PvyTKRDcVvbrHM/0x64:1526x923/432x243/filters:format(jpg)/2026/12/28/6b326d880b8e9601089824.png"
-      },
-      {
-       "title": "À La Grande-Motte, l’effroi et les interrogations après la mort tragique d’une fillette de 7 ans dans un manège",
-       "media": "Le Figaro",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMHVMdl9RNUZNc3l2d19mSWt0MGNya0UzVzlJdVFNUzlyS2Nld1N5MjdqalRTUndmLWZpbDJKSUFqMnRkOXFFcVVHaTh5cldlVW1ERVVaWHRUYXd3ODM0Q3NCakRfZUZQX3hPMERoLVFSSkVwbE1fLXpyZDFxS3NSZTN5N1JtSVQzbGV3SFk3T3RmdEVBZGJ1NklSSXF4R3pwaXFTOEhhMzNqX0hfUFdlSkFaNHd1YjdwNHBPXzFONmNDRmx4NkpvX2paVjZYVkNIT3VrYjhKQW43UUM2Q2tCa3pDWmNkOWtp?oc=5",
-       "at": 1798477779,
-       "site": "lefigaro.fr",
-       "acc": 2
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/FVrj_UG2fgboYRk5a9aYA_UIURI=/6x19:1190x685/800x0/images/Des-enqueteurs-apres-l-accident-de-manege-qui-s-est-deroule-le-dimanche-27-decembre-a-La-Grande-Motte-2408457.jpg",
-     "credit": "BFM"
+     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/de1bf3b3ffd4b63a7bdcd816a3dfaa973f76aeebfcf1f1464247b57b964be592.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Justice",
@@ -1469,6 +1471,16 @@ const EDITION={
      "reach": 68,
      "arts": [
       {
+       "title": "Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/conjoncture/retraites-gaz-dpe-navigo-malus-ecologique-ce-qui-change-pour-votre-budget-en-janvier-2027-20261229",
+       "at": 1798560250,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "La nouvelle année va modifier le quotidien et le portefeuille de nombreux Français. Le Figaro fait un tour d’horizon de ce qui vous attend dès le 1er janvier.",
+       "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/24/29915c61d96730cd0d9e1aba179156785db314e42e9f9608d590c953005c4ee3.jpg"
+      },
+      {
        "title": "Les locataires qui ne parviennent plus à payer leur loyer pourront toujours bénéficier d'aides au logement: qu'est-ce qui change au 1er janvier pour les impayés?",
        "media": "BFM",
        "url": "https://www.bfmtv.com/immobilier/location/les-locataires-qui-ne-parviennent-plus-a-payer-leur-loyer-pourront-toujours-beneficier-d-aides-au-logement-qu-est-ce-qui-change-au-1er-janvier-pour-les-impayes_AN-202612290243.html",
@@ -1477,16 +1489,6 @@ const EDITION={
        "acc": 1,
        "desc": "Le mode de calcul des impayés de loyer auprès de l'administration change à partir du 1er janvier en France. Alors qu'il s'enclenchait à partir de deux mois de loyer impayés, le seuil passera à 450 euros, ou bien pour toute dette…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hataWrPzm9zNbX0AWYjh4BGhdxY=/0x40:768x472/800x0/images/Face-a-un-marche-locatif-tres-tendu-dans-plusieurs-villes-particulierement-a-Paris-les-agences-immobilieres-s-adaptent-pour-limiter-les-frustrations-1984638.jpg"
-      },
-      {
-       "title": "Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/retraites-gaz-dpe-navigo-malus-ecologique-ce-qui-change-pour-votre-budget-en-janvier-2027-20261229",
-       "at": 1798524900,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "La nouvelle année va modifier le quotidien et le portefeuille de nombreux Français. Le Figaro fait un tour d’horizon de ce qui vous attend dès le 1er janvier.",
-       "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/24/29915c61d96730cd0d9e1aba179156785db314e42e9f9608d590c953005c4ee3.jpg"
       },
       {
        "title": "Abattement de 10 %, revalorisation des pensions, CSG, cumul… Ce qui change pour les retraites au 1er janvier",
@@ -1521,8 +1523,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hataWrPzm9zNbX0AWYjh4BGhdxY=/0x40:768x472/800x0/images/Face-a-un-marche-locatif-tres-tendu-dans-plusieurs-villes-particulierement-a-Paris-les-agences-immobilieres-s-adaptent-pour-limiter-les-frustrations-1984638.jpg",
-     "credit": "BFM"
+     "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/24/29915c61d96730cd0d9e1aba179156785db314e42e9f9608d590c953005c4ee3.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Météo",
