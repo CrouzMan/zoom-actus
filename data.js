@@ -863,8 +863,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://s.rfi.fr/media/display/17b67e2e-0217-11f2-9092-c96e65c7c051/w:1024/p:16x9/2026-12-27T130502Z-1456651548-RC2CGPAFAEJG-RTRMADP-3-CAMEROON-CRUSH.jpg",
-     "credit": "RFI"
+     "img": "https://s.france24.com/media/display/6febe25e-0380-11f2-ba01-dda51d11c6f2/w:1024/p:16x9/Couv-CAMEROUN-Interpellation-concert-Tiakola.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Taïwan",
@@ -1130,10 +1130,8 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_surgical_mask_%282017%29.jpg/960px-A_surgical_mask_%282017%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "credit": "AlexChirkin, CC0, Wikimedia Commons",
-     "lien": "https://commons.wikimedia.org/wiki/File:A_surgical_mask_(2017).jpg",
-     "illus": 1
+     "img": "https://i.la-croix.com/x/2026/12/29/2624138-un-decret-paru-mardi-29-decembre-2026-au-journal-o.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Présidentielle 2027",
@@ -1906,8 +1904,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/29/157/0/6000/3000/644/322/60/0/e5f074a_upload-1-6m99rjzyh6it-afp-20260830-c6uz6ux-v1-highres-francefreemasonrypoliticsmonumenthistory.jpg",
-     "credit": "Le Monde"
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/463674feed2765453404ee357f09ce03d59eb5c77d255f72c7d10a5b3a50fb22.jpg",
+     "credit": "Le Figaro"
     }
    ]
   },

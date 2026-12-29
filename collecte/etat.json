@@ -1,12 +1,12 @@
 {
- "date": 1798544664,
+ "date": 1798548188,
  "flux": [
   {
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/monde.rss",
    "resultat": "ok",
-   "articles": 19,
-   "photos": 19
+   "articles": 20,
+   "photos": 20
   },
   {
    "media": "franceinfo",
@@ -54,8 +54,8 @@
    "media": "Le Figaro",
    "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
    "resultat": "ok",
-   "articles": 18,
-   "photos": 17
+   "articles": 20,
+   "photos": 20
   },
   {
    "media": "Le Figaro",
@@ -145,8 +145,8 @@
    "media": "Les Echos",
    "flux": "https://services.lesechos.fr/rss/les-echos-monde.xml",
    "resultat": "ok",
-   "articles": 18,
-   "photos": 18
+   "articles": 20,
+   "photos": 20
   },
   {
    "media": "La Croix",
@@ -222,14 +222,14 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 34,
+   "articles": 33,
    "photos": 0
   },
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 64,
+   "articles": 63,
    "photos": 0
   },
   {
