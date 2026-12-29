@@ -15,7 +15,10 @@ const HUES={'Le Monde':'#24384f','Le Figaro':'#1d5fa8','Libération':'#c3122b','
 const hue=n=>HUES[n]||`hsl(${[...n].reduce((x,c)=>(x*31+c.charCodeAt(0))%360,7)} 38% 36%)`;
 const tabs=EDITION.tabs.map((t,ti)=>({name:t.name,themes:t.themes.map((h,r)=>({...h,t:ti,r,key:h.label+EDITION.at,articles:h.arts.map((x,i)=>({...x,i,r,scene:h.scene}))}))}));
 const FREE='<span class="tag">Gratuit</span>',PAY='<span class="tag pay"><svg width="11" height="13" viewBox="0 0 11 13" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="5.5" width="9" height="6.5" rx="1.5"/><path d="M3 5.5V3.5a2.5 2.5 0 0 1 5 0v2"/></svg>Parfois payant</span>';
-const src=a=>`<span class="src"><span class="logo" style="background:${hue(a.media)}">${fr(a.media.replace(/^(Le|La|Les|L') ?/,'')[0].toUpperCase())}</span>${fr(a.media)}</span>`;
+// Vrai pictogramme du média ; l'initiale colorée ne sert que si l'image manque
+const logo=a=>`<span class="logo" style="background:${hue(a.media)}">${fr(a.media.replace(/^(Le|La|Les|L') ?/,'')[0].toUpperCase())}${/^[a-z0-9.-]+$/.test(a.site)?`<img src="logos/${a.site}.png" alt="">`:''}</span>`;
+document.addEventListener('load',e=>{if(e.target.parentNode?.className==='logo')e.target.parentNode.classList.add('ok')},true);
+const src=a=>`<span class="src">${logo(a)}${fr(a.media)}</span>`;
 const meta=a=>`<span class="meta"><span>${ago(a.at)}</span>${a.acc===1?FREE:a.acc===2?PAY:''}</span>`;
 const arrow='<svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m1 1 8 8-8 8"/></svg>';
 
@@ -26,7 +29,7 @@ const save=()=>{try{localStorage.setItem('zoom-actu',JSON.stringify(mem))}catch{
 
 let level=0,tab=tabs[mem.tab]?mem.tab:0,theme=null,art=null;
 $('day').textContent=new Date(EDITION.at*1000).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
-const logos=h=>`<span class="stack">${h.articles.slice(0,3).map(x=>`<span class="logo" style="background:${hue(x.media)}">${fr(x.media.replace(/^(Le|La|Les|L') ?/,'')[0].toUpperCase())}</span>`).join('')}</span>`;
+const logos=h=>`<span class="stack">${h.articles.slice(0,3).map(logo).join('')}</span>`;
 $('tabs').innerHTML='<span id="pill"></span>'+tabs.map((t,i)=>`<button role="tab" id="t${i}" aria-controls="l${i}" data-tab="${i}">${t.name}${t.themes.some(h=>h.fresh)?'<span class="dot" title="Nouveau sujet"></span>':''}</button>`).join('');
 tabs.forEach((t,i)=>$('l'+i).innerHTML=t.themes.map(h=>`<button class="row${h.r<3?' big':''}${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}"><span class="ban">${themePic(h)}<span class="name"><i>${h.r+1}</i><b>${fr(h.label)}</b></span>${h.fresh?'<span class="new">Nouveau sujet</span>':''}</span><span class="txt"><strong>${fr(h.lead)}</strong><small>${logos(h)}${h.reach} média${h.reach>1?'s':''}</small></span></button>`).join('')+'<p class="note">Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>');
 function setTab(i){tab=i;mem.tab=i;save();stage.dataset.tab=i;tabs.forEach((_,k)=>{$('l'+k).hidden=k!==i;$('t'+k).setAttribute('aria-selected',k===i);$('t'+k).tabIndex=k===i?0:-1});pill()}
@@ -62,17 +65,32 @@ function prepare(el){ // remplit le niveau suivant à partir du bloc touché
  if(level===1&&el.dataset.art){fillArt(theme.articles[el.dataset.art]);return true}
  return false}
 
-let g=null,mute=-1e9;
+let g=null,mute=-1e9,timer=0;
+// Appui maintenu sur la liste, puis glissement : change d'onglet
+const HOLD=350,release=()=>{clearTimeout(timer);stage.classList.remove('held')};
+function slide(k){
+ const el=$('l'+tab),q=k.q||0,v=k.v,to=tab+(q>0?1:-1),from=getComputedStyle(el).transform;el.style.transform=el.style.opacity='';
+ const E='cubic-bezier(.2,1.25,.4,1)';
+ if(tabs[to]&&(Math.abs(q)>.16||Math.abs(q)>.04&&Math.abs(v)>.35&&v*q<0)){setTab(to);$('l'+to).animate([{transform:`translateX(${q>0?70:-70}%)`,opacity:.2},{transform:'none',opacity:1}],{duration:420,easing:E})}
+ else el.animate([{transform:from},{transform:'none'}],{duration:350,easing:E})}
+stage.addEventListener('touchmove',e=>{if(g?.held&&e.cancelable)e.preventDefault()},{passive:false});
+stage.addEventListener('contextmenu',e=>{if(g)e.preventDefault()});
 stage.addEventListener('pointerdown',e=>{
  if(!e.isPrimary||e.button)return;
- g={id:e.pointerId,x:e.clientX,y:e.clientY,el:e.target.closest('[data-theme-id],[data-art]'),lock:false,px:e.clientX,pt:e.timeStamp,v:0}});
+ g={id:e.pointerId,x:e.clientX,y:e.clientY,el:e.target.closest('[data-theme-id],[data-art]'),lock:false,px:e.clientX,pt:e.timeStamp,v:0};
+ release();if(level===0&&e.target.closest('.sc'))timer=setTimeout(()=>{if(g&&!g.lock){g.held=true;stage.classList.add('held')}},HOLD)});
 stage.addEventListener('pointermove',e=>{
  if(!g||e.pointerId!==g.id)return;
  const dx=e.clientX-g.x,dy=e.clientY-g.y;
+ if(g.held){
+  if(!g.lock){if(Math.abs(dx)<9)return;g.lock=true;g.x=e.clientX;try{stage.setPointerCapture(e.pointerId)}catch{}return}
+  const dt=e.timeStamp-g.pt;if(dt>0){g.v=.6*(e.clientX-g.px)/dt+.4*g.v;g.px=e.clientX;g.pt=e.timeStamp}
+  let q=-(e.clientX-g.x)/stage.clientWidth;if(!tabs[tab+(q>0?1:-1)])q*=.15;
+  g.q=q;$('l'+tab).style.transform=`translateX(${-q*100}%)`;$('l'+tab).style.opacity=1-Math.min(Math.abs(q),1)*.6;return}
  if(!g.lock){
-  if(Math.abs(dy)>9&&Math.abs(dy)>=Math.abs(dx)){g=null;return}
+  if(Math.abs(dy)>9&&Math.abs(dy)>=Math.abs(dx)){g=null;release();return}
   if(Math.abs(dx)<9||Math.abs(dx)<Math.abs(dy)*1.15)return;
-  g.lock=true;g.x=e.clientX;g.fwd=dx<0&&prepare(g.el);
+  release();g.lock=true;g.x=e.clientX;g.fwd=dx<0&&prepare(g.el);
   if(g.fwd)g.el?.classList.add('hold');
   stage.classList.remove('anim');try{stage.setPointerCapture(e.pointerId)}catch{}
   return}
@@ -82,8 +100,8 @@ stage.addEventListener('pointermove',e=>{
  
  g.q=q;draw(level+q)});
 function end(e,cancel){
- if(!g||e.pointerId!==g.id)return;const k=g;g=null;if(!k.lock)return;
- mute=e.timeStamp;k.el?.classList.remove('hold');
+ if(!g||e.pointerId!==g.id)return;const k=g;g=null;release();if(!k.lock)return;
+ mute=e.timeStamp;if(k.held){if(cancel)k.q=0;return slide(k)}k.el?.classList.remove('hold');
  const v=e.timeStamp-k.pt>90?0:k.v,q=k.q||0;let n=level,open=false;
  if(!cancel){if(k.fwd&&level===2)open=q>.075||q>.015&&v<-.35;else if(k.fwd&&(q>.3&&v<.25||q>.03&&v<-.35))n++;else if(!k.fwd&&level>0&&(q<-.3&&v>-.25||q<-.03&&v>.35))n--}
  settle(n);if(open)$('read').click()}
