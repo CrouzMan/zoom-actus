@@ -24,8 +24,5 @@ for o in E["tabs"]:
                 d=best[1].get("desc","")
                 if len(d)>40 and len(mots(d)-m)>4: a["desc"]=d if len(d)<=230 else d[:230].rsplit(" ",1)[0].rstrip(",;:. ")+"…"
                 if best[1].get("img"): a["img"]=best[1]["img"];n+=1
-        h.pop("img",None)
-        im=next((a["img"] for a in h["arts"] if a.get("img")),None)
-        if im: h["img"]=im
 open(os.path.join(R,"data.js"),"w",encoding="utf-8").write(s[:i]+json.dumps(E,ensure_ascii=False,indent=1).replace("</","<\\/")+";\n")
 print(f"{n} photos pour {t} articles")

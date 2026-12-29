@@ -53,6 +53,9 @@ if __name__=="__main__":
         noms=lambda h:[t for t in PHOTO.get(h["label"],("",""))[1].split("|") if t]
         W=wiki([t for h,x in zip(H,K) if not x for t in noms(h)])
         for h,x,L in zip(H,K,X):
+            # sinon, la photo précédente du thème, puis Wikipédia
+            a={k:h[k] for k in("img","credit","lien","illus") if h.get(k)}
+            if not x and a.get("img") and not a.get("illus") and valide(a["img"]): x=a
             x=x or next((W[t] for t in noms(h) if W.get(t)),None) or (L[0] if L else None)
             for k in("img","credit","lien","illus"): h.pop(k,None)
             if x: h.update({k:v for k,v in x.items() if k!="titre"})

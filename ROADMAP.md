@@ -1,13 +1,12 @@
 # Feuille de route de Zoom Actus
 
-Version actuelle : v1.6 (29 décembre 2026).
+Version actuelle : v1.7 (29 décembre 2026).
 
 ## À décider
 - [ ] **Édition du matin automatique** : thèmes, classement et résumés renouvelés chaque jour vers 7 h (utilise une partie du forfait Claude)
 - [ ] Règle du « Nouveau sujet » : proposition, absent depuis 30 jours et repris par au moins 3 médias
 
 ## Actus
-- [ ] Nouveaux articles ajoutés aux thèmes en cours de journée
 - [ ] Édition du soir, en option
 - [ ] Éditions des jours précédents
 - [ ] Évolution d'un sujet au fil des jours
@@ -15,7 +14,8 @@ Version actuelle : v1.6 (29 décembre 2026).
 - [ ] Partage d'un article ou d'un thème
 - [ ] Un sujet au hasard
 - [ ] Recherche dans les thèmes et les articles
-- [ ] Vraies photos dans les vignettes d'articles qui ont encore un dessin
+- [ ] Plus de vraies photos dans les articles
+- [ ] Bouton de mise à jour : renouveler aussi les thèmes et les résumés (demande Claude)
 - [ ] Flux à corriger : Le Point, ICI, L'Opinion Indépendante, La Dépêche Toulouse, Le Parisien
 - [ ] Logos manquants : L'Opinion Indépendante, Mosaïque FM
 
@@ -36,6 +36,7 @@ Version actuelle : v1.6 (29 décembre 2026).
 - Réglage « animations réduites » (l'application suit déjà celui de l'iPhone)
 
 ## Déjà fait
+- v1.7 : blocs compacts, bouton de mise à jour, articles renouvelés 5 fois par jour, menu accessible depuis les thèmes, articles lus grisés, pastilles
 - v1.6 : météo dans les onglets, L'essentiel en une minute, ouverture directe des articles, ondes de verre
 - v1.5 : météo de Toulouse, réglages en onglets, zoom en perspective, bloc thème suivant
 - v1.4 : réglages, mode clair, choix des sources, photos des thèmes

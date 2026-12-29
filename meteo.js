@@ -71,7 +71,7 @@ function chart(L,cur){
 function day(W,i){
  const d=W.days[i],n=W.days[(i+1)%W.days.length],cur=i?-1:d.h.findIndex(h=>h.t.slice(0,13)===now().slice(0,13));
  const m=(a,b,c)=>`<div><small>${a}</small><b>${b}</b><small>${c}</small></div>`;
- return`<div class="wtop">${icon(d.kind,'xl')}<div><h2>${d.long}</h2><p>${TXT[d.kind]}</p><p class="mm"><b>${deg(d.max)}</b> ${deg(d.min)}</p></div></div><p class="sum">${d.say}</p>${chart(d.h,cur)}
+ return`<div data-suite><div class="wtop">${icon(d.kind,'xl')}<div><h2>${d.long}</h2><p>${TXT[d.kind]}</p><p class="mm"><b>${deg(d.max)}</b> ${deg(d.min)}</p></div></div><p class="sum">${d.say}</p>${chart(d.h,cur)}</div>
  <div class="wg">${m('Pluie',nb(d.mm,1)+' mm',d.prob?`risque ${nb(d.prob)} %`:'risque nul')}${m('Rafales',nb(d.gust)+' km/h','vent '+(/^[eo]/.test(CARD(d.dir))?'d’':'de ')+CARD(d.dir))}${m('Indice UV',nb(d.uv),d.uv<3?'faible':d.uv<6?'modéré':d.uv<8?'élevé':'très élevé')}${m('Humidité',nb(d.hum)+' %','en moyenne')}${m('Pression',nb(d.hpa)+' hPa','en moyenne')}${m('Soleil',d.rise,'coucher '+d.set)}</div>
  <h3>Heure par heure</h3><div class="card">${(i?d.h:d.left).map(h=>`<div class="wr"><b>${hh(h.t)}</b>${icon(kind(h))}<b class="tt">${deg(h.temp)}</b><small class="pr">${h.mm>=.1?nb(h.mm,1)+' mm':h.prob>=10?nb(h.prob)+' %':''}</small><small class="wn">${arr(h.dir||0)} ${nb(h.wind)} km/h</small></div>`).join('')}</div>
  ${d.own?'':'<p class="note">Le modèle choisi ne va pas aussi loin : cette journée vient du mode automatique.</p>'}${i>7?'<p class="note">Prévision à plus d’une semaine : c’est une tendance.</p>':''}

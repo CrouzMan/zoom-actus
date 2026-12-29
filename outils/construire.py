@@ -3,7 +3,7 @@ import subprocess,urllib.parse,json,re,time,email.utils,sys,datetime,os
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from edition import E
+from edition import E,DATE
 GRATUIT={"franceinfo","Franceinfo","RFI","France 24","BFM","20 Minutes","TF1 Info","Le HuffPost","RTL","CNews","Europe 1","France 3 Régions","ici.fr","Orange Actualités","Euronews.com","tv5monde","rts.ch","RTBF","L'Opinion Indépendante","Le Journal Toulousain","Boursorama","Toulouse Infos","La Chaîne Météo","Numerama","RMC","LCI","Vatican News","Toulouse7.com","Mediaterranee"}
 PAYANT={"Le Monde.fr","Le Figaro","Libération","Les Echos","Le Parisien","Le Point","L'Express","La Croix","Mediapart","ladepeche.fr","Sud Ouest","Ouest-France","Courrier international","Le Nouvel Obs","Marianne","L'Équipe","Telerama","Midi Libre","L'Indépendant","Le Progrès","La Tribune","L'Humanité","l'Opinion","Le Télégramme","La Montagne","Nice-Matin","Le Dauphiné Libéré","L'Est Républicain","Challenges","Mediacités","lejdd.fr","Paris Match","lanouvellerepublique.fr","La Provence","Le Courrier des Balkans","Le Temps","Le Devoir","Charente Libre","La République des Pyrénées","L'Orient-Le Jour"}
 MAJEURS=["Le Monde.fr","franceinfo","Franceinfo","Le Figaro","Libération","Le Parisien","France 24","RFI","BFM","20 Minutes","Les Echos","Ouest-France","TF1 Info","Le HuffPost","La Croix","Le Point","Courrier international","L'Humanité","ladepeche.fr","Actu.fr","France 3 Régions","ici.fr","Euronews.com","RTL","L'Express","Mediapart","L'Opinion Indépendante","Le Journal Toulousain","L'Équipe","Sud Ouest","Midi Libre"]
@@ -17,6 +17,7 @@ def lire(e):
         if b"<rss" in x: break
         time.sleep(5)
     A=[]
+    if b"<rss" not in x: return A
     for i in ET.fromstring(x).findall(".//item"):
         s=i.findtext("source") or "";t=i.findtext("title") or ""
         if t.endswith(" - "+s): t=t[:-len(s)-3]
@@ -24,7 +25,13 @@ def lire(e):
         A.append(dict(t=t.strip(),s=s,u=i.findtext("link"),d=int(email.utils.parsedate_to_datetime(i.findtext("pubDate")).timestamp()),url=i.find("source").get("url")))
     return A
 with ThreadPoolExecutor(6) as p: R=list(p.map(lire,E))
-out={"I":[],"F":[],"T":[]}
+# Articles déjà affichés : gardés si Google Actualités ne répond pas ou ne renvoie rien
+try:
+    s=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","data.js"),encoding="utf-8").read()
+    D=json.loads(s[s.index("{"):s.rindex("}")+1]);VIEUX=D.get("maj",D["at"])
+    AVANT={h["label"]:h for t in D["tabs"] for h in t["themes"]}
+except (OSError,ValueError): AVANT={};VIEUX=DATE
+NEUF=0;out={"I":[],"F":[],"T":[]}
 for e,A in zip(E,R):
     vus=set();ch=[]
     for a in sorted(enumerate(A),key=lambda z:z[0]+(0 if z[1]["s"] in MAJEURS else 25)):
@@ -34,7 +41,10 @@ for e,A in zip(E,R):
         if len(ch)==6: break
     n=len({a["s"] for a in A})
     out[e[0]].append(dict(label=e[1],lead=e[2],sum=e[3],pts=e[4],scene=e[5],fresh=e[7],reach=n,arts=[dict(title=a["t"],media=a["s"].replace("Le Monde.fr","Le Monde").replace("ladepeche.fr","La Dépêche").replace("ici.fr","ICI").replace("Euronews.com","Euronews").replace("lejdd.fr","Le JDD"),url=a["u"],at=a["d"],site=re.sub(r"^https?://(www\.)?","",a["url"] or ""),acc=1 if a["s"] in GRATUIT else 2 if a["s"] in PAYANT else 0) for a in ch]))
+    out[e[0]][-1].update({k:v for k,v in AVANT.get(e[1],{}).items() if k in("img","credit","lien","illus")})
+    NEUF+=bool(ch)
+    if not ch and e[1] in AVANT: out[e[0]][-1].update(arts=AVANT[e[1]]["arts"],reach=AVANT[e[1]]["reach"])
     print(e[0],n,len(A),"plus ancien",f"{(now-min(a['d'] for a in A))/3600:.0f}h" if A else "-","|",e[1]);
     for a in ch: print("     ",f"{(now-a['d'])/3600:.0f}h",a["s"],"|",a["t"][:100])
-js="// Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude\nconst EDITION="+json.dumps(dict(at=int(now),tabs=[dict(name=n,themes=out[k]) for n,k in(("International","I"),("France","F"),("Toulouse","T"))]),ensure_ascii=False,indent=1).replace("</","<\\/")+";\n"
+js="// Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude\nconst EDITION="+json.dumps(dict(at=DATE,maj=int(now) if NEUF else VIEUX,tabs=[dict(name=n,themes=out[k]) for n,k in(("International","I"),("France","F"),("Toulouse","T"))]),ensure_ascii=False,indent=1).replace("</","<\\/")+";\n"
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","data.js"),"w").write(js)
