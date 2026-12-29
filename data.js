@@ -118,8 +118,7 @@ const EDITION={
        "at": 1798525831,
        "site": "20minutes.fr",
        "acc": 1,
-       "img": "https://img.20mn.fr/U_age0n1TUGYXM_B9qTtCik/1200x768_un-immeuble-d-appartements-de-plusieurs-etages-est-endommage-par-une-frappe-de-drone-russe-dans-le-district-de-desnianskyi-a-kiev-en-ukraine-le-27-decembre-2026-un-drone-russe-a-frappe-le-batiment-residentiel-dimanche-soir-provoquant-des-incendies-dans-des-appartements-des-huitieme-10e-11e-et-12e-etages-qui-ont-ete-eteints-par-les-sauveteurs-trois-personnes-dont-un-enfant-ont-ete-blessees-lors-de-l-attaque-photo-de-hennadii-minchenko-ukrinform-uk-rinformagency-img-20261227-215649-credit-hennadii-minchenko-ukrinform-sipa-2612281221",
-       "desc": "Suivez avec nous les dernières informations concernant le conflit russo-ukrainien en ce mardi 29 décembre 2026"
+       "img": "https://img.20mn.fr/U_age0n1TUGYXM_B9qTtCik/1200x768_un-immeuble-d-appartements-de-plusieurs-etages-est-endommage-par-une-frappe-de-drone-russe-dans-le-district-de-desnianskyi-a-kiev-en-ukraine-le-27-decembre-2026-un-drone-russe-a-frappe-le-batiment-residentiel-dimanche-soir-provoquant-des-incendies-dans-des-appartements-des-huitieme-10e-11e-et-12e-etages-qui-ont-ete-eteints-par-les-sauveteurs-trois-personnes-dont-un-enfant-ont-ete-blessees-lors-de-l-attaque-photo-de-hennadii-minchenko-ukrinform-uk-rinformagency-img-20261227-215649-credit-hennadii-minchenko-ukrinform-sipa-2612281221"
       },
       {
        "title": "Guerre en Ukraine : la trêve de Noël n'aura été qu'une parenthèse éphémère",
@@ -140,8 +139,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://img.20mn.fr/U_age0n1TUGYXM_B9qTtCik/1200x768_un-immeuble-d-appartements-de-plusieurs-etages-est-endommage-par-une-frappe-de-drone-russe-dans-le-district-de-desnianskyi-a-kiev-en-ukraine-le-27-decembre-2026-un-drone-russe-a-frappe-le-batiment-residentiel-dimanche-soir-provoquant-des-incendies-dans-des-appartements-des-huitieme-10e-11e-et-12e-etages-qui-ont-ete-eteints-par-les-sauveteurs-trois-personnes-dont-un-enfant-ont-ete-blessees-lors-de-l-attaque-photo-de-hennadii-minchenko-ukrinform-uk-rinformagency-img-20261227-215649-credit-hennadii-minchenko-ukrinform-sipa-2612281221",
-     "credit": "20 Minutes"
+     "img": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Missile en Finlande",
@@ -1006,7 +1005,7 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://s.france24.com/media/display/6b9aa27c-0384-11f2-95d3-59ec80bf33d0/w:1024/p:16x9/AFP-20261227-E3GE363-v1-MidRes-InternationalSpaceStationAstronautsConductAnothe.jpg",
+     "img": "https://s.france24.com/media/display/182401de-038d-11f2-a7c4-59ec80bf33d0/w:1024/p:16x9/FR-20261229-132234-132624-CS.jpg",
      "credit": "France 24"
     }
    ]
@@ -1344,8 +1343,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Y3ENjeQNsezFPZZzjn41PdtYpZY=/0x0:1280x720/800x0/images/Libere-de-prison-en-raison-d-une-erreur-le-narcotrafiquant-Mouez-Kattoursi-est-introuvable-depuis-quasiment-une-semaine-2408335.jpg",
-     "credit": "BFM"
+     "img": "https://www.franceinfo.fr/pictures/EjMeGt3Rw7BmtNQoTzvA3j0Pgy0/0x246:4926x3015/432x243/filters:format(jpg)/2022/02/12/phpgONJCN.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "1er janvier 2027",
@@ -1474,8 +1473,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://img.20mn.fr/xZFvr4_dSxGJct6SBo3K8yk/1200x768_28-decembre-2026-brooklyn-new-york-etats-unis-new-york-new-york-27-decembre-2026-un-nord-est-a-frappe-14-etats-de-l-est-et-washington-d-c-4-pouces-de-pluie-le-long-de-l-autoroute-95-des-rafales-de-40-a-60-mph-sur-un-sol-deja-trempe-par-la-tempete-de-la-semaine-derniere-image-de-credit-bruce-cotler-zuma-press-wire-20261228-faf-ct2-005-zeus-2612290053",
-     "credit": "20 Minutes"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjRiOGQxMTE1N2NhOTdmZDA5YWFhOTYyOTMzOWYwYWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0c6b2224b04d61586ee1e27e3b63666580a165f7803d0edfd09a3bc6b2a89572",
+     "credit": "Ouest-France"
     },
     {
      "label": "Médicaments",
@@ -1672,8 +1671,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/12/28/2623371-un-nouveau-foyer-de-grippe-aviaire-a-ete-detecte-a.jpg",
-     "credit": "La Croix"
+     "img": "https://www.franceinfo.fr/pictures/64hAiRHFS1oG__3kHgKsoNllipc/0x460:5000x3272/432x243/filters:format(jpg)/2026/12/28/6b32403aceb6b093866061.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Drame en Bretagne",
@@ -1931,8 +1930,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://img.20mn.fr/SG_nUcSNTkiwCVUBZ43h3yk/1200x768_illustration-photographique-taxes-foncieres-2026-allilimages-l1030288-credit-mourad-allili-sipa-2610081535",
-     "credit": "20 Minutes"
+     "img": "https://s.rfi.fr/media/display/fc50458c-8b80-11ec-9237-005056bf30b7/w:1024/p:16x9/la-cyberattaque-la-veritable-force-de-frappe-de-la-coree-du-nord-1404309.png",
+     "credit": "RFI"
     }
    ]
   },
