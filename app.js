@@ -14,7 +14,7 @@ document.addEventListener('error',e=>{if(e.target.tagName==='IMG'){const p=e.tar
 const HUES={'Le Monde':'#24384f','Le Figaro':'#1d5fa8','Libération':'#c3122b','franceinfo':'#a87b00','Le Parisien':'#0d7fb8','BFM':'#0b4ea2','RFI':'#b5232c','France 24':'#0a86b8','20 Minutes':'#2465b5','Les Echos':'#a3312f','Ouest-France':'#c42a30','La Dépêche':'#b3282d','Actu.fr':'#c8472d','L\'Humanité':'#a81e2c','TF1 Info':'#26408f','France 3 Régions':'#1c6ec0','La Croix':'#2b6d8f','Mediapart':'#96272d'};
 const hue=n=>HUES[n]||`hsl(${[...n].reduce((x,c)=>(x*31+c.charCodeAt(0))%360,7)} 38% 36%)`;
 // Mémoire locale : onglet, thèmes déjà ouverts et réglages
-let mem={tab:0,seen:[],known:false,look:'dark',zoom:'plongee',size:1,start:-1,max:0,free:false,follow:[],hide:[],calm:[],lus:[],model:'best_match',off:[]};
+let mem={tab:0,seen:[],known:false,look:'dark',cercles:true,flou:true,duree:0,size:1,start:-1,max:0,free:false,follow:[],hide:[],calm:[],lus:[],model:'best_match',off:[]};
 try{const m=JSON.parse(localStorage.getItem('zoom-actu')||'{}');if(m.light&&!m.look)m.look='light';delete m.light;Object.assign(mem,m)}catch{}
 const save=()=>{try{localStorage.setItem('zoom-actu',JSON.stringify(mem))}catch{}};
 const GEAR=$('gear').innerHTML,VERSION=document.documentElement.dataset.version,CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -44,7 +44,7 @@ $('tabs').innerHTML='<span class="pill" id="pill"></span>'+tabs.map((t,i)=>`<but
 const BAS=`<div class="bas"><button data-set>${GEAR}Réglages</button><span>Zoom Actus v${VERSION}</span></div>`;
 $('mtabs').innerHTML='<span class="pill"></span>'+[...tabs.map(t=>t.name),''].map((n,i)=>`<button tabindex="-1" class="${i===3?'wt':''}">${n}</button>`).join('');
 const dots=()=>tabs.forEach((t,i)=>$('t'+i).querySelector('.dot').hidden=!t.themes.some(h=>h.fresh));
-const lists=()=>{tabs.forEach((t,i)=>$('l'+i).innerHTML=(t.themes.length?t.themes.map(h=>`<button class="row${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}">${themePic(h)}<span class="num">${h.r+1}</span><span class="txt"><strong>${fr(h.lead)}</strong>${h.suivi?'<small>Suivi</small>':''}</span>${h.fresh?PASTILLE(h):''}</button>`).join(''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Textes rédigés le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS);dots()};
+const lists=()=>{tabs.forEach((t,i)=>$('l'+i).innerHTML=(t.themes.length?t.themes.map(h=>`<button class="row${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}">${themePic(h)}<span class="ti">${fr(h.lead)}${h.suivi?'<small>Suivi</small>':''}</span><span class="num">${h.r+1}</span>${h.fresh?PASTILLE(h):''}</button>`).join(''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Édition rédigée le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS);dots()};
 lists();
 
 // Barres d'onglets (actualités et réglages) : même pastille, même sélection par appui maintenu
@@ -69,19 +69,28 @@ function fillTheme(h){
 // « L'essentiel » : les trois premiers thèmes de chaque onglet, en une phrase
 function fillEss(){
  const G=tabs.map((t,i)=>({t,i,L:t.themes.slice(0,3)})).filter(g=>g.L.length);
- $('ce').innerHTML=`<h2>L’essentiel en une minute</h2><p class="lo">Édition du ${EDIT}</p>${G.map(({t,i,L})=>`<section class="c${i}"><h3>${t.name}</h3>${L.map(h=>`<button class="es" data-es="${h.t}-${h.r}">${themePic(h)}<span>${fr(h.lead)}</span></button>`).join('')}</section>`).join('')}${W?`<section class="c3"><h3>Météo à Toulouse</h3><button class="es" data-es="wx">${WX.icon(W.days[0].kind)}<span>${WX.TXT[W.days[0].kind]}, de ${WX.deg(W.days[0].min)} à ${WX.deg(W.days[0].max)}. ${W.days[0].say}</span></button></section>`:''}`+BAS;
+ $('ce').innerHTML=`<h2>L’essentiel en une minute</h2><p class="lo">Édition du ${EDIT}</p>${G.map(({t,i,L})=>`<section class="c${i}"><h3>${t.name}</h3>${L.map(h=>`<button class="es" data-es="${h.t}-${h.r}">${themePic(h)}<span class="ti">${fr(h.lead)}</span></button>`).join('')}</section>`).join('')}${W?`<section class="c3"><h3>Météo à Toulouse</h3><button class="es" data-es="wx">${WX.icon(W.days[0].kind)}<span class="ti">${WX.TXT[W.days[0].kind]}, de ${WX.deg(W.days[0].min)} à ${WX.deg(W.days[0].max)}. ${W.days[0].say}</span></button></section>`:''}`+BAS;
  $('ce').scrollTop=0}
 
 // Météo
 const age=()=>W?Date.now()-W.at:1/0;let wbusy=false;
 function wdraw(){
  $('t3').innerHTML=W?`${WX.icon(W.days[0].kind)}${WX.deg(W.cur.temp)}`:WX.icon('part');$('t3').setAttribute('aria-label',W?`Météo à Toulouse : ${WX.TXT[W.days[0].kind]}, ${WX.deg(W.cur.temp)}`:'Météo à Toulouse');$('mtabs').lastChild.innerHTML=$('t3').innerHTML;pill(TL.news);pill(TL.menu);
- $('l3').innerHTML=(W?WX.home(W):`<div class="vide"><p>${wbusy?'Chargement de la météo…':'La météo est injoignable pour le moment.'}</p>${wbusy?'':'<button class="cta" data-wretry>Réessayer</button>'}</div>`)+BAS;if(W&&W.days[jour])fillDay(jour)}
+ $('l3').innerHTML=(W?WX.home(W):`<div class="vide"><p>${wbusy?'Chargement de la météo…':'La météo est injoignable pour le moment.'}</p>${wbusy?'':'<button class="cta" data-wretry>Réessayer</button>'}</div>`)+BAS;$('carte')?.append(PLUIE.el);if(W&&W.days[jour])fillDay(jour)}
+PLUIE.temp=t=>WX.temp(W,t);
 async function wload(force){
  if(wbusy||!force&&age()<18e5)return;wbusy=true;if(!W)wdraw();const model=mem.model;
  try{const raw=await WX.load(model);W=WX.build(raw);try{localStorage.setItem('zoom-meteo',JSON.stringify(raw))}catch{}}catch{}
  wbusy=false;if(model!==mem.model)return wload(true);wdraw()}
-function fillDay(i){jour=i;$('cw2').innerHTML=WX.day(W,i)+BAS;$('nw').textContent=`${i+1} sur ${W.days.length}`}
+let graphe='temp';
+function fillDay(i){ // la frise des jours reste en place pendant qu'on y glisse le doigt
+ jour=i;const c=$('cw2');if(!c.querySelector('.frise'))c.innerHTML='<div id="jh"></div><div class="frise" role="slider" tabindex="0" aria-label="Jour affiché" aria-valuemin="1"></div><div id="jb"></div>';
+ const f=c.querySelector('.frise');if(f.dataset.at!=W.at){f.dataset.at=W.at;f.innerHTML=WX.frise(W);f.setAttribute('aria-valuemax',W.days.length)}
+ $('jh').innerHTML=WX.haut(W,i,graphe);$('jb').innerHTML=WX.bas(W,i)+BAS;[...f.children].forEach((x,k)=>x.classList.toggle('on',k===i));f.setAttribute('aria-valuenow',i+1);f.setAttribute('aria-valuetext',W.days[i].long);$('nw').textContent=`${i+1} sur ${W.days.length}`}
+{const c=$('cw2');let id=null;const va=e=>{const f=c.querySelector('.frise'),b=f.getBoundingClientRect(),n=W.days.length,k=Math.max(0,Math.min(n-1,Math.floor((e.clientX-b.left-4)/(b.width-8)*n)));if(k!==jour)fillDay(k)};
+ c.addEventListener('pointerdown',e=>{if(!e.isPrimary||!e.target.closest('.frise'))return;id=e.pointerId;c.setPointerCapture(id);c.querySelector('.frise').classList.add('tenu');va(e)});
+ c.addEventListener('pointermove',e=>{if(e.pointerId===id)va(e)});
+ for(const t of['pointerup','pointercancel','lostpointercapture'])c.addEventListener(t,e=>{if(e.pointerId===id){id=null;c.querySelector('.frise')?.classList.remove('tenu')}})}
 try{const raw=JSON.parse(localStorage.getItem('zoom-meteo'));if(raw&&Date.now()-raw.at<432e5)W=WX.build(raw)}catch{}
 wdraw();wload();
 
@@ -90,41 +99,56 @@ const STACK={news:['p1','p2'].map($),wx:['p1','w2'].map($),ess:['p1','e1','p2'].
 const org=[0,'50% 40%','50% 40%','50% 50%'],opener=[];
 function use(k){if(mode===k)return;mode=k;panels=STACK[k];for(const el of Object.values(STACK).flat())if(!panels.includes(el)){el.style.opacity=0;el.inert=true}draw(level)}
 // Plongée : la caméra fonce dans la photo du bloc, qui grandit jusqu'à devenir celle de la page. Les deux niveaux partagent la même caméra.
-// VUE[i] = passage entre les niveaux i-1 et i : centre de départ a, centre d'arrivée b, taille de départ w × h, grossissement S
-const VUE=[];
-const visible=r=>r.width>4&&r.bottom>50&&r.top<innerHeight-10;
+// Seules des transformations et des opacités sont animées : c'est ce que l'iPhone dessine sans saccade.
+// VUE[i] = passage entre les niveaux i-1 et i : centre de départ a, centre d'arrivée b, grossissement S, titres t0 et t1
+const VUE=[],DUREE=680,visible=r=>r.width>4&&r.bottom>50&&r.top<innerHeight-10;
+let restes=[];const menage=()=>{restes.forEach(f=>f());restes=[]};
 function source(i){ // l'élément du niveau i-1 d'où sort le niveau i
  const P=panels[i]?.id,R=$(panels[i-1].id);
  return P==='p2'&&theme?R.querySelector(`[data-${i>1?'es':'theme-id'}="${theme.t}-${theme.r}"]`):P==='w2'?R.querySelector(`[data-day="${jour}"]`):P==='e1'?document.querySelector('[data-home]'):opener[i]}
 function cadre(i,src){
- if(mem.zoom!=='plongee'||i<1)return;
- stage.classList.remove('anim','tap');
- const A=panels[i-1],B=panels[i],T=[A.style.transform,B?.style.transform],f=stage.getBoundingClientRect(),W=f.width,H=f.height;
+ if(i<1)return;menage();stage.classList.remove('anim','tap');
+ const A=panels[i-1],B=panels[i],T=[A.style.transform,B?.style.transform],f=stage.getBoundingClientRect(),W=f.width,H=f.height,zone=r=>({x:r.left-f.left,y:r.top-f.top,w:r.width,h:r.height});
  A.style.transform='none';if(B)B.style.transform='none';
- let e=src||source(i);if(e&&!src&&e.closest('.sc')&&!e.closest('[hidden]')&&!visible(e.getBoundingClientRect())){const c=e.closest('.sc'),u=e.getBoundingClientRect(),v=c.getBoundingClientRect();c.scrollTop+=(u.top+u.height/2-v.top-v.height/2)/(+mem.size||1)}
+ const bloc=src||source(i);let e=bloc;
+ if(e&&!src&&e.closest('.sc')&&!e.closest('[hidden]')&&!visible(e.getBoundingClientRect())){const c=e.closest('.sc'),u=e.getBoundingClientRect(),v=c.getBoundingClientRect();c.scrollTop+=(u.top+u.height/2-v.top-v.height/2)/(+mem.size||1)}
  e=e&&(e.querySelector('.ph,.wi,svg')||e);
- let r=e?.getBoundingClientRect();if(!r||!visible(r))r={left:W*.35,top:H*.35,width:W*.3,height:W*.2};
- const t=B?.querySelector('.hero,.wtop .wi')?.getBoundingClientRect(),ok=t&&visible(t);
- VUE[i]={W,H,w:r.width,h:r.height,a:[r.left+r.width/2-f.left,r.top+r.height/2-f.top],b:ok?[t.left+t.width/2-f.left,t.top+t.height/2-f.top]:[W/2,H*.4],S:Math.max(2.4,Math.min(5,(ok?t.width:W)/r.width))};
+ let r=e?.getBoundingClientRect();if(!r||!visible(r))r={left:W*.35+f.left,top:H*.35+f.top,width:W*.3,height:W*.2};
+ const t=B?.querySelector('.hero,.wtop .wi')?.getBoundingClientRect(),ok=t&&visible(t),V=VUE[i]={a:[r.left+r.width/2-f.left,r.top+r.height/2-f.top],b:ok?[t.left+t.width/2-f.left,t.top+t.height/2-f.top]:[W/2,H*.4],S:Math.max(2.4,Math.min(5.5,(ok?t.width:W)/r.width))};
+ const t0=B?.id==='p2'&&bloc?.querySelector('.ti'),t1=t0&&B.querySelector('h2');
+ if(t0&&t1&&visible(t0.getBoundingClientRect())&&t1.getBoundingClientRect().top>f.top+40)Object.assign(V,{t0:{el:t0,...zone(t0.getBoundingClientRect())},t1:{el:t1,...zone(t1.getBoundingClientRect())}});
  A.style.transform=T[0];if(B)B.style.transform=T[1];draw(level);stage.offsetWidth}
 // Fondus calés sur le mouvement : la page apparaît au début de la plongée et ne s'efface qu'à la fin du retour
-function fondus(was,n){panels.forEach((el,i)=>{const[d,l]=n===was?[.2,0]:n>was?(i>=n?[.26,.1]:[.01,.62]):(i<=n?[.01,0]:[.24,.32]);el.style.setProperty('--od',d+'s');el.style.setProperty('--ol',l+'s')})}
-function plonge(p){panels.forEach((el,i)=>{const d=Math.max(-1,Math.min(1,i-p)),s=el.style,V=VUE[d>0?i:i+1];s.transformOrigin='0 0';s.setProperty('--z',1);s.setProperty('--dim',d<0?-d*.35:0);s.borderRadius='0px';
- if(!d||!V){s.transform='translate(0px,0px) scale(1)';s.clipPath='inset(0px 0px 0px 0px round 0px)';s.opacity=d?0:1;return}
- const{a,b,S,W,H,w,h}=V,e=d>0?1-d:-d,k=S**e,t=(k-1)/(S-1),C=[0,1].map(j=>a[j]+(b[j]-a[j])*t),c=d>0?b:a,z=d>0?k/S:k;
- s.transform=`translate(${(C[0]-c[0]*z).toFixed(2)}px,${(C[1]-c[1]*z).toFixed(2)}px) scale(${z.toFixed(4)})`;
- if(d>0){const m=x=>(Math.max(0,x)*(1-t)).toFixed(1)+'px';s.clipPath=`inset(${m(b[1]-h*S/2)} ${m(W-b[0]-w*S/2)} ${m(H-b[1]-h*S/2)} ${m(b[0]-w*S/2)} round ${(11*S*(1-t)).toFixed(1)}px)`;s.opacity=Math.max(0,Math.min(1,e*3.2-.15))}
- else{s.clipPath='inset(0px 0px 0px 0px round 0px)';s.opacity=e>=1?0:1}})}
-// Relief (en option) : le niveau suivant arrive du fond en pivotant, le précédent passe derrière l'œil
-function draw(p){const pl=mem.zoom==='plongee';stage.classList.toggle('pl',pl);if(pl)return plonge(p);panels.forEach((el,i)=>{const d=Math.max(-1,Math.min(1,i-p)),k=Math.abs(d),s=el.style;
- if(d>0){s.clipPath='';s.transformOrigin=org[i];s.transform=`perspective(1000px) translate3d(${d*26}%,0,${-d*1500}px) rotateY(${-d*42}deg)`;s.opacity=Math.min(1,(1-d)*3);s.borderRadius=Math.min(1,d*5)*36+'px'}
- else{s.clipPath='';if(d<0)s.transformOrigin=org[i+1];s.transform=`perspective(1000px) translate3d(${-6*k}%,0,${k*560}px) rotateY(${k*18}deg)`;s.opacity=1-k**3;s.borderRadius='0px'}
- s.setProperty('--z',1+Math.max(d,0)*.6);s.setProperty('--dim',d<0?k*.6:0)})}
+function fondus(was,n){panels.forEach((el,i)=>{const[d,l]=n===was?[.2,0]:n>was?(i>=n?[.24,.08]:[.01,.68]):(i<=n?[.01,0]:[.24,.36]);el.style.setProperty('--od',d+'s');el.style.setProperty('--ol',l+'s')})}
+const etat3=(V,e,avant)=>{const k=V.S**e,t=(k-1)/(V.S-1),c=avant?V.b:V.a,z=avant?k/V.S:k,q=[0,1].map(j=>V.a[j]+(V.b[j]-V.a[j])*t-c[j]*z);return`translate(${q[0].toFixed(2)}px,${q[1].toFixed(2)}px) scale(${z.toFixed(4)})`};
+function draw(p){panels.forEach((el,i)=>{const d=Math.max(-1,Math.min(1,i-p)),s=el.style,V=VUE[d>0?i:i+1],e=d>0?1-d:-d;
+ s.setProperty('--dim',d<0?-d*.35:0);
+ s.transform=d&&V?etat3(V,e,d>0):'translate(0px,0px) scale(1)';
+ s.opacity=!d?1:!V?0:d>0?Math.max(0,Math.min(1,e*3.2-.15)):e>=1?0:1})}
+// Flou de vitesse : deux copies de la liste, presque transparentes, suivent la caméra avec un léger retard. Elles s'écartent surtout sur les bords.
+function trainee(A,V,sens){
+ if(!mem.flou||CALM||!V)return;const s=[...A.querySelectorAll('.sc')].find(x=>!x.hidden);if(!s)return;
+ const G=[.26,.14].map((o,i)=>{const g=document.createElement('div'),c=s.cloneNode(true);g.className='panel fant';g.setAttribute('aria-hidden','true');g.inert=true;
+  c.removeAttribute('id');c.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));c.querySelectorAll('.carte,.past').forEach(x=>x.remove());c.style.cssText=`position:absolute;left:0;right:0;top:${s.offsetTop}px;height:${s.offsetHeight}px`;
+  g.style.cssText=`opacity:${o};--gl:${(i+1)*28}ms;transform:${etat3(V,sens>0?0:1)}`;g.append(c);A.after(g);c.scrollTop=s.scrollTop;return g});
+ stage.offsetWidth;restes.push(()=>G.forEach(g=>g.remove()));
+ return()=>{G.forEach(g=>{g.style.transform=etat3(V,sens>0?1:0);g.style.opacity=0});setTimeout(()=>G.forEach(g=>g.remove()),1200)}}
+// Le titre du bloc glisse jusqu'à sa place dans la page, et inversement
+function titre(V,sens,lag){
+ if(CALM||!V?.t0)return;const{t0,t1}=V,z=+mem.size||1,g=document.createElement('div'),k=parseFloat(getComputedStyle(t0.el).fontSize)/parseFloat(getComputedStyle(t1.el).fontSize);
+ g.className='vol';g.innerHTML=t1.el.innerHTML;g.style.cssText=`width:${t1.w/z}px;zoom:${z};${['fontSize','fontWeight','lineHeight','letterSpacing'].map(p=>p.replace(/[A-Z]/g,c=>'-'+c.toLowerCase())+':'+getComputedStyle(t1.el)[p]).join(';')}`;
+ stage.append(g);t0.el.style.opacity=t1.el.style.opacity=0;
+ const p=[{transform:`translate(${t0.x/z}px,${t0.y/z}px) scale(${k})`},{transform:`translate(${t1.x/z}px,${t1.y/z}px) scale(1)`}],fin=()=>{g.remove();t0.el.style.opacity=t1.el.style.opacity=''};
+ restes.push(fin);g.animate(sens>0?p:p.reverse(),{duration:DUREE,delay:lag,easing:'cubic-bezier(.6,0,.2,1)',fill:'both'}).onfinish=fin}
+// Rebond : la page dépasse d'un rien sa taille, puis se pose
+function rebond(el,sens,lag){
+ if(CALM)return;const w=stage.clientWidth/2,h=stage.clientHeight/2,q=s=>({scale:String(s),translate:`${(1-s)*w}px ${(1-s)*h}px`});
+ el.animate([q(1),{...q(sens>0?1.026:.976),offset:.36},{...q(sens>0?.995:1.005),offset:.72},q(1)],{duration:460,delay:lag,easing:'ease-in-out'})}
 // Onde sur l'eau : des anneaux de verre s'élargissent juste avant le zoom (ou se resserrent au retour)
-function ring(o,out){if(CALM)return;const[x,y]=(o||'50% 50%').split(' '),f=[{transform:'scale(.06)',opacity:0},{transform:'scale(.35)',opacity:1,offset:.18},{transform:'scale(1)',opacity:0}];
+function ring(o,out){if(CALM||!mem.cercles)return;const[x,y]=(o||'50% 50%').split(' '),f=[{transform:'scale(.06)',opacity:0},{transform:'scale(.35)',opacity:1,offset:.18},{transform:'scale(1)',opacity:0}];
  [[1,0],[.74,90],[.5,180]].forEach(([k,delay])=>{const r=document.createElement('i');r.className='ring';r.style.cssText=`left:${x};top:${y};--d:${Math.round(stage.clientHeight*1.5*k)}px`;stage.append(r);r.animate(out?[...f].reverse().map((x,i)=>({...x,offset:[0,.7,1][i]})):f,{duration:760,delay,easing:'cubic-bezier(.2,.6,.35,1)',fill:'backwards'}).onfinish=()=>r.remove()})}
 function settle(n,focus,tap){
- const was=level;if(n<was&&(tap||!stage.classList.contains('suit')))cadre(was);stage.classList.remove('suit');fondus(was,n);stage.classList.toggle('tap',!!tap);stage.classList.add('anim');level=n;if(tap&&n!==was)ring(org[Math.max(n,was)],n<was);draw(n);
+ const was=level;if(n<was&&(tap||!stage.classList.contains('suit')))cadre(was);stage.classList.remove('suit');menage();fondus(was,n);const V=VUE[Math.max(n,was)],bouge=n!==was,sens=n-was,lag=tap&&mem.cercles?130:0;stage.style.setProperty('--lag',lag+'ms');const suite=tap&&bouge&&trainee(panels[Math.min(n,was)],V,sens);stage.classList.toggle('tap',!!tap);stage.classList.add('anim');level=n;if(tap&&n!==was)ring(org[Math.max(n,was)],n<was);draw(n);suite&&suite();if(tap&&bouge)titre(V,sens,lag);if(bouge)rebond(panels[n],sens,lag+DUREE*(tap?.8:.5));
  panels.forEach((el,i)=>el.inert=i!==n);
  if(n>0){if(!mem.known){mem.known=true;$('hint').style.opacity=0}if(panels[n].id==='p2')mark();save()}
  if(focus)(n<was&&opener[n+1]?.isConnected?opener[n+1]:panels[n].querySelector('.back')||$('t'+tab)).focus({preventScroll:true})}
@@ -134,7 +158,7 @@ function prepare(el){ // remplit le niveau suivant à partir du bloc touché ; '
  if(!el)return false;const D=el.dataset,P=at(),th=s=>{const[t,r]=s.split('-');fillTheme(tabs[t].themes[r])};let ok=true;
  if(P==='p1'&&D.themeId){{if(mode==='ess')theme=null;use('news')}th(D.themeId)}
  else if(P==='p1'&&'home'in D){use('ess');fillEss();wload()}
- else if(P==='p1'&&D.day&&W){use('wx');fillDay(+D.day);$('cw2').scrollTop=0}
+ else if(P==='p1'&&D.day&&W){use('wx');graphe='temp';fillDay(+D.day);$('cw2').scrollTop=0}
  else if(P==='e1'&&D.es&&D.es!=='wx'){theme=null;th(D.es)}
  else if(P==='p2'&&D.art)ok='open';
  else ok=false;
@@ -144,7 +168,7 @@ function prepare(el){ // remplit le niveau suivant à partir du bloc touché ; '
 let vol=0;
 function atterrir(){clearTimeout(vol);vol=0;busy=false;stage.classList.remove('anim','tap');draw(level)}
 function launch(a,tap){
- if(busy)return;busy=true;fondus(level,level+1);stage.classList.toggle('tap',!!tap);stage.classList.add('anim');if(tap)ring(org[level+1]);draw(level+1);toast(`Ouverture sur ${fr(a.media)}…`);
+ if(busy)return;busy=true;fondus(level,level+1);stage.style.setProperty('--lag',tap&&mem.cercles?'130ms':'0ms');stage.classList.toggle('tap',!!tap);stage.classList.add('anim');if(tap)ring(org[level+1]);draw(level+1);toast(`Ouverture sur ${fr(a.media)}…`);
  if(!mem.lus.includes(code(a))){mem.lus=[...mem.lus,code(a)].slice(-500);save()}
  const b=$('c2').querySelector(`[data-art="${a.i}"]`);b?.classList.add('lu');b?.querySelector('.past')?.remove();
  try{sessionStorage.setItem('retour',theme.key)}catch{}
@@ -160,7 +184,7 @@ function go(s,k){
 
 // Marque « Nouveau sujet » : un toucher la retire, avec retour possible
 let undo=null,tt=0;
-function toast(s,f,n='Annuler'){undo=f;$('toast').innerHTML=`<span>${s}</span>${f?'<button data-undo>${n}</button>':''}`;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),f?5000:2600)}
+function toast(s,f,n='Annuler'){undo=f;$('toast').innerHTML=`<span>${s}</span>${f?`<button data-undo>${n}</button>`:''}`;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),f?5000:2600)}
 function calm(label){
  mem.calm=[...mem.calm,label].slice(-80);save();
  for(const h of tabs.flatMap(t=>t.themes))if(h.label===label){h.fresh=0;document.querySelector(`[data-theme-id="${h.t}-${h.r}"]`)?.classList.remove('fresh')}
@@ -186,7 +210,7 @@ stage.addEventListener('touchmove',e=>{if(g?.held&&e.cancelable)e.preventDefault
 stage.addEventListener('contextmenu',e=>{if(g)e.preventDefault()});
 const inSet=()=>$('set').classList.contains('open');
 stage.addEventListener('pointerdown',e=>{
- release();g=null;if(!e.isPrimary||e.button||busy||e.target.closest('input:not([type=checkbox],[type=radio]),#toast'))return;
+ release();g=null;if(!e.isPrimary||e.button||busy||e.target.closest('input:not([type=checkbox],[type=radio]),#toast,.frise,.cmd'))return;
  const S=inSet(),el=S?null:e.target.closest('[data-theme-id],[data-art],[data-es],[data-day],[data-next],[data-suite]');
  g={id:e.pointerId,x:e.clientX,y:e.clientY,el,S,T:S?TL.set:TL.news,nav:!!el&&'next'in el.dataset,lock:false,px:e.clientX,pt:e.timeStamp,v:0};
  if(e.target.closest('.sc'))timer=setTimeout(hold,HOLD)});
@@ -232,6 +256,7 @@ stage.addEventListener('click',e=>{
  else if('undo'in D){$('toast').classList.remove('on');undo?.()}
  else if('maj'in D)actualiser();
  else if(D.es==='wx'){settle(0,kb,true);TL.news.set(3)}
+ else if(D.courbe){graphe=D.courbe;fillDay(jour)}
  else if('wretry'in D)wload(true);
  else if(D.tab)TL.news.set(+D.tab);
  else if('back'in D)settle(level-1,kb,true);
@@ -259,8 +284,8 @@ const seg=(k,L)=>`<div class="card seg" style="grid-template-columns:repeat(${L.
 const words=k=>`<div class="mots">${mem[k].map((w,i)=>`<button data-del="${k}" data-i="${i}" aria-label="Supprimer ${fr(w)}">${fr(w)}<i>×</i></button>`).join('')}</div>`;
 const mots=(k,t,p,n)=>`<h3>${t}</h3><form class="card mot" data-k="${k}"><input type="text" aria-label="${t}" placeholder="${p}" maxlength="40" enterkeyhint="done" autocomplete="off"><button>Ajouter</button></form><div id="m-${k}">${words(k)}</div><p class="note">${n}</p>`;
 function fillSet(){
- $('s0').innerHTML=`<h3>Apparence</h3>${seg('look',[['auto','Auto'],['dark','Sombre'],['light','Clair']])}<p class="note">Auto suit le réglage de ton iPhone.</p><h3>Effet de zoom</h3>${seg('zoom',[['plongee','Plongée'],['relief','Relief 3D']])}<p class="note">Plongée : la photo du bloc grandit jusqu’à devenir la page.</p><h3>Taille du texte</h3>${seg('size',[[.92,'Petit'],[1,'Normal'],[1.12,'Grand'],[1.25,'Très grand']])}<p class="note">Tes choix sont enregistrés sur cet iPhone, sans compte.</p>`+BAS;
- $('s1').innerHTML=`<h3>Onglet à l’ouverture</h3>${seg('start',[[-1,'Dernier vu'],...tabs.map((t,i)=>[i,t.name]),[3,'Météo']])}<h3>Nombre de thèmes par onglet</h3>${seg('max',[[5,'5'],[10,'10'],[0,'Tous']])}<h3>Articles</h3><div class="card"><label class="so"><b>Masquer les « Parfois payant »</b><input type="checkbox" role="switch" data-sw="free"${mem.free?' checked':''}></label></div>${mots('follow','Mots-clés à suivre','Exemple : Airbus','Les thèmes concernés portent la mention « Suivi » et restent affichés même si tu limites le nombre de thèmes.')}${mots('hide','Mots-clés à masquer','Exemple : football','Les thèmes et articles concernés disparaissent.')}<h3>Bouton de mise à jour</h3>${cle()?'<div class="card"><div class="so"><b>Clé enregistrée</b><button class="lien" data-oubli>Supprimer</button></div></div>':`<form class="card mot" data-cle><input type="password" aria-label="Clé GitHub" placeholder="Coller la clé GitHub" autocomplete="off"><button>Enregistrer</button></form>`}<p class="note">Cette clé permet au bouton en haut à droite de lancer la mise à jour des articles. Elle reste sur cet iPhone et n’est envoyée qu’à GitHub. <a href="https://github.com/settings/personal-access-tokens/new?name=Zoom+Actus&description=Bouton+de+mise+a+jour&target_name=CrouzMan&expires_in=365&actions=write" target="_blank" rel="noopener noreferrer">Créer la clé</a></p>`+BAS;
+ $('s0').innerHTML=`<h3>Apparence</h3>${seg('look',[['auto','Auto'],['dark','Sombre'],['light','Clair']])}<p class="note">Auto suit le réglage de ton iPhone.</p><h3>Animation du zoom</h3><div class="card">${[['cercles','Cercles sur l’eau'],['flou','Flou de vitesse']].map(([k,n])=>`<label class="so"><b>${n}</b><input type="checkbox" role="switch" data-sw="${k}"${mem[k]?' checked':''}></label>`).join('')}</div><p class="note">Si le zoom te semble saccadé, essaie sans les cercles.</p><h3>Taille du texte</h3>${seg('size',[[.92,'Petit'],[1,'Normal'],[1.12,'Grand'],[1.25,'Très grand']])}<p class="note">Tes choix sont enregistrés sur cet iPhone, sans compte.</p>`+BAS;
+ $('s1').innerHTML=`<h3>Onglet à l’ouverture</h3>${seg('start',[[-1,'Dernier vu'],...tabs.map((t,i)=>[i,t.name]),[3,'Météo']])}<h3>Nombre de thèmes par onglet</h3>${seg('max',[[5,'5'],[10,'10'],[0,'Tous']])}<h3>Articles</h3><div class="card"><label class="so"><b>Masquer les « Parfois payant »</b><input type="checkbox" role="switch" data-sw="free"${mem.free?' checked':''}></label></div>${mots('follow','Mots-clés à suivre','Exemple : Airbus','Les thèmes concernés portent la mention « Suivi » et restent affichés même si tu limites le nombre de thèmes.')}${mots('hide','Mots-clés à masquer','Exemple : football','Les thèmes et articles concernés disparaissent.')}<h3>Bouton de mise à jour</h3>${cle()?'<div class="card"><div class="so"><b>Clé enregistrée</b><button class="lien" data-oubli>Supprimer</button></div></div>':`<form class="card mot" data-cle><input type="password" aria-label="Clé GitHub" placeholder="Coller la clé GitHub" autocomplete="off"><button>Enregistrer</button></form>`}<p class="note">Cette clé permet au bouton en haut à droite de lancer la mise à jour de l’édition. Elle reste sur cet iPhone et n’est envoyée qu’à GitHub. <a href="https://github.com/settings/personal-access-tokens/new?name=Zoom+Actus&description=Bouton+de+mise+a+jour&target_name=CrouzMan&expires_in=365&actions=write" target="_blank" rel="noopener noreferrer">Créer la clé</a></p>`+BAS;
  $('s2').innerHTML=`<h3>Modèle de prévision</h3><div class="card">${WX.MODELS.map(([v,n,d])=>`<label class="so"><span class="md"><b>${n}</b><small>${d}</small></span><input type="radio" name="model" data-model="${v}"${mem.model===v?' checked':''}></label>`).join('')}</div><p class="note">Quand un modèle ne va pas jusqu’au bout, le mode automatique prend le relais. Pour obtenir la météo, l’application interroge Open-Meteo, un service gratuit.</p>`+BAS;
  $('s3').innerHTML=`<div class="sh"><h3 id="cnt"></h3><button id="all">Tout réactiver</button></div><div class="card">${SOURCES.map(([n,s])=>`<label class="so">${logo({media:n,site:s})}<span class="md"><b>${fr(n)}</b>${today[s]?`<small>${today[s]} article${today[s]>1?'s':''} dans cette édition</small>`:''}</span><input type="checkbox" role="switch" data-site="${fr(s)}"${mem.off.includes(s)?'':' checked'}></label>`).join('')}</div><p class="note">Une source désactivée disparaît des articles proposés. Si un thème n’a plus aucun article, il est masqué. Les résumés, eux, ne changent pas.</p>`+BAS;count()}
 const etat=()=>JSON.stringify([mem.off,mem.free,mem.follow,mem.hide,mem.max]);
@@ -282,7 +307,7 @@ $('set').addEventListener('click',e=>{
  else if('set'in D){TL.set.set(0);$('s0').scrollTop=0}
  else if('oubli'in D){cle('');fillSet()}
  else if(D.stab)TL.set.set(+D.stab);
- else if(D.opt){mem[D.opt]=isNaN(D.val)?D.val:+D.val;save();paint();if(D.opt==='zoom'){stage.classList.remove('anim','tap');draw(level)}b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ else if(D.opt){mem[D.opt]=isNaN(D.val)?D.val:+D.val;save();paint();b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
  else if(D.del){mem[D.del].splice(+D.i,1);save();$('m-'+D.del).innerHTML=words(D.del)}
  else if(b.id==='all'){mem.off=[];save();$('s3').querySelectorAll('[data-site]').forEach(x=>x.checked=true);count()}});
 $('set').addEventListener('submit',e=>{e.preventDefault();if('cle'in e.target.dataset){const v=e.target.querySelector('input').value.trim();if(!/^(github_pat_|gh[a-z]_)\w+$/.test(v))return toast('Cette clé ne ressemble pas à une clé GitHub');cle(v);const y=$('s1').scrollTop;fillSet();$('s1').scrollTop=y;return toast('Clé enregistrée')}const k=e.target.dataset.k,i=e.target.querySelector('input'),w=i.value.trim();if(norm(w).trim()&&!mem[k].some(x=>norm(x)===norm(w))){mem[k].push(w);save();$('m-'+k).innerHTML=words(k)}i.value=''});
@@ -293,29 +318,36 @@ $('set').addEventListener('change',e=>{const D=e.target.dataset;
 
 // Bouton de mise à jour : lance la collecte sur GitHub, puis attend que la nouvelle version soit en ligne
 function cle(v){try{if(v===undefined)return localStorage.getItem('zoom-cle')||'';v?localStorage.setItem('zoom-cle',v):localStorage.removeItem('zoom-cle')}catch{}return''}
-const LIMITE=36e4;let attente=0;
-const tourne=x=>{$('maj').classList.toggle('on',x);$('maj').setAttribute('aria-label',x?'Mise à jour en cours':'Mettre à jour les articles')};
+// Le bouton lance GitHub (articles, 1 minute), qui réveille Claude (thèmes et résumés, une dizaine de minutes)
+const LIMITE=18e5;let attente=0,tic=0;
+const JOUR=$('day').textContent;
+const tourne=x=>{$('maj').classList.toggle('on',x);$('maj').setAttribute('aria-label',x?'Mise à jour en cours':'Mettre à jour l’édition');clearInterval(tic);tic=0;if(!x)$('day').textContent=JOUR};
 const marque=v=>{try{v?localStorage.setItem('zoom-maj',v):localStorage.removeItem('zoom-maj')}catch{}};
-async function enLigne(){try{return(await(await fetch('version.json?'+Date.now(),{cache:'no-store'})).json())}catch{return null}}
+async function enLigne(){try{return await(await fetch('version.json?'+Date.now(),{cache:'no-store'})).json()}catch{return null}}
+// Pourcentage restant : estimé d'après la durée de la dernière mise à jour (10 minutes au départ)
+const reste=ms=>{const d=mem.duree||6e5,x=ms/d;return Math.max(1,Math.round(x<.9?100-100*x:10*Math.exp(-(x-.9)/.35)))};
+function compte(t0){const f=()=>$('day').textContent=`Mise à jour · ${reste(Date.now()-t0)} %`;f();clearInterval(tic);tic=setInterval(f,1000)}
 function fini(s){clearTimeout(attente);attente=0;marque('');tourne(false);if(s)toast(s)}
-function guette(t0,avant){tourne(true);clearTimeout(attente);attente=setTimeout(async()=>{
- const V=await enLigne(),id=V?.id;
- if(id&&id!==avant){fini();const f=()=>location.replace('./?v='+id);return level||inSet()?toast('Nouvelle version prête',f,'Afficher'):f()}
- if(V?.le*1000>t0+5000)return fini('Mise à jour terminée : aucun nouvel article');
- if(Date.now()-t0>LIMITE)return fini('La mise à jour prend plus de temps que prévu. Réessaie un peu plus tard.');
- guette(t0,avant)},5000)}
+const affiche=(id,s)=>{const f=()=>location.replace('./?v='+id);if(id===ID)return toast(s);level||inSet()||s!=='Nouvelle édition prête'?toast(s,f,'Afficher'):f()};
+function guette(t0){if(!tic){tourne(true);compte(t0)}clearTimeout(attente);attente=setTimeout(async()=>{
+ const V=await enLigne();
+ if(V?.at*1000>t0){mem.duree=Math.max(12e4,Math.min(15e5,Date.now()-t0));save();fini();return affiche(V.id,'Nouvelle édition prête')}
+ if(V?.le*1000>t0+5000&&V.claude&&V.claude!=='oui'){fini();return affiche(V.id,V.claude==='cle'?'Articles à jour. Il manque la clé Claude pour les thèmes.':'Articles à jour, mais Claude n’a pas pu être lancé')}
+ if(Date.now()-t0>LIMITE){fini();return affiche(V?.id||ID,'Articles à jour, mais Claude n’a pas terminé l’édition')}
+ guette(t0)},document.hidden?2e4:8000)}
 async function actualiser(){
- if(attente||$('maj').classList.contains('on'))return toast('Mise à jour en cours, environ 1 à 2 minutes');
+ if(attente||$('maj').classList.contains('on'))return toast('Mise à jour en cours : thèmes, résumés et articles');
  tourne(true);wload(true);const k=cle();
- if(!k){const r=await check(true);if(r!=='maj'){fini();toast(r==='ok'?'Rien de plus récent. Pour lancer une collecte, ajoute ta clé.':'Connexion impossible',r==='ok'?()=>{openSet($('maj'),1);$('s1').scrollTop=1e5}:null,'Ajouter')}return}
- try{const avant=(await enLigne())?.id,R=await fetch('https://api.github.com/repos/CrouzMan/zoom-actus/actions/workflows/actus.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+k,Accept:'application/vnd.github+json'},body:'{"ref":"main"}'});
+ if(!k){const r=await check(true);if(r!=='maj'){fini();toast(r==='ok'?'Rien de plus récent. Pour lancer une mise à jour, ajoute ta clé.':'Connexion impossible',r==='ok'?()=>{openSet($('maj'),1);$('s1').scrollTop=1e5}:null,'Ajouter')}return}
+ try{const t0=Date.now(),R=await fetch('https://api.github.com/repos/CrouzMan/zoom-actus/actions/workflows/actus.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+k,Accept:'application/vnd.github+json'},body:'{"ref":"main","inputs":{"edition":"oui"}}'});
   if(!R.ok)return fini(R.status===401?'Clé refusée ou expirée : remplace-la dans les réglages':R.status===403||R.status===404?'Cette clé n’a pas l’autorisation « Actions » sur zoom-actus':'GitHub ne répond pas, réessaie plus tard');
-  marque(Date.now()+'|'+(avant||ID));toast('Mise à jour lancée, environ 1 à 2 minutes');guette(Date.now(),avant||ID)}catch{fini('Connexion impossible')}}
-try{const[t,av]=(localStorage.getItem('zoom-maj')||'').split('|');if(t&&Date.now()-t<LIMITE&&av===document.documentElement.dataset.id)guette(+t,av);else marque('')}catch{}
+  marque(String(t0));toast('Mise à jour lancée : articles, puis thèmes et résumés');compte(t0);guette(t0)}catch{fini('Connexion impossible')}}
+{let t=0;try{t=+localStorage.getItem('zoom-maj')||0}catch{}if(t&&Date.now()-t<LIMITE&&EDITION.at*1000<t)guette(t);else marque('')}
 
 // Mise à jour : compare l'empreinte de la page à celle du site et recharge si elle a changé
 const ID=document.documentElement.dataset.id;
 async function check(force){
+ if(attente&&!force)return'ok';
  try{const{id}=await(await fetch('version.json?'+Date.now(),{cache:'no-store'})).json();if(!id||id===ID)return'ok';
   if(!force&&(sessionStorage.getItem('maj')===id||level||g||inSet()))return'ok';
   sessionStorage.setItem('maj',id);location.replace('./?v='+id);return'maj'}catch{return'non'}}

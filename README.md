@@ -16,4 +16,6 @@ Les articles et les photos appartiennent à leurs médias, vers lesquels l'appli
 
 Le numéro affiché dans l'application est l'attribut `data-version` de `index.html`. Il augmente à chaque changement de l'application : v1.4, v1.5 … v1.9, puis v2.0, v2.1, etc.
 
+La préparation des éditions par Claude est décrite dans [EDITION.md](EDITION.md).
+
 Les idées et les prochaines étapes sont dans [ROADMAP.md](ROADMAP.md).

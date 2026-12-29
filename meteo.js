@@ -35,6 +35,19 @@ function phrase(d){
  if(d.min<=0)P.push(`gelée (${deg(d.min)})`);
  return P.join(', ')+'.'}
 const now=()=>new Date().toLocaleString('sv-SE',{timeZone:'Europe/Paris'}).replace(' ','T');
+// Astronomie (Meeus, termes principaux) : positions du soleil et de la lune vues de Toulouse, sans aucun service extérieur
+const R=Math.PI/180,LAT=43.6045,LON=1.444,sn=x=>Math.sin(x*R),cs=x=>Math.cos(x*R),mod=x=>(x%360+360)%360;
+function ciel(t){
+ const d=t/864e5-10957.5,M=357.5291+.98560028*d,sol=mod(280.4665+.98564736*d+1.9148*sn(M)+.02*sn(2*M)),D=297.8502+12.19074912*d,A=134.9634+13.06499295*d,F=93.2721+13.22935024*d;
+ const lon=218.3164+13.17639648*d+6.289*sn(A)+1.274*sn(2*D-A)+.658*sn(2*D)+.214*sn(2*A)-.186*sn(M)-.114*sn(2*F)+.059*sn(2*D-2*A)+.057*sn(2*D-M-A)+.053*sn(2*D+A)+.046*sn(2*D-M)-.041*sn(M-A)-.035*sn(D)-.031*sn(M+A);
+ const lat=5.128*sn(F)+.281*sn(A+F)+.278*sn(A-F)+.173*sn(2*D-F)+.055*sn(2*D-A+F)+.046*sn(2*D-A-F)+.033*sn(2*D+F);
+ const haut=(l,b)=>{const e=23.4393,ra=Math.atan2(sn(l)*cs(e)-Math.tan(b*R)*sn(e),cs(l))/R,dec=Math.asin(sn(b)*cs(e)+cs(b)*sn(e)*sn(l))/R,H=280.4606+360.98564737*d+LON-ra;return Math.asin(sn(LAT)*sn(dec)+cs(LAT)*cs(dec)*cs(H))/R};
+ const h=haut(lon,lat);return{sun:haut(sol,0),moon:h-.95*cs(h),age:mod(lon-sol),lit:(1-cs(lat)*cs(lon-sol))/2}}
+const minuit=d=>{const u=Date.parse(d+'T00:00Z'),o=t=>Date.parse(new Date(t).toLocaleString('sv-SE',{timeZone:'Europe/Paris'}).replace(' ','T')+'Z')-t;return u-o(u-o(u))};
+const pleine=t=>{const g=x=>mod(ciel(x).age-180);let a=t;while(!(g(a)>300&&g(a+216e5)<60))a+=216e5;let b=a+216e5;while(b-a>3e4){const c=(a+b)/2;g(c)>180?a=c:b=c}return b};
+const PHASE=a=>a<7||a>353?'Nouvelle lune':a<83?'Premier croissant':a<97?'Premier quartier':a<173?'Gibbeuse croissante':a<187?'Pleine lune':a<263?'Gibbeuse décroissante':a<277?'Dernier quartier':'Dernier croissant';
+const lune=(a,c='')=>{const w=a<180,rx=Math.abs(cs(a))*20;return`<svg class="${c}" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#3b4058"/><path fill="#f1eedd" d="M24 4A20 20 0 0 ${w?1:0} 24 44A${rx.toFixed(2)} 20 0 0 ${a%180<90?0:1} 24 4z"/><g fill="#000" opacity=".1"><circle cx="17" cy="17" r="5"/><circle cx="30" cy="14" r="3"/><circle cx="29" cy="28" r="6"/><circle cx="17" cy="32" r="3.500"/></g></svg>`};
+const heure=t=>new Date(t).toLocaleTimeString('fr-FR',{timeZone:'Europe/Paris',hour:'numeric',minute:'2-digit'}).replace(':',' h ');
 // Assemble le modèle choisi ; ses heures manquantes viennent du mode automatique
 function build(raw){
  const A=raw.main,Z=raw.base,T=Z.hourly.time,at=Object.fromEntries(A.hourly.time.map((t,i)=>[t,i])),n=now();
@@ -42,7 +55,7 @@ function build(raw){
  const hrs=T.map((t,i)=>({t,temp:g('temperature_2m',i),app:g('apparent_temperature',i),prob:g('precipitation_probability',i),mm:g('precipitation',i),code:g('weather_code',i),wind:g('wind_speed_10m',i),gust:g('wind_gusts_10m',i),dir:g('wind_direction_10m',i),hum:g('relative_humidity_2m',i),uv:g('uv_index',i),day:g('is_day',i),low:g('cloud_cover_low',i),mid:g('cloud_cover_mid',i),high:g('cloud_cover_high',i),hpa:g('pressure_msl',i),own:A.hourly.temperature_2m[at[t]]!=null}));
  const days=Z.daily.time.filter(d=>d>=n.slice(0,10)).map((date,i)=>{
   const h=hrs.filter(x=>x.t.startsWith(date)),v=k=>h.map(x=>x[k]).filter(x=>x!=null),j=Z.daily.time.indexOf(date);
-  const d={i,date,h,left:i?h:h.filter(x=>x.t.slice(0,13)>=n.slice(0,13)),min:Math.min(...v('temp')),max:Math.max(...v('temp')),mm:v('mm').reduce((a,b)=>a+b,0),prob:Math.max(0,...v('prob')),gust:Math.max(0,...v('gust')),wind:Math.max(0,...v('wind')),uv:Math.max(0,...v('uv')),hum:v('hum').reduce((a,b)=>a+b,0)/v('hum').length,hpa:v('hpa').reduce((a,b)=>a+b,0)/v('hpa').length,rise:Z.daily.sunrise[j].slice(11).replace(/^0/,'').replace(':',' h '),set:Z.daily.sunset[j].slice(11).replace(':',' h '),
+  const d={i,date,h,left:i?h:h.filter(x=>x.t.slice(0,13)>=n.slice(0,13)),min:Math.min(...v('temp')),max:Math.max(...v('temp')),mm:v('mm').reduce((a,b)=>a+b,0),prob:Math.max(0,...v('prob')),gust:Math.max(0,...v('gust')),wind:Math.max(0,...v('wind')),amin:Math.min(...v('app')),amax:Math.max(...v('app')),uv:Math.max(0,...v('uv')),hum:v('hum').reduce((a,b)=>a+b,0)/v('hum').length,hpa:v('hpa').reduce((a,b)=>a+b,0)/v('hpa').length,rise:Z.daily.sunrise[j].slice(11).replace(/^0/,'').replace(':',' h '),set:Z.daily.sunset[j].slice(11).replace(':',' h '),
    court:`${jour(date,{weekday:'short'})} ${+date.slice(8)}`,long:jour(date,{weekday:'long',day:'numeric',month:'long'}),own:h.some(x=>x.own)};
   d.kind=dominant(h);d.dir=d.h.reduce((a,b)=>b.wind>a.wind?b:a).dir;d.say=phrase(d);return d});
  const c=A.current?.temperature_2m!=null?A.current:Z.current,k=hrs.find(x=>x.t.slice(0,13)===n.slice(0,13))||hrs[0],fresh=Date.now()-raw.at<54e5;
@@ -59,21 +72,49 @@ function home(W){
  const nx=[...d.h,...(all[1]?.h||[])].filter(h=>h.t.slice(0,13)>=now().slice(0,13)).filter((_,i)=>i%2===0).slice(0,6);
  return`<div class="wtop">${icon(c.kind,'xl')}<div><b class="tp">${deg(c.temp)}</b><p>${TXT[c.kind]}</p><p class="lo">Ressenti ${deg(c.app)}</p></div></div><p class="sum">${d.say}</p>
  <h3>Aujourd’hui</h3><button class="wcard" data-day="0"><span class="wh">${nx.map((h,i)=>`<span><small>${i?hh(h.t):'Maint.'}</small>${icon(kind(h))}<b>${deg(h.temp)}</b><small class="pr">${h.prob>=10?nb(h.prob)+' %':''}</small></span>`).join('')}</span><span class="wmore"><span>Max ${deg(d.max)}, min ${deg(d.min)}</span><span>Heure par heure ›</span></span></button>
+ <h3>Précipitations</h3><div id="carte"></div>
  <h3>Les ${all.length-1} jours à venir</h3><div class="card">${all.slice(1).map(x=>`<button class="wd" data-day="${x.i}"><b>${x.court}</b>${icon(x.kind)}<small class="pr">${x.prob>=15?nb(x.prob)+' %':''}</small><span class="mn">${deg(x.min)}</span><i class="bar"><i style="left:${(x.min-lo)/sp*100}%;right:${(hi-x.max)/sp*100}%"></i></i><span class="mx">${deg(x.max)}</span></button>`).join('')}</div>
  <p class="note">Au-delà d’une semaine, il s’agit d’une tendance.</p>${credit(W)}`}
-function chart(L,cur){
- const t=L.map(h=>h.temp),lo=Math.min(...t)-1,hi=Math.max(...t)+1,x=i=>14+i*332/(L.length-1||1),y=v=>78-(v-lo)/(hi-lo)*52,mx=Math.max(2,...L.map(h=>h.mm||0));
- const p=L.map((h,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${y(h.temp).toFixed(1)}`).join('');
- return`<svg class="wch" viewBox="0 0 360 122" role="img" aria-label="Température et pluie heure par heure"><defs><linearGradient id="wg" x2="0" y2="1"><stop stop-color="var(--ac)" stop-opacity=".5"/><stop offset="1" stop-color="var(--ac)" stop-opacity="0"/></linearGradient></defs>
- <path fill="url(#wg)" d="${p}L${x(L.length-1)} 104H14z"/>${L.map((h,i)=>h.mm>=.1?`<rect x="${x(i)-4}" width="8" rx="2" y="${104-Math.max(4,h.mm/mx*30)}" height="${Math.max(4,h.mm/mx*30)}" fill="${B}"/>`:'').join('')}
- <path fill="none" stroke="var(--ac)" stroke-width="3" stroke-linejoin="round" d="${p}"/>${cur>=0?`<path stroke="var(--low)" stroke-dasharray="3 3" d="M${x(cur)} 14V104"/><circle cx="${x(cur)}" cy="${y(t[cur])}" r="5" fill="var(--ink)"/>`:''}
- ${L.map((h,i)=>i%4===2?`<text x="${x(i)}" y="${y(h.temp)-9}" class="t">${deg(h.temp)}</text><text x="${x(i)}" y="119">${hh(h.t)}</text>`:'').join('')}</svg>`}
-function day(W,i){
- const d=W.days[i],n=W.days[(i+1)%W.days.length],cur=i?-1:d.h.findIndex(h=>h.t.slice(0,13)===now().slice(0,13));
- const m=(a,b,c)=>`<div><small>${a}</small><b>${b}</b><small>${c}</small></div>`;
- return`<div data-suite><div class="wtop">${icon(d.kind,'xl')}<div><h2>${d.long}</h2><p>${TXT[d.kind]}</p><p class="mm"><b>${deg(d.max)}</b> ${deg(d.min)}</p></div></div><p class="sum">${d.say}</p>${chart(d.h,cur)}</div>
- <div class="wg">${m('Pluie',nb(d.mm,1)+' mm',d.prob?`risque ${nb(d.prob)} %`:'risque nul')}${m('Rafales',nb(d.gust)+' km/h','vent '+(/^[eo]/.test(CARD(d.dir))?'d’':'de ')+CARD(d.dir))}${m('Indice UV',nb(d.uv),d.uv<3?'faible':d.uv<6?'modéré':d.uv<8?'élevé':'très élevé')}${m('Humidité',nb(d.hum)+' %','en moyenne')}${m('Pression',nb(d.hpa)+' hPa','en moyenne')}${m('Soleil',d.rise,'coucher '+d.set)}</div>
- <h3>Heure par heure</h3><div class="card">${(i?d.h:d.left).map(h=>`<div class="wr"><b>${hh(h.t)}</b>${icon(kind(h))}<b class="tt">${deg(h.temp)}</b><small class="pr">${h.mm>=.1?nb(h.mm,1)+' mm':h.prob>=10?nb(h.prob)+' %':''}</small><small class="wn">${arr(h.dir||0)} ${nb(h.wind)} km/h</small></div>`).join('')}</div>
+// Courbes de la journée, sur toute la largeur. o : v valeurs, v2 seconde courbe, bar cumuls, lo/hi échelle, lab étiquette
+const X=i=>i*360/23;
+function courbe(L,cur,o){
+ const y=v=>100-(v-o.lo)/(o.hi-o.lo||1)*70,line=V=>V.map((v,i)=>`${i?'L':'M'}${X(i).toFixed(1)} ${y(v).toFixed(1)}`).join(''),p=line(o.v),mx=Math.max(1,...(o.bar||[0]));
+ const top=(o.bar||[]).map((v,i)=>[v,i]).filter(([v])=>v>=.1).sort((a,b)=>b[0]-a[0]).reduce((T,z)=>T.length<4&&T.every(q=>Math.abs(q[1]-z[1])>2)?[...T,z]:T,[]);
+ return`<svg class="wch" viewBox="0 12 360 120" role="img" aria-label="${o.nom}"><defs><linearGradient id="wg" x2="0" y2="1"><stop stop-color="var(--ac)" stop-opacity=".45"/><stop offset="1" stop-color="var(--ac)" stop-opacity="0"/></linearGradient></defs>
+ <path fill="url(#wg)" d="${p}L360 112H0z"/>${(o.bar||[]).map((v,i)=>v>=.1?`<rect x="${Math.min(350,Math.max(0,X(i)-5))}" width="10" rx="2.500" y="${112-Math.max(4,v/mx*46)}" height="${Math.max(4,v/mx*46)}" fill="${B}"/>`:'').join('')}
+ ${o.v2?`<path fill="none" stroke="var(--low)" stroke-width="2" stroke-dasharray="4 4" d="${line(o.v2)}"/>`:''}<path fill="none" stroke="var(--ac)" stroke-width="3" stroke-linejoin="round" d="${p}"/>
+ ${top.map(([v,i])=>`<text class="b" x="${Math.min(346,Math.max(14,X(i)))}" y="${107-Math.max(4,v/mx*46)}">${nb(v,1)}</text>`).join('')}
+ ${cur>=0?`<path stroke="var(--low)" stroke-dasharray="3 3" d="M${X(cur)} 12V112"/><circle cx="${X(cur)}" cy="${y(o.v[cur])}" r="5" fill="var(--ink)"/>`:''}
+ ${L.map((h,i)=>i%4===2?`<text x="${X(i)}" y="${Math.max(24,y(o.v[i])-9)}" class="t">${o.lab(o.v[i])}</text><text x="${X(i)}" y="127">${hh(h.t)}</text>`:'').join('')}</svg>`}
+// Trajectoire du soleil ou de la lune : hauteur dans le ciel sur 24 heures, horizon au milieu
+function arc(d,q,auj){
+ const t0=minuit(d.date),f=t=>ciel(t)[q],P=Array.from({length:97},(_,i)=>f(t0+i*9e5)),y=h=>70-h/75*56,x=i=>i*3.75,ln=P.map((h,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${y(h).toFixed(1)}`).join(''),ev=[];
+ for(let i=0;i<96;i++)if((P[i]>-.83)!==(P[i+1]>-.83)){let a=t0+i*9e5,b=a+9e5;const up=P[i+1]>P[i];while(b-a>2e4){const c=(a+b)/2;(f(c)>-.83)===up?b=c:a=c}ev.push({t:b,up})}
+ const n=Date.now(),k=(n-t0)/864e5,c=ciel(auj?n:t0+432e5),h=f(n);
+ return{ev,c,svg:`<svg class="wch" viewBox="0 12 360 120" role="img" aria-label="Trajectoire ${q==='sun'?'du soleil':'de la lune'}"><defs><linearGradient id="wg" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="14" y2="70"><stop stop-color="var(--ac)" stop-opacity=".5"/><stop offset="1" stop-color="var(--ac)" stop-opacity=".08"/></linearGradient><clipPath id="ch"><path d="M0 0H360V70H0z"/></clipPath><clipPath id="cb"><path d="M0 70H360V132H0z"/></clipPath></defs>
+ <path clip-path="url(#ch)" fill="url(#wg)" d="${ln}L360 70H0z"/><path clip-path="url(#ch)" fill="none" stroke="var(--ac)" stroke-width="3" d="${ln}"/><path clip-path="url(#cb)" fill="none" stroke="var(--low)" stroke-width="2" stroke-dasharray="4 4" d="${ln}"/><path stroke="var(--line)" stroke-width="1.500" d="M0 70H360"/>
+ ${ev.map(e=>{const a=(e.t-t0)/864e5*360;return`<circle cx="${a}" cy="70" r="4" fill="var(--ac)"/><text class="t" x="${Math.min(334,Math.max(26,a))}" y="88">${heure(e.t)}</text>`}).join('')}
+ ${auj&&k>=0&&k<=1?(q==='sun'?`<circle cx="${k*360}" cy="${y(h)}" r="8" fill="${h>-.8?'#ffcb3d':'var(--low)'}"/>`:`<svg x="${k*360-11}" y="${y(h)-11}" width="22" height="22" viewBox="0 0 48 48">${lune(c.age).replace(/^<svg[^>]*>|<\/svg>$/g,'')}</svg>`):''}
+ ${[0,1,2,3,4,5].map(i=>`<text x="${X(i*4+2)}" y="127">${i*4+2} h</text>`).join('')}</svg>`}}
+const de=a=>(/^[eo]/.test(a)?'d’':'de ')+a,duree=ms=>{const h=Math.round(ms/36e5);return h>=48?`${Math.floor(h/24)} jours${h%24?` et ${h%24} h`:''}`:`${h} h`};
+function vue(d,i,sel,cur){
+ const L=d.h,V=k=>L.map(h=>h[k]??0),g=o=>courbe(L,cur,o);
+ if(sel==='pluie')return[g({nom:'Risque de pluie et cumuls',v:V('prob'),bar:V('mm'),lo:0,hi:100,lab:v=>nb(v)+' %'}),`Courbe : risque de pluie. <i class="bl"></i> Barres : cumul par heure, en mm.`];
+ if(sel==='vent')return[g({nom:'Vent et rafales',v:V('wind'),v2:V('gust'),lo:0,hi:Math.max(30,...V('gust')),lab:v=>nb(v)}),`Vent moyen en km/h. Pointillés : rafales, jusqu’à ${nb(d.gust)} km/h.`];
+ if(sel==='hum')return[g({nom:'Humidité',v:V('hum'),lo:Math.min(40,...V('hum')),hi:100,lab:v=>nb(v)+' %'}),`Humidité de l’air, en moyenne ${nb(d.hum)} %.`];
+ if(sel==='soleil'){const a=arc(d,'sun',!i),[l,c]=[a.ev.find(e=>e.up),a.ev.find(e=>!e.up)],m=l&&c?Math.round((c.t-l.t)/6e4):0;return[a.svg,`${Math.floor(m/60)} h ${String(m%60).padStart(2,'0')} de jour. Indice UV ${nb(d.uv)}, ${d.uv<3?'faible':d.uv<6?'modéré':d.uv<8?'élevé':'très élevé'}.`]}
+ if(sel==='lune'){const a=arc(d,'moon',!i),t=i?minuit(d.date)+432e5:Date.now(),f=pleine(t);return[a.svg,`Prochaine pleine lune dans ${duree(f-t)}, le ${new Date(f).toLocaleDateString('fr-FR',{timeZone:'Europe/Paris',day:'numeric',month:'long'})}, vers ${Math.round((f-minuit(new Date(f).toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'})))/36e5)} h.`]}
+ const t=[...V('temp'),...V('app')];return[g({nom:'Température et ressenti',v:V('temp'),v2:V('app'),lo:Math.min(...t)-1,hi:Math.max(...t)+1,lab:deg}),'Température. Pointillés : température ressentie.']}
+function haut(W,i,sel){
+ const d=W.days[i],cur=i?-1:d.h.findIndex(h=>h.t.slice(0,13)===now().slice(0,13)),[g,l]=vue(d,i,sel,cur),a=ciel(i?minuit(d.date)+432e5:Date.now()),m=(k,n,b,c)=>`<button data-courbe="${k}" aria-pressed="${k===sel}"><small>${n}</small><b>${b}</b><small>${c}</small></button>`;
+ return`<div data-suite><div class="wtop">${icon(d.kind,'xl')}<div><h2>${d.long}</h2><p>${TXT[d.kind]}</p><p class="mm"><b>${deg(d.max)}</b> ${deg(d.min)}</p><p class="rs">Ressenti ${deg(d.amax)} / ${deg(d.amin)}</p></div></div><p class="sum ph2">${d.say}</p>${g}<p class="leg">${l}</p></div>
+ <div class="wg">${i?m('temp','Température',deg(d.max),'ressenti '+deg(d.amax)):m('temp','Température',deg(W.cur.temp),'ressenti '+deg(W.cur.app))}${m('pluie','Pluie',nb(d.mm,1)+' mm',d.prob?`risque ${nb(d.prob)} %`:'risque nul')}${m('vent','Vent',nb(d.wind)+' km/h',de(CARD(d.dir)))}${m('hum','Humidité',nb(d.hum)+' %','en moyenne')}${m('lune','Lune',lune(a.age,'ln')+nb(a.lit*100)+' %',PHASE(a.age).replace('Gibbeuse','Gibb.'))}${m('soleil','Soleil',d.rise,'coucher '+d.set)}</div>`}
+const frise=W=>W.days.map((d,i)=>`<span data-f="${i}"><small>${d.court.slice(0,3).toLowerCase()}</small><b>${+d.date.slice(8)}</b></span>`).join('');
+function bas(W,i){
+ const d=W.days[i],n=W.days[(i+1)%W.days.length];
+ return`<h3>Heure par heure</h3><div class="card">${(i?d.h:d.left).map(h=>`<div class="wr"><b>${hh(h.t)}</b>${icon(kind(h))}<b class="tt">${deg(h.temp)}</b><small class="pr">${h.mm>=.1?nb(h.mm,1)+' mm':h.prob>=10?nb(h.prob)+' %':''}</small><small class="wn">${arr(h.dir||0)} ${nb(h.wind)} km/h</small></div>`).join('')}</div>
  ${d.own?'':'<p class="note">Le modèle choisi ne va pas aussi loin : cette journée vient du mode automatique.</p>'}${i>7?'<p class="note">Prévision à plus d’une semaine : c’est une tendance.</p>':''}
  <button class="next" data-next><span class="nb">${icon(n.kind)}</span><span class="nt"><small>Jour suivant</small><b>${n.long}</b><span>${TXT[n.kind]}, ${deg(n.min)} à ${deg(n.max)}</span></span><span class="ng"><i>‹ Précédent</i><i>Suivant ›</i></span></button>${credit(W)}`}
-return{MODELS,icon,TXT,build,load,home,day,deg}})();
+// Température prévue à Toulouse à un instant donné (carte animée)
+const temp=(W,t)=>{const k=new Date(t).toLocaleString('sv-SE',{timeZone:'Europe/Paris'}).replace(' ','T').slice(0,13);for(const d of W?.days||[]){const h=d.h.find(h=>h.t.slice(0,13)===k);if(h)return deg(h.temp)}return''};
+return{MODELS,icon,TXT,build,load,home,haut,bas,frise,temp,deg,ciel,pleine,lune}})();

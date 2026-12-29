@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "17 3,9,13,17,21 * * *"
   workflow_dispatch:
+    inputs:
+      edition:
+        description: "oui : réveiller aussi Claude pour refaire thèmes et résumés"
+        default: "non"
   push:
     branches: [main]
 permissions:
@@ -20,6 +24,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      # Carte de pluie : préparée en parallèle, sans bloquer le reste
+      - name: Carte des précipitations
+        run: |
+          mkdir site
+          (pip install -q omfiles numpy pillow && timeout 90 python3 outils/pluie.py site) > pluie.log 2>&1 &
       - run: python3 outils/collecte.py
       - run: python3 outils/construire.py
       - run: python3 outils/enrichir.py
@@ -34,13 +43,30 @@ jobs:
           git diff --cached --quiet || git commit -m "Collecte du $(date -u +'%Y-%m-%d %H:%M') UTC"
           git pull --rebase origin main
           git push origin HEAD:main
-      - name: Préparer le site
+      - name: Réveiller Claude
+        id: claude
+        if: github.event_name == 'workflow_dispatch' && inputs.edition == 'oui'
+        env:
+          URL: ${{ secrets.CLAUDE_URL }}
+          CLE: ${{ secrets.CLAUDE_CLE }}
         run: |
-          mkdir site && cp -r logos index.html app.js scenes.js data.js sources.js meteo.js manifest.webmanifest *.png site/
+          if [ -z "$URL" ] || [ -z "$CLE" ]; then echo "etat=cle" >> "$GITHUB_OUTPUT"; exit 0; fi
+          case "$URL" in https://api.anthropic.com/v1/claude_code/routines/*/fire) ;; *) echo "etat=echec" >> "$GITHUB_OUTPUT"; exit 0;; esac
+          if curl -sS -m 30 --fail-with-body -o /dev/null -X POST "$URL" -H "Authorization: Bearer $CLE" -H "anthropic-version: 2023-06-01" -H "Content-Type: application/json" -d '{"text":"Mise à jour demandée depuis le bouton de Zoom Actus. La collecte vient de se terminer : inutile de la relancer."}'
+          then echo "etat=oui" >> "$GITHUB_OUTPUT"; else echo "etat=echec" >> "$GITHUB_OUTPUT"; fi
+      - name: Préparer le site
+        env:
+          CLAUDE: ${{ steps.claude.outputs.etat }}
+        run: |
+          for i in $(seq 1 45); do [ -s site/pluie.json ] && break; sleep 2; done; cat pluie.log
+          # Carte indisponible : on garde celle déjà en ligne
+          [ -s site/pluie.json ] || for f in pluie.json pluie.png; do curl -sf -m 20 -o site/$f "https://crouzman.github.io/zoom-actus/$f" || rm -f site/$f; done
+          cp -r logos index.html app.js scenes.js data.js sources.js carte.js meteo.js pluie.js manifest.webmanifest *.png site/
           # Empreinte du contenu : l'application la compare à la sienne pour savoir si elle est à jour
-          ID=$(cat index.html app.js scenes.js data.js sources.js meteo.js *.png | sha1sum | cut -c1-10)
+          ID=$(cat index.html app.js scenes.js data.js sources.js carte.js meteo.js pluie.js *.png | sha1sum | cut -c1-10)
           sed -i "s/__ID__/$ID/" site/index.html
-          echo "{\"id\":\"$ID\",\"le\":$(date +%s)}" > site/version.json
+          AT=$(grep -m1 -oE '"at": [0-9]+' data.js | grep -oE '[0-9]+')
+          echo "{\"id\":\"$ID\",\"le\":$(date +%s),\"at\":$AT,\"claude\":\"$CLAUDE\"}" > site/version.json
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

@@ -66,8 +66,8 @@ for e,A in zip(E,R):
     out[e[0]].append(dict(label=e[1],lead=e[2],sum=e[3],pts=e[4],scene=e[5],fresh=e[7],reach=n,arts=[dict(title=a["t"],media=a["s"].replace("Le Monde.fr","Le Monde").replace("ladepeche.fr","La Dépêche").replace("ici.fr","ICI").replace("Euronews.com","Euronews").replace("lejdd.fr","Le JDD"),url=a["u"],at=a["d"],site=re.sub(r"^https?://(www\.)?","",a["url"] or ""),acc=1 if a["s"] in GRATUIT else 2 if a["s"] in PAYANT else 0) for a in ch]))
     out[e[0]][-1].update({k:v for k,v in AVANT.get(e[1],{}).items() if k in("img","credit","lien","illus")})
     NEUF+=bool(ch)
-    if not ch and e[1] in AVANT:
-        arts,n=direct(e,AVANT[e[1]]);NEUF+={a["url"] for a in arts}!={a["url"] for a in AVANT[e[1]]["arts"]}
+    if not ch:
+        av=AVANT.get(e[1],dict(arts=[],reach=0));arts,n=direct(e,av);NEUF+={a["url"] for a in arts}!={a["url"] for a in av["arts"]}
         out[e[0]][-1].update(arts=arts,reach=n)
     print(e[0],n,len(A),"plus ancien",f"{(now-min(a['d'] for a in A))/3600:.0f}h" if A else "-","|",e[1]);
     for a in ch: print("     ",f"{(now-a['d'])/3600:.0f}h",a["s"],"|",a["t"][:100])
