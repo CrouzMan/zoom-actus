@@ -35,9 +35,9 @@ jobs:
           git push origin HEAD:main
       - name: Préparer le site
         run: |
-          mkdir site && cp -r logos index.html app.js scenes.js data.js sources.js manifest.webmanifest *.png site/
+          mkdir site && cp -r logos index.html app.js scenes.js data.js sources.js meteo.js manifest.webmanifest *.png site/
           # Empreinte du contenu : l'application la compare à la sienne pour savoir si elle est à jour
-          ID=$(cat index.html app.js scenes.js data.js sources.js *.png | sha1sum | cut -c1-10)
+          ID=$(cat index.html app.js scenes.js data.js sources.js meteo.js *.png | sha1sum | cut -c1-10)
           sed -i "s/__ID__/$ID/" site/index.html
           echo "{\"id\":\"$ID\"}" > site/version.json
       - uses: actions/upload-pages-artifact@v3

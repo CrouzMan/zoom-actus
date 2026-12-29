@@ -3,6 +3,7 @@
 Application web d'actualités pensée pour l'iPhone : trois focus (International, France, Toulouse), des thèmes classés, et un glissement pour zoomer du thème au résumé, puis à l'article.
 
 - `index.html`, `app.js`, `scenes.js` : l'application
+- `meteo.js` : météo de Toulouse (données Open-Meteo, CC BY 4.0, demandées par le téléphone)
 - `data.js` : l'édition affichée (thèmes et résumés rédigés par une IA à partir de la presse)
 - `outils/collecte.py` : lit les flux RSS publics des médias, garde titres, liens et adresses des photos
 - `outils/enrichir.py` : relie les photos et les liens directs aux articles de l'édition
