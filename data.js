@@ -863,7 +863,7 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://s.rfi.fr/media/display/2af3e478-02d9-11f2-9ef9-216aed18483f/w:1024/p:16x9/IMG-6685.jpeg",
+     "img": "https://s.rfi.fr/media/display/17b67e2e-0217-11f2-9092-c96e65c7c051/w:1024/p:16x9/2026-12-27T130502Z-1456651548-RC2CGPAFAEJG-RTRMADP-3-CAMEROON-CRUSH.jpg",
      "credit": "RFI"
     },
     {
@@ -990,11 +990,7 @@ const EDITION={
        "site": "stephanelarue.com",
        "acc": 0
       }
-     ],
-     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "credit": "NASA, Public domain, Wikimedia Commons",
-     "lien": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
-     "illus": 1
+     ]
     }
    ]
   },
@@ -1385,8 +1381,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTY3YmUzZTk0ZDNlZGU3Mjg4MTcyYjQ3YjkzY2ZkMTk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0cbed7f606485df2ebb6351a9f0ad5020f06b564ff95ba4a8127bb36f4a7e835",
-     "credit": "Ouest-France"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hataWrPzm9zNbX0AWYjh4BGhdxY=/0x40:768x472/800x0/images/Face-a-un-marche-locatif-tres-tendu-dans-plusieurs-villes-particulierement-a-Paris-les-agences-immobilieres-s-adaptent-pour-limiter-les-frustrations-1984638.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Météo",
@@ -1706,11 +1702,7 @@ const EDITION={
        "site": "my-angers.info",
        "acc": 0
       }
-     ],
-     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ploemeur_-_Mairie.jpg/960px-Ploemeur_-_Mairie.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "credit": "Pymouss, CC BY-SA 3.0, Wikimedia Commons",
-     "lien": "https://commons.wikimedia.org/wiki/File:Ploemeur_-_Mairie.jpg",
-     "illus": 1
+     ]
     },
     {
      "label": "Autoroute A69",
