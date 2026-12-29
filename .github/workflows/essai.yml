@@ -1,0 +1,13 @@
+name: Essai météo
+on:
+  push:
+    branches: [essai-meteo]
+permissions:
+  contents: read
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 essai.py
