@@ -1,0 +1,250 @@
+{
+ "date": 1798540683,
+ "flux": [
+  {
+   "media": "franceinfo",
+   "flux": "https://www.franceinfo.fr/monde.rss",
+   "resultat": "HTTP 403",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "franceinfo",
+   "flux": "https://www.franceinfo.fr/titres.rss",
+   "resultat": "HTTP 403",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "franceinfo",
+   "flux": "https://www.franceinfo.fr/france.rss",
+   "resultat": "HTTP 403",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "Le Monde",
+   "flux": "https://www.lemonde.fr/rss/une.xml",
+   "resultat": "ok",
+   "articles": 16,
+   "photos": 16
+  },
+  {
+   "media": "Le Monde",
+   "flux": "https://www.lemonde.fr/international/rss_full.xml",
+   "resultat": "ok",
+   "articles": 20,
+   "photos": 20
+  },
+  {
+   "media": "Le Monde",
+   "flux": "https://www.lemonde.fr/societe/rss_full.xml",
+   "resultat": "ok",
+   "articles": 20,
+   "photos": 20
+  },
+  {
+   "media": "Le Monde",
+   "flux": "https://www.lemonde.fr/politique/rss_full.xml",
+   "resultat": "ok",
+   "articles": 20,
+   "photos": 20
+  },
+  {
+   "media": "Le Figaro",
+   "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
+   "resultat": "ok",
+   "articles": 20,
+   "photos": 19
+  },
+  {
+   "media": "Le Figaro",
+   "flux": "https://www.lefigaro.fr/rss/figaro_international.xml",
+   "resultat": "ok",
+   "articles": 19,
+   "photos": 19
+  },
+  {
+   "media": "Libération",
+   "flux": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+   "resultat": "ok",
+   "articles": 50,
+   "photos": 0
+  },
+  {
+   "media": "20 Minutes",
+   "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
+   "resultat": "ok",
+   "articles": 29,
+   "photos": 29
+  },
+  {
+   "media": "BFM",
+   "flux": "https://www.bfmtv.com/rss/news-24-7/",
+   "resultat": "ok",
+   "articles": 30,
+   "photos": 30
+  },
+  {
+   "media": "RFI",
+   "flux": "https://www.rfi.fr/fr/rss",
+   "resultat": "HTTP 403",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "France 24",
+   "flux": "https://www.france24.com/fr/rss",
+   "resultat": "HTTP 403",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "Euronews",
+   "flux": "https://fr.euronews.com/rss",
+   "resultat": "ok",
+   "articles": 50,
+   "photos": 0
+  },
+  {
+   "media": "Ouest-France",
+   "flux": "https://www.ouest-france.fr/rss/une",
+   "resultat": "HTTP 403",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "Le Parisien",
+   "flux": "https://feeds.leparisien.fr/leparisien/rss",
+   "resultat": "ok",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "Le HuffPost",
+   "flux": "https://www.huffingtonpost.fr/rss/all_headline.xml",
+   "resultat": "ok",
+   "articles": 20,
+   "photos": 20
+  },
+  {
+   "media": "Courrier international",
+   "flux": "https://www.courrierinternational.com/feed/all/rss.xml",
+   "resultat": "ok",
+   "articles": 20,
+   "photos": 20
+  },
+  {
+   "media": "Mediapart",
+   "flux": "https://www.mediapart.fr/articles/feed",
+   "resultat": "ok",
+   "articles": 10,
+   "photos": 10
+  },
+  {
+   "media": "Les Echos",
+   "flux": "https://services.lesechos.fr/rss/les-echos-monde.xml",
+   "resultat": "HTTP 403",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "La Croix",
+   "flux": "https://www.la-croix.com/RSS/UNIVERS",
+   "resultat": "ok",
+   "articles": 50,
+   "photos": 50
+  },
+  {
+   "media": "Le Point",
+   "flux": "https://www.lepoint.fr/rss.xml",
+   "resultat": "HTTP 404",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "L'Humanité",
+   "flux": "https://www.humanite.fr/feed",
+   "resultat": "ok",
+   "articles": 20,
+   "photos": 20
+  },
+  {
+   "media": "La Dépêche",
+   "flux": "https://www.ladepeche.fr/grand-sud/haute-garonne/toulouse/rss.xml",
+   "resultat": "HTTP 404",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "La Dépêche",
+   "flux": "https://www.ladepeche.fr/rss.xml",
+   "resultat": "ok",
+   "articles": 98,
+   "photos": 98
+  },
+  {
+   "media": "Actu.fr",
+   "flux": "https://actu.fr/toulouse/rss.xml",
+   "resultat": "ok",
+   "articles": 20,
+   "photos": 20
+  },
+  {
+   "media": "France 3 Régions",
+   "flux": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/rss",
+   "resultat": "HTTP 403",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "ICI",
+   "flux": "https://www.ici.fr/rss/occitanie/infos.xml",
+   "resultat": "HTTP 404",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "Le Journal Toulousain",
+   "flux": "https://www.lejournaltoulousain.fr/feed/",
+   "resultat": "ok",
+   "articles": 10,
+   "photos": 0
+  },
+  {
+   "media": "L'Opinion Indépendante",
+   "flux": "https://lopinion.com/feed",
+   "resultat": "HTTP 404",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "Google Actualités",
+   "flux": "https://news.google.com/rss?hl=fr&gl=FR&ceid=FR:fr",
+   "resultat": "ok",
+   "articles": 34,
+   "photos": 0
+  },
+  {
+   "media": "Google Actualités",
+   "flux": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=fr&gl=FR&ceid=FR:fr",
+   "resultat": "ok",
+   "articles": 67,
+   "photos": 0
+  },
+  {
+   "media": "Google Actualités",
+   "flux": "https://news.google.com/rss/headlines/section/topic/NATION?hl=fr&gl=FR&ceid=FR:fr",
+   "resultat": "ok",
+   "articles": 70,
+   "photos": 0
+  },
+  {
+   "media": "Google Actualités",
+   "flux": "https://news.google.com/rss/headlines/section/geo/Toulouse?hl=fr&gl=FR&ceid=FR:fr",
+   "resultat": "ok",
+   "articles": 69,
+   "photos": 0
+  }
+ ]
+}
