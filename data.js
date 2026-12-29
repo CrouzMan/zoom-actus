@@ -25,7 +25,8 @@ const EDITION={
        "at": 1798519170,
        "site": "lemonde.fr",
        "acc": 2,
-       "img": "https://img.lemde.fr/2026/12/28/1246/0/7475/3737/644/322/60/0/b22c4be_ftp-1-xzganwlyvs9k-afp-e3jd9nr.jpg"
+       "img": "https://img.lemde.fr/2026/12/28/1246/0/7475/3737/644/322/60/0/b22c4be_ftp-1-xzganwlyvs9k-afp-e3jd9nr.jpg",
+       "desc": "Tout en appelant au respect du droit international, Paris, Berlin et Londres se sont gardés de condamner explicitement, lundi, l’attaque menée par Washington contre La Havane. La Chine et la Russie ont, de leur côté, dénoncé…"
       },
       {
        "title": "Frappes américaines sur Cuba: repérages, planification, exécution... Le récit de l'attaque minute par minute",
@@ -99,7 +100,8 @@ const EDITION={
        "at": 1798524977,
        "site": "franceinfo.fr",
        "acc": 1,
-       "img": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg"
+       "img": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg",
+       "desc": "Les messages publiés sur Telegram par les deux parties ne détaillent ni les modalités de l'échange, ni les identités des personnes concernées."
       },
       {
        "title": "Guerre en Ukraine : Poutine présente ses excuses à la Finlande, échange de prisonniers, visite slovaque à Moscou… Le point sur la nuit",
@@ -116,7 +118,8 @@ const EDITION={
        "at": 1798525831,
        "site": "20minutes.fr",
        "acc": 1,
-       "img": "https://img.20mn.fr/U_age0n1TUGYXM_B9qTtCik/1200x768_un-immeuble-d-appartements-de-plusieurs-etages-est-endommage-par-une-frappe-de-drone-russe-dans-le-district-de-desnianskyi-a-kiev-en-ukraine-le-27-decembre-2026-un-drone-russe-a-frappe-le-batiment-residentiel-dimanche-soir-provoquant-des-incendies-dans-des-appartements-des-huitieme-10e-11e-et-12e-etages-qui-ont-ete-eteints-par-les-sauveteurs-trois-personnes-dont-un-enfant-ont-ete-blessees-lors-de-l-attaque-photo-de-hennadii-minchenko-ukrinform-uk-rinformagency-img-20261227-215649-credit-hennadii-minchenko-ukrinform-sipa-2612281221"
+       "img": "https://img.20mn.fr/U_age0n1TUGYXM_B9qTtCik/1200x768_un-immeuble-d-appartements-de-plusieurs-etages-est-endommage-par-une-frappe-de-drone-russe-dans-le-district-de-desnianskyi-a-kiev-en-ukraine-le-27-decembre-2026-un-drone-russe-a-frappe-le-batiment-residentiel-dimanche-soir-provoquant-des-incendies-dans-des-appartements-des-huitieme-10e-11e-et-12e-etages-qui-ont-ete-eteints-par-les-sauveteurs-trois-personnes-dont-un-enfant-ont-ete-blessees-lors-de-l-attaque-photo-de-hennadii-minchenko-ukrinform-uk-rinformagency-img-20261227-215649-credit-hennadii-minchenko-ukrinform-sipa-2612281221",
+       "desc": "Suivez avec nous les dernières informations concernant le conflit russo-ukrainien en ce mardi 29 décembre 2026"
       },
       {
        "title": "Guerre en Ukraine : la trêve de Noël n'aura été qu'une parenthèse éphémère",
@@ -125,7 +128,8 @@ const EDITION={
        "at": 1798373324,
        "site": "lesechos.fr",
        "acc": 2,
-       "img": "https://media.lesechos.com/api/v1/images/view/6b30ffd976f72f103f042e5e/640x360/0220141281671-web-tete.jpg"
+       "img": "https://media.lesechos.com/api/v1/images/view/6b30ffd976f72f103f042e5e/640x360/0220141281671-web-tete.jpg",
+       "desc": "La Russie a bombardé Kiev et d'autres régions dès la fin du cessez-le-feu négocié sous l'égide de Donald Trump. Vladimir Poutine a ordonné la mobilisation de 286.000 hommes l'an prochain."
       },
       {
        "title": "Guerre en Ukraine : une attaque de missiles russes peu après la fin de la trêve de Noël a fait au moins deux morts et des dizaines de blessés",
@@ -136,8 +140,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/We52DtfiJSps5rsUHmzlxtzG88Y/0x186:7326x4307/432x243/filters:format(jpg)/2026/12/29/6b33501c160e0698204954.jpg",
-     "credit": "franceinfo"
+     "img": "https://img.20mn.fr/U_age0n1TUGYXM_B9qTtCik/1200x768_un-immeuble-d-appartements-de-plusieurs-etages-est-endommage-par-une-frappe-de-drone-russe-dans-le-district-de-desnianskyi-a-kiev-en-ukraine-le-27-decembre-2026-un-drone-russe-a-frappe-le-batiment-residentiel-dimanche-soir-provoquant-des-incendies-dans-des-appartements-des-huitieme-10e-11e-et-12e-etages-qui-ont-ete-eteints-par-les-sauveteurs-trois-personnes-dont-un-enfant-ont-ete-blessees-lors-de-l-attaque-photo-de-hennadii-minchenko-ukrinform-uk-rinformagency-img-20261227-215649-credit-hennadii-minchenko-ukrinform-sipa-2612281221",
+     "credit": "20 Minutes"
     },
     {
      "label": "Missile en Finlande",
@@ -167,7 +171,8 @@ const EDITION={
        "at": 1798487483,
        "site": "rfi.fr",
        "acc": 1,
-       "img": "https://s.rfi.fr/media/display/55317724-02f6-11f2-bf46-b345180e84f4/w:1024/p:16x9/2026-12-28T190226Z-2137738708-RC25HPAVTP5U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-FINLAND-PUTIN.jpg"
+       "img": "https://s.rfi.fr/media/display/55317724-02f6-11f2-bf46-b345180e84f4/w:1024/p:16x9/2026-12-28T190226Z-2137738708-RC25HPAVTP5U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-FINLAND-PUTIN.jpg",
+       "desc": "Cinq jours après l'intrusion d'un missile de croisière russe chargé d'explosifs dans le ciel finlandais, le chef du Kremlin a appelé son homologue Alexander Stubb. Il a évoqué un problème technique, tandis qu'Helsinki dit avoir…"
       },
       {
        "title": "Missile russe abattu: Vladimir Poutine reconnaît une \"défaillance technique\" auprès de la Finlande",
@@ -176,7 +181,8 @@ const EDITION={
        "at": 1798473874,
        "site": "bfmtv.com",
        "acc": 1,
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9jvsRhc0ZRMHsb9h2j7wR99kkok=/0x0:1280x720/800x0/images/Missile-russe-abattu-en-Finlande-Vladimir-Poutine-reconnait-une-defaillance-technique-et-presente-ses-excuses-2408288.jpg"
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9jvsRhc0ZRMHsb9h2j7wR99kkok=/0x0:1280x720/800x0/images/Missile-russe-abattu-en-Finlande-Vladimir-Poutine-reconnait-une-defaillance-technique-et-presente-ses-excuses-2408288.jpg",
+       "desc": "Le président Vladimir Poutine a reconnu, lundi 28 décembre, la \"responsabilité\" de la Russie, dont un missile de croisière a pénétré dans l'espace aérien finlandais \"en raison d'une erreur technique\" avant d'y être abattu, lors…"
       },
       {
        "title": "Missile russe détruit en Finlande : Poutine reconnaît la «responsabilité» de la Russie et évoque une erreur technique",
@@ -193,7 +199,8 @@ const EDITION={
        "at": 1798481683,
        "site": "lesechos.fr",
        "acc": 2,
-       "img": "https://media.lesechos.com/api/v1/images/view/6b32a71ccca776e50f0713fc/640x360/0220168793496-web-tete.jpg"
+       "img": "https://media.lesechos.com/api/v1/images/view/6b32a71ccca776e50f0713fc/640x360/0220168793496-web-tete.jpg",
+       "desc": "Vladimir Poutine reconnaît qu'un missile russe a pénétré «par erreur» l'espace aérien de la Finlande la semaine dernière. Le président russe a exprimé ses regrets ce lundi lors d'une intervention télévisée."
       },
       {
        "title": "Vladimir Poutine admet une rare « défaillance » après l’explosion d’un missile russe en Finlande",
@@ -202,7 +209,8 @@ const EDITION={
        "at": 1798479846,
        "site": "huffingtonpost.fr",
        "acc": 1,
-       "img": "https://focus.huffingtonpost.fr/2026/12/28/165/0/4011/2256/0/0/60/0/f992692_upload-1-yci5cdelvhgb-afp-20261228-e3hg2qj-v1-highres-russiaslovakiadiplomacy.jpg"
+       "img": "https://focus.huffingtonpost.fr/2026/12/28/165/0/4011/2256/0/0/60/0/f992692_upload-1-yci5cdelvhgb-afp-20261228-e3hg2qj-v1-highres-russiaslovakiadiplomacy.jpg",
+       "desc": "Les présidents russe et finlandais se sont appelés, à l’initiative du Kremlin, après l’incursion d’un missile russe en Finlande."
       }
      ],
      "img": "https://s.rfi.fr/media/display/55317724-02f6-11f2-bf46-b345180e84f4/w:1024/p:16x9/2026-12-28T190226Z-2137738708-RC25HPAVTP5U-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-FINLAND-PUTIN.jpg",
@@ -228,7 +236,8 @@ const EDITION={
        "at": 1798524560,
        "site": "france24.com",
        "acc": 1,
-       "img": "https://s.france24.com/media/display/e94be21e-02dd-11f2-a509-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZE364-v1-MidRes-SudanEthiopiaConflict.jpg"
+       "img": "https://s.france24.com/media/display/e94be21e-02dd-11f2-a509-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZE364-v1-MidRes-SudanEthiopiaConflict.jpg",
+       "desc": "Qualifiée d'\"État agresseur\" par Khartoum, l'Éthiopie est accusée de servir de base arrière aux paramilitaires des Forces de soutien rapide (FSR) pour frapper l'armée soudanaise. Le Conseil de sécurité de l'ONU, qui s'est réuni…"
       },
       {
        "title": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
@@ -326,7 +335,8 @@ const EDITION={
        "at": 1798490991,
        "site": "france24.com",
        "acc": 1,
-       "img": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg"
+       "img": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
+       "desc": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé, lundi, que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l'attaque du 7 octobre 2023…"
       },
       {
        "title": "Gaza : 75.000 morts depuis le 7 octobre 2023",
@@ -529,7 +539,8 @@ const EDITION={
        "url": "https://fr.euronews.com/2026/12/28/allemagne-au-moins-un-mort-et-une-dizaine-de-disparus-apres-leffondrement-dun-immeuble-a-l",
        "at": 1798460971,
        "site": "fr.euronews.com",
-       "acc": 1
+       "acc": 1,
+       "desc": "Un important dispositif de secours est en cours pour rechercher des personnes piégées dans les décombres. Plusieurs victimes ont déjà été sauvées."
       }
      ],
      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/LEV_Rathaus_Galerie_2010.jpg/960px-LEV_Rathaus_Galerie_2010.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -573,7 +584,8 @@ const EDITION={
        "at": 1798488668,
        "site": "rfi.fr",
        "acc": 1,
-       "img": "https://s.rfi.fr/media/display/d642793c-02f9-11f2-8292-b345180e84f4/w:1024/p:16x9/2026-12-27T113734Z-274721190-RC20GPAFP3D1-RTRMADP-3-ISRAEL-PROTESTS-1.jpg"
+       "img": "https://s.rfi.fr/media/display/d642793c-02f9-11f2-8292-b345180e84f4/w:1024/p:16x9/2026-12-27T113734Z-274721190-RC20GPAFP3D1-RTRMADP-3-ISRAEL-PROTESTS-1.jpg",
+       "desc": "Après trois samedis de débordements à Tel-Aviv, le nouveau gouvernement israélien cherche la parade et veut identifier les responsables. Mais ministres et renseignement intérieur ne partagent pas la même analyse, et l'opposition…"
       },
       {
        "title": "À Tel-Aviv, une manifestation contre le gouvernement de Gadi Eisenkot dégénère, plusieurs policiers blessés",
@@ -663,7 +675,8 @@ const EDITION={
        "at": 1798441038,
        "site": "la-croix.com",
        "acc": 2,
-       "img": "https://i.la-croix.com/x/2026/12/28/2623126-le-president-elu-de-serbie-radomir-saicic-celebre-.jpg"
+       "img": "https://i.la-croix.com/x/2026/12/28/2623126-le-president-elu-de-serbie-radomir-saicic-celebre-.jpg",
+       "desc": "La Serbie a élu président Radomir Saicic dimanche 27 décembre. Le candidat de la Liste étudiante et professeur de chimie sans expérience politique a obtenu près de 85 % des voix."
       }
      ],
      "img": "https://i.la-croix.com/x/2026/12/28/2623126-le-president-elu-de-serbie-radomir-saicic-celebre-.jpg",
@@ -689,7 +702,8 @@ const EDITION={
        "at": 1798443577,
        "site": "lemonde.fr",
        "acc": 2,
-       "img": "https://img.lemde.fr/2026/12/28/181/0/6648/3324/644/322/60/0/cdd2a21_ftp-1-nzy5lrqxbpzo-08fa3fbb33aa430892dad80c4b7e4676-1-91ff2b8c113b4ba3aca58d4c7746a0dc.jpg"
+       "img": "https://img.lemde.fr/2026/12/28/181/0/6648/3324/644/322/60/0/cdd2a21_ftp-1-nzy5lrqxbpzo-08fa3fbb33aa430892dad80c4b7e4676-1-91ff2b8c113b4ba3aca58d4c7746a0dc.jpg",
+       "desc": "L’ancienne dirigeante de 79 ans, condamnée à mort par contumace pour crimes contre l’humanité dans son pays, affirme depuis plusieurs mois vouloir rentrer au Bangladesh. Elle est apparue publiquement à un poste-frontière pour la…"
       },
       {
        "title": "Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»",
@@ -698,7 +712,8 @@ const EDITION={
        "at": 1798475476,
        "site": "rfi.fr",
        "acc": 1,
-       "img": "https://s.rfi.fr/media/display/d55d8eb4-02d9-11f2-b850-c96e65c7c051/w:1024/p:16x9/2026-12-28T085318Z-1649671536-RC2WGPARC8OG-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg"
+       "img": "https://s.rfi.fr/media/display/d55d8eb4-02d9-11f2-b850-c96e65c7c051/w:1024/p:16x9/2026-12-28T085318Z-1649671536-RC2WGPARC8OG-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg",
+       "desc": "Refoulée lundi 28 décembre à la frontière indienne, l'ex-Première ministre Sheikh Hasina a échoué à regagner le Bangladesh, où elle a été condamnée à mort pour la répression sanglante du soulèvement de l'été 2024, qui a fait 1…"
       },
       {
        "title": "Bangladesh : les citoyens empêchent le retour de la dictatrice Sheikh Hasina",
@@ -991,10 +1006,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "credit": "NASA, Public domain, Wikimedia Commons",
-     "lien": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
-     "illus": 1
+     "img": "https://s.france24.com/media/display/6b9aa27c-0384-11f2-95d3-59ec80bf33d0/w:1024/p:16x9/AFP-20261227-E3GE363-v1-MidRes-InternationalSpaceStationAstronautsConductAnothe.jpg",
+     "credit": "France 24"
     }
    ]
   },
@@ -1021,7 +1034,8 @@ const EDITION={
        "at": 1798526036,
        "site": "lemonde.fr",
        "acc": 2,
-       "img": "https://img.lemde.fr/2026/12/28/546/0/7796/3898/644/322/60/0/9359a9c_ftp-1-urhx9jnepuj6-afp-e3h92g2.jpg"
+       "img": "https://img.lemde.fr/2026/12/28/546/0/7796/3898/644/322/60/0/9359a9c_ftp-1-urhx9jnepuj6-afp-e3h92g2.jpg",
+       "desc": "La jeune fille avait disparu, dans la nuit du 23 au 24 décembre, de son domicile de Bauzemont, un village proche de Nancy."
       },
       {
        "title": "Joy Valentin: l'autopsie du corps repêché a lieu ce mardi matin",
@@ -1053,7 +1067,8 @@ const EDITION={
        "url": "https://www.liberation.fr/societe/police-justice/disparition-de-joy-valentin-les-plongeurs-reprennent-leurs-recherches-20261228_ILWGNY6HJRHQDOMFID53FLTTQE/",
        "at": 1798479420,
        "site": "liberation.fr",
-       "acc": 2
+       "acc": 2,
+       "desc": "La jeune fille de 15 ans avait quitté le domicile familial à Bauzemont (Meurthe-et-Moselle) dans la nuit du 23 au 24 décembre. Les enquêteurs privilégient la piste de l’accident. Une autopsie du corps découvert ce lundi 28…"
       },
       {
        "title": "«Notre fille avait tant de rêves à réaliser» : après la «très probable» découverte du corps de Joy Valentin, l’hommage poignant de sa famille",
@@ -1062,7 +1077,8 @@ const EDITION={
        "at": 1798495790,
        "site": "lefigaro.fr",
        "acc": 2,
-       "img": "https://i.f1g.fr/media/cms/1280x720_crop/2026/12/28/33a43b7ab047fbf0092f2be56dd66d3c69b26154ab5eacf83047bb04ed2bd497.jpg"
+       "img": "https://i.f1g.fr/media/cms/1280x720_crop/2026/12/28/33a43b7ab047fbf0092f2be56dd66d3c69b26154ab5eacf83047bb04ed2bd497.jpg",
+       "desc": "RÉCIT - La mort quasi certaine de l’adolescente de 15 ans a laissé meurtri tout le village de Bauzemont, en Meurthe-et-Moselle. Si la piste accidentelle est privilégiée par les enquêteurs, certaines questions restent en suspens."
       }
      ],
      "img": "https://img.lemde.fr/2026/12/28/546/0/7796/3898/644/322/60/0/9359a9c_ftp-1-urhx9jnepuj6-afp-e3h92g2.jpg",
@@ -1153,7 +1169,8 @@ const EDITION={
        "at": 1798436670,
        "site": "lemonde.fr",
        "acc": 2,
-       "img": "https://img.lemde.fr/2026/12/17/377/0/3000/1500/644/322/60/0/bdd2b73_upload-1-dsee7hrincc0-asurp-hommagekolinka-107897.jpg"
+       "img": "https://img.lemde.fr/2026/12/17/377/0/3000/1500/644/322/60/0/bdd2b73_upload-1-dsee7hrincc0-asurp-hommagekolinka-107897.jpg",
+       "desc": "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle forme prendra » son engagement…"
       },
       {
        "title": "Présidentielle 2027 : Raphaël Glucksmann toujours en quête d’un sursaut pour dissiper l’ombre de François Hollande",
@@ -1177,7 +1194,8 @@ const EDITION={
        "url": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
        "at": 1798358400,
        "site": "liberation.fr",
-       "acc": 2
+       "acc": 2,
+       "desc": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027."
       },
       {
        "title": "Présidentielle 2027 : \"Je ne peux pas rester spectateur de ce qui se prépare aujourd’hui\" François Hollande laisse encore planer le doute sur sa candidature",
@@ -1186,7 +1204,8 @@ const EDITION={
        "at": 1798449540,
        "site": "ladepeche.fr",
        "acc": 2,
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b322584afb38f9ab00f30e1/standard/image.jpg?v=1"
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b322584afb38f9ab00f30e1/standard/image.jpg?v=1",
+       "desc": "Dans le podcast politique de Paris Match, Contrechamp, François Hollande continue d'entretenir le flou sur la place qu'il prendra pour la présidentielle. Même s'il affirme être \"en réserve de la République\", l'ancien..."
       },
       {
        "title": "Clip IA de François Hollande: \"Je trouve que c'est bien d'avoir quelqu'un de connu qui fait parler de notre camp\", estime Romain Eskenazi, député Socialistes et apparentés",
@@ -1236,7 +1255,8 @@ const EDITION={
        "at": 1798394948,
        "site": "lemonde.fr",
        "acc": 2,
-       "img": "https://img.lemde.fr/2024/10/24/187/0/2250/1125/644/322/60/0/d05c97a_1729786778834-frame-161.jpg"
+       "img": "https://img.lemde.fr/2024/10/24/187/0/2250/1125/644/322/60/0/d05c97a_1729786778834-frame-161.jpg",
+       "desc": "La fillette, qui était accompagnée de ses grands-parents et qui est originaire de Lunel, est tombée sur les rails du manège, alors que ce dernier était en fonctionnement, a précisé le maire de la Grande-Motte, Stéphan Rossignol."
       },
       {
        "title": "Fillette morte dans un accident de manège à La Grande-Motte : conception, contrôles… Sommes-nous vraiment en sécurité dans ces attractions",
@@ -1253,7 +1273,8 @@ const EDITION={
        "at": 1798480020,
        "site": "20minutes.fr",
        "acc": 1,
-       "img": "https://img.20mn.fr/Ec5DFwyzSmyvAVY_CEqezyk/1200x768_un-manege-de-chenille-le-meme-type-de-structure-dans-laquelle-la-fillette-etait-dimanche-a-la-grande-motte"
+       "img": "https://img.20mn.fr/Ec5DFwyzSmyvAVY_CEqezyk/1200x768_un-manege-de-chenille-le-meme-type-de-structure-dans-laquelle-la-fillette-etait-dimanche-a-la-grande-motte",
+       "desc": "Après la mort d’une fillette de 6 ans tombée d’une attraction dimanche à La Grande-Motte, dans l’Hérault, un spécialiste du contrôle des manèges répond à « 20 Minutes »"
       },
       {
        "title": "\"Ça aurait pu nous arriver\" : la mort d'une fillette à La Grande Motte pose à nouveau la question de la sécurité sur les manèges",
@@ -1287,7 +1308,8 @@ const EDITION={
        "at": 1798521854,
        "site": "franceinfo.fr",
        "acc": 1,
-       "img": "https://www.franceinfo.fr/pictures/EjMeGt3Rw7BmtNQoTzvA3j0Pgy0/0x246:4926x3015/432x243/filters:format(jpg)/2022/02/12/phpgONJCN.jpg"
+       "img": "https://www.franceinfo.fr/pictures/EjMeGt3Rw7BmtNQoTzvA3j0Pgy0/0x246:4926x3015/432x243/filters:format(jpg)/2022/02/12/phpgONJCN.jpg",
+       "desc": "Le bracelet électronique de Mouez Kattoursi, condamné à 12 ans de prison pour trafic de stupéfiants en récidive, ne fonctionne plus depuis la soirée du 24 décembre."
       },
       {
        "title": "Le narcotrafiquant Mouez Kattoursi, remis en liberté suite à une erreur des magistrats, a disparu depuis le 24 décembre",
@@ -1322,8 +1344,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/EjMeGt3Rw7BmtNQoTzvA3j0Pgy0/0x246:4926x3015/432x243/filters:format(jpg)/2022/02/12/phpgONJCN.jpg",
-     "credit": "franceinfo"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Y3ENjeQNsezFPZZzjn41PdtYpZY=/0x0:1280x720/800x0/images/Libere-de-prison-en-raison-d-une-erreur-le-narcotrafiquant-Mouez-Kattoursi-est-introuvable-depuis-quasiment-une-semaine-2408335.jpg",
+     "credit": "BFM"
     },
     {
      "label": "1er janvier 2027",
@@ -1452,8 +1474,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjRiOGQxMTE1N2NhOTdmZDA5YWFhOTYyOTMzOWYwYWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0c6b2224b04d61586ee1e27e3b63666580a165f7803d0edfd09a3bc6b2a89572",
-     "credit": "Ouest-France"
+     "img": "https://img.20mn.fr/xZFvr4_dSxGJct6SBo3K8yk/1200x768_28-decembre-2026-brooklyn-new-york-etats-unis-new-york-new-york-27-decembre-2026-un-nord-est-a-frappe-14-etats-de-l-est-et-washington-d-c-4-pouces-de-pluie-le-long-de-l-autoroute-95-des-rafales-de-40-a-60-mph-sur-un-sol-deja-trempe-par-la-tempete-de-la-semaine-derniere-image-de-credit-bruce-cotler-zuma-press-wire-20261228-faf-ct2-005-zeus-2612290053",
+     "credit": "20 Minutes"
     },
     {
      "label": "Médicaments",
@@ -1614,7 +1636,8 @@ const EDITION={
        "at": 1798455415,
        "site": "franceinfo.fr",
        "acc": 1,
-       "img": "https://www.franceinfo.fr/pictures/64hAiRHFS1oG__3kHgKsoNllipc/0x460:5000x3272/432x243/filters:format(jpg)/2026/12/28/6b32403aceb6b093866061.jpg"
+       "img": "https://www.franceinfo.fr/pictures/64hAiRHFS1oG__3kHgKsoNllipc/0x460:5000x3272/432x243/filters:format(jpg)/2026/12/28/6b32403aceb6b093866061.jpg",
+       "desc": "Le nouveau foyer a été confirmé par des analyses, alors que la ministre de l'Agriculture venait d'annoncer que la France ne comptait \"plus aucun foyer de grippe aviaire dans ses élevages de volailles\"."
       },
       {
        "title": "Grippe aviaire : pourquoi la France a déjà perdu son \"statut indemne\"",
@@ -1649,8 +1672,8 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/64hAiRHFS1oG__3kHgKsoNllipc/0x460:5000x3272/432x243/filters:format(jpg)/2026/12/28/6b32403aceb6b093866061.jpg",
-     "credit": "franceinfo"
+     "img": "https://i.la-croix.com/x/2026/12/28/2623371-un-nouveau-foyer-de-grippe-aviaire-a-ete-detecte-a.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Drame en Bretagne",
@@ -1819,7 +1842,8 @@ const EDITION={
        "at": 1798444710,
        "site": "mediapart.fr",
        "acc": 2,
-       "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-trappes-la-marche-contre-le-racisme-s-acheve-par-un-hommage-pengo-bossio-wangi.jpg"
+       "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-trappes-la-marche-contre-le-racisme-s-acheve-par-un-hommage-pengo-bossio-wangi.jpg",
+       "desc": "Pour sa dernière étape, la marche pour le vivre-ensemble partie de Marseille il y a plus d’un mois en réaction à l’attentat raciste dans les Yvelines a été accueillie à Trappes dimanche 27 décembre. L’occasion de rendre hommage à…"
       },
       {
        "title": "\"Comprendre que le vivre-ensemble est primordial\" : 800 km plus tard, la marche contre le racisme est arrivée à Trappes",
@@ -1828,7 +1852,8 @@ const EDITION={
        "at": 1798407648,
        "site": "franceinfo.fr",
        "acc": 1,
-       "img": "https://www.franceinfo.fr/pictures/rZefDucQENy-1XPcX4JM1w9lQx0/0x98:1359x863/432x243/filters:format(jpg)/2026/12/27/6b3183c78e119580598366.jpg"
+       "img": "https://www.franceinfo.fr/pictures/rZefDucQENy-1XPcX4JM1w9lQx0/0x98:1359x863/432x243/filters:format(jpg)/2026/12/27/6b3183c78e119580598366.jpg",
+       "desc": "Ils sont partis de Marseille le 23 novembre et ont traversé la France à pied pour exprimer leur refus de la haine raciste après l'attentat de Trappes. Les marcheurs sont arrivés dans les Yvelines, dimanche 27 décembre dans la…"
       },
       {
        "title": "« On a découvert une autre France » : après un mois à sillonner le pays, la marche pour le vivre-ensemble est arrivée à Trappes",
@@ -1837,7 +1862,8 @@ const EDITION={
        "at": 1798393293,
        "site": "la-croix.com",
        "acc": 2,
-       "img": "https://i.la-croix.com/x/2026/12/27/2622906-la-marche-citoyenne-partie-de-marseille-doit-rejoi.jpeg"
+       "img": "https://i.la-croix.com/x/2026/12/27/2622906-la-marche-citoyenne-partie-de-marseille-doit-rejoi.jpeg",
+       "desc": "La marche citoyenne partie de Marseille à la fin du mois de novembre devait rallier Trappes dimanche 27 décembre après une étape à La Verrière, deux mois après l’attentat raciste qui a coûté la vie à Pengo Bossio Wangi."
       }
      ],
      "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/28/261228-img-trappes-la-marche-contre-le-racisme-s-acheve-par-un-hommage-pengo-bossio-wangi.jpg",
@@ -1885,7 +1911,8 @@ const EDITION={
        "url": "https://www.liberation.fr/societe/police-justice/serie-de-cyberattaques-les-francs-macons-de-la-grande-loge-de-france-a-leur-tour-victimes-dun-piratage-20261228_YRXVBXGMKJCRHMNDQT7MN62HAE/",
        "at": 1798477079,
        "site": "liberation.fr",
-       "acc": 2
+       "acc": 2,
+       "desc": "Le groupe LunarisSec revendique l’accès à quelque 37 000 documents sur lesquels figurent notamment des données personnelles. L’obédience maçonnique confirme mais ne communique pas sur l’ampleur exacte du piratage."
       },
       {
        "title": "Piratage du Grand Orient de France : un jeune homme soupçonné de faire partie de l’« Akatsuki cyber team » sera jugé en janvier",
@@ -1904,8 +1931,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/463674feed2765453404ee357f09ce03d59eb5c77d255f72c7d10a5b3a50fb22.jpg",
-     "credit": "Le Figaro"
+     "img": "https://img.20mn.fr/SG_nUcSNTkiwCVUBZ43h3yk/1200x768_illustration-photographique-taxes-foncieres-2026-allilimages-l1030288-credit-mourad-allili-sipa-2610081535",
+     "credit": "20 Minutes"
     }
    ]
   },
@@ -1932,7 +1959,8 @@ const EDITION={
        "at": 1798391126,
        "site": "actu.fr",
        "acc": 0,
-       "img": "https://static.actu.fr/uploads/2026/11/img-8456-1024x557.jpg"
+       "img": "https://static.actu.fr/uploads/2026/11/img-8456-1024x557.jpg",
+       "desc": "Plusieurs fois le théâtre de coups de feux cette année, le quartier d'Empalot à Toulouse a une nouvelle fois vu éclater une fusillade ce dimanche 27 décembre 2026 à la mi-journée."
       },
       {
        "title": "Nouvelle fusillade dans la cité d'Empalot à Toulouse : un homme criblé de balles, une femme blessée par un ricochet et des tireurs en fuite",
@@ -1957,7 +1985,8 @@ const EDITION={
        "at": 1798460217,
        "site": "france3-regions.franceinfo.fr",
        "acc": 1,
-       "img": "https://france3-regions.franceinfo.fr/image/SX8XmWB93EPk8y64acoQVlMiKic/930x620/filters:format(webp)/regions/2026/12/28/6b32512756207075223547.jpg"
+       "img": "https://france3-regions.franceinfo.fr/image/SX8XmWB93EPk8y64acoQVlMiKic/930x620/filters:format(webp)/regions/2026/12/28/6b32512756207075223547.jpg",
+       "desc": "Une nouvelle fusillade, la troisième en quatre jours, a secoué le quartier Empalot à Toulouse. Ce dimanche, des individus à scooter ont ouvert le feu près d'un point de deal, blessant un jeune homme d'une vingtaine d'années, mais…"
       }
      ],
      "img": "https://static.actu.fr/uploads/2026/11/img-8456-1024x557.jpg",
@@ -1982,7 +2011,8 @@ const EDITION={
        "at": 1798472400,
        "site": "ladepeche.fr",
        "acc": 2,
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3272d8eb06987d2e0d4201/standard/image.jpg?v=1"
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3272d8eb06987d2e0d4201/standard/image.jpg?v=1",
+       "desc": "Épidémies hivernales, médecins en congés : la première semaine des vacances de Noël s'est terminée par un record d'appels au 15. Samedi 26 décembre, le centre de réception des appels du SAMU de Haute-Garonne a reçu 2..."
       },
       {
        "title": "\"Ce week-end, ça a été plus de 100 appels par heure\" : Vincent Bounes, directeur du Samu de la Haute-Garonne",
@@ -2007,7 +2037,8 @@ const EDITION={
        "at": 1798455445,
        "site": "france3-regions.franceinfo.fr",
        "acc": 1,
-       "img": "https://france3-regions.franceinfo.fr/image/EsFQ4IfsMvYdK34Sy06VOFFHVr0/930x620/filters:format(webp)/regions/2026/12/28/6b3228b7851e4485085997.jpg"
+       "img": "https://france3-regions.franceinfo.fr/image/EsFQ4IfsMvYdK34Sy06VOFFHVr0/930x620/filters:format(webp)/regions/2026/12/28/6b3228b7851e4485085997.jpg",
+       "desc": "Le SAMU de Toulouse enregistre des records d'appels en cette fin d'année. Entre peur de passer à côté d'une véritable urgence et stress face à la surcharge de travail, le service est sur la corde raide. Un phénomène qui…"
       },
       {
        "title": "\"On n’a plus les moyens de se soigner en France\" : le cri d’alarme du directeur du Samu 31 face à un système de santé à bout de souffle",
@@ -2048,7 +2079,8 @@ const EDITION={
        "at": 1798438086,
        "site": "actu.fr",
        "acc": 0,
-       "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg"
+       "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg",
+       "desc": "De nombreuses nouveautés vont arriver chez Tisséo en 2027. Métro prolongé, tram express, arrêt de la navette et hausse des tarifs : voici les grands changements qui vous attendent."
       }
      ],
      "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg",
@@ -2073,7 +2105,8 @@ const EDITION={
        "at": 1798487820,
        "site": "ladepeche.fr",
        "acc": 2,
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b32bda27284ba058b0dc18e/standard/image.jpg?v=1"
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b32bda27284ba058b0dc18e/standard/image.jpg?v=1",
+       "desc": "Dans la nuit du 24 au 25 décembre dernier, un incendie criminel a visé le bâtiment abritant, notamment, la police municipale de Saint-Lys, près de Toulouse. Alertés par le bruit, ce sont des riverains qui ont maîtrisé..."
       },
       {
        "title": "\"Attaque délibérée contre un bâtiment public\" : un incendie criminel dans une commune tranquille près de Toulouse",
@@ -2082,7 +2115,8 @@ const EDITION={
        "at": 1798479032,
        "site": "actu.fr",
        "acc": 0,
-       "img": "https://static.actu.fr/uploads/2026/12/capture-decran-2026-12-28-181930-1024x557.png"
+       "img": "https://static.actu.fr/uploads/2026/12/capture-decran-2026-12-28-181930-1024x557.png",
+       "desc": "Jeudi 24 décembre, vers 22h30, un incendie a été enregistré à Saint-Lys, à l'ouest de Toulouse. Il a touché l'entrée d'un bâtiment municipal qui abrite notamment la police."
       }
      ],
      "img": "https://images.ladepeche.fr/api/v1/images/view/6b32bda27284ba058b0dc18e/standard/image.jpg?v=1",
@@ -2107,7 +2141,8 @@ const EDITION={
        "at": 1798521241,
        "site": "actu.fr",
        "acc": 0,
-       "img": "https://static.actu.fr/uploads/2026/12/usine-lafarge-martres-tolosane-1024x557.jpg"
+       "img": "https://static.actu.fr/uploads/2026/12/usine-lafarge-martres-tolosane-1024x557.jpg",
+       "desc": "La Préfecture de Haute-Garonne a accordé un permis exclusif de recherches dans le cadre d'un projet de captage et stockage de CO2 dans le département. Une première étape."
       }
      ],
      "img": "https://static.actu.fr/uploads/2026/12/usine-lafarge-martres-tolosane-1024x557.jpg",
@@ -2129,7 +2164,8 @@ const EDITION={
        "at": 1798525587,
        "site": "actu.fr",
        "acc": 0,
-       "img": "https://static.actu.fr/uploads/2025/10/canalisation-gaz-rouen-grdf-pompiers-1024x557.jpg"
+       "img": "https://static.actu.fr/uploads/2025/10/canalisation-gaz-rouen-grdf-pompiers-1024x557.jpg",
+       "desc": "Une famille de cinq personnes a été prise en charge rue du Férétra à Toulouse, tard ce lundi 28 décembre 2026, après le déclenchement d'un détecteur de monoxyde de carbone."
       }
      ],
      "img": "https://static.actu.fr/uploads/2025/10/canalisation-gaz-rouen-grdf-pompiers-1024x557.jpg",
@@ -2188,7 +2224,8 @@ const EDITION={
        "at": 1798524722,
        "site": "actu.fr",
        "acc": 0,
-       "img": "https://static.actu.fr/uploads/2026/12/passerelle-sept-deniers-toulouse-hdz-arcadis-on-960x517-1-1024x557.jpg"
+       "img": "https://static.actu.fr/uploads/2026/12/passerelle-sept-deniers-toulouse-hdz-arcadis-on-960x517-1-1024x557.jpg",
+       "desc": "Le projet de passerelle prévu pour franchir le canal latéral pourrait-il être remis à plus tard ? Au vu des dernières annonces, le Stade Toulousain met gentiment la pression."
       }
      ],
      "img": "https://static.actu.fr/uploads/2026/12/passerelle-sept-deniers-toulouse-hdz-arcadis-on-960x517-1-1024x557.jpg",
@@ -2229,7 +2266,8 @@ const EDITION={
        "at": 1798438086,
        "site": "actu.fr",
        "acc": 0,
-       "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg"
+       "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg",
+       "desc": "De nombreuses nouveautés vont arriver chez Tisséo en 2027. Métro prolongé, tram express, arrêt de la navette et hausse des tarifs : voici les grands changements qui vous attendent."
       },
       {
        "title": "Réveillon du 31 décembre à Toulouse : le métro roulera toute la nuit, le dernier tram partira à 2h20",
@@ -2275,7 +2313,8 @@ const EDITION={
        "at": 1798476120,
        "site": "ladepeche.fr",
        "acc": 2,
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b328f8824fde9857e050af3/standard/image.jpg?v=1"
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b328f8824fde9857e050af3/standard/image.jpg?v=1",
+       "desc": "Avec son célèbre pont rouge et ses paysages inspirés du Japon, il compte parmi les décors les plus photographiés de la Ville rose. Mais les visiteurs vont devoir se montrer patients : ce lieu emblématique de Toulouse..."
       }
      ],
      "img": "https://images.ladepeche.fr/api/v1/images/view/6b328f8824fde9857e050af3/standard/image.jpg?v=1",

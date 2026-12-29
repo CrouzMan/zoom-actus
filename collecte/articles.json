@@ -1,6 +1,482 @@
 {
-"date": 1798548188,
+"date": 1798550659,
 "articles": [
+{
+"titre": "Ariana Grande dépasse les 130 millions d'auditeurs mensuels sur Spotify, un record pour une artiste féminine",
+"media": "BFM",
+"zone": "",
+"date": 1798550568,
+"lien": "https://www.bfmtv.com/culture/musique/ariana-grande-depasse-les-130-millions-d-auditeurs-mensuels-sur-spotify-un-record-pour-une-artiste-feminine_AN-202612290299.html",
+"google": false,
+"desc": "Depuis le 25 décembre, la chanteuse américaine a franchi le seuil des 130 millions d'auditeurs mensuels sur Spotify, devenant la première artiste féminine à atteindre ce cap sur la plateforme de streaming.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BgJlAHlOekZstfVgjGDsjRAUQho=/0x0:1024x576/800x0/images/Ariana-Grande-2328035.jpg"
+},
+{
+"titre": "Capturé par Google Street View, le cliché d'un sexagénaire nu sur son balcon devient viral sur les réseaux sociaux",
+"media": "BFM",
+"zone": "",
+"date": 1798550341,
+"lien": "https://www.bfmtv.com/tech/google/capture-par-google-street-view-le-cliche-d-un-sexagenaire-nu-sur-son-balcon-devient-viral-sur-les-reseaux-sociaux_AN-202612290298.html",
+"google": false,
+"desc": "Pris en photo dans son plus simple appareil par Google Street View, un homme de 61 ans a récemment découvert qu'un cliché de lui circulait sur les réseaux sociaux depuis quelques jours.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/LkQEEXSyasLWUZA0E4be5oPR5z0=/3x123:1139x762/800x0/images/Homme-nu-Google-Street-View-2408340.jpg"
+},
+{
+"titre": "Guerre en Ukraine : à Kiev, la cathédrale de la Dormition panse ses plaies",
+"media": "La Croix",
+"zone": "",
+"date": 1798550317,
+"lien": "https://www.la-croix.com/religion/guerre-en-ukraine-a-kiev-la-cathedrale-de-la-dormition-panse-ses-plaies-20261229",
+"google": false,
+"desc": "Le 15 juin 2026, un drone russe avait frappé la cathédrale de la Dormition, joyau de la laure de Kiev, détruisant 85 % de la toiture. Six mois après, les travaux de restauration avancent, pour un chantier estimé à 15 millions d’euros.",
+"img": "https://i.la-croix.com/x/2026/12/28/2623538-des-agents-reparent-le-toit-de-la-cathedrale-de-la.jpg"
+},
+{
+"titre": "«Retourne en Afrique» : Paul Pogba révèle avoir récemment subi du racisme en Italie",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798550214,
+"lien": "https://www.lefigaro.fr/sports/football/retourne-en-afrique-paul-pogba-revele-avoir-recemment-subi-du-racisme-en-italie-20261229",
+"google": false,
+"desc": "L’ancienne gloire du football français, sans club après avoir été libérée de son contrat par l’AS Monaco cet été, a confié avoir été victime de racisme sur une aire d’autoroute italienne.",
+"img": "https://i.f1g.fr/media/cms/2848x1601_crop/2026/12/29/ef964a179aa740c965080154880db296c7641ec7f4f65ca7303c2e16cb72beed.JPG"
+},
+{
+"titre": "Côtes-d’Armor : deux hommes interpellés après la profanation d'une église et d’un cimetière",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798550171,
+"lien": "https://www.lefigaro.fr/faits-divers/cotes-d-armor-deux-hommes-interpelles-apres-la-profanation-d-une-eglise-et-d-un-cimetiere-20261229",
+"google": false,
+"desc": "Deux hommes ont été interpellés mardi 29 décembre au lendemain de la profanation de l’église et du cimetière de Plérin, près de Saint-Brieuc dans les Côtes-d’Armor. Les suspects ne prennent la fuite à l’arrivée des employés des pompes funèbres.",
+"img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/fac177968dc1633853f810cac953997a200ed0600132169e65dd1715aff967e8.JPG"
+},
+{
+"titre": "Cyberattaque : On retrouve quoi dans les données cadastrales, dont le site a été piraté ?",
+"media": "20 Minutes",
+"zone": "",
+"date": 1798550129,
+"lien": "https://www.20minutes.fr/societe/4272544-20261229-cyberattaque-retrouve-quoi-donnees-cadastrales-dont-site-pirate?at_medium=display&at_campaign=149",
+"google": false,
+"desc": "Bercy a annoncé le vol de données du service de consultation du plan cadastrale durant Noël. Mais qu’est-ce que cette fuite implique ? Ces quoi ces données volées ? « 20 Minutes » fait le point",
+"img": "https://img.20mn.fr/SG_nUcSNTkiwCVUBZ43h3yk/1200x768_illustration-photographique-taxes-foncieres-2026-allilimages-l1030288-credit-mourad-allili-sipa-2610081535"
+},
+{
+"titre": "La qualité du service n'est pas au niveau: les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés en 2027",
+"media": "BFM",
+"zone": "",
+"date": 1798550043,
+"lien": "https://www.bfmtv.com/economie/entreprises/transports/la-qualite-du-service-n-est-pas-au-niveau-les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027_AD-202612290295.html",
+"google": false,
+"desc": "\"La qualité de service\" sur les lignes Paris-Clemont-Ferrand et Paris-Orléans-Limoges-Toulouse \"bien qu'en cours d'amélioration, nécessite encore des efforts\", a reconnu le ministre des Transports Philippe Tabarot.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XxCf7H4iVDtgnm0MSicsNdnJOc8=/0x104:2048x1256/800x0/images/Logo-de-la-SNCF-2352349.jpg"
+},
+{
+"titre": "EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonné après l’attaque",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798550042,
+"lien": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
+"google": false,
+"desc": "Manuel Cuesta, âgé de 63 ans, a été interpellé par des agents de la sécurité d’État à son domicile d’Alamar, à l’est de la capitale.",
+"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/b74abfd949f3d39b9e19caabf45ab3837db8ec5cf66bbc355090fb334ac528a4.jpg"
+},
+{
+"titre": "Le pape Léon XIV a adopté Max, un chien chow-chow qui va vivre au Vatican",
+"media": "20 Minutes",
+"zone": "",
+"date": 1798550030,
+"lien": "https://www.20minutes.fr/monde/4272582-20261229-pape-leon-xiv-adopte-max-chien-chow-chow-va-vivre-vatican?at_medium=display&at_campaign=149",
+"google": false,
+"desc": "Le Vatican compte désormais un chow-chow parmi ses habitants. Bien que l’animal de compagnie ait été offert au pape Léon XIV, il n’est pas son chien personnel",
+"img": "https://img.20mn.fr/XbsvuUFERc-vTIurBoyPYCk/1200x768_cette-photographie-prise-et-publiee-le-29-decembre-2026-par-vatican-media-montre-un-chow-chow-age-de-six-mois-nomme-max-un-cadeau-anonyme-destine-au-pape-leon-xiv-au-vatican-autre-rupture-avec-la-tradition-le-pape-leon-xiv-a-un-nouveau-chien-de-compagnie-un-chiot-blanc-moelleux-qui-lui-a-ete-offert-ces-dernieres-semaines-ont-rapporte-les-medias-italiens-le-dirigeant-des-1-4-milliard-de-catholiques-du-monde-a-accueilli-le-chien-comme-un-petit-ami-special-selon-le-rapport-original-de-tg5-le-chien-vit-dans-le-palais-apostolique-du-vatican-avec-le-pape-et-son-personnel-a-t-on-precise-photo-de-handout-vatican-media-afp-reserve-a-un-usage-editorial-mention-obligatoire-afp-photo-vatican-media-aucun-marketing-aucune-campagne-publicitaire-distribue-en-tant-que-service-aux-clients"
+},
+{
+"titre": "À seulement 11 ans, il prend la tête du bouddhisme tibétain en Mongolie",
+"media": "Euronews",
+"zone": "I",
+"date": 1798549981,
+"lien": "https://fr.euronews.com/2026/12/29/a-seulement-11-ans-il-prend-la-tete-du-bouddhisme-tibetain-en-mongolie",
+"google": false,
+"desc": "Le Bogd est la plus haute autorité du bouddhisme tibétain en Mongolie, principale religion du pays. Sa désignation est régulièrement source de tensions géopolitiques entre Pékin et le dalaï-lama."
+},
+{
+"titre": "DIRECT. Présidentielle 2027 : Emmanuel Macron s'apprête à faire son bilan devant les Français pour ses derniers vœux : \"Je serai, jusqu’à la dernière seconde, au travail\"",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798549941,
+"lien": "https://www.ladepeche.fr/2026/12/29/direct-presidentielle-2027-emmanuel-macron-sapprete-a-faire-son-bilan-devant-les-francais-pour-ses-derniers-voeux-je-serai-jusqua-la-derniere-seconde-13723634.php",
+"google": false,
+"desc": "Retrouvez dans ce live les dernières informations de la campagne de la présidentielle 2027 de ce mardi 29 décembre 2026 sur ladepeche.fr",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b336026941276285c045a58/standard/image.jpg?v=1"
+},
+{
+"titre": "Aux obsèques de Jacques Peyrat, un dernier hommage rendu à l'ancien maire de Nice",
+"media": "BFM",
+"zone": "",
+"date": 1798549833,
+"lien": "https://www.bfmtv.com/cote-d-azur/au-obseques-de-jacques-peyrat-un-dernier-hommage-rendu-a-l-ancien-maire-de-nice_AV-202612290294.html",
+"google": false,
+"desc": "De nombreuses personnalités politiques ont assisté, ce mardi 29 décembre, aux obsèques de Jacques Peyrat, l'ancien maire de Nice mort le 20 décembre dernier.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/b6vygDIUEavI3wVp1PjCVG44Dq4=/0x0:1920x1080/800x0/images/Les-obseques-de-Jacques-Peyrat-ont-eu-lieu-mardi-29-decembre-2408339.jpg"
+},
+{
+"titre": "Après l’attaque des États-Unis, Cuba n’a que des options très limitées pour une éventuelle riposte",
+"media": "Le HuffPost",
+"zone": "",
+"date": 1798549735,
+"lien": "https://www.huffingtonpost.fr/international/article/apres-l-attaque-des-etats-unis-cuba-n-a-que-des-options-tres-limitees-pour-une-eventuelle-riposte_380197.html",
+"google": false,
+"desc": "Sans véritable allié et sans arsenal militaire suffisant, l’île des Caraïbes n’est pas en mesure de riposter contre son voisin.",
+"img": "https://focus.huffingtonpost.fr/2026/12/29/249/0/4664/2623/0/0/60/0/86ab9f2_upload-1-pnjom50o8mbv-afp-20261228-e3jy774-v2-highres-cubausconflictattackprotest.jpg"
+},
+{
+"titre": "Nouvelle augmentation du prix des cigarettes au 1er janvier 2027",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798549711,
+"lien": "https://www.ouest-france.fr/economie/budget/nouvelle-augmentation-du-prix-des-cigarettes-au-1er-janvier-2027-4bb673c0-0387-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Les hausses peuvent atteindre 1,40 € par paquet, notamment pour les marques premium comme Sterling SuperKing. Le gouvernement prévoit via son programme national de lutte contre le tabagisme un prix minimum de 13 € pour un paquet en 2027. La Confédération des buralistes s’inquiète d’un écart croissant avec les pays voisins, ce qui pourrait favoriser le trafic et la contrefaçon.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmVjYWM5NWMzMTE3MTQ0NjNkYTc1N2Y5NmFmYzEzZDI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=fc9c78728f508ce9f4e707a483a19d88d4ee5a64126218e66cfcae6c5923410a"
+},
+{
+"titre": "DIRECT. Frappe américaines sur Cuba : l'île sous la menace de nouvelles frappes de Donald Trump, le Conseil de sécurité des Nations unies se réunit en urgence ce mardi",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798549695,
+"lien": "https://www.ladepeche.fr/2026/12/29/direct-frappe-americaines-sur-cuba-lile-sous-la-menace-de-nouvelles-frappes-de-donald-trump-le-conseil-de-securite-des-nations-unies-se-reunit-en-13723607.php",
+"google": false,
+"desc": "Retrouvez dans ce live du mardi 29 décembre 2026 les actualités concernant la situation de crise à Cuba.",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b33551fa40cdf84550647ac/standard/image.png?v=1"
+},
+{
+"titre": "Cuba : une vraie menace pour les États-Unis ?",
+"media": "France 24",
+"zone": "I",
+"date": 1798549695,
+"lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-une-vraie-menace-pour-les-%C3%A9tats-unis",
+"google": false,
+"desc": "Des frappes des États-Unis ont touché le port de La Havane, à Cuba, ce lundi 28 décembre. Donald Trump dit avoir voulu viser des drones et d'autres armes destinés à attaquer les États-Unis. Y avait-il, comme il l'avance, un réel risque pour Washington ? Nous en parlons avec notre grand reporter James André.",
+"img": "https://s.france24.com/media/display/3f3c0064-0379-11f2-a0df-dda51d11c6f2/w:1024/p:16x9/FR-20261229-110243-111034-CS.jpg"
+},
+{
+"titre": "EN DIRECT – Frappes américaines sur Cuba : après la réaction de Macron, des députés de gauche demandent au gouvernement de s’expliquer",
+"media": "Libération",
+"zone": "",
+"date": 1798549680,
+"lien": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/",
+"google": false,
+"desc": "Le président avait déploré lundi 28 décembre une action militaire menée «en violation du droit international», appelant Washington à faire «preuve de retenue». Une réaction jugée insuffisante par plusieurs partis politiques français."
+},
+{
+"titre": "Leur entente illicite aura duré 25 ans: un interminable cartel des câbles électriques sanctionné en Italie",
+"media": "BFM",
+"zone": "",
+"date": 1798549669,
+"lien": "https://www.bfmtv.com/economie/international/leur-entente-illicite-aura-dure-25-ans-un-interminable-cartel-des-cables-electriques-sanctionne-en-italie_AD-202612290293.html",
+"google": false,
+"desc": "L'Autorité italienne de la concurrence a sanctionné les principaux fabricants italiens de câbles électriques d'une amende de 218 millions d'euros pour s'être entendus afin de limiter la concurrence sur ce marché estimé à près de 2 milliards d'euros par an.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4jg63u3sqP-xixQzRwkCix439e8=/0x11:2048x1163/800x0/images/Cables-electrique-2408333.jpg"
+},
+{
+"titre": "Incendie de Crans-Montana, en Suisse : le témoignage d'un survivant de 20 ans",
+"media": "France 24",
+"zone": "I",
+"date": 1798549637,
+"lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-incendie-de-crans-montana-en-suisse-le-t%C3%A9moignage-d-un-survivant-de-20-ans",
+"google": false,
+"desc": "Le bilan de l'incendie de Crans-Montana, en Suisse, s'élevait à 41 morts et 115 blessés. Venus célébrer le Nouvel An, la plupart des victimes étaient très jeunes. Parmi les survivants, Hugo Hare, 20 ans, reste profondément marqué par les séquelles de cette tragédie.",
+"img": "https://s.france24.com/media/display/a28150b6-0379-11f2-8f21-dda51d11c6f2/w:1024/p:16x9/FR-20261229-111353-111510-CS.jpg"
+},
+{
+"titre": "Au Cap-Vert, des transports à prix cassés pour rapprocher les îles",
+"media": "Courrier international",
+"zone": "I",
+"date": 1798549612,
+"lien": "https://www.courrierinternational.com/article/economie-au-cap-vert-des-transports-a-prix-casses-pour-rapprocher-les-iles_298794",
+"google": false,
+"desc": "En plafonnant le prix des billets de bateau et d’avion, le gouvernement cap-verdien entend renforcer la cohésion territoriale de l’archipel. Mais la presse locale s’interroge sur la viabilité financière du dispositif.",
+"img": "https://focus.courrierinternational.com/2023/08/17/0/0/3567/2373/644/0/60/0/4d623da_afp-33rc7kw.jpg"
+},
+{
+"titre": "Aurore Bergé saisit la justice après des menaces racistes par courrier à l'encontre d'un habitant d'une commune alsacienne",
+"media": "BFM",
+"zone": "",
+"date": 1798549540,
+"lien": "https://www.bfmtv.com/alsace/faits-divers/aurore-berge-saisit-la-justice-apres-des-menaces-racistes-par-courrier-a-l-encontre-d-un-habitant-d-une-commune-alsacienne_AD-202612290291.html",
+"google": false,
+"desc": "Un habitant d'Erstein, en Alsace, a reçu des menaces racistes dans une lettre anonyme. La justice a été saisie, a annoncé ce mardi 29 décembre Aurore Berge, ministre chargée de la Lutte contre les discriminations. Une enquête a été ouverte.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/t3GboWdjcq9prhNOn_Q33J3gyDc=/0x106:2048x1258/800x0/images/Aurore-Berge-a-Saint-Thegonnec-dans-le-departement-du-Finistere-le-16-janvier-2026-2264406.jpg"
+},
+{
+"titre": "Cuba: l’ancien président Raúl Castro aurait demandé à sa famille de le tuer s’il risquait d'être capturé par les États-Unis",
+"media": "BFM",
+"zone": "",
+"date": 1798549365,
+"lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-cuba-l-ancien-president-raul-castro-aurait-demande-a-sa-famille-de-le-tuer-s-il-risquait-d-etre-capture-par-les-etats-unis_VN-202612290290.html",
+"google": false,
+"desc": "Selon The Telegraph, l’ancien chef d’État de Cuba refuse de connaître le même sort que Nicolás Maduro, aujourd’hui détenu dans une prison de New York.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qcdqRq8lgmwfD0TUovLOAGvomds=/0x0:1280x720/800x0/images/Cuba-l-ancien-president-Raul-Castro-aurait-demande-a-sa-famille-de-le-tuer-s-il-risquait-d-etre-capture-par-les-Etats-Unis-2408343.jpg"
+},
+{
+"titre": "Disparition de Mathis Jouanneau: le père de l'enfant disparu en 2011 sera jugé pour meurtre",
+"media": "BFM",
+"zone": "",
+"date": 1798549247,
+"lien": "https://www.bfmtv.com/police-justice/disparition-de-mathis-jouanneau-le-pere-de-l-enfant-disparu-en-2011-sera-juge-pour-meurtre_AD-202612290289.html",
+"google": false,
+"desc": "La cour d'appel de Caen a confirmé mardi 29 décembre le renvoi du père de Mathis Jouanneau, un garçon disparu depuis 2011, pour un nouveau procès aux assises, cette fois-ci pour meurtre.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IXa7w1ekE2wDLIwXMRvKQ4iFM9o=/3x441:1395x1224/800x0/images/Mathis-Jouanneau-1419311.jpg"
+},
+{
+"titre": "« Qui est l’imposteur ? », « Jure c’est à toi », « Qui des 30 ? »… : comment le « concept », format roi de YouTube, séduit aujourd’hui la télévision",
+"media": "Le Monde",
+"zone": "",
+"date": 1798549209,
+"lien": "https://www.lemonde.fr/pixels/article/2026/12/29/qui-est-l-imposteur-jure-c-est-a-toi-qui-des-30-comment-le-concept-format-roi-de-youtube-seduit-aujourd-hui-la-television_6826252_4408996.html",
+"google": false,
+"desc": "Ces vidéos enregistrent des records d’audience. A tel point que des sociétés de production, en France et à l’étranger, en rachètent désormais les droits d’adaptation.",
+"img": "https://img.lemde.fr/2026/12/28/143/0/1920/960/644/322/60/0/2d74c4a_upload-1-mzgbqd8zsnmh-concept-youtube.jpg"
+},
+{
+"titre": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798549202,
+"lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUUNyUFpPdnE2bHJkeGlzRExqVTNVMHJNUnBUVW4za213NER3V0VFYzJJdi1hSWNFM0lmTm1wZ05UOXJFcUNMMF80UHZyRDJMZVBDeVZQTzhyNllMVXdrdzdGY0JTYkVsZnVjTFNOSllOdFBmR3JyZ1Z6WVNMWnJaTEZnZHBzamJuel9JVjR1Z2ZxVGNNZTRjT3FDVUY2eFd1R2hZbzA5RHJRVDNIWFdJWS15U2NNaUdYQVZmYTZ4dFRrREw1N2pmeW5fdUxMWWluVl8yTTRtQ0VCb3ZDOUZVTTh0ZVBzNkFtbGNIY1VoU2JUZmMzX2dyWFViNnVEelBZQ3VyZ0ZBa3lONTU1VlhCTmNDSE9rUm43dHk0dzUzajAtZFVILTZ1NzRyeEVTOXluTm9B?oc=5",
+"google": true,
+"groupe": [
+[
+"Une frappe russe prive Kherson d’électricité",
+"Actualités Ukrinform"
+],
+[
+"Trois morts et sept blessés dans des attaques russes contre des districts de Zaporijia",
+"Demócrata"
+],
+[
+"La Russie affirme avoir attaqué de nombreuses infrastructures de transport et énergétiques ukrainiennes.",
+"Vietnam.vn"
+],
+[
+"La Russie annonce la prise de Bokovoe et d’Uritskoye dans la province ukrainienne de Donetsk",
+"Demócrata"
+]
+]
+},
+{
+"titre": "Albi : ne jetez pas votre sapin de Noël n’importe où, voici les 15 lieux de collecte",
+"media": "Le Journal Toulousain",
+"zone": "T",
+"date": 1798549140,
+"lien": "https://www.lejournaltoulousain.fr/occitanie/tarn/albi/albi-jetez-sapin-de-noel-nimporte-15-lieux-collecte-408248/",
+"google": false,
+"desc": "La ville d’Albi a mis en place 15 points de collecte pour permettre aux habitants de déposer leur sapin de Noël naturel après les fêtes, du 26 décembre 2026 au 28 janvier 2027 inclus. Confiée à l’association albigeoise Regain Action, cette opération vise à « favoriser un comportement écoresponsable » en transformant les arbres en […]"
+},
+{
+"titre": "Collision évitée de justesse : un Airbus A220 de Delta et un jet d'affaires frôlent l'accident au-dessus du Kansas",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798549138,
+"lien": "https://www.ladepeche.fr/2026/12/29/collision-evitee-de-justesse-un-airbus-a220-de-delta-et-un-cessna-citation-frolent-laccident-au-dessus-du-kansas-13723707.php",
+"google": false,
+"desc": "Un Airbus A220 de Delta Air Lines a évité de justesse un jet d'affaires le 27 décembre dernier au-dessus du Kansas (États-Unis). Cette quasi-collision a été provoquée par la descente non autorisée du Cessna Citation....",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b33ae75f4885bc47406dace/standard/image.jpg?v=1"
+},
+{
+"titre": "126 euros d'intérêts pour 5 000 euros : le Livret d'épargne populaire rapporte plus que le Livret A, combien allez-vous toucher au 31 décembre ?",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798548962,
+"lien": "https://www.ladepeche.fr/2026/12/29/126-euros-dinterets-pour-5-000-euros-le-livret-depargne-populaire-rapporte-plus-que-le-livret-a-combien-allez-vous-toucher-au-31-decembre-13723724.php",
+"google": false,
+"desc": "Avec un taux de rémunération de 2,5 % depuis février, le Livret d'épargne populaire (LEP) reste plus avantageux que le Livret A en 2026. Selon la somme déposée, les épargnants peuvent toucher plusieurs dizaines, voire...",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b337b8c517fd4befc0c977e/standard/image.jpg?v=1"
+},
+{
+"titre": "L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers",
+"media": "RFI",
+"zone": "I",
+"date": 1798548876,
+"lien": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
+"google": false,
+"desc": "C'est un nouvel échange de prisonniers entre la Russie et l'Ukraine. La nouvelle était attendue, mais elle a été confirmée par Kiev et Moscou. L'échange doit avoir lieu mercredi 30 décembre. Au total, ce sont 700 prisonniers de part et d'autre, qui pourront retrouver la liberté et leurs familles.",
+"img": "https://s.rfi.fr/media/display/00949f76-f9d6-11f1-92a0-216aed18483f/w:1024/p:16x9/AFP-20261216-E2P76WF-v1-MidRes-UkraineRussiaConflictWar.jpg"
+},
+{
+"titre": "Après l'incursion d'un missile russe, la Finlande investit 80 millions d'euros dans un radar antidrones",
+"media": "Euronews",
+"zone": "I",
+"date": 1798548866,
+"lien": "https://fr.euronews.com/2026/12/29/apres-lincursion-dun-missile-russe-la-finlande-investit-80-millions-deuros-dans-un-radar-a",
+"google": false,
+"desc": "Longue de 1 340 kilomètres, la frontière finlandaise avec la Russie est au cœur des préoccupations sécuritaires du pays, qui a rompu avec des décennies de neutralité en rejoignant l'OTAN en 2023."
+},
+{
+"titre": "Les astronautes de l'ISS à nouveau dans l'espace pour réparer le système de refroidissement",
+"media": "France 24",
+"zone": "I",
+"date": 1798548835,
+"lien": "https://www.france24.com/fr/%C3%A9co-tech/20261229-les-astronautes-de-l-iss-%C3%A0-nouveau-dans-l-espace-pour-r%C3%A9parer-le-syst%C3%A8me-de-refroidissement",
+"google": false,
+"desc": "Deux astronautes de la Station spatiale internationale ont effectué une sortie dans l'espace, mardi, pour tenter de réparer un système de refroidissement défectueux. Il s'agit de leur troisième intervention du genre depuis le 24 décembre, après deux premières sorties destinées à dégager la pompe défaillante.",
+"img": "https://s.france24.com/media/display/6b9aa27c-0384-11f2-95d3-59ec80bf33d0/w:1024/p:16x9/AFP-20261227-E3GE363-v1-MidRes-InternationalSpaceStationAstronautsConductAnothe.jpg"
+},
+{
+"titre": "Des batteries format sac à dos aident les petites entreprises à réduire leurs factures d'électricité",
+"media": "Euronews",
+"zone": "I",
+"date": 1798548764,
+"lien": "https://fr.euronews.com/2026/12/29/des-batteries-format-sac-a-dos-aident-les-petites-entreprises-a-reduire-leurs-factures-del",
+"google": false,
+"desc": "Les experts indiquent que les coûts de fabrication des batteries ont baissé, ce qui facilite leur production à plus petite échelle et dans plus d'endroits."
+},
+{
+"titre": "L’attaque contre Cuba, nouvelle preuve que Donald Trump semble avoir adopté une posture d’« État voyou »",
+"media": "Le HuffPost",
+"zone": "",
+"date": 1798548741,
+"lien": "https://www.huffingtonpost.fr/international/article/l-attaque-contre-cuba-nouvelle-preuve-que-donald-trump-semble-avoir-adopte-une-posture-d-etat-voyou_380198.html",
+"google": false,
+"desc": "Les opérations militaires lancées contre le Venezuela, l’Iran et désormais Cuba conduisent à la destruction de l’ordre fondé sur des règles, instauré par les États-Unis.",
+"img": "https://focus.huffingtonpost.fr/2026/12/16/106/0/1024/576/0/0/60/0/00045a1_upload-1-owjcdlgkhwlv-afp-20261215-aa-16122026-3088169-v1-midres-uspresidentdonaldtrumpholdspressconf.jpg"
+},
+{
+"titre": "Disparition de Joy : identification, piste accidentelle, échanges téléphoniques avec un tiers... Ce que l’autopsie et l'analyse des effets personnels pourraient révéler",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798548644,
+"lien": "https://www.ladepeche.fr/2026/12/29/disparition-de-joy-identification-confirmation-de-la-piste-accidentelle-echanges-avec-un-tiers-ce-que-lautopsie-et-lanalyse-des-effets-personnels-13723696.php",
+"google": false,
+"desc": "Le corps découvert dans le canal qui traverse Bauzemont (Meurthe-et-Moselle) pourrait, à 99 %, être celui de Joy Valentin, adolescente de 15 ans, disparue depuis cinq jours. L'autopsie prévue ce mardi doit confirmer...",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b337ab8bf613630210f6561/standard/image.jpg?v=1"
+},
+{
+"titre": "Altercation dans un camping : un homme de 34 ans décède dans le Morbihan",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798548570,
+"lien": "https://www.ouest-france.fr/societe/faits-divers/altercation-dans-un-camping-un-homme-de-34-ans-decede-a-saint-philibert-c3aa6c26-0380-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Ce lundi 28 décembre, un homme est décédé suite à une altercation qui a eu lieu dans un camping de Saint-Philibert (Morbihan). La gendarmerie mène l’enquête.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTJjZWY3YTRhZWU5NTZkYmY1ZGU2YjNkMTdmM2EyYzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5e96454427276cdfd50e11a5248815b45c7aed5c2b2b96d39f9193bda7332a6a"
+},
+{
+"titre": "Marseille, le Maroc, la Colombie… Un important réseau international de trafic de cocaïne et de cannabis démantelé à partir de la Normandie",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798548546,
+"lien": "https://www.ouest-france.fr/faits-divers/trafic/narcotrafic/marseille-le-maroc-la-colombie-un-important-reseau-international-de-trafic-de-cocaine-et-de-cannabis-demantele-a-partir-de-la-normandie-6215127a-037d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Le parquet de Lille annonce ce mardi 29 décembre 2026 qu’un trafic international de drogue a été démantelé à partir de la Normandie. Initiée en 2022 à Rouen, l’enquête a permis de mettre au jour un réseau s’appuyant sur des complicités portuaires pour importer de très grandes quantités de cocaïne et de cannabis via les ports du Havre et de Dunkerque. Sept personnes ont déjà été condamnées.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGI5ZTU4ZWJiNTAxYmRmMzdmNTBiOGJjMTU2M2QzY2I?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5a6097752fcd9181c9a0fa4e0faf235413658d4fb32d56b36b9b500c5f9b3e1e"
+},
+{
+"titre": "L’Angola condamne l’attaque des États-Unis",
+"media": "L'Humanité",
+"zone": "",
+"date": 1798548533,
+"lien": "https://www.humanite.fr/-/-/langola-condamne-lattaque-des-etats-unis",
+"google": false,
+"desc": "Après l’Afrique du Sud, c’est au tour de l’Angola de condamner les bombardements militaires états-uniens contre Cuba. Dans un communiqué, le gouvernement qualifie l’attaque « de violation flagrante de la souveraineté et de l’intégrité territoriale cubaines ». Comme le rappelle Sovereign Media, un média d’information indépendant et anti-impérialiste basé à Nairobi, pour comprendre l’importance de c",
+"img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
+},
+{
+"titre": "Cuba défie Trump, qui menace de poursuivre ses frappes",
+"media": "Euronews",
+"zone": "I",
+"date": 1798548486,
+"lien": "https://fr.euronews.com/2026/12/29/cuba-defie-trump-qui-menace-de-poursuivre-les-frappes-americaines",
+"google": false,
+"desc": "Les États-Unis ont affirmé avoir détruit lundi une installation militaire ainsi que des stocks présumés de drones, qu'ils considéraient comme une menace pour leur sécurité nationale."
+},
+{
+"titre": "Clint Eastwood, un dur au « cœur tendre » pour ses enfants",
+"media": "20 Minutes",
+"zone": "",
+"date": 1798548360,
+"lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPalZxRXdDYTMxUHIydWFVN2I3Z1VWcmE5dnZ6d3ZqU0FDanBxOWdRY0R2aFRUSXg1eEloS1Nza3hpT1Y5SFpZellHbmRfak9Qa0dFSWIzNXhXUllnOFpqekhyS25QcDBKbGgwMWdCN1RETHBkeU1MS1pjQWJ4bWxUWHU2UDhQUGRtdkRWZ2RVb1drRkllUHBwMEtwamYxbWkyb0JJLXU3MUVZcUVqX0YwQWZlVVJVUQ?oc=5",
+"google": true,
+"groupe": [
+[
+"« C'est la dernière photo que j'ai prise... » : la fille de Clint Eastwood révèle le dernier souvenir qu'elle a de son papa",
+"Paris Match"
+],
+[
+"\"Mon chuchotement lui a plu\" : il y a 27 ans, c'est ce comédien français que Clint Eastwood voulait à tout prix",
+"AlloCiné"
+],
+[
+"\"Il a hurlé tellement fort…\" : L'anecdote marquante de Meryl Streep sur Clint Eastwood pendant le tournage de \"Sur la route de Madison\"",
+"Ozap"
+],
+[
+"La fille de Clint Eastwood, âgée de 33 ans, affiche ce que les caméras ne montrent jamais de son père parti à 96 ans : \"C'est la dernière photo que j'ai prise sur un appareil qu'il m'a donné\"",
+"Purepeople"
+]
+]
+},
+{
+"titre": "Bercy accorde un «délai de tolérance» pour payer les amendes en ligne après une suspicion de cyberattaque",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798548343,
+"lien": "https://www.lefigaro.fr/conjoncture/bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-apres-une-suspicion-de-cyberattaque-20261229",
+"google": false,
+"desc": "Un «délai de tolérance» pour le paiement des amendes en ligne sera mis en oeuvre et «les usagers ne seront pas pénalisés», a assuré la DGFIP.",
+"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/49250f634b16e39af704b50b63f57803b2ac226dd9961154ecca2d2cc997ea18.JPG"
+},
+{
+"titre": "Impôts, transport, gaz… Tout ce qui augmente au 1er janvier 2027",
+"media": "BFM",
+"zone": "",
+"date": 1798548342,
+"lien": "https://www.bfmtv.com/economie/video-impots-transport-gaz-tout-ce-qui-augmente-au-1er-janvier-2027_VN-202612290288.html",
+"google": false,
+"desc": "La facture de gaz va encore augmenter au 1er janvier 2027 après une année marquée par des records de coût en octobre avant une baisse.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/xHq2vPDYD29h8HO8wErgrtweqNY=/0x0:1280x720/800x0/images/Impots-transport-gaz-Tout-ce-qui-augmente-au-1er-janvier-2027-2408336.jpg"
+},
+{
+"titre": "Femmes retrouvées mortes à Lamballe : les autopsies n’ont pas permis de déterminer la cause des décès, les investigations se poursuivent",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798548252,
+"lien": "https://www.ouest-france.fr/societe/faits-divers/femmes-retrouvees-mortes-a-lamballe-les-autopsies-nont-pas-permis-de-determiner-la-cause-des-deces-les-investigations-se-poursuivent-c95d8b52-0377-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Les autopsies réalisées lundi 28 décembre 2026 sur les corps des deux femmes retrouvées mortes dans un appartement de Lamballe-Armor (Côtes-d’Armor), dans la nuit du 23 au 24 décembre, n’ont pas permis de déterminer les causes du décès. Les investigations se poursuivent.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2FkNDE1NDAyYmUyZjMxNjNkNjhjNWQxNTYxMzhiODE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0258b70003dabdeb68c401f6dbecd1682774575d62fff491c60c895e7a2e3ba1"
+},
+{
+"titre": "Libéré de prison en raison d'une erreur, le narcotrafiquant Mouez Kattoursi est introuvable depuis quasiment une semaine",
+"media": "BFM",
+"zone": "",
+"date": 1798548179,
+"lien": "https://www.bfmtv.com/police-justice/video-libere-de-prison-en-raison-d-une-erreur-le-narcotrafiquant-mouez-kattoursi-est-introuvable-depuis-quasiment-une-semaine_VN-202612290287.html",
+"google": false,
+"desc": "Le narcotrafiquant Mouez Kattoursi, libéré de prison à la faveur d'une erreur, et assigné à résidence dans l'attente de son procès en appel, s'est volatilisé depuis le 24 décembre. Un mandat d'arrêt a été émis à son encontre.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Y3ENjeQNsezFPZZzjn41PdtYpZY=/0x0:1280x720/800x0/images/Libere-de-prison-en-raison-d-une-erreur-le-narcotrafiquant-Mouez-Kattoursi-est-introuvable-depuis-quasiment-une-semaine-2408335.jpg"
+},
+{
+"titre": "Cuba : des rassemblements de soutien partout dans le monde",
+"media": "France 24",
+"zone": "I",
+"date": 1798548144,
+"lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-des-rassemblements-de-soutien-partout-dans-le-monde",
+"google": false,
+"desc": "De La Havane à Brasilia, en passant par Madrid, Rome et New York, des milliers de personnes ont manifesté à travers le monde lundi 28 décembre pour protester contre les frappes américaines sur Cuba.",
+"img": "https://s.france24.com/media/display/3754a34a-0385-11f2-a796-c96e65c7c051/w:1024/p:16x9/FR-MANIFS-CUBA-00-00-09-02-Still001.jpg"
+},
+{
+"titre": "Pourquoi la guerre au Soudan risque-t-elle d’embraser la Corne de l’Afrique ?",
+"media": "Courrier international",
+"zone": "I",
+"date": 1798548106,
+"lien": "https://www.courrierinternational.com/explainer/pourquoi-la-guerre-au-soudan-risque-t-elle-d-embraser-la-corne-de-l-afrique_298787",
+"google": false,
+"desc": "Des affrontements entre l’armée soudanaise et les Forces de soutien rapide à Gallabat, dans l’est du pays, ont provoqué la fuite de près de 5 000 personnes et alimenté les accusations de Khartoum contre l’Éthiopie. Cette dernière nie toute implication, mais les récents événements font redouter une extension de la guerre civile soudanaise à toute la Corne de l’Afrique.",
+"img": "https://focus.courrierinternational.com/2026/12/27/0/0/3800/2533/644/0/60/0/2021d35_ftp-1-j2obwpumvirm-afp-e3g46nq.jpg"
+},
 {
 "titre": "Hollywood en 2027 : IA, acteurs générés et craintes pour l'emploi",
 "media": "Euronews",
@@ -9,6 +485,16 @@
 "lien": "https://fr.euronews.com/2026/12/29/hollywood-en-2027-ia-acteurs-generes-et-craintes-pour-lemploi",
 "google": false,
 "desc": "Des acteurs générés par l'IA aux nouvelles approches de réalisation, Hollywood adopte progressivement l'intelligence artificielle. Voici ce que cela pourrait signifier pour le secteur en 2027."
+},
+{
+"titre": "États-Unis : Centrale solaire, bunker souterrain… Mais à quoi se prépare donc le PDG d’OpenAI Sam Altman ?",
+"media": "20 Minutes",
+"zone": "",
+"date": 1798548084,
+"lien": "https://www.20minutes.fr/monde/etats-unis/4272574-20261229-etats-unis-centrale-solaire-bunker-souterrain-quoi-prepare-donc-pdg-openai-sam-altman?at_medium=display&at_campaign=149",
+"google": false,
+"desc": "Plusieurs médias américains ont récemment révélé que Sam Altman, PDG d’Open AI, avait dépensé plus de 14 millions de dollars pour des travaux comprenant notamment une centrale solaire et des réservoirs d’eau, dans sa propriété californienne",
+"img": "https://img.20mn.fr/pub1Anr1TRmDHIVIbYi-aCk/1200x768_miami-fl-14-decembre-sam-altman-participe-a-la-serie-presidentielle-d-innovation-du-miami-dade-college-le-14-decembre-2026-a-miami-en-floride-photo-d-alberto-e-tamargo-sipa-etats-unis-75969441-2612150030"
 },
 {
 "titre": "Une figure de l'opposition cubaine emprisonnée après les frappes américaines sur Cuba",
@@ -29,16 +515,6 @@
 "google": false,
 "desc": "Dayyan et Shain Boulemtafes, deux jeunes judokas tricolores, ont sauvé deux trentenaires emportés par une avalanche en Savoie, jeudi 24 décembre, alors qu'ils faisaient du ski de randonnée. Âgés de 21 et 17 ans, ils...",
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b33a9bba87fd19d7409daba/standard/image.jpg?v=1"
-},
-{
-"titre": "EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonnée après l’attaque",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798547942,
-"lien": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
-"google": false,
-"desc": "Manuel Cuesta, âgé de 63 ans, a été interpellé par des agents de la sécurité d’État à son domicile d’Alamar, à l’est de la capitale.",
-"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/b74abfd949f3d39b9e19caabf45ab3837db8ec5cf66bbc355090fb334ac528a4.jpg"
 },
 {
 "titre": "Un « cadeau anonyme pour Léon XIV » : qui est Max, le chiot blanc du Vatican qui affole les réseaux sociaux ?",
@@ -71,14 +547,14 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjVmMTRhNDNhYWNiOTI3NmY1MTQyMTBiZDQ1ZWQwYmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7434a842fee9ed38ffad5f1faaa4588973f863e4957f3e754d5e9b786fe0efde"
 },
 {
-"titre": "Bercy accorde un «délai de tolérance» pour payer les amendes en ligne après une suspicion de cyberattaque",
+"titre": "Nouvel an : quelles lignes de trains, RER et métros seront ouvertes le soir du réveillon en Île-de-France ?",
 "media": "Le Figaro",
 "zone": "",
-"date": 1798547765,
-"lien": "https://www.lefigaro.fr/conjoncture/bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-apres-une-suspicion-de-cyberattaque-20261229",
+"date": 1798547763,
+"lien": "https://www.lefigaro.fr/flash-eco/cyberattaques-via-l-ia-pekin-demande-aux-entreprises-de-renforcer-leur-securite-apres-une-vague-de-piratages-20261229",
 "google": false,
-"desc": "Un «délai de tolérance» pour le paiement des amendes en ligne sera mis en oeuvre et «les usagers ne seront pas pénalisés», a assuré la DGFIP.",
-"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/463674feed2765453404ee357f09ce03d59eb5c77d255f72c7d10a5b3a50fb22.jpg"
+"desc": "À Paris et en Île-de-France, plusieurs lignes seront opérationnelles toute la nuit, du 31 décembre 17h au 1er janvier midi, et gratuitement, souligne Île-de-France Mobilités dans un communiqué.",
+"img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/29/68905f82d5744217f021fdd6c2b5ef76f12df1fc306c30a3f40679d887abd0ba.jpg"
 },
 {
 "titre": "Après l'attaque américaine contre Cuba, la prudence des Allemands vis-à-vis de l'allié américain",
@@ -129,6 +605,26 @@
 "google": false,
 "desc": "La caméra de vidéosurveillance d’une salle de gym a capturé le moment où les frappes américaines ont visé un site sur le port de La Havane le 28/12/2026 à Cuba.",
 "img": "https://www.franceinfo.fr/pictures/LC82SH-BOc-BiEf8Eou7jFp5ZN4/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b33a86bbf292689453480.png"
+},
+{
+"titre": "Une bagarre éclate à la suite d’un accrochage entre des véhicules à Lamballe : trois blessés, l’intervention encore en cours",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798547510,
+"lien": "https://www.ouest-france.fr/societe/faits-divers/une-bagarre-eclate-a-la-suite-dun-accrochage-entre-des-vehicules-a-lamballe-trois-blesses-lintervention-encore-en-cours-cb95fa72-0380-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Pompiers et gendarmes sont mobilisés depuis la fin de matinée, à hauteur du E.Leclerc, à Lamballe (Côtes-d’Armor), ce mardi 29 décembre 2026. Une bagarre a éclaté à la suite d’un accrochage entre des véhicules.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWU1OThiYmZlOTk2NzA4MTRiMDVjYzFmM2Y4OTRkY2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=04af9100778b4ede01b9c8796b0a325daee7c68f0548bcffd8c9a70cc112376a"
+},
+{
+"titre": "« Il a été très courageux » : un enfant de 9 ans a le pied écrasé par des pierres d’un pilier qui s’est effondré, en Loire-Atlantique",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798547448,
+"lien": "https://www.ouest-france.fr/societe/faits-divers/il-a-ete-tres-courageux-un-enfant-de-9-ans-a-le-pied-ecrase-par-des-pierres-dun-pilier-qui-sest-effondre-en-loire-atlantique-334ee478-037f-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Un petit garçon de 9 ans a eu le pied écrasé par un pilier en pierre de l’ancien théâtre de plein air de La Bernerie-en-Retz (Loire-Atlantique) après une chute, dimanche 27 décembre. L’enfant est toujours hospitalisé.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzYzOTZhNjliYjRiZTczZmUxMmZmMmUxNzc3ZGJhOTA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=5bd7782b16767cc5de5514f61362702191f2997b98c8f4f2e86c1fab9a135ed2"
 },
 {
 "titre": "Un «délai de tolérance» pour le paiement des amendes en ligne après une suspicion de cyberattaque",
@@ -196,8 +692,16 @@
 "date": 1798547100,
 "lien": "https://www.humanite.fr/-/-/au-moins-deux-batiments-detruits-dans-le-port-de-la-havane-selon-une-analyse-de-photos-satellites-par-lafp",
 "google": false,
-"desc": "Selon une analyse par l’AFP d’images satellitaires de Planet Labs PBC, réalisée ce mardi 29 décembre, au moins deux bâtiments du port de la capitale cubaine semblent détruits, ou quasiment, après les bombardements. « Les deux édifices, distants de 150 mètres, mesuraient une quarantaine de mètres de longueur chacun, sur une dizaine de largeur. L'un d'eux…",
+"desc": "Selon une analyse d’images satellitaires de Planet Labs PBC, par l’AFP, réalisée mardi 29 décembre, au moins deux bâtiments du port de la capitale cubaine semblent détruits, ou quasiment, après les bombardements. « Les deux édifices, distants de 150 mètres, mesuraient une quarantaine de mètres de longueur chacun, sur une dizaine de largeurs. L’un d’eux se situe à…",
 "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
+},
+{
+"titre": "Un mouton squatte sur la voie ferroviaire et entraîne plusieurs retards de TER entre Latour-de-Carol et Toulouse",
+"media": "ladepeche.fr",
+"zone": "T",
+"date": 1798547040,
+"lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOVB3NHhtdUJvSmRtb2NtNmkxN2xaeDRGeGVTYWtycUVQMVc4OHpQazgzU1BtUVdibF9ISFljUEprS2pyX3RJTnRyZnpqMnVjSjlHcjM5QTdiYjlFTnExMnlvRHE4MWRZVVZtUGRkZ0xQbkVwSlRDVXFGOHh0WDhqUk5sSENILU5RakRXZFFqcUdJb0UwNlF6UldldWs2SGxabUFHVEVTOW5QXzNSNWxVaGhpbnRuSDlLNkFxclpfV0FHX3o5enR5aUQ2Y3pGTU8xMUVuWVctUlpDR2liWlZITTdiamREbkNlYUp5V0dmbENPYnM?oc=5",
+"google": true
 },
 {
 "titre": "Au Nigeria, un camion surchargé se renverse, 41 morts et 71 blessés",
@@ -500,15 +1004,6 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/iDlQnH4AZPBPLpMQK1SUxFIglaE=/0x0:1280x720/800x0/images/Cuba-entre-Miguel-Diaz-Canel-et-le-clan-Castro-qui-dirige-reellement-l-ile-2408328.jpg"
 },
 {
-"titre": "EN DIRECT – Frappes américaines sur Cuba : après la réaction de Macron, des députés de gauche demandent au gouvernement de s’expliquer",
-"media": "Libération",
-"zone": "",
-"date": 1798545788,
-"lien": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/",
-"google": false,
-"desc": "Le président avait déploré lundi 28 décembre une action militaire menée «en violation du droit international», appelant Washington à faire «preuve de retenue». Une réaction jugée insuffisante par plusieurs partis politiques français."
-},
-{
 "titre": "ENTRETIEN. Mort de Lyhanna : sept mois après le drame, le député du Gers David Taupiac refuse que l’émotion retombe sans que les choses changent, \"nous le devons aux victimes\"",
 "media": "La Dépêche",
 "zone": "",
@@ -517,6 +1012,32 @@
 "google": false,
 "desc": "La disparition et la mort de Lyhanna ont profondément bouleversé le Gers. Sept mois après le drame, le député David Taupiac (groupe LIOT) revient sur ces journées éprouvantes, les dysfonctionnements révélés par cette...",
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b33a0544f60d9ec8a0bf340/standard/image.jpg?v=1"
+},
+{
+"titre": "EN DIRECT, Cuba : les doutes sur les justifications de Donald Trump se multiplient au lendemain de l’attaque de la Havane ; en France, la plupart des candidats à l’élection présidentielle ont condamné les bombardements",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798545721,
+"lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcWV2ZUtyUEVidUhlSnp0NE50UUlxMjBfQzJpd2NLVlpRNEhVTVVMQVN0a1RqY0JlWWNEalpCY1ZQbmVuc1RTSWdNaktzXzNXbTBsN0FLM091cmh3Ym52MC1ZOGpfX2lfemdseGlTLVR2WmV3YWozSjZISzZBOWlOak9BZE9yZzAtdTlER25LRGpEUGlWbDRkUzNSVnBhMFhreGdDTmFsdU94aXV0X1U1QzlQbkFqVzNlazNfSWNnd0JZOTVXMVNQcURCNnlRVVdrc1liQVlSWGh0c1lCMWJseExkZWJRZS1wY1o0cHdmUGFBV0p6TkdjcjQzS1M5WGMwUjRfWHUwLVA?oc=5",
+"google": true,
+"groupe": [
+[
+"EN DIRECT, Cuba : le dialogue entre la Russie et les Etats-Unis se poursuivra malgré l’attaque à La Havane, dit le porte-parole du Kremlin",
+"Le Monde.fr"
+],
+[
+"Alina Fernández, fille de Fidel Castro, voit dans les frappes américaines «l’espoir» d’une chute du régime cubain",
+"Le Figaro"
+],
+[
+"\"On ne peut pas remettre en cause le droit internationalen bombardant un pays\" dit Aleksandar Nikolic, porte-parole du Rassemblement National",
+"Franceinfo"
+],
+[
+"DIRECT. Frappes américaines sur Cuba: 33 Français de passage sur l'île se sont signalés aux autorités françaises",
+"BFM"
+]
+]
 },
 {
 "titre": "« Entrés dans l’arène mondiale par Cuba, les Etats-Unis seraient-ils en train d’en ressortir par la même porte ? »",
@@ -537,6 +1058,32 @@
 "google": false,
 "desc": "Très apprécié de l’autre côté des Alpes, l’acteur joue dans « Les Cœurs affamés », en salle le 30 décembre, et « Falcon », qui devrait être prêt au printemps 2027.",
 "img": "https://img.lemde.fr/2026/12/18/400/0/3543/1771/644/322/60/0/8b25d53_upload-1-wvnd8csenlux-les-coeurs-affames-31-sqn1-63267-alberto-novelli.jpg"
+},
+{
+"titre": "Louis Garrel, épris d’Italie, à l’affiche des nouveaux films de Nanni Moretti et de Marco Bellocchio",
+"media": "Le Monde.fr",
+"zone": "",
+"date": 1798545607,
+"lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYVpuRFMwaG1qWG5meGJPVy1qaVB1MUVqdVgzUHdYSTRfZW9pR1lBR1Z2ME1wcWlLVkRpcEZFQl80ZDB2SDl5aFVRTTJHMDBkb3dCN2lFX0x4RVp4RURoMHJ1aFAzbUs1MHVVS2lPR0FLa0xRVE9yT0pzVjlRaHgta2JhM0o5NXVpNVVrcmJHWjlvS2hRcDZGMEx3M2hEZmpja0hqWktBelR0ZEhLUVl3VEF3a20zWS1ueThReGgyRngwQXF4Rkp1OHAwQ0Q5aFFjakk2NFZIbzJSZjJOajU5bnhTZmhzOG05d3hWZlFZZ09NZVY3QUlGY1h3?oc=5",
+"google": true,
+"groupe": [
+[
+"Louis Garrel dans “Les Cœurs affamés”, de Nanni Moretti : “Ça me plaît d’être visuellement marrant”",
+"Telerama"
+],
+[
+"Jasmine Trinca, actrice : le Tibre est en elle",
+"Libération"
+],
+[
+"\"Les Cœurs affamés\" : Nanni Moretti de retour avec une comédie romantique enflammée portée par Louis Garrel",
+"Franceinfo"
+],
+[
+"« Tous mes films sont autobiographiques » : l'étonnant virage romantique de Nanni Moretti",
+"Les Echos"
+]
+]
 },
 {
 "titre": "« Les Cœurs affamés » de Nanni Moretti : Éros, Thanatos et les Rolling Stones",
@@ -615,6 +1162,32 @@
 "google": false,
 "desc": "Deux bâtiments apparaissent à l'état de gravats sur une image prise le 28 décembre, comparée à la précédente prise de vue disponible, datant du 24 août.",
 "img": "https://www.franceinfo.fr/pictures/m5uMdoJMMb8bogTDaCTE4wLraQI/70x0:1129x596/432x243/filters:format(jpg)/2026/12/29/6b339fee787e7258877106.jpg"
+},
+{
+"titre": "Raphael Haaser remporte le super-G de Bormio après une manche époustouflante",
+"media": "L'Équipe",
+"zone": "",
+"date": 1798545285,
+"lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTTRZanNla0p2N2NiMEdMVUk4ZlJFOEJWemFrMDJyVUdVbllrZVdGaTA2YllfbUxMS0lDeWY1Wk52NkgwRHJRdEtuWkdiZGZhMmZIaUttWkVJUTNfZUNxWVlZM19MY3l6OWxGVnR1R01paEtFcDhpY01QaXRBQWV4WkRRbmVYZHNSRlg4eGZuZVlIZEZiWUZIdW1Cb2o1bnhjZS1GaU55MEhScTVKN3Fvc0VmRkkxX1JwUUZlTlBfcw?oc=5",
+"google": true,
+"groupe": [
+[
+"Au-dessus du lot et d'Odermatt, Haaser remporte son deuxième super G de l'hiver",
+"Eurosport"
+],
+[
+"Christof Innerhofer débutera sur la Stelvio, Nils Allègre mènera les Bleus... La liste de départ du super-G de Bormio",
+"Le Dauphiné Libéré"
+],
+[
+"Ski : l'Autrichien Haaser prive la Suisse d'un triplé à Bormio",
+"tv5monde"
+],
+[
+"Ski alpin: Odermatt remporte la descente de Bormio",
+"RFI"
+]
+]
 },
 {
 "titre": "Covid long : lancement de la plateforme permettant l’information et le suivi des malades",
@@ -703,7 +1276,7 @@
 "date": 1798544700,
 "lien": "https://www.humanite.fr/-/-/lheritage-de-fidel-castro-depasse-largement-les-frontieres-de-lamerique-latine-entretien-avec-ignacio-ramonet",
 "google": false,
-"desc": "Dix ans après la mort du leader historique de la Révolution cubaine, l’essayiste et universitaire franco-espagnol et ancien directeur du Monde diplomatique, Ignacio Ramonet rappelle l’empreinte laissée par l’un des grands symboles de la lutte pour l’émancipation des peuples du Sud. Redécouvrez notre entretien du mois dernier : Sur le même thème «&nbsp;On a beaucoup écrit…",
+"desc": "Dix ans après la mort du leader historique de la Révolution cubaine, l’essayiste et universitaire franco-espagnol et ancien directeur du Monde diplomatique, Ignacio Ramonet, rappelle l’empreinte laissée par l’un des grands symboles de la lutte pour l’émancipation des peuples du Sud. Redécouvrez notre entretien du mois dernier : Sur le même thème «&nbsp;On a beaucoup écrit…",
 "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
 },
 {
@@ -917,32 +1490,6 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-cR85CcnEM-lnZE1mO-kxbgxx6M=/0x0:1280x720/800x0/images/Frappes-americaines-le-jour-d-apres-a-Cuba-2408313.jpg"
 },
 {
-"titre": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
-"media": "Le Monde.fr",
-"zone": "I",
-"date": 1798543980,
-"lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUUNyUFpPdnE2bHJkeGlzRExqVTNVMHJNUnBUVW4za213NER3V0VFYzJJdi1hSWNFM0lmTm1wZ05UOXJFcUNMMF80UHZyRDJMZVBDeVZQTzhyNllMVXdrdzdGY0JTYkVsZnVjTFNOSllOdFBmR3JyZ1Z6WVNMWnJaTEZnZHBzamJuel9JVjR1Z2ZxVGNNZTRjT3FDVUY2eFd1R2hZbzA5RHJRVDNIWFdJWS15U2NNaUdYQVZmYTZ4dFRrREw1N2pmeW5fdUxMWWluVl8yTTRtQ0VCb3ZDOUZVTTh0ZVBzNkFtbGNIY1VoU2JUZmMzX2dyWFViNnVEelBZQ3VyZ0ZBa3lONTU1VlhCTmNDSE9rUm43dHk0dzUzajAtZFVILTZ1NzRyeEVTOXluTm9B?oc=5",
-"google": true,
-"groupe": [
-[
-"Guerre en Ukraine : trois morts dans des frappes russes, Zelensky alerte à l’approche de la trêve",
-"Le Figaro"
-],
-[
-"« Attaqués cinq fois, remis en service cinq fois » : la course contre la montre des électriciens ukrainiens face aux frappes russes",
-"Les Echos"
-],
-[
-"EN DIRECT Guerre en Ukraine : Kiev redoute des bombardements massifs juste avant le Nouvel an…",
-"20 Minutes"
-],
-[
-"Ukraine – Attaques meurtrières à la veille de la trêve de Noël",
-"La France aux États-Unis"
-]
-]
-},
-{
 "titre": "\"Cuba ne représente aucune menace pour aucun pays de monde\"",
 "media": "franceinfo",
 "zone": "I",
@@ -971,20 +1518,20 @@
 "google": true,
 "groupe": [
 [
-"Le paracétamol au principe actif «made in France» en pharmacie dès juillet 2027",
-"RFI"
+"Où sont fabriqués les médicaments en France ? Notre carte interactive",
+"20 Minutes"
 ],
 [
 "\"Très heureux et très fier du travail accompli\", se félicite le dirigeant du fabricant français du principe actif après un accord signé sur le paracétamol",
-"franceinfo"
+"Franceinfo"
 ],
 [
 "Humour. Le dessin du jour. La migraine pour 2027",
 "L'Est Républicain"
 ],
 [
-"Où sont fabriqués les médicaments en France ? Notre carte interactive",
-"20 Minutes"
+"Paracétamol « made in France » : « L’Europe doit traiter le médicament comme l’armement »",
+"Le Point"
 ]
 ]
 },
@@ -1144,13 +1691,13 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyM2FiZmU2MzYwN2I5ZTJjNmRkODllMGFlYjU4MGEwM2Q?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c274cb28e5b0a377b0b1dd4fcb838f57f6c54f7943554815f8d1e85925593ad3"
 },
 {
-"titre": "Une politique hégémonique en Amérique du Nord",
+"titre": "Une politique hégémonique des États-Unis",
 "media": "L'Humanité",
 "zone": "",
 "date": 1798543200,
 "lien": "https://www.humanite.fr/-/-/une-politique-hegemonique-en-amerique-du-nord",
 "google": false,
-"desc": "Le président du groupe Gauche démocrate et républicaine (GDR), le député communiste Stéphane Peu, rappelle sur le réseau social X que Donald Trump a eu, avant d'attaquer Cuba, des velléités de s'emparer du Groenland... mais aussi les territoires français que sont la Guadeloupe, la Martinique et Saint-Martin.Dès 2025, le président des États-Unis avait demandé de pouvoir…",
+"desc": "Le président du groupe Gauche démocrate et républicaine (GDR) et député communiste, Stéphane Peu, rappelle sur le réseau social X que Donald Trump a eu, avant d'attaquer Cuba, des velléités de s'emparer du Groenland... Mais aussi des territoires français que sont la Guadeloupe, la Martinique et Saint-Martin.Dès 2025, le président des États-Unis avait demandé de pouvoir…",
 "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
 },
 {
@@ -1162,6 +1709,32 @@
 "google": false,
 "desc": "Le dalaï-lama avait reconnu le garçonnet comme la réincarnation du 9ᵉ Jetsun Dhampa Khutughtu, leader spirituel du bouddhisme mongol, au cours d’une visite en 2016. Cette reconnaissance avait été rendue publique en 2023, provoquant l’ire de Pékin.",
 "img": "https://img.lemde.fr/2026/12/29/659/0/6000/3000/644/322/60/0/c5533ff_ftp-1-hmokj0mzlovq-afp-e3kq8zr.jpg"
+},
+{
+"titre": "La Mongolie intronise un garçon de 11 ans comme chef spirituel de la branche locale du bouddhisme, principale religion du pays, au risque d’irriter la Chine",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798543135,
+"lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPa09UbU1zeV9BRWY4b21xNUdDX0pWVjlJNV9Yd05BUWRwU0RYYzZ6Wjl2QllZVWpydUQzZUpqeHNhQW1yaGktNGZpRUNjc0pZNW5CVXhoU095N1NmUlNDOXdwMG1zaUdrSXpWY2xBb29ybTQtOThvcU1hT1RoOHZWTUotNTc4WkVHR2ZxLVdTOWR3SkV2eTgtOWJKU2R3YW9FZHRHNElaU0FUUDlrazJpTktnTVZqMEtERmNTbkZfZUNxQ19nZFMyMllhUndlTzNnMmJMN2JicER1N1diUmJwRjhiSEJrZXVKU1VoZ2JyZkt0b0cyVFN0NXJhczlMR2lmR3JiMXVjVEZIR25CQWVjbUZUcW45TUpscnpsbERiWWYyaWc4czY2eFl1T2lJS2E5U2NPMEpUSTZGbHhhc2NyTjJIdDFGNzVzaC1zYw?oc=5",
+"google": true,
+"groupe": [
+[
+"À 11 ans, il devient le nouveau chef spirituel de la Mongolie",
+"Euronews.com"
+],
+[
+"La Chine exhorte la Mongolie à tenir compte de ses positions sur le dalaï-lama",
+"Zonebourse Suisse"
+],
+[
+"Sur le trône à 11 ans : la Mongolie sacre son chef bouddhiste choisi par le dalaï-lama, un camouflet géant qui fait bouillir Pékin",
+"Midi Libre"
+],
+[
+"Religion. La Mongolie choisit un garçon de 11 ans comme chef spirituel bouddhiste, contre l’avis de la Chine",
+"Le Dauphiné Libéré"
+]
+]
 },
 {
 "titre": "Taïwan : Donald Trump continue de donner des gages aux revendications de la Chine",
@@ -1194,16 +1767,6 @@
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b338e2298337f41b2040841/standard/image.jpg?v=1"
 },
 {
-"titre": "DIRECT. Frappe américaines sur Cuba : l'île sous la menace de nouvelles frappes de Donald Trump, le Conseil de sécurité des Nations unies se réunit en urgence mardi",
-"media": "La Dépêche",
-"zone": "",
-"date": 1798543008,
-"lien": "https://www.ladepeche.fr/2026/12/29/direct-frappe-americaines-sur-cuba-lile-sous-la-menace-de-nouvelles-frappes-de-donald-trump-le-conseil-de-securite-des-nations-unies-se-reunit-en-13723607.php",
-"google": false,
-"desc": "Retrouvez dans ce live du mardi 29 décembre 2026 les actualités concernant la situation de crise à Cuba.",
-"img": "https://images.ladepeche.fr/api/v1/images/view/6b33551fa40cdf84550647ac/standard/image.png?v=1"
-},
-{
 "titre": "\"Vous êtes notre plus belle étoile\" : un an après la mort de Brigitte Bardot, les admirateurs se pressent toujours sur sa tombe à Saint-Tropez",
 "media": "franceinfo",
 "zone": "F",
@@ -1222,16 +1785,6 @@
 "google": false,
 "desc": "À Tournefeuille, en Haute-Garonne, des parents et citoyens se mobilisent autour du lycée pour prévenir les débordements. Initié par Laurent via un groupe WhatsApp, ce collectif de près de 300 membres vise à protéger...",
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b32a5b24b53280e4c08347e/standard/image.jpg?v=1"
-},
-{
-"titre": "DIRECT. Présidentielle 2027 : Emmanuel Macron s'apprête à faire son bilan devant les Français pour ses derniers vœux : \"Je serai, jusqu’à la dernière seconde, au travail\"",
-"media": "La Dépêche",
-"zone": "",
-"date": 1798542965,
-"lien": "https://www.ladepeche.fr/2026/12/29/direct-presidentielle-2027-emmanuel-macron-sapprete-a-faire-son-bilan-devant-les-francais-pour-ses-derniers-voeux-je-serai-jusqua-la-derniere-seconde-13723634.php",
-"google": false,
-"desc": "Retrouvez dans ce live les dernières informations de la campagne de la présidentielle 2027 de ce mardi 29 décembre 2026 sur ladepeche.fr",
-"img": "https://images.ladepeche.fr/api/v1/images/view/6b336026941276285c045a58/standard/image.jpg?v=1"
 },
 {
 "titre": "Frappes américaines à Cuba: 33 Français se sont signalés de passage sur l'île, les autorités déconseillent de se rendre sur place",
@@ -1356,16 +1909,6 @@
 "google": false,
 "desc": "La panne d'un train entre Le Creusot et Mâcon perturbe la circulation ferroviaire ce mardi, prévient la SNCF qui table sur des retards de plus d'une heure sur la ligne à grande vitesse Sud-Est.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TVkJoO1O0vSdefIFdb8pkVIryYM=/0x106:2048x1258/800x0/images/sncf-greve-2077979.jpg"
-},
-{
-"titre": "Collision évitée de justesse : un Airbus A220 de Delta et un jet d'affaires frôlent l'accident au-dessus du Kansas",
-"media": "La Dépêche",
-"zone": "",
-"date": 1798542562,
-"lien": "https://www.ladepeche.fr/2026/12/29/collision-evitee-de-justesse-un-airbus-a220-de-delta-et-un-cessna-citation-frolent-laccident-au-dessus-du-kansas-13723707.php",
-"google": false,
-"desc": "Un Airbus A220 de Delta Air Lines a évité de justesse un jet d'affaires le 27 décembre dernier au-dessus du Kansas (États-Unis). Cette quasi-collision a été provoquée par la descente non autorisée du Cessna Citation....",
-"img": "https://images.ladepeche.fr/api/v1/images/view/6b33933b51989e699c09401e/standard/image.jpg?v=1"
 },
 {
 "titre": "\"The Last Pickpocket in New York\" : John Turturro bouleversant en détrousseur de génie embringué dans une sale affaire",
@@ -1786,6 +2329,32 @@
 "img": "https://www.franceinfo.fr/pictures/bXDtjs3eW3LznTOXuVx1g5Xm8bs/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/29/6b338f3b14099500495646.jpg"
 },
 {
+"titre": "Nigeria : un grave accident de la route fait 41 morts dans le centre du pays",
+"media": "Le Figaro",
+"zone": "I",
+"date": 1798541128,
+"lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHF6dEoySjVHSFdPVmVhUWc2NXNSM21qSWN6VjNxR1drVEZpR2xmOFZNZjl0YTdISXpRZmQyeUd6dE1yRW5lOE9kV3c5NWQ5WTRwaERsOHY0SFF3QVJxdldfeWF2N1pkR0NURFRadWNQMjJ6SFphaGRpNWtDUEV5d2tUdV9lb0xOYWVJUVRpOWF4c1Q2SXpsVk4xTVNfdFpnUDluZGgyaDN6TmtzTERtSGZzek9mR1lKcjJrUjBn?oc=5",
+"google": true,
+"groupe": [
+[
+"Au Nigeria, un camion surchargé se renverse, 41 morts et 71 blessés",
+"Le Monde.fr"
+],
+[
+"Nigeria : au moins 41 morts dans un accident impliquant un camion surchargé",
+"Europe 1"
+],
+[
+"Nigeria : 41 morts et 71 blessés dans le renversement d’un camion dans l’État de Niger",
+"APAnews - Agence de Presse Africaine"
+],
+[
+"Nigeria : 41 morts dans le dérapage d’un camion",
+"Mosaique FM"
+]
+]
+},
+{
 "titre": "L'engin \"s'est détaché et a foncé sur les nageurs\": un accident de jet-ski fait deux morts en Australie",
 "media": "BFM",
 "zone": "",
@@ -2162,6 +2731,10 @@
 "google": true,
 "groupe": [
 [
+"Cyberattaque : On retrouve quoi dans les données cadastrales, dont le site a été piraté ?",
+"20 Minutes"
+],
+[
 "Bercy annonce un «vol de données» après une «intrusion» sur le site de consultation du cadastre",
 "Le Figaro"
 ],
@@ -2170,12 +2743,8 @@
 "TF1 Info"
 ],
 [
-"Le site des données cadastrales victime d'une cyberattaque",
-"franceinfo"
-],
-[
-"Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
-"Le Monde.fr"
+"Bercy : nouvelle fuite de données après le piratage du site du cadastre",
+"Le Revenu"
 ]
 ]
 },
@@ -2416,7 +2985,7 @@
 "Eurosport"
 ],
 [
-"Sport: Pogacar et Vollering élus «Champions des champions Monde» par L’Équipe",
+"Sport - Pogacar et Vollering élus «Champions des champions Monde» par L’Équipe",
 "Cyclism'Actu"
 ],
 [
@@ -2436,32 +3005,6 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOGJmNDQ0ZjBjNDUxNTI4YjE5MjA4ZTJhMjIwNTExMmM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e03257b53e928c38794e985903bad39a3b4d1c330d95e890027312f6b24c343e"
 },
 {
-"titre": "EN DIRECT, Cuba : les doutes sur les justifications de Donald Trump se multiplient au lendemain de l’attaque de la Havane ; la plupart des candidats à l’élection présidentielle ont condamné les bombardements",
-"media": "Le Monde.fr",
-"zone": "I",
-"date": 1798539029,
-"lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcWV2ZUtyUEVidUhlSnp0NE50UUlxMjBfQzJpd2NLVlpRNEhVTVVMQVN0a1RqY0JlWWNEalpCY1ZQbmVuc1RTSWdNaktzXzNXbTBsN0FLM091cmh3Ym52MC1ZOGpfX2lfemdseGlTLVR2WmV3YWozSjZISzZBOWlOak9BZE9yZzAtdTlER25LRGpEUGlWbDRkUzNSVnBhMFhreGdDTmFsdU94aXV0X1U1QzlQbkFqVzNlazNfSWNnd0JZOTVXMVNQcURCNnlRVVdrc1liQVlSWGh0c1lCMWJseExkZWJRZS1wY1o0cHdmUGFBV0p6TkdjcjQzS1M5WGMwUjRfWHUwLVA?oc=5",
-"google": true,
-"groupe": [
-[
-"A Cuba, l’administration Trump engagée dans une nouvelle errance stratégique",
-"Le Monde.fr"
-],
-[
-"\"On ne peut pas remettre en cause le droit internationalen bombardant un pays\" dit Aleksandar Nikolic, porte-parole du Rassemblement National",
-"Franceinfo"
-],
-[
-"AVANT/APRÈS. Les images d'au moins deux bâtiments détruits dans le port de La Havane par les frappes américaines",
-"BFM"
-],
-[
-"EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonnée après l’attaque",
-"Le Figaro"
-]
-]
-},
-{
 "titre": "Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo",
 "media": "Le Figaro",
 "zone": "",
@@ -2470,6 +3013,32 @@
 "google": false,
 "desc": "Le député macroniste, désormais en soutien de la candidature de David Lisnard à la présidentielle, a estimé que l’alliance européenne de Sarah Knafo avec l’AfD pourrait bloquer un ralliement au candidat Nouvelle Énergie.",
 "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/29/65ab66a7bce71565f8fc0f8de56611784e5879cc5af6215073e9d2ae9d0bc1bf.JPG"
+},
+{
+"titre": "La nouvelle doyenne des Français a 113 ans et vit dans un Ehpad de l'Aude",
+"media": "L'Indépendant",
+"zone": "F",
+"date": 1798539000,
+"lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSWtLbFNMQnY5aWpmcjZSZDQ5Qk94bzJxVEpnaGdNc1d1NVYwcEt3UVJTRGJrejFmVkFqVko3aTV4REMtLTFBeHdpOFRmOGoxRU1WNkN6U0YwUFRpRVdOVG9qT2RFNi1vYVdwbVFKckt2SFJmRUpEMThhM0kyNmJTQ05WUFFsTUNYVTBtRGlodGpaSWJrRk8yTW9nTDZFakl5c0wxNnpmTDlkREtXaGNKNVg2S1ZvWHhHYXpxcm5jellwZw?oc=5",
+"google": true,
+"groupe": [
+[
+"\"Une femme de savoir et de passion\": la doyenne des Français Madeleine Dellamonica est morte à l'âge de 114 ans",
+"BFM"
+],
+[
+"Après le décès de Madeleine Dellamonica à 114 ans, qui sont désormais le doyen et la doyenne des Français ?",
+"20 Minutes"
+],
+[
+"La doyenne connue des Français, Madeleine Dellamonica, est morte à 114 ans",
+"Franceinfo"
+],
+[
+"Elle fêtera ses 114 ans en mars dans un Ehpad de l’Aude : Marie-Louise Bresson est la nouvelle doyenne des Français",
+"Midi Libre"
+]
+]
 },
 {
 "titre": "Tourisme à l'arrêt, pénurie d'essence… Cuba, un pays asphyxié par la crise et les sanctions américaines",
@@ -2564,19 +3133,19 @@
 "google": true,
 "groupe": [
 [
+"« Un risque de rafales à plus de 100 km/h » : le scénario d’une tempête le 1",
+"Le Dauphiné Libéré"
+],
+[
+"Tempête à près de 150 km/h, neige, fortes pluies : la météo s'annonce déchaînée pour le Nouvel An, les prévisions",
+"Actu.fr"
+],
+[
 "Météo : voici où il fera le plus froid la nuit du 31 décembre",
 "CNews"
 ],
 [
-"\"Un Nouvel An 2027 agité\" : vents violents et risque de neige arrivent avec la tempête Eric, voici à quoi s'attendre",
-"France 3 Régions"
-],
-[
-"Des rafales jusqu’à 130 km/h envisagées sur les côtes : la Bretagne pourrait commencer l’année 2027 par une tempête",
-"Ouest-France"
-],
-[
-"Pluie, vent, neige : un week-end du Nouvel An sous haute surveillance",
+"Risque de tempête pour le Nouvel An : un début d'année 2027 sous surveillance",
 "La Chaîne Météo"
 ]
 ]
@@ -2642,16 +3211,16 @@
 "Le Figaro"
 ],
 [
-"« Ce vide que tu laisses ne pourra jamais être comblé » : l'émouvant hommage de la famille de Joy Valentin",
-"Le Dauphiné Libéré"
+"Un dispositif d'écoute et de soutien mis en place à la rentrée dans le lycée de Joy Valentin",
+"Franceinfo"
+],
+[
+"\"Ce vide que tu laisses ne pourra jamais être comblé\": le \"dernier hommage\" des parents et de la sœur de Joy Valentin, après la découverte d’un corps en Meurthe-et-Moselle",
+"BFM"
 ],
 [
 "Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident",
 "Le Monde.fr"
-],
-[
-"Disparition de Joy Valentin : « Notre fille avait tant de rêves », l’hommage émouvant de sa famille après la découverte d’un corps lundi",
-"Ouest-France"
 ]
 ]
 },
@@ -2722,6 +3291,32 @@
 "desc": "Depuis la mort de son mari en 2023, cette femme, atteinte d’un cancer métastasique, était menacée d’expulsion de la maison dans laquelle elle vivait depuis 1962. Un accord a été trouvé lundi 28 décembre avec son propriétaire et la mairie de Lisbonne."
 },
 {
+"titre": "Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo",
+"media": "Le Figaro",
+"zone": "F",
+"date": 1798538029,
+"lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcTl0M0N2UTVsUEdLbHk3STYtdk8xLWJUTGVLLVlROWdFdjBQWWZyS0FGZ3lqeFpFZURUUDRZZm8wNVh0SHZpbV9MeERSRUVWb01odGh6dEFXN0ZTYzJuM3pqcEstVVN5MWRsRklGbW9lWDhtQmhOX0pQY2d3cWg2cmZMMTZCMmNaMWV6aG9LWWxVWGt0MDFxS1F1bHY3aElEdk5ZNE5wM1ZXR0Vfa0ZaU1NiVmNSdnJZSjlvcHhvMmozZGpHbUZEUDRERTR1ZzN3cWdSejhCV3ItTEVydFlfVlJCVnppZlg4UnEyUG91c0lxR3EtMGM1bTdFLUtZbF9ncjJR?oc=5",
+"google": true,
+"groupe": [
+[
+"Présidentielle 2027 : l’entourage de l’entourage envisage une prise de contact",
+"La Croix"
+],
+[
+"«Plutôt proche de Marine Le Pen» : Marc Fesneau (MoDem) écarte David Lisnard et raille sa réforme des retraites",
+"Capital.fr"
+],
+[
+"\"Une ligne rouge\": soutien de David Lisnard, Guillaume Kasbarian exclut un rapprochement avec Sarah Knafo en raison de son \"alliance\" avec l'AFD au Parlement européen",
+"BFM"
+],
+[
+"Présidentielle 2027 : vers un rapprochement Knafo-Lisnard ? « L’hypothèse est crédible »",
+"Le Parisien"
+]
+]
+},
+{
 "titre": "\"C'est toujours le consommateur qui paye à la fin\": une nouvelle taxe qui arrive le 1er janvier en Alsace agace les professionnels",
 "media": "BFM",
 "zone": "",
@@ -2730,16 +3325,6 @@
 "google": false,
 "desc": "C'est une première en France. En Alsace, les camions vont être taxés au kilomètre en réponse à une taxe similaire qui existe déjà en Allemagne et provoque un report de circulation. Une taxe nécessaire pour financer l'entretien des routes mais qui fait bondir les transporteurs et une grande partie du monde économique local.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SmUdhBIv-E-SyrtKz649fAF-Jd4=/0x30:2048x1182/800x0/images/Un-projet-de-taxe-sur-les-poids-lourds-qui-empruntent-l-autoroute-A1-pourrait-etre-inclus-dans-le-projet-de-loi-finances-2024-1686150.jpg"
-},
-{
-"titre": "L’attaque contre Cuba, nouvelle preuve que Donald Trump semble avoir adopté une posture d’« État voyou »",
-"media": "Le HuffPost",
-"zone": "",
-"date": 1798537917,
-"lien": "https://www.huffingtonpost.fr/international/article/l-attaque-contre-cuba-nouvelle-preuve-que-donald-trump-semble-avoir-adopte-une-posture-d-etat-voyou_380198.html",
-"google": false,
-"desc": "Les opérations militaires lancées contre le Venezuela, l’Iran et désormais Cuba conduisent à la destruction de l’ordre fondé sur des règles, instauré par les États-Unis.",
-"img": "https://focus.huffingtonpost.fr/2026/12/16/106/0/1024/576/0/0/60/0/00045a1_upload-1-owjcdlgkhwlv-afp-20261215-aa-16122026-3088169-v1-midres-uspresidentdonaldtrumpholdspressconf.jpg"
 },
 {
 "titre": "Frappes à Cuba : que dit le droit international ?",
@@ -2770,16 +3355,6 @@
 "google": false,
 "desc": "Alors que des piratages menés à l'aide de l'IA ont entraîné des pertes financières importantes en Chine ces derniers jours, le gouvernement a demandé aux entreprises de renforcer leurs mesures de sécurité pour \"atténuer les risques systémiques\".",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1B03a2zXmQXj8PBaWw6QtAtoJ48=/7x131:2039x1274/800x0/images/Cyber-2325821.jpg"
-},
-{
-"titre": "Disparition de Joy : identification, confirmation de la piste accidentelle, échanges avec un tiers... Ce que l’autopsie et l'analyse des effets personnels pourraient révéler",
-"media": "La Dépêche",
-"zone": "",
-"date": 1798537686,
-"lien": "https://www.ladepeche.fr/2026/12/29/disparition-de-joy-identification-confirmation-de-la-piste-accidentelle-echanges-avec-un-tiers-ce-que-lautopsie-et-lanalyse-des-effets-personnels-13723696.php",
-"google": false,
-"desc": "Le corps découvert dans le canal qui traverse Bauzemont (Meurthe-et-Moselle) pourrait être celui de Joy Valentin, 15 ans, disparue depuis cinq jours. L'autopsie prévue ce mardi doit confirmer son identité et les...",
-"img": "https://images.ladepeche.fr/api/v1/images/view/6b337ab8bf613630210f6561/standard/image.jpg?v=1"
 },
 {
 "titre": "Finlande : après avoir abattu la semaine dernière un missile russe, le pays annonce acheter un système radar antidrones pour renforcer sa défense aérienne",
@@ -2826,6 +3401,32 @@
 "google": false,
 "desc": "L'annonce de cette acquisition estimée à 80 millions d'euros intervient quelques jours après que la Finlande a abattu un missile de croisière russe qui avait pénétré dans son espace aérien.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JnFj6czMdbkEr16nWmhwl_6WuMs=/0x42:2048x1194/800x0/images/Le-president-finlandais-Alexander-Stubb-2058196.jpg"
+},
+{
+"titre": "Quelques jours après avoir abattu un missile russe qui avait pénétré son espace aérien, la Finlande annonce qu'elle va se doter d'un système radar antidrones",
+"media": "BFM",
+"zone": "I",
+"date": 1798537651,
+"lien": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNaFhHMFk0R3U1R0NmdGF4NXFqOEctdUxKTmU4UkJzMzJMcFluRkl1Z2pNM19pcFVLNE1xajJ0aUVaWklQVC03T2wzNm56SzNRdDl2ZjYyRkx3blFKT1ZZbUQxVGI2VTloY1JZNnNHaUtBeEhyZ3V2M2duYXdyVEVENXVHVnJwSHpMZHlFYnZjWUkwd0lhTk1zdDRiNkltYk9TTTF6YVhwUEdsV2s0VFlPNWFnck1HLVFJM0loR0FXNkdWNXBicDYyT09SZFB5SGlWSGRKc3ZuOGZxR3A1eVpmQzJjZVc3Z0VRVV9QS0ZUS3N2M3ZwV1BOWUVXOTFHTkRSdW1ySFRJdk1lVU5kVlZvSjBMT1ZzNC1uaGxXSG00aUNYb1ZrbEZXNlFHdFJ3RUxHSGYtNEViV3RmSDR0d0oxdExfeE9zMVRYZjgtLThB?oc=5",
+"google": true,
+"groupe": [
+[
+"Un geste « très rare » : quand Poutine s'excuse auprès de la Finlande après la violation de son espace aérien par un missile russe",
+"Les Echos"
+],
+[
+"Défense aérienne : la Finlande va acheter un système radar antidrones face à la Russie, une entreprise néerlan",
+"Boursorama"
+],
+[
+"Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
+"Le Monde.fr"
+],
+[
+"Guerre en Ukraine : Poutine reconnaît une « défaillance technique » après l’entrée d’un missile dans le ciel finlandais…",
+"20 Minutes"
+]
+]
 },
 {
 "titre": "Chèque énergie: plus que quelques jours pour en faire la demande, voici la marche à suivre",
@@ -2886,6 +3487,32 @@
 "google": false,
 "desc": "Depuis les bombardements militaires états-uniens menés sur La Havane ce lundi 28 décembre, la France, le Canada, le Royaume-Uni et les États-Unis ont appelé leurs ressortissants à éviter tout déplacement à Cuba ou à reconsidérer leur voyage. « D’autres opérations militaires, ainsi que des restrictions sur le trafic aérien international, ne peuvent être exclues », a notamment communiqué le Quai…",
 "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
+},
+{
+"titre": "Gaz, timbres, santé, assurances : voici les factures qui vont augmenter dès le 1er janvier 2027",
+"media": "Charente Libre",
+"zone": "",
+"date": 1798537500,
+"lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRUVkaGhNbllPSTRCS0RRYWo2aURiVWZwVGhyb1JoM25lVlphNFVsOXN3S3gyUlU5alR4ZkJ4TGZpc2V2YWRnZmtNTUtmZUZHNEJwOU1QSVpqa3lwMDU4bi1IRjNVS1EtZnVlNjFiQVl0OFNhdG9NUUFRZGVIUWRqSUNod0otQTQzaUtIdGF3eWdYWnNCX0hUV2tHNC1UcnkwdW5QaC0tUVRhSTFpTURWRnF0bGYtaHBJWFdteWQ1ZjJEbV9RcDluMC1obVpPd21hVTlEcmNCaVQtZEVJN1pKckFMX2NMMHM?oc=5",
+"google": true,
+"groupe": [
+[
+"Abattement de 10 %, revalorisation des pensions, CSG, cumul… Ce qui change pour les retraites au 1er janvier",
+"Les Echos"
+],
+[
+"Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
+"Le Figaro"
+],
+[
+"Retraites, gaz, timbres, DPE... tout ce qui change à partir du 1er janvier 2027",
+"La Provence"
+],
+[
+"Ce qui change en janvier 2027",
+"info.gouv.fr"
+]
+]
 },
 {
 "titre": "Frappes à Cuba : que dit le droit des États-Unis ?",
@@ -3016,6 +3643,14 @@
 "img": "https://focus.courrierinternational.com/2026/12/28/0/0/5500/3666/644/0/60/0/fc86b3d_ftp-1-xo60pcfi7tgk-2026-12-28t141012z-324627073-rc2vgpacsqzm-rtrmadp-3-cuba-crisis-usa-mexico.JPG"
 },
 {
+"titre": "Noël d'Astérion à la Halle de La Machine : derniers jours pour l'Aéroflorale II avant maintenance",
+"media": "Toulouseblog.fr",
+"zone": "T",
+"date": 1798536905,
+"lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN0tKS1oxS0ZWbm5OblA4U2hNZEF3UmxJT2M5ZUhwcXJrOFVFTUZYR2RKSE45QkhZQnkyQnJYOGxLdUdoRnJNblprODhZeVZmalczZE5zR0d3cS1ubi14S0VGVlE1SVFBS1BUaTRiMFZPUWZJa2VwYWo4YllkeXQzVkRZOHlWWWs2SkNVRGFTc1hRb01lVG1WRw?oc=5",
+"google": true
+},
+{
 "titre": "Bonne nouvelle pour le porte-monnaie des Calaisiens : le prix du m3 l'eau va baisser",
 "media": "BFM",
 "zone": "",
@@ -3034,6 +3669,32 @@
 "google": true
 },
 {
+"titre": "La série « Harry Potter » bat à plate couture ce record établi par « House of the Dragon » sur HBO",
+"media": "Le HuffPost",
+"zone": "",
+"date": 1798536778,
+"lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVTBkamxpdDdEWG5nX0o2VjlJYnRxa2VOTGhaX3A2XzQ5TXpZWV8xS01RaDgzN01xek5VeFpQdnY0eG9wdG5ZRW4zUE02dXc4a2NoZERaZkFaVXdmR2ZXYU1UZUFaUDlqbjBxUm90NnBvS1N3N0JhQkx2Tjg1UExJUTZVN2h2a2NoZEtnTXpoM2wwREE5NkY2MzFDOVlkdzdXVEZDUU02b1ktT3hCOVM5eTc5bDRxOUNSandBTkh2VEotY0Rhelo1bzhpZHNLaXVYRnc5Mzd0dTlWcFF3VGJFN2dHVFFGZzh2WkhzQQ?oc=5",
+"google": true,
+"groupe": [
+[
+"\"Harry Potter\" sur HBO Max : quand va sortir le troisième épisode de la saison 1 ?",
+"RTL"
+],
+[
+"J.K. Rowling : pourquoi, malgré les accusations de \"transphobie\" contre l'autrice, la magie Harry Potter résiste à tout",
+"Marianne"
+],
+[
+"Quiz Cinéma : seuls les plus grands fans de Harry Potter peuvent faire 15/15 !",
+"AlloCiné"
+],
+[
+"Dans les coulisses du tournage de la série Harry Potter au phare de Tévennec : « Les acteurs ne pouvaient pas débarquer sur l’île pour des raisons de sécurité",
+"Le Télégramme"
+]
+]
+},
+{
 "titre": "Frappes américaines à Cuba: la fille de Fidel Castro, en exil, espère la reddition du régime",
 "media": "BFM",
 "zone": "",
@@ -3042,6 +3703,32 @@
 "google": false,
 "desc": "\"J'espère qu'ils comprendront que c'est la fin pour le peuple cubain, qu'ils seront capables d’admettre qu’ils ont été vaincus\". 33 ans après son exil de Cuba, Alina Fernández, la fille de Fidel Castro et farouche opposante au régime cubain, partageait ce lundi 28 décembre sur CNN ses sentiments, quelques heures après la \"frappe de précision\" américaine ayant visé des installations qualifiées de m",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_35UuaRrD0CkTscH5_6PxUmOjYY=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-la-fille-de-Fidel-Castro-en-exil-espere-la-reddition-du-regime-2408271.jpg"
+},
+{
+"titre": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798536609,
+"lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUDNZeksyR1o5MFNrLUU5WHYwTUtHeWxDQ0RDT1VUOU5QcG5EMHdWSjVYeGdjWlNzNXN4dlhzY20xZW9aUDZ0TDZHdHkzV2ZLbEZleXV3OG5VZGhiYUVXNGtuVVR3TkZncTcwbHhsV2FrNEpKWGZXWlpld1k0SW1kOXVpZVFqTm9XamZscDluVlItYlRCdWs5ZS1zbktaallHZlB0VzJfQTJEdHBIRnFvcHY2ckpZUm5hUC13X2RxS0hDaG9FUjVjWUM2U1N4WU9HdW0wd2pEdGtBRGFYb0duUER4cGRTNk1lUjB0b2dpMHRST0tTelRLb21oRQ?oc=5",
+"google": true,
+"groupe": [
+[
+"L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers",
+"Yahoo Actualités"
+],
+[
+"Kyiv et Moscou annoncent un échange de 700 prisonniers cette semaine",
+"Libération"
+],
+[
+"Guerre en Ukraine : un échange de 700 prisonniers prévu ; frappes mortelles sur Zaporijjia",
+"La Croix"
+],
+[
+"Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+"Le Figaro"
+]
+]
 },
 {
 "titre": "Mort mystérieuse à l’île de Ré : le long combat d’une mère pour faire la lumière sur le décès de son fils",
@@ -3061,6 +3748,32 @@
 "google": false,
 "desc": "Les démocrates du Congrès américain, qui ont remporté les élections de mi-mandat, ont vivement réagi aux frappes lancées par Donald Trump sur Cuba et promette d'empêcher toute récidive.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/C1l5DNLFpYuQycpmqJUFwLqYM3k=/0x106:2048x1258/800x0/images/La-direction-democrate-du-Senat-au-Capitole-des-Etats-Unis-a-Washington-le-18-decembre-2026-2408267.jpg"
+},
+{
+"titre": "Agirc-Arrco. Votre espace personnel est inaccessible depuis le 20 décembre : faut-il s’inquiéter pour le versement des pensions ?",
+"media": "Ouest-France",
+"zone": "",
+"date": 1798536451,
+"lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWXB5cllxZG13ZVNPclZZT2hqaC1EY1pBR2Q0WE5tMnl2RDU2X2FsXzJlRUtTMGlFMEJsWEFnT0h2NGlsUmJpYlFGUC1NSWVUUk1LcnRVQ1d5MjlNQmlxUTItZkx2WUFPOGcwSzl4aXhWVFRIV3ByZmtOZ2VfbEdFS2NEOGt3ODRoSXdnN0JVdEJ4d2VrNG9ZRHpINnpReVNqNTdDM253Zm1ySUJ5aHUySnBzU0RZNGphamUzbnVyb0lzN0N0eU5lU0lHU1c3ZFF4am5xOUFpTDhWS1F3UnZDVnZSUldEcUZrMzNJU2ZNQWd3OURxZDNMbk1IUGtfSElyYW5TU1czRktZWG9EYW1TVnk3OG5NbENvelVzQmZjRm1xNFdwb1RzVGlVODM5UkxC?oc=5",
+"google": true,
+"groupe": [
+[
+"Retraites : le site de l’Agirc-Arrco inaccessible depuis une semaine, à quelques jours des versements",
+"Le Figaro"
+],
+[
+"Pourquoi vous n’allez pas toucher votre retraite complémentaire vendredi ?",
+"20 Minutes"
+],
+[
+"Agirc-Arrco : voici pourquoi les pensions de retraite ne seront pas versées le 1er janvier 2027",
+"CNews"
+],
+[
+"Versement des retraites : vous allez devoir patienter pour la complémentaire Agirc-Arrco",
+"Courrier picard"
+]
+]
 },
 {
 "titre": "États-Unis : Un vol Air France reliant Paris à Miami immobilisé à son arrivée après une « menace potentielle »",
@@ -3151,16 +3864,16 @@
 "RTL"
 ],
 [
+"Pas de vraie souveraineté sans réalisme : David Lisnard pause son équation gaulliste",
+"Atlantico"
+],
+[
 "Référendum, ordonnances dès l'été, principe de précaution, « spoil system » : comment David Lisnard se voit gouverner",
 "Les Echos"
 ],
 [
-"Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
-"Le Figaro"
-],
-[
-"Pas de vraie souveraineté sans réalisme : David Lisnard pause son équation gaulliste",
-"Atlantico"
+"Présidentielle 2027 : septennat, syndicat de la Magistrature, démission... les grandes annonces de David Lisnard",
+"Orange Actualités"
 ]
 ]
 },
@@ -3198,14 +3911,6 @@
 "zone": "T",
 "date": 1798536180,
 "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3R5UFB2Zy11T1VTUml0VHZxZVdabFN1NmFrODNkSE9ybVZmaWp2UGpGbWV6eFdaRVBLdXJ0VnlOaG1TTTBzWEZmYmtaU0tyaEdlNVZ6TDBpUWRVQUJUd1laM2tLRE1hRU5FQ3JKWXlneHgxMzMzcEIxSDZuclU0Yw?oc=5",
-"google": true
-},
-{
-"titre": "Noël d'Astérion à la Halle de La Machine : derniers jours pour l'Aéroflorale II avant maintenance",
-"media": "Toulouseblog.fr",
-"zone": "T",
-"date": 1798536178,
-"lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN0tKS1oxS0ZWbm5OblA4U2hNZEF3UmxJT2M5ZUhwcXJrOFVFTUZYR2RKSE45QkhZQnkyQnJYOGxLdUdoRnJNblprODhZeVZmalczZE5zR0d3cS1ubi14S0VGVlE1SVFBS1BUaTRiMFZPUWZJa2VwYWo4YllkeXQzVkRZOHlWWWs2SkNVRGFTc1hRb01lVG1WRw?oc=5",
 "google": true
 },
 {
@@ -3257,8 +3962,8 @@
 "google": true,
 "groupe": [
 [
-"L’hommage émouvant de Canal+ à un salarié mort en voulant sauver une femme de la noyade",
-"Le HuffPost"
+"\"Quelqu’un d’absolument adorable\": Canal+ rend hommage à son assistant réalisateur, mort en tentant de sauver une femme de la noyade",
+"RMC Sport"
 ],
 [
 "Une femme et un homme qui lui portait secours, décèdent, emportés par les vagues dans le Morbihan",
@@ -3303,32 +4008,6 @@
 "google": false,
 "desc": "L’ancienne ministre du commerce Véronique Louwagie (Les Républicains) présidera ce conseil, qui aura également comme membre le président du Medef, Patrick Martin.",
 "img": "https://img.lemde.fr/2026/12/29/154/0/4175/2087/644/322/60/0/7d39355_upload-1-qqee69dt0drd-afp-20250211-36xl298-v2-highres-francepoliticsgovernmentparliament.jpg"
-},
-{
-"titre": "Libéré à la suite d’une erreur judiciaire, l’un des plus gros narcotrafiquants de France a disparu",
-"media": "Le HuffPost",
-"zone": "F",
-"date": 1798535764,
-"lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcVc0ZUVQT19fVmNUVVJ0bVlJLWlxbnBpX1ZTZjZXbkFGLUM4bzRZVFJwRWF3TEFkUXJJZ0FDQnJOT21Ea1hpcTdKRDA4czg4LWN0d2pBLWJZSTJZSDVUdi0zb0FaQ0Y2Z05JYjFLZjlhVl9mVHVPaGloUXNreHZaeGdRY1dHUUNQdWZ5cXl5SnlRMXFUaHRXUHdrN1pqM1JCSklrUVVHRjExMzk1MHI1VFVUWThvd0xQOXF4SklMUkFIUC02RnY0QzVzWjhvdHlVdFV3LXRCc1NQNk85NEs2aHB0cXEtSkEweGc?oc=5",
-"google": true,
-"groupe": [
-[
-"Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu",
-"franceinfo"
-],
-[
-"INFO JDD. Libéré à la suite d’une erreur des magistrats, le narcotrafiquant Mouez Kattoursi a disparu dans la nature",
-"lejdd.fr"
-],
-[
-"Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé",
-"Le Figaro"
-],
-[
-"Le narcotrafiquant assigné à résidence Mouez Kattoursi a disparu, son bracelet électronique ne répond plus",
-"Le Parisien"
-]
-]
 },
 {
 "titre": "\"Trois étages de retraites\" : l'ancien ministre macroniste Guillaume Kasbarian, soutien de David Lisnard, défend sur RTL leur projet de réforme pour 2027",
@@ -3434,6 +4113,32 @@
 "google": false,
 "desc": "Élu le 27 décembre avec 84 % des voix, ce chercheur et académicien, passé par l’armée et critique de l’Église orthodoxe, a connu une ascension politique fulgurante. Soutien de la première heure de la révolte étudiante, le sexagénaire est passé en l’espace de deux ans de son laboratoire de chimie à la plus haute fonction de l’État. Portrait nuancé brossé par le quotidien “Danas”.",
 "img": "https://focus.courrierinternational.com/2026/12/27/0/0/6751/4501/644/0/60/0/4912c10_ftp-1-jqqaeva9jtjp-afp-e3gn9hr.jpg"
+},
+{
+"titre": "La presse s’emballe pour la rencontre entre Mbappé et Cristiano Ronaldo, le vestiaire du Milan attend Endrick",
+"media": "Foot Mercato",
+"zone": "",
+"date": 1798535271,
+"lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV3NZMkJ5azJyVmpaSkVvNWVMNFYwRHZ3OUd2dEJCSXI3Nld0WFgwTjRqNnZuMXp2YWNCb3I2cThUcnp6NHd2MXJZMzlYc3RwQWxLOUpQVkpiSGtic0pUelUybUI4eDdkWkpSeXNuLTBBRmxKZVpCXy1jekxleGxCWHJ6bFBYR2xuOXFwUmstRWdsUzlUcjdJV2M4UnpxVjBFYkRYTTM2enRSLWlDNllMUFBmS2hUYzBBZzVNNEx2a25xZE8yWWdsdXZUMGZGVlRfazVOOXE2N0E0ejI3MGlyOVlSc0IyZFlUaU5LbQ?oc=5",
+"google": true,
+"groupe": [
+[
+"Cristiano Ronaldo : « Mbappé aurait dû remporter le Ballon d'Or »",
+"L'Équipe"
+],
+[
+"« Kylian Mbappé méritait le Ballon d’or cette année », estime Cristiano Ronaldo",
+"20 Minutes"
+],
+[
+"«Mbappé méritait le Ballon d’Or» : Ronaldo dithyrambique sur le capitaine des Bleus et star du Real Madrid",
+"Le Figaro"
+],
+[
+"« Mieux que ma première Ligue des champions » : CR7 parle de ses 1000 buts",
+"SO FOOT.com"
+]
+]
 },
 {
 "titre": "Les lieux de tournage européens d'« Emily in Paris » à visiter après la série",
@@ -3842,16 +4547,16 @@
 "lanouvellerepublique.fr"
 ],
 [
+"Le chèque bancaire en voie de disparition : pourquoi utiliser ce moyen de paiement va devenir encore plus compliqué à partir de 2027",
+"RTL"
+],
+[
 "« On a devancé l’appel » : quatre communes disent adieu aux chèques dans le Puy-de-Dôme",
 "Le Parisien"
 ],
 [
 "Facture d’eau : les paiements par chèque ne seront plus acceptés dans 23 communes du Grand Narbonne dès le 1er janvier",
 "L'Indépendant"
-],
-[
-"Toulouse : comment payer la cantine et la crèche sans chèque en 2027 ?",
-"Économie Matin"
 ]
 ]
 },
@@ -4291,7 +4996,25 @@
 "zone": "I",
 "date": 1798530982,
 "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNTk5HaEV0cnU1bGhyaEYzTnRXdTJrSUFQMTlNV2pWaGpzSWY1MkFrR2JtN0dKdFlIZXJoMGsxa2E3LU9zcEF2WFNndGQ5OVVaWEhybFJXS3RZSm5xRWYxRkJjYTFzSEVnTnJPVE5kMnRJUWxDZEVaa0VPcW5MVTZXak51NGZIWVoteF9DVFNJTDZrOWNuNkd5dHZQc3JJVEhKNG85TEpQRWZHN0pCZHR1bFJjRG15VVdmMmlTb1h2VGtuNlAwUGFqX0NZaXU1MlRnSGsxQXg1YWJ0QTVHeXJ4NkRBaHRxbGJtdW1fUkNleDlIT3hiM2lJeHZ3akZiZlZ1WThOLXl3cWI0SUpzZ0ZBcWVLV3I5cFRlaFZqbUxrUTcwNl9GNGNqaHhtTmNOLWhOMzRubGJ0eDZKZw?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième trêve",
+"Le Monde.fr"
+],
+[
+"\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
+"Franceinfo"
+],
+[
+"Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
+"franceinfo"
+],
+[
+"Guerre en Ukraine : Frappes meurtrières en plein jour, Kiev revendique un tir de missile balistique en Russie",
+"Yahoo Actualités"
+]
+]
 },
 {
 "titre": "Frappes américaines contre Cuba : les photos de drones publiées par Trump montrent-elles vraiment des armes «redoutables» et «sophistiquées» ?",
@@ -4331,6 +5054,32 @@
 "google": true
 },
 {
+"titre": "Libéré à la suite d’une erreur judiciaire, l’un des plus gros narcotrafiquants de France a disparu",
+"media": "Le HuffPost",
+"zone": "F",
+"date": 1798530522,
+"lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcVc0ZUVQT19fVmNUVVJ0bVlJLWlxbnBpX1ZTZjZXbkFGLUM4bzRZVFJwRWF3TEFkUXJJZ0FDQnJOT21Ea1hpcTdKRDA4czg4LWN0d2pBLWJZSTJZSDVUdi0zb0FaQ0Y2Z05JYjFLZjlhVl9mVHVPaGloUXNreHZaeGdRY1dHUUNQdWZ5cXl5SnlRMXFUaHRXUHdrN1pqM1JCSklrUVVHRjExMzk1MHI1VFVUWThvd0xQOXF4SklMUkFIUC02RnY0QzVzWjhvdHlVdFV3LXRCc1NQNk85NEs2aHB0cXEtSkEweGc?oc=5",
+"google": true,
+"groupe": [
+[
+"Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu",
+"Franceinfo"
+],
+[
+"Libéré de prison en raison d'une erreur, le narcotrafiquant Mouez Kattoursi est introuvable depuis quasiment une semaine",
+"BFM"
+],
+[
+"Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé",
+"Le Figaro"
+],
+[
+"Libéré de la prison de Condé-sur-Sarthe après une erreur judiciaire, l’un des plus gros narcotrafiquants français est désormais introuvable",
+"Ouest-France"
+]
+]
+},
+{
 "titre": "Frappes américaines sur Cuba : les images des manifestations qui se sont déroulées dans plusieurs capitales",
 "media": "Le Figaro",
 "zone": "",
@@ -4349,6 +5098,32 @@
 "google": false,
 "desc": "Ce bilan est dressé un peu plus d’un an après l’entrée en vigueur, en octobre 2025, du cessez-le-feu négocié par les Etats-Unis ; les bombardements israéliens sur le territoire palestinien ont diminué, sans jamais cesser.",
 "img": "https://img.lemde.fr/2026/12/28/639/0/7668/3834/644/322/60/0/efb528b_ftp-1-89b6e92z3u6v-2c98acdfaafb4066854e2af7ac7fdf7f-2-e54205053efe4919891e697fbe198dd8.jpg"
+},
+{
+"titre": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798530434,
+"lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMTByejMwWXMyTlVpcGdaMHlCRFlKem51RGdsYlQ2SlhKNVRzeF9mdlltNlVxYjlScUZNelpkMUpIdXdzOTl5a2NzRFR0dXRMNjlYYzZ4Tk1IVGtBOHpmUF9jRS1EVjJnNUZHN0haMGUwRXV5VGFtLXhMSTQ5WWl6VDNJS2xvNy1hNTZtU3BQRWJsWERROFBQaXpmblJwZWUzU3hLRnRDT2ozWG9MWTZiT0NiOS1iYVVQZnJhY0dkOElNWjRhYjFwSlE1Wm9LbDBoejQ3dEdRbktscG1LVnczMVV6N1RQRjE2ZGVvNlRJeldtXy00WTZxSnFxNkpuaXRoeS16a2FMeE9zd09ORGJsdk9obmtWUzM0U1pBLUZxVXNDWTJOSllj?oc=5",
+"google": true,
+"groupe": [
+[
+"Le bilan des morts à Gaza atteint 75.000, selon le ministère de la Santé",
+"Orange Actualités"
+],
+[
+"A Gaza, 75 000 Palestiniens ont été tués dans les opérations militaires israéliennes depuis octobre 2023, des \"milliers d'autres sont toujours portés disparus\"",
+"Franceinfo"
+],
+[
+"Guerre à Gaza : le seuil des 75.000 morts atteint, selon le ministère de la Santé",
+"Le Figaro"
+],
+[
+"Au moins 75 000 morts à Gaza, désescalade entre la Russie et la Finlande, des milliers de déplacés dans l'est du Soudan… Notre récap de l’actu internationale",
+"L'Humanité"
+]
+]
 },
 {
 "titre": "REPORTAGE. \"Un des axes majeurs dans les prochains mois\" : après les frappes à Cuba, ces militants de gauche craignent la \"soumission\" de la France face aux Etats-Unis avant la présidentielle",
@@ -4469,12 +5244,12 @@
 "Franceinfo"
 ],
 [
-"SNCF : un TGV en panne bloqué toute la nuit, le trafic perturbé mardi entre Paris et le Sud-Est",
-"Le Figaro"
+"SNCF : des retards de TGV vers le Sud-Est en raison de la panne d’un train entre Le Creusot et Mâcon",
+"Le Monde.fr"
 ],
 [
-"Des voyageurs bloqués toute la nuit dans un TGV entre Paris et Toulon, le trafic toujours perturbé ce mardi sur la ligne Sud-Est",
-"Ouest-France"
+"\"Nous avons aperçu des étincelles par la fenêtre\" : cette Provençale raconte la nuit dans le TGV Paris-Toulon en panne",
+"La Provence"
 ],
 [
 "Un TGV Paris-Marseille arrive avec près de huit heures de retard",
@@ -4518,7 +5293,25 @@
 "zone": "F",
 "date": 1798529647,
 "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQUXhBNlNaMnVxLTF5c0lJOXQ5blF4VHBBZWZOX2FRcjFSSG5kZGh2djY4ZkdWUGxkS25sVEp6elVTVE84SEF5UVRTMjY5ZE9PR0FwWkVVektfWWpteGJzbDIyX0d0d1FET0k5RTJLVTdqbzJnRUphWXh4SHhTbS1tN1N0NXlxOVV5UHZzY1Jld2s5YUk0RnlMMVJhVlhGRm9wa1FEckxNMFBmZXcxUTMwcFFadklUTU43YnVpWldyeVI5Ul9UN296QVNQOXQwQTBub19xX29yUWIzRTI4cmYtUV9yNXJtVkxqSV8yNkFyeWpNc1ZCYWc3MW9UN0xLdy1odVlLMXV5QlRISkc0bEFwelFRcV83UUFEbXluTw?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Côtes-d’Armor : deux hommes interpellés après la profanation d'une église et d’un cimetière",
+"Le Figaro"
+],
+[
+"Deux hommes interpellés après la profanation d'une église et d'un cimetière dans les Côtes-d'Armor",
+"Europe 1"
+],
+[
+"« Ça aurait pu très mal finir » : l’église et une tombe d’un cimetière profanées dans les Côtes-d’Armor",
+"Ouest-France"
+],
+[
+"Crucifix brisé dans un cimetière et dégradations dans l’église Saint-Pierre à Plérin : le parquet de Saint-Brieuc ouvre une enquête",
+"Le Télégramme"
+]
+]
 },
 {
 "titre": "Pourquoi des milliers de Madrilènes vont-ils réveillonner dès le 30 décembre ?",
@@ -4742,7 +5535,7 @@
 "img": "https://www.franceinfo.fr/pictures/BDBEHo9XZcnL36_BG3iY2Y61u1Y/0x428:8192x5036/432x243/filters:format(jpg)/2024/09/17/iacancer-66e91c43d906f262304974.jpg"
 },
 {
-"titre": "Le budget de l'UE face au calendrier électoral : quatre scénarios",
+"titre": "Quel avenir pour le budget européen à l'approche des élections ? Quatre scénarios sur la table",
 "media": "Euronews",
 "zone": "I",
 "date": 1798528450,
@@ -4789,6 +5582,14 @@
 "google": false,
 "desc": "Nous avons demandé à 90 scientifiques, astronautes, physiciens, archéologues, mathématiciens… quels étaient leurs films de science-fiction préférés, toutes périodes confondues. Près de 100 films ont été cités, et les avis des experts font parfois froid dans le dos.",
 "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/29/bd6353feafc17007e9b42bc545109c2cd8ff9d9b2045dd09815866f31fc7e383.jpg"
+},
+{
+"titre": "Le Printemps Du Rire 2027 - Festival Toulouse : dates, programmation, billetterie",
+"media": "jds.fr",
+"zone": "T",
+"date": 1798528238,
+"lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0FxaXNXc0pjRlg2ZWxaMVNZSksta2lIYzVOazU3QkluamhycHFacFEzOGtXNElRcDNzTjRpSVZQYnRHR2dGZVpNVjlhV1hTNG1xekduM0RUZ3dWQVBCZDR6ejNIWlFLNjdCNXNZVG85U1poekl2RjN2Y21hWnF1OFgxR2xNT1RTY1E?oc=5",
+"google": true
 },
 {
 "titre": "Édito. Après les frappes américaines à Cuba, Emmanuel Macron pris entre deux feux de critiques",
@@ -5040,8 +5841,8 @@
 "RTL Info"
 ],
 [
-"Une voiture force un barrage filtrant des syndicats policiers à l’aéroport de Charleroi: le conducteur privé de liberté",
-"7sur7.be"
+"Que s'est-il passé ce lundi matin devant l'aéroport de Charleroi? Une action syndicale dérape, des blessés signalés",
+"La Libre.be"
 ],
 [
 "Des policiers qui manifestaient renversés par un chauffard à l'aéroport de Charleroi: \"C'est une tentative d'assassinat!\"",
@@ -5254,7 +6055,7 @@
 "Sud Ouest"
 ],
 [
-"Top 14 - L'Union Bordeaux Bègles se bonifie et humilie Castres, nouvelle lanterne rouge",
+"Les notes de Castres - UBB : Rayasi et Bochaton royaux, Babillot pas dans le coup",
 "Rugbyrama"
 ],
 [
@@ -5282,8 +6083,12 @@
 "google": true,
 "groupe": [
 [
-"EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
-"Le Monde.fr"
+"Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
+"Franceinfo"
+],
+[
+"\"Le cessez-le-feu n'a absolument pas été respecté sur le front\" : une pilote de drone belge en Ukraine dénonce la violation de la trêve de Noël",
+"La Libre.be"
 ],
 [
 "Guerre en Ukraine : trois morts dans des frappes russes, Zelensky alerte à l’approche de la trêve",
@@ -5292,10 +6097,6 @@
 [
 "« Attaqués cinq fois, remis en service cinq fois » : la course contre la montre des électriciens ukrainiens face aux frappes russes",
 "Les Echos"
-],
-[
-"Ukraine – Attaques meurtrières à la veille de la trêve de Noël",
-"La France aux États-Unis"
 ]
 ]
 },
@@ -5708,16 +6509,16 @@
 "Le Figaro"
 ],
 [
-"Disparition de Joy Valentin, le père s'exprime après la découverte du corps dans le canal",
-"France 3 Régions"
+"Un dispositif d'écoute et de soutien mis en place à la rentrée dans le lycée de Joy Valentin",
+"Franceinfo"
+],
+[
+"\"Ce vide que tu laisses ne pourra jamais être comblé\": le \"dernier hommage\" des parents et de la sœur de Joy Valentin, après la découverte d’un corps en Meurthe-et-Moselle",
+"BFM"
 ],
 [
 "Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident",
 "Le Monde.fr"
-],
-[
-"\"L'amour que nous te portons restera intact\" : le dernier hommage des parents et de la sœur de Joy",
-"TF1 Info"
 ]
 ]
 },
@@ -5730,6 +6531,32 @@
 "google": true
 },
 {
+"titre": "De «Star City» à «Widow's Bay», nos 10 séries préférées de 2026",
+"media": "Slate.fr",
+"zone": "",
+"date": 1798523703,
+"lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdHNDbDd5OGZBa3poS0UzQnNrTjBleENiZDY0VkY1ZnFxdmdsVUdhV1RwMGVnOXdNZG9YajdUN3dIR3IwaUZTVFU3UFdFQ1A2X2lvMElTeENYaXctU3BFLVZPcFJuclFybE5EelZLNkNxaGhsN2tqUzV6SWVIcXAxS0l2aTViVUdnSTdBX216ZldlV2x2dDZsdDk0enlGU1kzLXIwNA?oc=5",
+"google": true,
+"groupe": [
+[
+"Ces 6 films et séries de 2026 que vous pouvez oublier sans regret",
+"Le Nouvel Obs"
+],
+[
+"Les binge-watcheuses de la rédac ont élu leurs séries préférées de cette fin d’année 2026",
+"ELLE"
+],
+[
+"Nos 15 séries préférées en 2026",
+"Les Echos"
+],
+[
+"Les meilleures séries de 2026 selon la rédaction du « Point » : nos coups de cœur, nos plaisirs coupables et nos flops",
+"Le Point"
+]
+]
+},
+{
 "titre": "Emmanuel Macron : que fera-t-il après la présidentielle ? Dans le « déni » sur son avenir immédiat, le chef de l’État caresse l’espoir d’un retour à l’Élysée",
 "media": "Sud Ouest",
 "zone": "F",
@@ -5738,12 +6565,12 @@
 "google": true,
 "groupe": [
 [
-"Présidentielle 2027. Que fera-t-il après l'Elysée ? Macron, dans le « déni », espère être, un jour, à nouveau président",
-"Le Dauphiné Libéré"
-],
-[
 "Vœux présidentiels : comment Emmanuel Macron prépare son ultime allocution de fin d’année ?",
 "Orange Actualités"
+],
+[
+"Présidentielle 2027. Que fera-t-il après l'Elysée ? Macron, dans le « déni », espère être, un jour, à nouveau président",
+"Le Dauphiné Libéré"
 ],
 [
 "Derniers vœux présidentiels : quand François Mitterrand en appelait aux « forces de l’esprit »",
@@ -5764,12 +6591,12 @@
 "google": true,
 "groupe": [
 [
-"Présidentielle 2027 : « Je vais devoir prendre part à ce match », prévient François Hollande",
-"Le Point"
+"Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+"Le Monde.fr"
 ],
 [
-"Le dessin de Chaunu : la « surprise » François Hollande pour une candidature à la présidentielle ?",
-"Ouest-France"
+"« Retour pour un meilleur futur »… Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
+"20 Minutes"
 ],
 [
 "“Il est trop tôt pour faire un choix” : François Hollande dégaine une nouvelle vidéo pleine d’humour et d’autodérision",
@@ -5836,6 +6663,16 @@
 "google": false,
 "desc": "Alors que Donald Trump accentue la pression sur Cuba suite aux frappes menées ce lundi 28 décembre, le Venezuela, allié historique de La Havane, a considérablement resserré ses liens avec Washington depuis la chute de...",
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b32749b1e3c6a916f0f7ac2/standard/image.jpg?v=1"
+},
+{
+"titre": "Salaire mirobolant, achats d’électroménager : la chambre régionale des comptes épingle une ancienne fonctionnaire corse",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798523124,
+"lien": "https://www.lefigaro.fr/conjoncture/salaire-mirobolant-achats-d-electromenager-la-chambre-regionale-des-comptes-epingle-une-ancienne-fonctionnaire-corse-20261228",
+"google": false,
+"desc": "Un contrôle des comptes du centre de gestion de la fonction publique territoriale en Corse-du-Sud a mis au jour la situation très particulière de l’ancienne directrice générale des services. Partie à la retraite fin 2024, elle a été remplacée par son fils.",
+"img": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/9f157899c64fb9b9c7c6728518fc34e1fbae19dabb712c5b0e3f1c79474993ca.jpg"
 },
 {
 "titre": "Il a été acheté en 1939 et n’a jamais été réparé : ce réfrigérateur fonctionne toujours près de 90 ans plus tard",
@@ -6336,12 +7173,12 @@
 "fr.lapresse.it"
 ],
 [
-"L’Italie aujourd’hui – revue de presse du 29 décembre 2026",
-"italien.news"
+"Loi de finances, Urso : Plus de douze milliards pour les entreprises, davantage de ressources pour la croissance et l’innovation",
+"Agenzia Nova"
 ],
 [
-"Loi de finances, Meloni : « Contribution de 300 € pour les soins de santé des plus de 75 ans »",
-"Agenzia Nova"
+"L’Italie aujourd’hui – revue de presse du 29 décembre 2026",
+"italien.news"
 ],
 [
 "Projet de loi de finances, Meloni : « Une aide de 300 euros pour les plus de 75 ans, un soutien concret aux personnes âgées »",
@@ -6634,6 +7471,16 @@
 "google": false,
 "desc": "Huit journalistes du « Monde » décryptent l’ère Trump en podcast. Dans ce sixième épisode, l’éditorialiste Gilles Paris analyse la mouvance réactionnaire qui gravite autour du président américain.",
 "img": "https://img.lemde.fr/2026/12/11/0/0/1800/900/644/322/60/0/d4ad6ff_upload-1-d2b2dlndc9jj-trump.jpeg"
+},
+{
+"titre": "Dix bons vins à offrir (ou s’offrir) pour les repas de fêtes",
+"media": "Le Monde",
+"zone": "",
+"date": 1798516819,
+"lien": "https://www.lemonde.fr/m-styles/article/2026/12/29/dix-bons-vins-a-offrir-ou-s-offrir-pour-les-repas-de-fetes_6826155_4497319.html",
+"google": false,
+"desc": "Chef, sommeliers, cavistes… Dix professionnels du vin et de la restauration ouvrent leur bouteille préférée, et en parlent avec passion. De très jolies cuvées en rouge, blanc ou bulle, allant de 17,60 euros à 230 euros.",
+"img": "https://img.lemde.fr/2026/12/08/121/0/1920/960/644/322/60/0/b4ebe1d_upload-1-3xgv76l98xtv-montage-bouteilles.jpg"
 },
 {
 "titre": "Quentin Fillon-Maillet avec Julia Simon, c’est officiel",
@@ -7118,20 +7965,20 @@
 "google": true,
 "groupe": [
 [
-"Algérie – UE, Sahara occidental, Palestine, Libye : les messages de Tebboune",
-"TSA - Tout Sur l'Algérie"
-],
-[
 "Algérie: le président Abdelmajid Tebboune vante ses résultats économiques devant le Parlement",
 "RFI"
 ],
 [
-"Dans son discours au Parlement, Tebboune, président de comptoir, a tout promis, tout dénoncé et rien prouvé",
-"Le360 - Le média des actualités du Maroc"
+"«Notre souveraineté est intouchable»",
+"L'Expression"
 ],
 [
-"Algérie : Abdelmadjid Tebboune s'adresse au Parlement ce lundi, Paris scrute les signaux à quatre mois de la présidentielle",
-"CNews"
+"Algérie – UE, Sahara occidental, Palestine, Libye : les messages de Tebboune",
+"TSA - Tout Sur l'Algérie"
+],
+[
+"Dans son discours au Parlement, Tebboune, président de comptoir, a tout promis, tout dénoncé et rien prouvé",
+"Le360 - Le média des actualités du Maroc"
 ]
 ]
 },
@@ -7219,20 +8066,20 @@
 "google": true,
 "groupe": [
 [
-"RER B : la reprise du trafic entre Antony et Le Guichet reportée, les usagers devront encore patienter",
-"France 3 Régions"
+"RER B : le trafic ne reprendra pas cette semaine, la date du retour à la normale reste inconnue",
+"Le Figaro"
 ],
 [
 "La reprise du trafic du RER B au sud de Paris s'éloigne encore",
 "TF1 Info"
 ],
 [
-"Les perturbations RATP & SNCF cette semaine à Paris et Île-de-France",
-"20 Minutes"
+"RER B : la reprise du trafic entre Antony et Le Guichet reportée, les usagers devront encore patienter",
+"France 3 Régions"
 ],
 [
-"Des milliers d’usagers toujours privés du RER B en ce début de semaine",
-"EVASION"
+"Les perturbations RATP & SNCF cette semaine à Paris et Île-de-France",
+"20 Minutes"
 ]
 ]
 },
@@ -7655,6 +8502,32 @@
 "google": true
 },
 {
+"titre": "A69 : bataille de chiffres sur la fréquentation de l’autoroute de la discorde",
+"media": "Le Figaro",
+"zone": "F",
+"date": 1798484612,
+"lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXdoaE5aSDFoWVE3dDRFR08yallneUUzWW9SWE9DWnY2SEhQUEtvMGttTlo0eUF5TWRJdi04N3BVazVUdHB2YzdmMFZ5eDJ2ZHdqOUlkN0hqRFFFTlVQMHR3dkxiOFdyNE1VQjNpUWRtdUJyZjFlZ2FoWWFCQ05aTTRhRG9Lajl0R0dMLXJZRU5TWl9DVHFaZndwNC0tUHREejJpS1Jsal8wcGhrMlJjSnJyclp0NFl6Mm1j?oc=5",
+"google": true,
+"groupe": [
+[
+"Plus de 20 euros l'aller-retour sur une portion d'une cinquantaine de kilomètres: moins de deux mois après son ouverture, l'autoroute A69 est boudée par les automobilistes",
+"BFM"
+],
+[
+"« C’est désert » : la si décriée nouvelle autoroute A69 semble boudée par les automobilistes",
+"Caradisiac"
+],
+[
+"Trois véhicules par minute à Noël : à 20,40 euros l’aller-retour, l’autoroute A69 peine à attirer les conducteurs",
+"Capital.fr"
+],
+[
+"A69 : \"une autoroute pour les riches\", des opposants saisissent la Cour européenne des droits de l'homme contre un péage jugé \"discriminatoire\"",
+"France 3 Régions"
+]
+]
+},
+{
 "titre": "Guerre en Ukraine : Poutine s’excuse, morts à Kharkiv… Le bilan du lundi 28 décembre",
 "media": "La Croix",
 "zone": "",
@@ -7860,6 +8733,32 @@
 "google": false,
 "desc": "Raphaël Niort, 26 ans, est décédé le 24 décembre en Bretagne en tentant de porter assistance à une femme emportée par les vagues. Il était assistant réalisateur pour Canal+.",
 "img": "https://focus.huffingtonpost.fr/2026/12/28/0/61/1788/1006/0/0/60/0/75f7b05_upload-1-ehqy9zg5aidl-raphael-niort.png"
+},
+{
+"titre": "Chambéry. Les vestes de ski étaient trop grandes pour eux, les voleurs du train se sont fait prendre",
+"media": "Le Dauphiné Libéré",
+"zone": "F",
+"date": 1798483650,
+"lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUFhidTNDRUlpSUc1ejdUU1RfakljVWNSaGgzMG5hell1Q2daWDBOcy1kS2JXRW1ac0M2TnBpdlpVQ09FbllSRk1ZMUk0X0taNk1mdFUwSVlmcUg3QVNqbnZfdThIRFR6amdmZm5vZkNfZU1KVW1tYVlYN2htZDNPS0J5REUwMDA2TmJSbm1qSVdpUGFSNHNWRnBYci1paWE4bS1IT2VQQ3k0TVB6dUhMVlNzdEw3dlZxV1dONWtJbHQ0Smd5SmlOSlktb1lBSlNDNkxUSVViNXh0ekZWOUN1OGZR?oc=5",
+"google": true,
+"groupe": [
+[
+"Savoie. Ils volent une valise dans un train à Chambéry et se font repérer avec des vestes de ski trop grandes",
+"Le Bien Public"
+],
+[
+"Chambéry : ils volaient des bagages dans le TGV Paris-Milan, trois hommes condamnés et incarcérés",
+"ODS Radio"
+],
+[
+"Aix-les-Bains. Trois adolescents de 19 et 22 ans interpellés dans le train avec des vélos volés",
+"Le Dauphiné Libéré"
+],
+[
+"Chambéry. Ils faisaient l’aller-retour Paris Chambéry en TGV pour voler des bagages, trois voleurs incarcérés",
+"Le Dauphiné Libéré"
+]
+]
 },
 {
 "titre": "REPORTAGE. \"Ce sont les habitants qui prennent\" : la dernière fusillade d'Empalot a blessé une victime collatérale, le quartier avance \"dans l'insécurité totale\"",
@@ -8177,6 +9076,14 @@
 "img": "https://img.lemde.fr/2026/12/16/462/0/5000/2500/644/322/60/0/c70e6b9_upload-1-ni7ba6szxwf4-2026-11-23-jussieu-38.jpg"
 },
 {
+"titre": "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798480803,
+"lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU05RRUJkaExyVmRrTU1wUFUyb2RldVFGLWwzSS1aZktMelF4ODlhQVZXUGpDeGlkOEFzTkxSaFhqWk5TaGlULU1pMXlxTHlqSDQyTGlHbk9qMHpxQlBWTVVpV0hjN3cxZWRzTnQ2N0NmaS1HNnBGQ25aMWpNSzB1NFEtQW1US09KQXdDSXpuR3Z0aEhsODM2d3Zsd2wzZXlxbVJ2NXN0LXpZN2tuUUs3blJuZTMycXRkdjFzWWhCM2JuUENnVWlhdjhZMHJVSTZkcFU2Um8yT1IyU1VraHpJdzZWb3hTRVU?oc=5",
+"google": true
+},
+{
 "titre": "Santé. Grippe, Covid, bronchiolite : dans la Loire et en Haute-Loire, les urgences saturées par la triple épidémie",
 "media": "Le Progrès",
 "zone": "",
@@ -8186,7 +9093,7 @@
 "groupe": [
 [
 "\"Ils sont complètement submergés de patients\" : face aux épidémies, les médecins et les hôpitaux débordés en pleine période des fêtes",
-"franceinfo"
+"Franceinfo"
 ],
 [
 "Face à la circulation active des virus de l’hiver, l’ARS rappelle les bons gestes à adopter pour le nouvel an en Indre-et-Loire",
@@ -8275,16 +9182,16 @@
 "google": true,
 "groupe": [
 [
+"Pourquoi la guerre au Soudan risque-t-elle d’embraser la Corne de l’Afrique ?",
+"Courrier international"
+],
+[
 "Le chef de l'ONU demande la \"cessation immédiate\" des \"attaques transfrontalières\" au Soudan",
 "franceinfo"
 ],
 [
 "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
 "France 24"
-],
-[
-"Soudan : des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
-"Orange Actualités"
 ],
 [
 "Soudan: Khartoum qualifie l'Éthiopie d'«État agresseur», des milliers de déplacés dans l'État de Gedaref",
@@ -8474,12 +9381,12 @@
 "Midi Libre"
 ],
 [
-"Attaque du bar le Prolé à Alès : deux militants néofascistes condamnés à un an de prison avec sursis",
-"L'Humanité"
+"Affaire de l'agression du Prolé d'Alès : deux hommes condamnés à un an de prison avec sursis, le troisième relaxé",
+"France 3 Régions"
 ],
 [
-"Chaises projetées, lacrymo, quatre blessés… Après l’attaque d’un bar PCF à Alès, un an de prison avec sursis pour deux agresseurs",
-"La Montagne"
+"Attaque du bar le Prolé à Alès : deux militants néofascistes condamnés à un an de prison avec sursis",
+"L'Humanité"
 ]
 ]
 },
@@ -8678,16 +9585,16 @@
 "google": true,
 "groupe": [
 [
+"Le pape Léon XIV a adopté Max, un chien chow-chow qui va vivre au Vatican",
+"20 Minutes"
+],
+[
+"Max, un chiot au sein de la famille pontificale",
+"Vatican News"
+],
+[
 "Habemus canem! Le Vatican publie des photos du chiot papal",
 "Orange Actualités"
-],
-[
-"Non, le pape Léon XIV n’a pas adopté Max, un adorable chiot chow-chow blanc et duveteux",
-"Le Parisien"
-],
-[
-"«Non, “Max” n’est pas le chien de Léon XIV» : le Saint-Siège dément l’arrivée d’un chiot au Vatican",
-"Le Figaro"
 ],
 [
 "Un « cadeau anonyme pour Léon XIV » : qui est Max, le chiot blanc du Vatican qui affole les réseaux sociaux ?",
@@ -8841,8 +9748,8 @@
 "L'Équipe"
 ],
 [
-"L’hommage émouvant de Canal+ à un salarié mort en voulant sauver une femme de la noyade",
-"Le HuffPost"
+"\"Quelqu’un d’absolument adorable\": Canal+ rend hommage à son assistant réalisateur, mort en tentant de sauver une femme de la noyade",
+"RMC Sport"
 ],
 [
 "Une femme et un homme qui lui portait secours, décèdent, emportés par les vagues dans le Morbihan",
@@ -9018,12 +9925,12 @@
 "Le Figaro"
 ],
 [
-"Pourquoi des passages piétons vont disparaître dans cette station balnéaire du Cotentin",
-"Actu.fr"
-],
-[
 "\"C'est un non-sens, ça ne sert à rien\" : ce maire refuse de supprimer certaines places de stationnement près des passages piétons",
 "France 3 Régions"
+],
+[
+"Pourquoi des passages piétons vont disparaître dans cette station balnéaire du Cotentin",
+"Actu.fr"
 ],
 [
 "Stationnements près des passages piétons: cette nouvelle règle vous coûtera cher dès le 1er janvier",
@@ -9197,7 +10104,25 @@
 "zone": "F",
 "date": 1798475766,
 "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnoxVmFCRHFIM1hPc1BoMjVwcXZGTjB1ZU1USFJvbGRsc1dRLVZzaTE0M1pUX3pzVTB6U2IycDkxZ2djanFnR2pQeGczZlF3dGxOckJWNm5zT2N0QWM5ZnlVaWtPeWVRT0swTUZoR1Q3aTFtZkc3NnZMcTVQSzFrUTJMc1dsZGJrLU5PcXNVMmFkc3p4MEdSQ09jZDR0NEhPY1FHVGx5VzRfY2lPcjhzVE80dElueUtlSEVrdnJRU3k5UQ?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"« Vents forts, mer formée… On ne va pas prendre de risque » : l’accès au phare de Ploumanac’h fermé de jeudi à dimanche à Perros-Guirec",
+"Ouest-France"
+],
+[
+"[Podcasts] Ces communes annulent le traditionnel \"bain du Nouvel An\"",
+"RMC"
+],
+[
+"Le Trégor - Gros coup de vent annoncé en Bretagne : ce bain de mer du Jour de l’an est annulé",
+"Actu.fr"
+],
+[
+"Par mesure de précaution, les bains du Nouvel an organisés à Perros-Guirec et Trégastel sont annulés en raison des conditions météo",
+"Ouest-France"
+]
+]
 },
 {
 "titre": "Avec l'élection de son nouveau président, la Serbie confirme la vague « mouvement étudiant » de novembre",
@@ -9294,16 +10219,16 @@
 "Le Monde.fr"
 ],
 [
-"En Israël, Benyamin Netanyahou ne relâche pas la pression sur le gouvernement de Gadi Eisenkot et appelle à poursuivre les manifestations",
-"Le Parisien"
-],
-[
 "Tel-Aviv : des milliers de manifestants antigouvernement à l'appel de Benjamin Nétanyahou",
 "franceinfo"
 ],
 [
-"Israël : 125 policiers blessés en trois semaines lors des manifestations antigouvernementales à Tel-Aviv",
-"i24NEWS"
+"En Israël, Benyamin Netanyahou ne relâche pas la pression sur le gouvernement de Gadi Eisenkot et appelle à poursuivre les manifestations",
+"Le Parisien"
+],
+[
+"Israël : scènes de chaos à Tel-Aviv et racisme débridé lors de nouvelles manifestations antigouvernementales",
+"La Croix"
 ]
 ]
 },
@@ -9456,7 +10381,7 @@
 ]
 },
 {
-"titre": "Occitanie : à Toulouse, des médecins retraités reprennent du service sans dépassement d'honoraires",
+"titre": "Occitanie : à Toulouse, des médecins retraités reprennent du service sans dépassement d’honoraires",
 "media": "RTS FM",
 "zone": "T",
 "date": 1798474440,
@@ -9696,8 +10621,8 @@
 "Le Parisien"
 ],
 [
-"Pneus d’hiver : quelles équivalences entre la France et le Québec ?",
-"Journal des Français à l’étranger"
+"La Belgique n’impose pas de pneus hiver, la plupart des routes du ski oui",
+"AutoNext.co"
 ]
 ]
 },
@@ -9716,7 +10641,25 @@
 "zone": "I",
 "date": 1798473602,
 "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdEZybkdqSWdySGhDRFp4WlZPZmJpUmxFQkZhOGcxaDN4MmdRVlJZOHhHX2lKeWFEUEdOQUN4azdZMjE3OTd3TzhPREN3dnVOUS1LYW5Pd3ZYRVJTTnJaQTZ5Y09FQjFXazVrbHp3MFFqNHliYkpuTnJFYU54SmFseS1NbXVnUkJ2ZGs2YTVvN0FpUDdVMUZrRUZkd0U3TUdWMm9FMkJiVF9EVDQ4WU5JNWtFMEY0LVR0OXBURUxUYnJXdTVfeGNIZ3lUN2tROUU?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"« Sophie s'en souviendra toute sa vie » : l'incroyable aventure d'une peluche oubliée à l'aéroport",
+"Yahoo Life France"
+],
+[
+"Comment cette loutre rose oubliée dans un aéoroport est devenue une star",
+"Le HuffPost"
+],
+[
+"« Cela a pris une ampleur incroyable » : oubliée devant un aéroport, une loutre en peluche rose devient une star des réseaux sociaux",
+"Le Parisien"
+],
+[
+"L'histoire qui émeut les États-Unis: un doudou oublié à l'aéroport retrouve (par miracle) sa petite propriétaire",
+"magazine GEO"
+]
+]
 },
 {
 "titre": "Bain du Nouvel An à Gruissan : oserez-vous relever le défi ce 1er janvier ?",
@@ -10079,8 +11022,8 @@
 "google": true,
 "groupe": [
 [
-"La guerre en Iran met à nu les faiblesses de l’armée américaine: a-t-elle vraiment les moyens de poursuivre ce conflit?",
-"magazine GEO"
+"Failles de la guerre en Iran : ce rapport secret qui révèle que les États-Unis ne sont pas prêts à affronter la Chine",
+"Challenges"
 ],
 [
 "L’armée américaine a un problème beaucoup plus grave qu’on ne le pense",
@@ -10091,8 +11034,8 @@
 "7sur7.be"
 ],
 [
-"Failles de la guerre en Iran : ce rapport secret qui révèle que les États-Unis ne sont pas prêts à affronter la Chine",
-"Challenges"
+"La guerre en Iran met à nu les faiblesses de l’armée américaine: a-t-elle vraiment les moyens de poursuivre ce conflit?",
+"magazine GEO"
 ]
 ]
 },
@@ -10356,16 +11299,16 @@
 "La Tribune"
 ],
 [
-"Présidentielle 2027 : un petit-neveu de De Gaulle, un médaillé olympique, un historien… 120 personnalités appellent à voter Dominique de Villepin",
-"Le Parisien"
-],
-[
-"Soutien de poids pour Dominique de Villepin : un grand sportif, décoré de 2 médailles olympiques et porteur de la flamme olympique en 2024 dans les Hauts-de-Seine, s’engage à ses côtés",
-"Gala"
-],
-[
 "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
 "BFM"
+],
+[
+"Présidentielle 2027 : « Un projet sérieux, ambitieux et réaliste », 120 personnalités appellent les maires à parrainer Dominique de Villepin dans une tribune",
+"Sud Ouest"
+],
+[
+"120 personnalités soutiennent Dominique de Villepin",
+"20 Minutes"
 ]
 ]
 },
@@ -10562,6 +11505,10 @@
 "google": true,
 "groupe": [
 [
+"Dernière mission de l'année 2026 réussie depuis le Centre spatila guyanais",
+"Outre-mer La 1ère"
+],
+[
 "La petite fusée Vega C a profité du couac d'Ariane 6 pour la doubler sur le pas de tir de Kourou",
 "Numerama"
 ],
@@ -10572,36 +11519,6 @@
 [
 "Lancement réussi de six satellites Nimbus SAR par Avio",
 "Bourse Direct"
-],
-[
-"La constellation italienne Iride lance six satellites d’observation de la Terre",
-"Euronews.com"
-]
-]
-},
-{
-"titre": "En IMAGES. L’année 2026 vue par nos photographes, l’album de Guillaume Bonnaud photographe à Bordeaux.",
-"media": "Sud Ouest",
-"zone": "F",
-"date": 1798466728,
-"lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYWprYTZtUlNZNzdOWm5wRlhlSEFWZWhnSkNvQ0ZWSW9FSjhYaXNCdUNNR0VMZEp4S0M0Z0h3T3d6LWNRdzE4WjNMVXVXTVcyYUN5M2lBbHFJcnpFMmdyOWNRWmY5d3ItY05FX1JsRjF2TF9jZy1IM0FUSElNeHRPTWhWMmR1c29PMTBsclVGbTVkaEhtRzBRTVZaNzQtOWpfRXRKVDdNR1Q2UkxlOFo3bFVpZlgxeDBjVXh6RDFFbHZjZUd0bXZLZHVhUU0tYkQwYjVTT0NEUGpfWjgtUWx2NVk1TDdKYWs3TXhKb3drYlVNWThNWXVxc0diWTY?oc=5",
-"google": true,
-"groupe": [
-[
-"Inondations, LGV, canicule, vendanges et Tour de France : en Sud-Gironde, l’année 2026 en photos vue par la rédaction",
-"Sud Ouest"
-],
-[
-"Grand format \"Ils ont sauvé ma maison au Porge\" : cinq mois après le mégafeu en Gironde, Anita vient remercier les pompiers de l’Orne",
-"Actu.fr"
-],
-[
-"Le jour où « j’ai évacué mon cheptel face au feu »",
-"La France Agricole"
-],
-[
-"\"J'ai hâte d'être l'année prochaine\" : au Porge, un réveillon au goût amer pour les sinistrés",
-"franceinfo"
 ]
 ]
 },
@@ -11151,7 +12068,25 @@
 "zone": "F",
 "date": 1798459159,
 "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUU03bi1OYXJ1X1A3TUo2Vlp3ODYweXZLNFdUZVYxV1lqczc0dTZTSWk4NnZhbHh0OUFGaTRHZFVRQzJLWjJiYVd6Ul9ib25PUHdUTk9aX2M1SHI4bHY1ZTlvWUZyVnFWX1NRb25qczVVVkNFZWdfUTd6Sm11QVh1YVZZazZFY0kySDZEMnJmRG5jazFaTHVLRzV2R1FtYjREWXdMcmhlQXNmVzhFeWRfWlFEOVM0Z25SMTFpWVg4eTFsckJYbm1tU1FPcWhRem9HS0RYYU1CaHk0TFdndVNhNnhjeTBHdnJ5OXNjTzVLX3o5Nm8?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"\"Je trouve ça incroyable\" : à Lozanne près de Lyon, le Père Noël est revenu !",
+"France 3 Régions"
+],
+[
+"« À l’heure actuelle, le Père Noël n’est pas restitué » : à Lozanne, la municipalité lance un ultimatum aux voleurs",
+"Le Progrès"
+],
+[
+"Le Père Noël lumineux disparaît du rond-point le 24 décembre : le maire de Lozanne pose un ultimatum aux voleurs",
+"Midi Libre"
+],
+[
+"« Ils nous l’ont ramené » : le père Noël volé à Lozanne a été restitué",
+"Le Progrès"
+]
+]
 },
 {
 "titre": "\"Les gens se sont mis en colère…\" : les marathoniens parcourent 18 km… puis sont renvoyés chez eux par l'organisation, la course tourne au fiasco",
@@ -11162,6 +12097,14 @@
 "google": false,
 "desc": "La 27e édition du marathon de Pise, qui devait avoir lieu le dimanche 20 décembre dernier, a connu une fin prématurée qui n'a pas du tout plu aux coureurs. Après l'annulation de l'épreuve-reine en raison des...",
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b32436b2307c6376305a49f/standard/image.jpg?v=1"
+},
+{
+"titre": "Deux défunts enterrés par erreur dans le caveau d’une autre famille, la commune de Deauville verse 4 500 euros de dédommagement aux proches",
+"media": "Le Parisien",
+"zone": "F",
+"date": 1798458911,
+"lien": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPRFl1X3ZnMHRwckhrMVZ1cG4xOWdwaV9MZVRwQnJtNHVLcEZRcTNON21FMnNLb2pBdnp5VzB1bkZiX0FwVDRLcTNoZ3hJUy1jMFBJZUNwaWVUU2xBVHR2cDcxUE9RQmlkZzhLd3hFczBiMXlfQ1NYc3lTMUNmVC1uMjdUem9zSWxaR040NWJMLVdMVnV2S2dSMjE1WGRJNVFSRGRYNGhTVWc3bnBXdE1tRTlCd2kyM0dZVVpBRTlHV0E1XzF3dXY1b1Y0dWpVNTBEZTBIWUQ4dGxXN1RobHl1V28xOHRKb2lZU1lnTTN3aUJnV3pMZ2V1ajBmN0VMS1BRZG5MSEtkNUZueGNyeWh0QnI5cElsQldGWHlESHRkQkJHUU10YnZNT3Qwc1I1OFY0U3JEaFhFOU1pWTRIMHJj?oc=5",
+"google": true
 },
 {
 "titre": "À la prison des Baumettes, des femmes cassent les fenêtres pour un peu d’air",
@@ -11741,6 +12684,32 @@
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b3230880ec411ebb90c113e/standard/image.jpg?v=1"
 },
 {
+"titre": "Mort d’une fillette dans un manège à La Grande-Motte : clients éjectés, nacelles renversées… ces drames qui ont marqué la région",
+"media": "Midi Libre",
+"zone": "F",
+"date": 1798452780,
+"lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPOHY1TlMzV1BMc0p1cGpDaklGVXhIRk4xdVN4aWtRX3pMa2Y3YkYzWU5YTFI0WlN5N3UtbUNlaHlxc2RZOERiRGJWbUt1Rm9MZWRod29YNVV5a0l3NWFlZDFnby1jaHY1TUdIbXFRamZ0RlVRNndlZXNYREU0cU9CZENBaElyZHdnYVlobVN5UDBsVzdwMlRiT25aNmVwSzIySXZxYWxDeUVDTVVza08xb2tCNmp5djRxX3FkRGpGU0JhWU5nLVEtTTBBYk5zQm9mVDhFNHZobmpJOTYwNWJ0Wl96SmdLWE5JcjhQaXZSN1ZMZWlsSk5telU2S3AxTjh3NHc?oc=5",
+"google": true,
+"groupe": [
+[
+"Une fillette de 6 ans meurt après un grave accident de manège à La Grande-Motte",
+"BFM"
+],
+[
+"Chute d'une nacelle, enquête ouverte pour homicide involontaire… Ce que l'on sait de la mort d'une fillette dans un accident de manège à La Grande-Motte",
+"Franceinfo"
+],
+[
+"À La Grande-Motte, l’effroi et les interrogations après la mort tragique d’une fillette de 7 ans dans un manège",
+"Le Figaro"
+],
+[
+"\"Ce qui s’est passé est une atrocité\" : après le drame de la fillette tuée sur un manège à La Grande-Motte, le marché de Noël de Montpellier sous le choc",
+"Midi Libre"
+]
+]
+},
+{
 "titre": "Missile abattu : la Finlande suspecte une nouvelle violation de son espace aérien par la Russie",
 "media": "Les Echos",
 "zone": "I",
@@ -11752,7 +12721,7 @@
 },
 {
 "titre": "Le Royaume-Uni interdit à vie la vente de tabac aux générations nées à partir de 2009",
-"media": "Franceinfo",
+"media": "franceinfo",
 "zone": "F",
 "date": 1798452350,
 "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbjdpS2c4cXlaUlViYTBnT0FqN2djZGZCZEc4MHRsZVlJdWh6M0FfT0FrSll0anRMNGFDa1JWWW84SmlDVGZwaXVKM01nWE4yS0ZSeVRpSG9vQnhtVnhLc25EVW1hUGg1NXNRWENEdnZGRVdaTU5QTTZfa2lNLUpTeVQtQnB2WHNKS3NzTDVfeTN0Vkpkc3U2RWxiLTZVQ0tmcDJsWmZQY2hqNTJ4MDVkbUpYN3U5M3QzYjlndUNIWFdueGpnWk9ZYklnaXdlVDFHM25LeTRueFc2TXJ1dlY3UnJEM0RKd05naFpPZk1RelNOUQ?oc=5",
@@ -11929,8 +12898,8 @@
 "Le Monde.fr"
 ],
 [
-"En Allemagne, un immeuble d'habitation s'est effondré en pleine nuit à Leverkusen",
-"Paris Match"
+"Un immeuble s’effondre dans la nuit en Allemagne après une explosion : un mort et plusieurs habitants disparus, 300 secouristes mobilisés… Ce que l’on sait du drame",
+"Centre Presse Aveyron"
 ],
 [
 "Allemagne : un immeuble de 4 étages s'effondre, 11 personnes portées disparues",
@@ -12003,6 +12972,32 @@
 "google": false,
 "desc": "Dans le podcast politique de Paris Match, Contrechamp, François Hollande continue d'entretenir le flou sur la place qu'il prendra pour la présidentielle. Même s'il affirme être \"en réserve de la République\", l'ancien...",
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b322584afb38f9ab00f30e1/standard/image.jpg?v=1"
+},
+{
+"titre": "En IMAGES. L’année 2026 vue par nos photographes, l’album de Guillaume Bonnaud photographe à Bordeaux.",
+"media": "Sud Ouest",
+"zone": "F",
+"date": 1798449022,
+"lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYWprYTZtUlNZNzdOWm5wRlhlSEFWZWhnSkNvQ0ZWSW9FSjhYaXNCdUNNR0VMZEp4S0M0Z0h3T3d6LWNRdzE4WjNMVXVXTVcyYUN5M2lBbHFJcnpFMmdyOWNRWmY5d3ItY05FX1JsRjF2TF9jZy1IM0FUSElNeHRPTWhWMmR1c29PMTBsclVGbTVkaEhtRzBRTVZaNzQtOWpfRXRKVDdNR1Q2UkxlOFo3bFVpZlgxeDBjVXh6RDFFbHZjZUd0bXZLZHVhUU0tYkQwYjVTT0NEUGpfWjgtUWx2NVk1TDdKYWs3TXhKb3drYlVNWThNWXVxc0diWTY?oc=5",
+"google": true,
+"groupe": [
+[
+"Inondations, LGV, canicule, vendanges et Tour de France : en Sud-Gironde, l’année 2026 en photos vue par la rédaction",
+"Sud Ouest"
+],
+[
+"Grand format \"Ils ont sauvé ma maison au Porge\" : cinq mois après le mégafeu en Gironde, Anita vient remercier les pompiers de l’Orne",
+"Actu.fr"
+],
+[
+"Le jour où « j’ai évacué mon cheptel face au feu »",
+"La France Agricole"
+],
+[
+"\"J'ai hâte d'être l'année prochaine\" : au Porge, un réveillon au goût amer pour les sinistrés",
+"franceinfo"
+]
+]
 },
 {
 "titre": "Guerre au Moyen-Orient : L’Iran affirme que les États-Unis veulent entamer des négociations directes",
@@ -12262,7 +13257,11 @@
 "groupe": [
 [
 "L'Iran confirme avoir reçu un \"message\" du vice-président américain, J.D. Vance, pour instaurer des négociations directes",
-"franceinfo"
+"Franceinfo"
+],
+[
+"Guerre au Moyen-Orient : un \"message\" des États-Unis reçu par l'Iran pour des négociations directes",
+"TF1 Info"
 ],
 [
 "Les actions émiraties clôturent en hausse alors que les États-Unis cherchent à engager des discussions directes avec l’Iran",
@@ -12271,10 +13270,6 @@
 [
 "Iran: Washington propose un dialogue direct, Téhéran dénonce une «guerre psychologique»",
 "Yahoo Actualités"
-],
-[
-"Guerre au Moyen-Orient : négociations directes, l’Iran condamne les frappes à Cuba… Les dernières infos",
-"Ouest-France"
 ]
 ]
 },
@@ -12599,16 +13594,16 @@
 "google": true,
 "groupe": [
 [
-"Alsace : la futur taxe poids lourds fait enrager les transporteurs",
+"L'Alsace va taxer les poids lourds au 1er janvier",
 "Orange Actualités"
 ],
 [
-"\"C'est toujours le consommateur qui paye à la fin\": une nouvelle taxe qui arrive le 1er janvier en Alsace agace les professionnels",
+"[Podcasts] L'invité d'Apolline Matin : Face aux nuisances du trafic routier, l'Alsace va taxer les poids lourds - 29/12",
 "RMC"
 ],
 [
-"Face aux camions qui «embolisent, polluent et abîment les routes», l'Alsace va taxer les poids lourds au 1er janvier",
-"Le Figaro"
+"Poids lourds : qu'est-ce que le R-Pass, cette taxe qui risque de faire grincer les dents des routiers ?",
+"Europe 1"
 ],
 [
 "« Des œufs produits en Alsace vont être taxés sept fois » : dans l’Est, la taxe poids lourds 2027 inquiète déjà les entreprises locales",
@@ -12817,6 +13812,32 @@
 ]
 },
 {
+"titre": "Logement social : voici les nouveaux plafonds de revenus à ne pas dépasser pour obtenir un HLM en 2027",
+"media": "Actu.fr",
+"zone": "F",
+"date": 1798435321,
+"lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN0Y2bHZ0Um1yOV9EY1dORGliVlVzTTVvSnlxb2hYLUtRTlE1VzIwc1NYRjZQOHdEX2xOU1BfTnZqQVJfR0tpc0otOWVsNDlxclU2bjRZWlo1RjJTbmlYbE5FTmZ2Y2UwOWpjUHFKRVBkMWxtUmxXT2NySXNCTk1CLVAwdjNTNzA4ck9nTTkwNU9UX0doZTVKS1BFcDFLaHh0S1JsRnZHb2NoMkN6MHBkTlpFZ3pNSHRUQzlraThTOEhpa2IyTVBrcDB0YVROVEFoZkV1UkRn?oc=5",
+"google": true,
+"groupe": [
+[
+"Voici les revenus à ne pas dépasser en 2027 pour bénéficier d’un HLM",
+"20 Minutes"
+],
+[
+"Pouvez-vous obtenir un logement social dans le Var en 2027 ? Voici les nouveaux plafonds de revenus",
+"Var Actu"
+],
+[
+"HLM: découvrez les revenus à ne pas dépasser pour avoir droit à un logement social en 2027",
+"RMC"
+],
+[
+"Davantage de personnes pourront être éligibles : les nouveaux plafonds de revenus à ne pas dépasser pour obtenir un logement social en 2027",
+"L'Indépendant"
+]
+]
+},
+{
 "titre": "Sophie Lavaud, l’alpiniste qui veut « garder la mémoire » des glaciers",
 "media": "La Croix",
 "zone": "",
@@ -12984,7 +14005,7 @@
 ],
 [
 "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
-"Yahoo Actualités"
+"RFI"
 ],
 [
 "Le Bangladesh accuse l'Inde d'avoir facilité l'apparition d'Hasina à la frontière",
@@ -13019,8 +14040,8 @@
 "Le Figaro"
 ],
 [
-"Grenoble. Pour Romain Gentil, « Glucksmann est le seul à avoir une vision »",
-"Le Dauphiné Libéré"
+"L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+"Franceinfo"
 ],
 [
 "Le comité de campagne du candidat à la présidentielle Raphaël Glucksmann lancé à l’échelle de la 5e circonscription du Finistère",
@@ -13255,16 +14276,16 @@
 "Actu.fr"
 ],
 [
-"Un jeune homme de 17 ans meurt lors d’une partie de chasse, la thèse accidentelle privilégiée",
-"Sud Ouest"
+"Somme : un jeune de 17 ans meurt dans un accident de chasse",
+"Orange Actualités"
 ],
 [
 "Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille",
-"franceinfo"
+"Franceinfo"
 ],
 [
-"Somme : un jeune de 17 ans meurt dans un accident de chasse",
-"Orange Actualités"
+"Les sauvaginiers de la Somme durement éprouvés: quand la haine en ligne piétine le deuil",
+"Chassons.com"
 ]
 ]
 },
@@ -13407,6 +14428,32 @@
 "google": false,
 "desc": "À 45 ans, Mustapha Drissi a ouvert en janvier 2026 son cabinet d'avocat à Montauban. Né à Fès, fils d'agriculteurs installés à Aiguillon, il a été directeur des ventes, puis docteur en droit fiscal et enseignant à...",
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b22cd8d446fea7e58020330/standard/image.jpg?v=1"
+},
+{
+"titre": "Panne sur l'ISS : sortie spatiale de deux astronautes pour une réparation",
+"media": "Orange Actualités",
+"zone": "",
+"date": 1798389180,
+"lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMlpaQUlYZnVTYlpZWUh6bG5RY1ZDUlFGbkViTXh0MENqd0c4VTdtNjVkQ012RFFMbzdZUW54YS14UHc0TE95eEc0TEEydlAwU0JCTmFjX1Z0TGh1Q3dBN0UzaFZueDh3cGhPS1MxSnFrejRzTldJcnFNSDk1dF96bDFKREtkWHpCNVlOS1ZPOVJTS3VhcGpCcUJxX3lDN1FOX1V0VkJWbFBRNXhnbkJvWEF0NDFMUVYxLXBhUGZOdzZCeW9rVWRpdDl4bWw?oc=5",
+"google": true,
+"groupe": [
+[
+"Les astronautes de l'ISS à nouveau dans l'espace pour réparer le système de refroidissement",
+"France 24"
+],
+[
+"Vidéo. Suivez en direct la troisième sortie spatiale pour achever les réparations sur l’ISS",
+"Sud Ouest"
+],
+[
+"À 400 kilomètres au-dessus de nos têtes, l'ISS a des problèmes techniques",
+"Sciences et Avenir"
+],
+[
+"Oubliez la trêve des fêtes de fin d'année : les astronautes enchaînent trois sorties spatiales pour une pompe de 2006 sur l'ISS",
+"Numerama"
+]
+]
 },
 {
 "titre": "Dans le diocèse de Fréjus-Toulon, les efforts de l’évêque François Touvet pour remettre les affaires en ordre",
