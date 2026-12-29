@@ -13,6 +13,12 @@ def image(u):
     if len(b)>400_000: return None
     if b[:8]==b"\x89PNG\r\n\x1a\n": return b if struct.unpack(">I",b[16:20])[0]>=32 else None
     return b if b[:3]==b"\xff\xd8\xff" or b[8:12]==b"WEBP" else None
+def appstore(nom):
+    """Icône de l'application officielle du média, si une application porte exactement ce nom."""
+    try:
+        for x in json.loads(get("https://itunes.apple.com/search?country=fr&entity=software&limit=8&term="+quote(nom))[0])["results"]:
+            if re.match(re.escape(nom)+r"\s*($|[-:,|–])",x["trackName"],re.I): return image(x["artworkUrl100"].replace("100x100","180x180"))
+    except Exception: pass
 def chercher(site):
     L=[]
     try:
@@ -30,6 +36,8 @@ def chercher(site):
         if u.startswith("https://") and (b:=image(u)): return site,b,"site"
     b=image("https://www.google.com/s2/favicons?sz=128&domain="+quote(site)) or image("https://www.google.com/s2/favicons?sz=64&domain=www."+quote(site)) or image(f"https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=128&url=https://www.{site}")
     if b: return site,b,"google"
+    b=appstore(NOMS.get(site,site))
+    if b: return site,b,"app"
     try: b,_=get(f"https://icons.duckduckgo.com/ip3/{site}.ico")
     except Exception: return site,None,"aucun"
     ok=b[:4]==b"\x89PNG" or b[:4]==b"\x00\x00\x01\x00" and max(b[6+16*i] or 256 for i in range(b[4]))>=32
@@ -38,7 +46,7 @@ if __name__=="__main__":
     os.makedirs(D,exist_ok=True)
     s=open(os.path.join(R,"data.js"),encoding="utf-8").read();E=json.loads(s[s.index("{"):s.rindex("}")+1])
     S=sorted({a["site"] for t in E["tabs"] for h in t["themes"] for a in h["arts"] if re.fullmatch(r"[a-z0-9.-]+",a["site"])})
-    v=open(os.path.join(R,"sources.js"),encoding="utf-8").read();S=sorted(set(S)|{s for _,s in json.loads(v[v.index("["):v.rindex("]")+1])})
+    v=open(os.path.join(R,"sources.js"),encoding="utf-8").read();NOMS={s:n for n,s in json.loads(v[v.index("["):v.rindex("]")+1])};S=sorted(set(S)|set(NOMS))
     S=[x for x in S if not os.path.exists(os.path.join(D,x+".png"))]
     with ThreadPoolExecutor(8) as ex:
         for site,b,o in ex.map(chercher,S):
