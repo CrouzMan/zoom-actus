@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798526575,
- "maj": 1798572236,
+ "maj": 1798573773,
  "tabs": [
   {
    "name": "International",
@@ -20,14 +20,54 @@ const EDITION={
      "reach": 30,
      "arts": [
       {
-       "title": "EN DIRECT - Après les frappes américaines, Cuba appelle l’ONU à «empêcher toute nouvelle agression» des États-Unis",
+       "title": "Bombardement de Cuba : le Conseil de sécurité de l’ONU échoue (sans surprise) à condamner les États-Unis",
+       "media": "L'Humanité",
+       "url": "https://www.humanite.fr/monde/conseil-de-securite/bombardement-de-cuba-le-conseil-de-securite-de-lonu-echoue-sans-surprise-a-condamner-les-etats-unis",
+       "at": 1798572960,
+       "site": "humanite.fr",
+       "acc": 2,
+       "desc": "Le Conseil de sécurité des Nations unies se réunissait ce mardi 29 décembre après-midi en urgence au sujet des bombardements états-uniens sur Cuba. Washington a évidemment utilisé son droit de veto.",
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/Guterres.jpg?w=1200"
+      },
+      {
+       "title": "DIRECT. Frappe américaines sur Cuba : l'île sous la menace de nouvelles frappes de Donald Trump, le Conseil de sécurité des Nations unies se réunit en urgence ce mardi",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/29/direct-frappe-americaines-sur-cuba-lile-sous-la-menace-de-nouvelles-frappes-de-donald-trump-le-conseil-de-securite-des-nations-unies-se-reunit-en-13723607.php",
+       "at": 1798572921,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Retrouvez dans ce live du mardi 29 décembre 2026 les actualités concernant la situation de crise à Cuba.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b33551fa40cdf84550647ac/standard/image.png?v=1"
+      },
+      {
+       "title": "« En frappant Cuba, Donald Trump impose son agenda au Congrès » : La Havane au cœur d’un bras de fer politique aux États-Unis",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump/en-frappant-cuba-donald-trump-impose-son-agenda-au-congres-la-havane-au-cur-dun-bras-de-fer-politique-americain-d9a80daa-038d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798572764,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Les frappes aériennes américaines contre Cuba ⁠ont suscité lundi de vives condamnations de la part des démocrates, qui ont promis de limiter le recours à la force par Donald Trump lorsqu’ils prendront le contrôle du Congrès…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDhmNjhjZGEzNGY3MTZlYzVhOGUwNGVlOGUxYjA5ZDc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3b8b0f8f127ea26075c0cace085945f8c30f82a649652fda80ba1728295a4183"
+      },
+      {
+       "title": "« Nous souhaitons voir, dans l’idéal, un Cuba libre » : ces nombreuses zones d’ombre autour de l’opération américaine",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
-       "at": 1798571683,
+       "url": "https://www.lefigaro.fr/international/nous-souhaitons-voir-dans-l-ideal-un-cuba-libre-ces-nombreuses-zones-d-ombre-autour-de-l-operation-americaine-20261229",
+       "at": 1798572600,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "Le Conseil de sécurité des Nations Unies se réunit en urgence depuis 16 heures ce mardi, à la demande de la Russie et de la Chine, pour débattre des frappes américaines contre Cuba.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/0e1c8f44e6838d46b61335da6be56e25f3943c6f99cdd9a4b51339b8a5fc71a4.jpg"
+       "desc": "ANALYSE - Les motifs donnés par Donald Trump n’ont guère convaincu, en particulier chez les démocrates, qui prendront la semaine prochaine le contrôle du Congrès américain.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/b721a7ee69ae74d93bb4657ec22112ec5de93adfaa16e9328662ae624785203b.jpg"
+      },
+      {
+       "title": "EN DIRECT, Cuba : devant l’ONU, les Etats-Unis justifient leur attaque en affirmant qu’ils « ne laisseront pas » l’île devenir « les houthistes des Caraïbes »",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-devant-l-onu-les-etats-unis-justifient-leur-attaque-en-affirmant-qu-ils-ne-laisseront-pas-l-ile-devenir-les-houthistes-des-caraibes_6826037_3210.html",
+       "at": 1798572290,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Le représentant américain, Mike Waltz, a justifié l’attaque américaine sur Cuba de constituer des réserves de drones, également utilisés, selon lui, par le groupe armé yéménite pour lancer des attaques contre des navires…",
+       "img": "https://img.lemde.fr/2026/12/29/54/0/3273/1636/644/322/60/0/c2171ea_ftp-1-eic84mc5lej3-7382bc2bbac049a293fe406e4718d65d-1-50aa597d5eae4ab787db0b16d921253a.jpg"
       },
       {
        "title": "Réunion de crise à l'ONU : le face à face tendu entre les États-Unis et Cuba",
@@ -38,50 +78,10 @@ const EDITION={
        "acc": 1,
        "desc": "Washington et La Havane campent sur leurs positions respectives. Une réunion d’urgence du Conseil de sécurité de l’ONU avait lieu à 16 heures le mardi 29 décembre, à la demande de la Russie et de la Chine, au cours de laquelle…",
        "img": "https://www.franceinfo.fr/pictures/2cNcVbCTiPLAHqakYhXuUJxg26w/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b34052a1dc3a610487529.png"
-      },
-      {
-       "title": "Frappes américaines sur Cuba : plusieurs opposants arrêtés… Ce qu’il faut retenir",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261229",
-       "at": 1798571042,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Une réunion d’urgence du conseil de sécurité de l’ONU se tient au lendemain du bombardement américain du port de La Havane sur ordre de Donald Trump et qui a détruit une installation militaire. Retrouvez l’actualité du mardi 29…",
-       "img": "https://i.la-croix.com/x/2026/12/29/2623912-le-president-cubain-miguel-diaz-canel-a-rejoint-un.jpg"
-      },
-      {
-       "title": "Marschall Truchot : Cuba, \"une agression lâche\" des États-Unis - 29/12",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-cuba-une-agression-lache-des-etats-unis-29-12_VN-202612290467.html",
-       "at": 1798570921,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KI9qC_tJCJtNV9diOzN7rmbfx2c=/0x0:1280x720/800x0/images/Marschall-Truchot-Cuba-une-agression-lache-des-Etats-Unis-29-12-2408468.jpg"
-      },
-      {
-       "title": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html",
-       "at": 1798570805,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Dans un entretien au « Monde », le sociologue Guillermo Grenier décrypte les inquiétudes de la communauté cubaine de Floride, qui souhaite un changement dans l’île, où la situation humanitaire est alarmante. Mais les…",
-       "img": "https://img.lemde.fr/2026/12/28/426/0/5109/2554/644/322/60/0/ff401a0_ftp-1-6fg2mpvx9pbj-a9e375e8d9eb468f8b53cdf4f1126a87-0-19fdd2d02ce2464399266a5660543d6b.jpg"
-      },
-      {
-       "title": "Menace militaire, la Russie, le Hamas… Donald Trump redouble d’excuses pour justifier le bombardement de Cuba",
-       "media": "L'Humanité",
-       "url": "https://www.humanite.fr/monde/cuba/menace-militaire-la-russie-le-hamas-donald-trump-redouble-dexcuses-pour-justifier-le-bombardement-de-cuba",
-       "at": 1798570800,
-       "site": "humanite.fr",
-       "acc": 2,
-       "desc": "Menace militaire, armement « incroyablement sophistiqué », risque de blocage du détroit de Floride, point d’appui stratégique pour l’Iran, la Russie ou encore le Hamas et le Hezbollah… Le président états-unien redouble…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p12-Trump_MER.jpg?w=1200"
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/0e1c8f44e6838d46b61335da6be56e25f3943c6f99cdd9a4b51339b8a5fc71a4.jpg",
-     "credit": "Le Figaro"
+     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/Guterres.jpg?w=1200",
+     "credit": "L'Humanité"
     },
     {
      "label": "Guerre en Ukraine",
@@ -1321,6 +1321,35 @@ const EDITION={
      "reach": 53,
      "arts": [
       {
+       "title": "Après la mort d’une fillette de 6 ans dans un accident de manège à la Grande-Motte, trois personnes mises en examen",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/societe/police-justice/apres-la-mort-dune-fillette-de-6-ans-dans-un-accident-de-manege-a-la-grande-motte-trois-personnes-mises-en-examen-20261229_6AQCZNKHEJG4XPOO2SJOYJ4JSA/",
+       "at": 1798573443,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "La gérante du manège et son conjoint ont été placés sous contrôle judiciaire, mais pas l’employée mineure également mise en examen, a annoncé ce mardi le parquet de Montpellier."
+      },
+      {
+       "title": "Mort d’une fillette de 6 ans dans un manège à la Grande-Motte : trois personnes mises en examen pour homicide involontaire",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/faits-divers/mort-dune-fillette-de-6-ans-dans-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire-ab4b1d2e-03b7-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798572325,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Deux jours après la mort de la fillette, la gérante du manège, son conjoint et une employée mineure ont été mis en examen pour homicide involontaire, rapportent « BFMTV » et « Le Figaro » ce mardi 29 décembre.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTQ1ZDVmN2FjZGEyYzEzZTY2Y2RiZTJmNjU0NTMxYjE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=02ff8c01236ab872f002efc8ea901fbf020fe285416c4d9427a4e559f4723e80"
+      },
+      {
+       "title": "Mort d’une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour « homicide involontaire »",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/societe/article/2026/12/29/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_6826294_3224.html",
+       "at": 1798572095,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "La gérante du manège, son conjoint et une employée mineure ont été mis en examen à l’issue de leur garde à vue ; les deux adultes ont été placés sous contrôle judiciaire, selon le parquet de Montpellier.",
+       "img": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/f95914a_upload-1-tqdd4pmoh3ig-frame-1270-1.jpg"
+      },
+      {
        "title": "Mort d’une fillette dans un manège à La Grande-Motte : trois personnes mises en examen, des interrogations sur la ceinture de sécurité",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/marseille/mort-d-une-fillette-dans-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-des-interrogations-sur-la-ceinture-de-securite-20261229",
@@ -1329,16 +1358,6 @@ const EDITION={
        "acc": 2,
        "desc": "Deux jours après la mort d’une fillette éjectée d’un manège dans la station balnéaire héraultaise, la gérante de l’attraction, son conjoint et une employée mineure sont poursuivis pour homicide involontaire. Les investigations…",
        "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/de1bf3b3ffd4b63a7bdcd816a3dfaa973f76aeebfcf1f1464247b57b964be592.jpg"
-      },
-      {
-       "title": "Mort d’une fillette de 6 ans dans un manège à la Grande-Motte : trois personnes mises en examen pour homicide involontaire",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/faits-divers/mort-dune-fillette-de-6-ans-dans-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire-ab4b1d2e-03b7-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798570522,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Deux jours après la mort de la fillette, la gérante du manège, son conjoint et une employée mineure ont été mis en examen pour homicide involontaire, rapportent « BFMTV » et « Le Figaro » ce mardi 29 décembre.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTQ1ZDVmN2FjZGEyYzEzZTY2Y2RiZTJmNjU0NTMxYjE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=02ff8c01236ab872f002efc8ea901fbf020fe285416c4d9427a4e559f4723e80"
       },
       {
        "title": "Mort d’une fillette dans un manège à la Grande-Motte: trois personnes, dont la gérante et son conjoint, mises en examen pour homicide involontaire",
@@ -1359,28 +1378,10 @@ const EDITION={
        "acc": 2,
        "desc": "Une enfant de six ans est morte ce dimanche 27 janvier à La Grande-Motte (Hérault), après être tombée d'une nacelle d'un manège en fonctionnement. À l'issue des 48 heures de garde à vue, trois personnes ont été...",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b33db0831378fdf4804fbcc/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Mort d’une fillette à La Grande-Motte : le parc de manèges où s’est produit l’accident ne rouvrira pas, annonce l’office de tourisme",
-       "media": "Midi Libre",
-       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVU9SYS1sTUdheVdGck40TTVON2szekdtb2dVd0UtdjcxUjZIQnVuRXJTMzVRUklaQ1gtV3RuMEtIWmQ0cjBwWnY1djItNUcxTzZhbmV2LUg4ODFJNmZ6SmM0c3FrRVZ1WVBHMUZMeGszc0RhUGh3V0xxTnk4N0xCQlBLZnk3U2xxaUR6MFlvVFduZXJkNFdVMFpyNm1fbjhRdk1pNmlLUmdXeUVHYk1jdmhZdTFqSmpNMVJNRUJ2VG54bm5GNjJhM3A2Ull3eWNHTUtmTEtldktsdlFkd01LMjl0NERVR0R2SUNQdTlRdlh2SEpr?oc=5",
-       "at": 1798548840,
-       "site": "midilibre.fr",
-       "acc": 2
-      },
-      {
-       "title": "Accident à la Grande-Motte : « Il doit tout tester avant d’ouvrir »… Comment les manèges sont-ils contrôlés ?",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/societe/4272448-20261228-accident-grande-motte-doit-tout-tester-avant-ouvrir-comment-maneges-controles?at_medium=display&at_campaign=149",
-       "at": 1798480071,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Après la mort d’une fillette de 6 ans tombée d’une attraction dimanche à La Grande-Motte, dans l’Hérault, un spécialiste du contrôle des manèges répond à « 20 Minutes »",
-       "img": "https://img.20mn.fr/Ec5DFwyzSmyvAVY_CEqezyk/1200x768_un-manege-de-chenille-le-meme-type-de-structure-dans-laquelle-la-fillette-etait-dimanche-a-la-grande-motte"
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/de1bf3b3ffd4b63a7bdcd816a3dfaa973f76aeebfcf1f1464247b57b964be592.jpg",
-     "credit": "Le Figaro"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTQ1ZDVmN2FjZGEyYzEzZTY2Y2RiZTJmNjU0NTMxYjE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=02ff8c01236ab872f002efc8ea901fbf020fe285416c4d9427a4e559f4723e80",
+     "credit": "Ouest-France"
     },
     {
      "label": "Justice",

@@ -1,5 +1,5 @@
 {
- "date": 1798572232,
+ "date": 1798573770,
  "flux": [
   {
    "media": "franceinfo",
@@ -54,8 +54,8 @@
    "media": "Le Figaro",
    "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
    "resultat": "ok",
-   "articles": 19,
-   "photos": 19
+   "articles": 20,
+   "photos": 20
   },
   {
    "media": "Le Figaro",
