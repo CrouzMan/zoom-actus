@@ -1,0 +1,230 @@
+const SOURCES=[
+[
+"20 Minutes",
+"20minutes.fr"
+],
+[
+"Actu.fr",
+"actu.fr"
+],
+[
+"africaradio.com",
+"africaradio.com"
+],
+[
+"Anadolu Ajansı",
+"aa.com.tr"
+],
+[
+"Angers Info",
+"my-angers.info"
+],
+[
+"Autonews",
+"autonews.fr"
+],
+[
+"BFM",
+"bfmtv.com"
+],
+[
+"Bourse Direct",
+"boursedirect.fr"
+],
+[
+"Bénin Web TV",
+"beninwebtv.bj"
+],
+[
+"Capital.fr",
+"capital.fr"
+],
+[
+"La Chaîne Météo",
+"actualite.lachainemeteo.com"
+],
+[
+"Clubic.com",
+"clubic.com"
+],
+[
+"CNews",
+"cnews.fr"
+],
+[
+"Courrier international",
+"courrierinternational.com"
+],
+[
+"La Croix",
+"la-croix.com"
+],
+[
+"La Dépêche",
+"ladepeche.fr"
+],
+[
+"Les Echos",
+"lesechos.fr"
+],
+[
+"Euronews",
+"fr.euronews.com"
+],
+[
+"Le Figaro",
+"lefigaro.fr"
+],
+[
+"France 24",
+"france24.com"
+],
+[
+"France 3 Régions",
+"france3-regions.franceinfo.fr"
+],
+[
+"franceinfo",
+"franceinfo.fr"
+],
+[
+"Génération NT",
+"generation-nt.com"
+],
+[
+"Le HuffPost",
+"huffingtonpost.fr"
+],
+[
+"L'Humanité",
+"humanite.fr"
+],
+[
+"ICI",
+"ici.fr"
+],
+[
+"IDNFinancials",
+"idnfinancials.com"
+],
+[
+"info.gouv.fr",
+"info.gouv.fr"
+],
+[
+"Le JDD",
+"lejdd.fr"
+],
+[
+"Le Journal des Français",
+"lejdf.fr"
+],
+[
+"Le Journal Toulousain",
+"lejournaltoulousain.fr"
+],
+[
+"laclepublique.fr",
+"laclepublique.fr"
+],
+[
+"La Libre.be",
+"lalibre.be"
+],
+[
+"Libération",
+"liberation.fr"
+],
+[
+"Mediapart",
+"mediapart.fr"
+],
+[
+"Midi Libre",
+"midilibre.fr"
+],
+[
+"Le Monde",
+"lemonde.fr"
+],
+[
+"La Montagne",
+"lamontagne.fr"
+],
+[
+"Mosaique FM",
+"mosaiquefm.net"
+],
+[
+"Nice-Matin",
+"nicematin.com"
+],
+[
+"Numerama",
+"numerama.com"
+],
+[
+"L'Opinion Indépendante",
+"lopinion.com"
+],
+[
+"Orange Actualités",
+"actu.orange.fr"
+],
+[
+"Ouest-France",
+"ouest-france.fr"
+],
+[
+"Le Parisien",
+"leparisien.fr"
+],
+[
+"Le Point",
+"lepoint.fr"
+],
+[
+"RFI",
+"rfi.fr"
+],
+[
+"RTBF",
+"rtbf.be"
+],
+[
+"RTL",
+"rtl.fr"
+],
+[
+"Le Soir",
+"lesoir.be"
+],
+[
+"Stéphane Larue News",
+"stephanelarue.com"
+],
+[
+"Sud Ouest",
+"sudouest.fr"
+],
+[
+"TF1 Info",
+"tf1info.fr"
+],
+[
+"The Times of Israël",
+"fr.timesofisrael.com"
+],
+[
+"TradingView",
+"fr.tradingview.com"
+],
+[
+"tv5monde",
+"information.tv5monde.com"
+],
+[
+"Univers-Simu.com",
+"univers-simu.com"
+]
+];

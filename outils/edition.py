@@ -42,3 +42,19 @@ E=[
 ("T","Nouvel An","Métro, alcool, sorties : ce qu'il faut savoir pour le 31 décembre à Toulouse","Le **métro roulera toute la nuit** et le dernier tram partira à **2 h 20**. Des changements concernent aussi l'**alcool** et les halles pendant la soirée.",["La **patinoire du Capitole** joue les prolongations.","Un **repas pour 150 personnes** en grande précarité est organisé à Saint-Sernin."],"cine","Toulouse Nouvel An métro OR alcool OR réveillon",0),
 ("T","Jardin japonais","Le jardin japonais de Toulouse ferme temporairement en janvier","Ce parc très apprécié des visiteurs sera **momentanément inaccessible**. La Dépêche détaille les raisons de cette **fermeture provisoire**.",[],"japon","jardin japonais Toulouse",0),
 ]
+
+# Photo de chaque thème : (mots à trouver dans un titre collecté, page Wikipédia pour la photo d'illustration de secours)
+PHOTO={
+"Frappes sur Cuba":(r"cuba|havane","La Havane"),"Guerre en Ukraine":(r"ukrain|kiev|zelensky","Kiev"),"Missile en Finlande":(r"finland","Helsinki"),
+"Soudan":(r"soudan|khartoum","Khartoum"),"Guerre à Gaza":(r"gaza","Gaza"),"Iran et États-Unis":(r"iran\b|téhéran","Téhéran"),"Liban":(r"liban|hezbollah|beyrouth","Beyrouth"),
+"Leverkusen":(r"leverkusen","Leverkusen"),"Israël":(r"eisenkot|knesset|tel-aviv","Knesset"),"Élection en Serbie":(r"serbie|saicic|vucic","Belgrade"),
+"Bangladesh":(r"bangladesh|hasina","Dacca"),"Tchad":(r"tchad|boko haram","Lac Tchad"),"Drame à Yaoundé":(r"yaoundé|tiakola","Yaoundé"),"Taïwan":(r"taïwan|taiwan","Taipei"),
+"Station spatiale":(r"\biss\b|station spatiale","Station spatiale internationale"),
+"Affaire Joy Valentin":(r"joy valentin|\bjoy\b",""),"Virus de l'hiver":(r"grippe(?! aviaire)|bronchiolite|covid","Vaccin contre la grippe"),"Présidentielle 2027":(r"présidentielle|hollande","Palais de l'Élysée"),
+"La Grande-Motte":(r"grande-motte|manège","La Grande-Motte"),"Justice":(r"narcotrafiquant","Palais de justice de Paris"),"1er janvier 2027":(r"1er janvier|ce qui change","Billets de banque en euros"),
+"Météo":(r"météo|neige|vent fort|tempête","Neige"),"Médicaments":(r"paracétamol|médicament","Paracétamol"),"RER B":(r"rer b\b","Ligne B du RER d'Île-de-France"),
+"Grippe aviaire":(r"grippe aviaire|influenza aviaire","Canard"),"Drame en Bretagne":(r"ploemeur|canal\+.*vague|vague.*(sauv|emport)","Ploemeur"),"Autoroute A69":(r"\ba69\b","Autoroute A69 (France)"),
+"Vivre-ensemble":(r"trappes","Trappes (Yvelines)"),"Cybersécurité":(r"grand orient|cyberattaque|piratage","Grand Orient de France"),
+"Empalot":(r"empalot","Empalot"),"Samu 31":(r"samu|bounes","Service d'aide médicale urgente (France)"),"Transports":(r"tisséo|métro.*toulouse|tram.*toulouse","Métro de Toulouse"),
+"Saint-Lys":(r"saint-lys","Saint-Lys"),"Stockage de CO2":(r"co2|co₂","Comminges"),"Intoxication":(r"intoxiqu","Toulouse"),"Espace":(r"idefix|phobos","Phobos (lune)"),
+"Sept Deniers":(r"sept deniers|passerelle","Stade Ernest-Wallon"),"Nouvel An":(r"nouvel an.*toulouse|toulouse.*(nouvel an|réveillon)","Place du Capitole"),"Jardin japonais":(r"jardin japonais","Jardin japonais de Toulouse")}

@@ -10,3 +10,7 @@ Application web d'actualités pensée pour l'iPhone : trois focus (International
 - `.github/workflows/actus.yml` : collecte et mise en ligne automatiques
 
 Les articles et les photos appartiennent à leurs médias, vers lesquels l'application renvoie.
+
+## Version
+
+Le numéro affiché dans l'application est l'attribut `data-version` de `index.html`. Il augmente à chaque changement de l'application : v1.4, v1.5 … v1.9, puis v2.0, v2.1, etc.

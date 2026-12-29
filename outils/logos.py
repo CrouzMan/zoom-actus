@@ -29,11 +29,16 @@ def chercher(site):
     for _,u in sorted(L,key=lambda x:abs(x[0]-180))[:3]:
         if u.startswith("https://") and (b:=image(u)): return site,b,"site"
     b=image("https://www.google.com/s2/favicons?sz=128&domain="+quote(site))
-    return site,b,"google" if b else "aucun"
+    if b: return site,b,"google"
+    try: b,_=get(f"https://icons.duckduckgo.com/ip3/{site}.ico")
+    except Exception: return site,None,"aucun"
+    ok=b[:4]==b"\x89PNG" or b[:4]==b"\x00\x00\x01\x00" and max(b[6+16*i] or 256 for i in range(b[4]))>=32
+    return site,b if ok else None,"ddg" if ok else "aucun"
 if __name__=="__main__":
     os.makedirs(D,exist_ok=True)
     s=open(os.path.join(R,"data.js"),encoding="utf-8").read();E=json.loads(s[s.index("{"):s.rindex("}")+1])
     S=sorted({a["site"] for t in E["tabs"] for h in t["themes"] for a in h["arts"] if re.fullmatch(r"[a-z0-9.-]+",a["site"])})
+    v=open(os.path.join(R,"sources.js"),encoding="utf-8").read();S=sorted(set(S)|{s for _,s in json.loads(v[v.index("["):v.rindex("]")+1])})
     S=[x for x in S if not os.path.exists(os.path.join(D,x+".png"))]
     with ThreadPoolExecutor(8) as ex:
         for site,b,o in ex.map(chercher,S):
