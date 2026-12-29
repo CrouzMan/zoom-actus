@@ -1130,9 +1130,9 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://upload.wikimedia.org/wikipedia/commons/1/11/Le_jour_de_l%27inauguration_officielle_de_l%27H%C3%B4pital_Purpan_de_Toulouse%2C_en_f%C3%A9vrier_1940.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "credit": "Bulletin municipal de la ville de Toulouse/Vié/Cha, Public domain, Wikimedia Commons",
-     "lien": "https://commons.wikimedia.org/wiki/File:Le_jour_de_l%27inauguration_officielle_de_l%27H%C3%B4pital_Purpan_de_Toulouse,_en_f%C3%A9vrier_1940.jpg",
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_surgical_mask_%282017%29.jpg/960px-A_surgical_mask_%282017%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "AlexChirkin, CC0, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:A_surgical_mask_(2017).jpg",
      "illus": 1
     },
     {
@@ -1773,9 +1773,9 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%28Castres%29_Maisons_sur_l%27Ago%C3%BBt_vues_du_pont_Neuf_vers_le_pont_Henri_Sizaire.jpg/960px-%28Castres%29_Maisons_sur_l%27Ago%C3%BBt_vues_du_pont_Neuf_vers_le_pont_Henri_Sizaire.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "credit": "Didier Descouens, CC BY-SA 4.0, Wikimedia Commons",
-     "lien": "https://commons.wikimedia.org/wiki/File:(Castres)_Maisons_sur_l%27Ago%C3%BBt_vues_du_pont_Neuf_vers_le_pont_Henri_Sizaire.jpg",
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/A_20_bei_Langsdorf.jpg/960px-A_20_bei_Langsdorf.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "Dark one, CC BY-SA 2.5, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:A_20_bei_Langsdorf.jpg",
      "illus": 1
     },
     {

@@ -1,6 +1,16 @@
 {
-"date": 1798544604,
+"date": 1798544664,
 "articles": [
+{
+"titre": "Frappes américaines à Cuba: les justifications de Donald Trump peinent à convaincre",
+"media": "BFM",
+"zone": "",
+"date": 1798544478,
+"lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-les-justifications-de-donald-trump-peinent-a-convaincre_VN-202612290263.html",
+"google": false,
+"desc": "Donald Trump a justifié ce lundi l'attaque contre La Havane par la menace que feraient peser des drones cubains sur les États-Unis, images à l'appui. Des experts soulignent qu'il s'agit d'armes potentiellement destructrices mais peu sophistiquées et à portée moyenne. Ils remarquent aussi que Washington n'apporte pas d'élément prouvant une intention de La Havane de les utiliser de manière imminente",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZtFCurnMYpiu0zNzUHRJVD2Viqc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-les-justifications-de-Donald-Trump-peinent-a-convaincre-2408319.jpg"
+},
 {
 "titre": "Israël veut apporter son « expertise dans le traitement des traumatismes infantiles » à l’Unicef malgré le meurtre d’un enfant par jour à Gaza",
 "media": "L'Humanité",
@@ -185,7 +195,7 @@
 {
 "titre": "Alina Fernández, fille de Fidel Castro, voit dans les frappes américaines «l’espoir» d’une chute du régime cubain",
 "media": "Le Figaro",
-"zone": "",
+"zone": "I",
 "date": 1798543827,
 "lien": "https://www.lefigaro.fr/international/alina-fernandez-fille-de-fidel-castro-voit-dans-les-frappes-americaines-l-espoir-d-une-chute-du-regime-cubain-20261229",
 "google": false,
@@ -1296,7 +1306,7 @@
 "Le Figaro"
 ],
 [
-"« Comme Maduro » : après l'attaque de Cuba par les États-Unis, Raúl Castro confie sa plus grande peur",
+"« Comme Maduro » : Après l'attaque de Cuba par les États-Unis, Raul Castro confie sa plus grande peur",
 "Paris Match"
 ],
 [
@@ -1608,6 +1618,32 @@
 "google": false,
 "desc": "Le narcotrafiquant Mouez Kattoursi, libéré de prison à la faveur d'une erreur, et assigné à résidence dans l'attente de son procès en appel, s'est volatilisé depuis le 24 décembre. Un mandat d'arrêt a été émis à son encontre.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IH7cKRRiVAL0MemZyY1w6GcPd8I=/3x222:2035x1365/800x0/images/La-facade-de-la-prison-de-Conde-sur-Sarthe-Orne-le-6-octobre-2025-2183628.jpg"
+},
+{
+"titre": "Libéré de prison en raison d'une erreur, le narcotrafiquant Mouez Kattoursi est introuvable depuis quasiment une semaine",
+"media": "BFM",
+"zone": "F",
+"date": 1798538884,
+"lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcDhYb1pxWFpFQ1VtcFVxWGhycHdXN0tuWUVaOGo3dlV6T01nQUN6bGdvX0syYlhpQy1FdUkwcTRxQzVmc1RjZkpyWHZwNHpmVnpHTDkyUnFpbl9DLUdDZ0lPTEFlaWlaRUFpVW0zVWtBSWVheVB1b2tQLWRMbXRseFVJTjhKNGV1M3VTdVNqTEVDVlNjVS15YktlQTVYXzBvbS0yQkw3TjhWT0pkTnh6MDNpREEwNG9PX3VRMlNrcDQxSWtteEZRUUh3bUJES1h3aWZCZFdlX2dfSXlDTkEzWkREZmpGTGFkRzZZSmxGb01YTlBwWGRWOHdZaG5Ua3V4X3JUQ1VQQUs?oc=5",
+"google": true,
+"groupe": [
+[
+"Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu",
+"franceinfo"
+],
+[
+"Libéré à la suite d’une erreur judiciaire, l’un des plus gros narcotrafiquants de France a disparu",
+"Le HuffPost"
+],
+[
+"INFO JDD. Libéré à la suite d’une erreur des magistrats, le narcotrafiquant Mouez Kattoursi a disparu dans la nature",
+"lejdd.fr"
+],
+[
+"Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé",
+"Le Figaro"
+]
+]
 },
 {
 "titre": "Cyberattaque Suez : les démarches en ligne pour l'assainissement sont toujours coupées dans les 37 communes de Toulouse Métropole",
@@ -2575,16 +2611,16 @@
 "RMC"
 ],
 [
-"Bloqué toute la nuit, un TGV Paris-Toulon arrivent avec huit heures de retard",
-"Le HuffPost"
+"SNCF : des retards de TGV entre Paris et le Sud-Est ce mardi 29 décembre",
+"Europe 1"
 ],
 [
 "SNCF : un TGV en panne bloqué toute la nuit, le trafic perturbé mardi entre Paris et le Sud-Est",
 "Le Figaro"
 ],
 [
-"SNCF : des retards de TGV vers le Sud-Est en raison de la panne d’un train entre Le Creusot et Mâcon",
-"Le Monde.fr"
+"Bloqué toute la nuit, un TGV Paris-Toulon arrivent avec huit heures de retard",
+"Le HuffPost"
 ]
 ]
 },
@@ -3345,6 +3381,10 @@
 "google": true,
 "groupe": [
 [
+"Bloqué toute la nuit, un TGV Paris-Toulon arrivent avec huit heures de retard",
+"Le HuffPost"
+],
+[
 "Des voyageurs bloqués toute la nuit dans un TGV de la SNCF, trafic perturbé mardi sur la ligne Sud-Est",
 "franceinfo"
 ],
@@ -3355,10 +3395,6 @@
 [
 "SNCF : des retards de TGV vers le Sud-Est en raison de la panne d’un train entre Le Creusot et Mâcon",
 "Le Monde.fr"
-],
-[
-"Un TGV Paris-Marseille arrive avec près de dix heures de retard",
-"20 Minutes"
 ]
 ]
 },
@@ -3484,6 +3520,14 @@
 "lien": "https://fr.euronews.com/2026/12/29/oulu-capitale-europeenne-de-la-culture-2026-mise-sur-lumo-pour-lavenir-de-sa-scene-culture",
 "google": false,
 "desc": "Inspirée par le festival South by Southwest (SXSW) d’Austin, Oulu veut faire de son titre de capitale européenne de la culture un rendez-vous annuel majeur, attirant de nombreux artistes et visiteurs férus de technologie."
+},
+{
+"titre": "Parité : « Bienvenue en absurdie », le Département de l’Eure écope d’une amende de 90 000 euros pour avoir nommé trop de femmes",
+"media": "Sud Ouest",
+"zone": "F",
+"date": 1798529124,
+"lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOOXZXNXlBa19FaG1fQnl0S0k4WWx4cXBHNTFZdVFOSEpOUk5URTZxb19xVFVsNFR5MWV1ekpWZlpWNWMwX0thamgxV29aTnZDc1lUNXdLMWVwanB6SG5QUF94a1dEUU1EOWNUQl80WnBDRnFhUFliNEp6SjZsZGhaV2lIZ2J6MHlHTnlITHM0Q3VRVGl2LXZUWlFlR2tIX01yUjhRbTdOLWc0LTJlTC1RQXR6bjRDTXEwVm5ua1BVamowX2xGcDBhNVp3cmVXeTdDMXJBMjgyYnVoNk55MnVlODRHd2dhMl82MkRiYXpvaUMwRDhYSU05d2o0RFVZUXdyQWJyVU14M09hUV81OVJET1JEYUVaQQ?oc=5",
+"google": true
 },
 {
 "titre": "Intoxication au monoxyde de carbone dans un immeuble de Toulouse, 5 personnes évacuées dont trois enfants",
@@ -3742,20 +3786,20 @@
 "google": true,
 "groupe": [
 [
-"Doliprane et Dafalgan au paracétamol français : 6 centimes de plus par boîte à l'été 2027, sans hausse pour le patient",
-"JeChange"
+"Un paracétamol français, ça change quoi concrètement pour les patients ?",
+"20 Minutes"
 ],
 [
 "\"Très heureux et très fier du travail accompli\", se félicite le dirigeant du fabricant français du principe actif après un accord signé sur le paracétamol",
 "franceinfo"
 ],
 [
-"Où sont fabriqués les médicaments en France ? Notre carte interactive",
-"20 Minutes"
+"Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027",
+"Le Monde.fr"
 ],
 [
-"C’est la concrétisation d’un projet de relocalisation à 100 millions d’euros : le paracétamol «made in France» arrivera en pharmacie en juillet 2027",
-"L'Usine Nouvelle"
+"Humour. Le dessin du jour. La migraine pour 2027",
+"L'Est Républicain"
 ]
 ]
 },
@@ -4110,12 +4154,12 @@
 "google": true,
 "groupe": [
 [
-"« Quand il anime comme ça, on devient tous les meilleurs entraîneurs » : retour attendu, retour réussi pour Matthieu Jalibert avec l’UBB",
-"Sud Ouest"
-],
-[
 "De retour avec l'UBB, Matthieu Jalibert a déjà montré pourquoi Bordeaux avait tant besoin de lui",
 "L'Équipe"
+],
+[
+"« Quand il anime comme ça, on devient tous les meilleurs entraîneurs » : retour attendu, retour réussi pour Matthieu Jalibert avec l’UBB",
+"Sud Ouest"
 ],
 [
 "Top 14 - L'Union Bordeaux Bègles se bonifie et humilie Castres, nouvelle lanterne rouge",
@@ -8174,7 +8218,7 @@
 ]
 },
 {
-"titre": "Occitanie : à Toulouse, des médecins retraités reprennent du service sans dépassement d’honoraires",
+"titre": "Occitanie : à Toulouse, des médecins retraités reprennent du service sans dépassement d'honoraires",
 "media": "RTS FM",
 "zone": "T",
 "date": 1798474440,
@@ -11089,7 +11133,7 @@
 "google": true,
 "groupe": [
 [
-"Une attaque dans un temple sikh de Californie fait un mort et cinq blessés",
+"Etats-Unis : Une attaque dans un temple sikh de Californie fait un mort et cinq blessés",
 "20 Minutes"
 ],
 [
@@ -11705,6 +11749,32 @@
 ]
 },
 {
+"titre": "Panne sur l'ISS : une troisième sortie spatiale nécessaire pour achever les réparations",
+"media": "Orange Actualités",
+"zone": "",
+"date": 1798402860,
+"lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYmhibzVrcTRsLTZOaE9ESzZvOGxnWjJJR3p0LXR2ekN5ODVHejgzS2YtakhtNXhSRW0tUDh1YmtteG1IdlhOUnRWelhVZTBZdDFxUE5lTi1IWXFjcElwSXlrRXF6UWpwbnYyenBVZVFhZ1lDTVRBTEpOR0lyRDc2N3pFNXFNYnp3S1J3MVNvWURHTFpoc2FhamNWLXRwWlJzaGI1TTNhbDlUV1cySWhQZkFjN2NNTHRMOXp0ZE02dWQxN3FoYk4zdFVxallXbTIxR2VDZ0t6dURuc2dkckhN?oc=5",
+"google": true,
+"groupe": [
+[
+"Les images de la nouvelle sortie de deux astronautes dans l’espace pour réparer l’ISS",
+"Le Figaro"
+],
+[
+"À 400 kilomètres au-dessus de nos têtes, l'ISS a des problèmes techniques",
+"Sciences et Avenir"
+],
+[
+"Deux astronautes de l’ISS jouent les plombiers de l’espace",
+"20 Minutes"
+],
+[
+"Oubliez la trêve des fêtes de fin d'année : les astronautes enchaînent trois sorties spatiales pour une pompe de 2006 sur l'ISS",
+"Numerama"
+]
+]
+},
+{
 "titre": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes",
 "media": "franceinfo",
 "zone": "F",
@@ -11831,12 +11901,12 @@
 "Sud Ouest"
 ],
 [
-"Somme : un jeune de 17 ans meurt dans un accident de chasse",
-"Orange Actualités"
-],
-[
 "Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille",
 "franceinfo"
+],
+[
+"Somme : un jeune de 17 ans meurt dans un accident de chasse",
+"Orange Actualités"
 ]
 ]
 },
