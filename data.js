@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798526575,
- "maj": 1798581344,
+ "maj": 1798588614,
  "tabs": [
   {
    "name": "International",
@@ -20,6 +20,46 @@ const EDITION={
      "reach": 30,
      "arts": [
       {
+       "title": "Frappes américaines à Cuba: \"Ce que je vois, c'est que les gens veulent la fin du régime\", témoigne Israël, guide touristique à La Havane",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-ce-que-je-vois-c-est-que-les-gens-veulent-la-fin-du-regime-temoigne-israel-guide-touristique-a-la-havane_VN-202612290540.html",
+       "at": 1798586325,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains. Ce mardi 29 décembre, le Conseil…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kte8RsVMJ2Gn_vHOrGPfAHd78Ng=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Ce-que-je-vois-c-est-que-les-gens-veulent-la-fin-du-regime-temoigne-Israel-guide-touristique-a-La-Havane-2408514.jpg"
+      },
+      {
+       "title": "Frappes américaines à Cuba : condamnation du Conseil de sécurité de l’ONU, réouverture de l’espace aérien cubain… Les dernières infos",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-a-cuba-condamnation-du-conseil-de-securite-de-lonu-reouverture-de-lespace-aerien-cubain-les-dernieres-infos-f9c688de-03d6-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798585952,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Alors que Washington assure que les missiles tirés contre Cuba étaient destinés à protéger les États-Unis de toute menace militaire cubaine, la communauté internationale et la Corée du Nord ont condamné ces frappes lors de la…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODRiOTAxZTM1OTM5MGM4MmRjZTE5NmQzNzgzNmE3ODI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b27fa15419cb56e4de2d848f25b92a815e7fd8ee7b431c440302f1dcbf17a40e"
+      },
+      {
+       "title": "EN DIRECT - Après les frappes américaines, Cuba appelle l’ONU à «empêcher toute nouvelle agression» des États-Unis",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
+       "at": 1798584302,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Le Conseil de sécurité des Nations Unies se réunit en urgence depuis 16 heures ce mardi, à la demande de la Russie et de la Chine, pour débattre des frappes américaines contre Cuba.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/0e1c8f44e6838d46b61335da6be56e25f3943c6f99cdd9a4b51339b8a5fc71a4.jpg"
+      },
+      {
+       "title": "VIDEO. Après les frappes américaines, Cuba tourne au ralenti",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798582362,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Après les frappes américaines, La Havane retient son souffle. Dans les rues désertes de la capitale cubaine, la tension est palpable, tandis que les pénuries, les files d’attente et le manque d’essence aggravent un quotidien déjà…",
+       "img": "https://www.franceinfo.fr/pictures/-HYSp1R1JahaO5B44RNY4e-nFTo/63x0:1298x695/432x243/filters:format(jpg)/2026/12/29/6b34121aa6f16112018637.jpg"
+      },
+      {
        "title": "REPLAY. Frappe américaines sur Cuba : Poutine a exprimé sa \"solidarité\" avec La Havane lors d'un échange téléphonique avec le président cubain",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/29/direct-frappe-americaines-sur-cuba-lile-sous-la-menace-de-nouvelles-frappes-de-donald-trump-le-conseil-de-securite-des-nations-unies-se-reunit-en-13723607.php",
@@ -30,26 +70,6 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b33551fa40cdf84550647ac/standard/image.png?v=1"
       },
       {
-       "title": "Frappes américaines sur Cuba: en Floride, la communauté cubaine espère le renversement du gouvernement rapidement",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-en-floride-la-communaute-cubaine-espere-le-renversement-du-gouvernement-rapidement_VN-202612290518.html",
-       "at": 1798580730,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "En Floride, bastion des Républicains, la communauté cubaine exulte face aux frappes effectuées par les États-Unis sur l'île. Beaucoup d'entre eux espère un renversement rapide du régime en place grâce à l'intervention des…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8m4ae_uriqvL1qqq8rjDokwPO5A=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-en-Floride-la-communaute-cubaine-espere-le-renversement-du-gouvernement-rapidement-2408500.jpg"
-      },
-      {
-       "title": "VIDEO. Après les frappes américaines, Cuba tourne au ralenti",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798578574,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Après les frappes américaines, La Havane retient son souffle. Dans les rues désertes de la capitale cubaine, la tension est palpable, tandis que les pénuries, les files d’attente et le manque d’essence aggravent un quotidien déjà…",
-       "img": "https://www.franceinfo.fr/pictures/-HYSp1R1JahaO5B44RNY4e-nFTo/63x0:1298x695/432x243/filters:format(jpg)/2026/12/29/6b34121aa6f16112018637.jpg"
-      },
-      {
        "title": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
        "media": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
@@ -58,29 +78,10 @@ const EDITION={
        "acc": 1,
        "desc": "Le Conseil de sécurité des Nations unies s'est réuni en urgence ce mardi après les frappes américaines sur Cuba. Mais que peut réellement faire cette institution quand le pays à l'origine de l'intervention militaire dispose…",
        "img": "https://s.france24.com/media/display/055b21ec-03c7-11f2-a9df-595a5dbdf734/w:1024/p:16x9/FR-20261229-210640-211114-CS.jpg"
-      },
-      {
-       "title": "Frappes américaines sur La Havane : Trump a «fait son devoir» selon les Etats-Unis, Cuba appelle l’ONU à «empêcher toute nouvelle agression»",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/",
-       "at": 1798577135,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Au lendemain du bombardement du port de La Havane par les Etats-Unis, une réunion du Conseil de sécurité des Nations Unies s’est tenue ce mardi, à la demande de Cuba, de la Russie et de la Chine. Mais aucune mesure concrète n’en…"
-      },
-      {
-       "title": "Attaque contre Cuba : La rivalité entre J.D. Vance et Marco Rubio éclate au grand jour",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4272652-20261229-attaque-contre-cuba-rivalite-entre-vance-marco-rubio-eclate-grand-jour?at_medium=display&at_campaign=149",
-       "at": 1798575957,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Les frappes américaines contre Cuba révèlent les divergences entre Marco Rubio et J.D. Vance, deux prétendants potentiels à la succession de Donald Trump lors de la présidentielle américaine de 2028",
-       "img": "https://img.20mn.fr/nfkpBkirQLC0_qJqbT69OSk/1200x768_cette-combinaison-de-photos-montre-le-secretaire-d-etat-marco-rubio-a-gauche-et-le-vice-president-jd-vance-le-21-janvier-2025-a-washington-ap-photo-evan-vucci-dcps201-26090650959133-file-2604010606"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b33551fa40cdf84550647ac/standard/image.png?v=1",
-     "credit": "La Dépêche"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kte8RsVMJ2Gn_vHOrGPfAHd78Ng=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Ce-que-je-vois-c-est-que-les-gens-veulent-la-fin-du-regime-temoigne-Israel-guide-touristique-a-La-Havane-2408514.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Guerre en Ukraine",
@@ -96,6 +97,36 @@ const EDITION={
      "reach": 19,
      "arts": [
       {
+       "title": "Guerre en Ukraine: plusieurs explosions à Kiev après une alerte annonçant une attaque de missiles russes",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-plusieurs-explosions-a-kiev-apres-une-alerte-annoncant-une-attaque-de-missiles-russes_AN-202612290532.html",
+       "at": 1798584701,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Quelques minutes après le signalement de l'arrivée de missiles et des sirènes d'alerte aérienne, au moins quatre fortes explosions ont retenti à Kiev peu après minuit dans la nuit de mardi à mercredi.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7UB8rRTsA_-Ow_fnYX3ivKgIra0=/0x106:2048x1258/800x0/images/Un-immeuble-d-habitations-frappe-par-l-armee-russe-a-Kiev-le-23-decembre-2026-2406282.jpg"
+      },
+      {
+       "title": "DIRECT - Guerre en Ukraine: des explosions retentissent à Kiev après une alerte aux missiles russes",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+       "at": 1798584396,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Des explosions ont retenti dans la capitale ukrainienne, Kiev, dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l'entrée en vigueur d'une nouvelle trêve entre la Russie et l'Ukraine. Plus tôt dans la…",
+       "img": "https://s.rfi.fr/media/display/9451b31e-03d8-11f2-8a92-c96e65c7c051/w:1024/p:16x9/AFP-20261229-E3LV3KE-v1-HighRes-UkraineRussiaConflictWarEnergyBlackout.jpg"
+      },
+      {
+       "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798582744,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Un nouveau cessez-le-feu est prévu du 31 décembre au 2 janvier pour le Nouvel An. Mais avant son entrée en vigueur, le président ukrainien affirme que Moscou a préparé \"environ 70 missiles\" pour frapper son voisin.",
+       "img": "https://www.franceinfo.fr/pictures/IsKvDKShFJzL77Z2qVStxrmsnVA/0x267:4648x2881/432x243/filters:format(jpg)/2026/12/29/6b342fd1bbf70192449811.jpg"
+      },
+      {
        "title": "REPLAY. Guerre en Ukraine : Volodymyr Zelensky craint une \"attaque massive\" de la Russie avant la trêve du Nouvel An, Trump annonce un échange de 1 400 prisonniers",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/29/guerre-en-ukraine-volodymyr-zelensky-craint-une-attaque-massive-de-la-russie-avant-la-treve-du-nouvel-an-trump-annonce-un-echange-de-1-400-prisonniers-13724070.php",
@@ -104,16 +135,6 @@ const EDITION={
        "acc": 2,
        "desc": "Revivez dans ce replay les dernières informations liées à la guerre en Ukraine de ce mardi 29 décembre sur LaDépêche.fr.",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b33ca60594b79a97f0afc90/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Guerre en Ukraine : le Philharmonique de Vienne défend le choix controversé d'un chef d'orchestre russe pour son concert du Nouvel An",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/guerre-en-ukraine-le-philharmonique-de-vienne-defend-le-choix-controverse-d-un-chef-d-orchestre-russe-pour-son-concert-du-nouvel-an_8348933.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798580348,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "En raison de cette décision, le diffuseur public ukrainien a annoncé qu'il ne diffuserait pas le concert du Nouvel An pour la première fois depuis 2014.",
-       "img": "https://www.franceinfo.fr/pictures/SOgXXC_I7PGpVah6O5_sKJuvRWc/0x346:8368x5053/432x243/filters:format(jpg)/2026/12/29/6b3423e9d028e629148461.jpg"
       },
       {
        "title": "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes",
@@ -126,16 +147,6 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/dea418f9533cb7379486e6af9f9800b1f54c4810ca3411b68693cde40e399fd2.jpg"
       },
       {
-       "title": "Frappes américaines sur Cuba: Kiev craint qu'elles ne \"détournent l'attention\" de la guerre en Ukraine, à la veille d'une possible \"attaque massive\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/ukraine/frappes-americaines-sur-cuba-kiev-craint-qu-elles-ne-detournent-l-attention-de-la-guerre-en-ukraine-a-la-veille-d-une-possible-attaque-massive_AD-202612290455.html",
-       "at": 1798569572,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Ce mardi 29 décembre, Andriï Sybiga, chef de la diplomatie ukrainienne, redoute que l'attaque américaine sur l'île de Cuba ne \"détourne l'attention\" de l'invasion russe. Dans le même temps, le président ukrainien alerte sur une…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg"
-      },
-      {
        "title": "Guerre en Ukraine : frappes mortelles sur Zaporijjia… Le bilan du mardi 29 décembre",
        "media": "La Croix",
        "url": "https://www.la-croix.com/international/ukraine-russie-jour-1770-point-conflit-ukrainien-poutine-aujourdhui-20261229",
@@ -144,20 +155,10 @@ const EDITION={
        "acc": 2,
        "desc": "Donald Trump a confirmé qu’un échange de 1 400 prisonniers russes et ukrainiens aurait lieu. Des frappes russes sur Zaporijjia ont fait trois morts et huit blessés. Retrouvez l’actualité de la guerre en Ukraine du mardi 29…",
        "img": "https://i.la-croix.com/x/2026/12/29/2623919-des-militaires-ukrainiens-circulant-sur-une-route-.jpg"
-      },
-      {
-       "title": "Guerre en Ukraine : Nouvel échange de prisonniers en vue, Kiev craint d’être relayée au second plan après Cuba",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4272642-20261229-guerre-ukraine-nouvel-echange-prisonniers-vue-kiev-craint-etre-relayee-second-plan-apres-cuba?at_medium=display&at_campaign=149",
-       "at": 1798568593,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce mardi, Donald Trump a confirmé qu’un nouvel échange de prisonniers se tiendra dans la semaine entre l’Ukraine et la Russie",
-       "img": "https://img.20mn.fr/kwx6mM5ZTey4bMy-F1G9Xyk/1200x768_russie-region-de-moscou-16-decembre-2026-un-avion-de-transport-strategique-ilyushin-il-76md-ramene-des-militaires-russes-chez-eux-apres-un-echange-de-prisonniers-avec-l-ukraine-valery-sharifulin-tass-sipa-etats-unis-76008085-bf-2612162007"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b33ca60594b79a97f0afc90/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7UB8rRTsA_-Ow_fnYX3ivKgIra0=/0x106:2048x1258/800x0/images/Un-immeuble-d-habitations-frappe-par-l-armee-russe-a-Kiev-le-23-decembre-2026-2406282.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Missile en Finlande",
@@ -247,14 +248,14 @@ const EDITION={
      "reach": 14,
      "arts": [
       {
-       "title": "Soudan-Éthiopie: «Il y a une convergence d'intérêts entre Addis-Abeba et les FSR»",
+       "title": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne",
        "media": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261229-soudan-%C3%A9thiopie-il-y-a-une-convergence-d-int%C3%A9r%C3%AAts-entre-addis-abeba-et-les-fsr",
-       "at": 1798560010,
+       "url": "https://www.rfi.fr/fr/afrique/20261229-soudan-la-ligue-arabe-condamne-%C3%A0-l-unanimit%C3%A9-l-agression-%C3%A9thiopienne",
+       "at": 1798587062,
        "site": "rfi.fr",
        "acc": 1,
-       "desc": "Le secrétaire général de l’ONU a appelé, lundi 28 décembre, à la « cessation immédiate » des attaques transfrontalières au Soudan, sur fond de fortes tensions entre Khartoum et Addis-Abeba. Le gouvernement soudanais accuse son…",
-       "img": "https://s.rfi.fr/media/display/7f430a52-a769-11f1-b383-005056bf30b7/w:1024/p:16x9/AP26182379494421.jpg"
+       "desc": "Une session extraordinaire de la Ligue arabe s'est tenue ce mardi 29 décembre, sous la présidence de la Tunisie, pour discuter des récentes attaques dans l'est du Soudan, que Khartoum accuse les paramilitaires des Forces de…",
+       "img": "https://s.rfi.fr/media/display/09351166-07f1-11eb-a63f-005056bff430/w:1024/p:16x9/2019-12-31t100557z_79218404_rc2a6e9uxs95_rtrmadp_3_libya-security-arabs_0.jpg"
       },
       {
        "title": "Pourquoi la guerre au Soudan risque-t-elle d’embraser la Corne de l’Afrique ?",
@@ -301,7 +302,7 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://s.rfi.fr/media/display/7f430a52-a769-11f1-b383-005056bf30b7/w:1024/p:16x9/AP26182379494421.jpg",
+     "img": "https://s.rfi.fr/media/display/09351166-07f1-11eb-a63f-005056bff430/w:1024/p:16x9/2019-12-31t100557z_79218404_rc2a6e9uxs95_rtrmadp_3_libya-security-arabs_0.jpg",
      "credit": "RFI"
     },
     {
@@ -1026,6 +1027,16 @@ const EDITION={
      "reach": 15,
      "arts": [
       {
+       "title": "Deux astronautes sont parvenus à effectuer une réparation à l’extérieur de l’ISS",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sciences/espace/station-spatiale/deux-astronautes-sont-parvenus-a-effectuer-une-reparation-a-lexterieur-de-liss-c4143826-03d1-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798581916,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Les deux astronautes chargés de réaliser une série de réparations à l’extérieur de la Station spatiale internationale ont effectué leur dernière sortie extravéhiculaire et réactivé un module de pompe défectueux.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWI3M2IzYTlhMzc2N2JjNzJlNmU2YTM2OGVjOTAyODM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7bde9ab3cda102b2c3fb9d5e8bf632df817dfca8453285c1138e2c7b6194fb78"
+      },
+      {
        "title": "Panne sur l'ISS: deux astronautes sont sortis dans l'espace pour achever la réparation d'un système de refroidissement défectueux",
        "media": "BFM",
        "url": "https://www.bfmtv.com/sciences/panne-sur-l-iss-deux-astronautes-sont-sortis-dans-l-espace-pour-achever-la-reparation-un-systeme-de-refroidissement-defectueux_AD-202612290499.html",
@@ -1074,18 +1085,10 @@ const EDITION={
        "acc": 1,
        "desc": "Deux astronautes de la Station spatiale internationale sont sortis dans l'espace mardi 29 décembre pour tenter d'achever la réparation d'un système de refroidissement défectueux du laboratoire de recherche en orbite, la troisième…",
        "img": "https://s.france24.com/media/display/182401de-038d-11f2-a7c4-59ec80bf33d0/w:1024/p:16x9/FR-20261229-132234-132624-CS.jpg"
-      },
-      {
-       "title": "ISS : une troisième sortie pour rétablir le refroidissement",
-       "media": "Univers-Simu.com",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXhtdVRFc3lucDVUZUVLT2wxWXJxZWJQMFhoS0hzamkzWTRGcUdQRFBGdGhuSFlsbDBEellGLUFaaEFDVk4wVTdGUXFSajd6d3RobTdVUlJPellpcmtrWWpLTnphZ095eDB4dU9lVnBSX1JuNk1BWVhSdjhQLWRSM0VKWDVxMmRkN1JmNQ?oc=5",
-       "at": 1798525835,
-       "site": "univers-simu.com",
-       "acc": 0
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/0f7PyeZc-5SrllWWrCkNLTBD2IM=/0x75:2048x1227/800x0/images/L-astronaute-canadien-Joshua-Kutryk-et-son-homologue-americain-Anil-Menon-sont-sortis-de-l-ISS-ce-mardi-29-decembre-pour-achever-la-reparation-d-un-systeme-de-refroidissement-defectueux-2408485.jpg",
-     "credit": "BFM"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWI3M2IzYTlhMzc2N2JjNzJlNmU2YTM2OGVjOTAyODM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7bde9ab3cda102b2c3fb9d5e8bf632df817dfca8453285c1138e2c7b6194fb78",
+     "credit": "Ouest-France"
     }
    ]
   },
@@ -2033,6 +2036,16 @@ const EDITION={
      "reach": 17,
      "arts": [
       {
+       "title": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
+       "at": 1798587375,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Google a été victime d’une cyberattaque à Noël a révélé l’entreprise ce mardi. Un pirate a dérobé une partie du code de deux modèles d’IA Gemini, dont le plus puissant du géant américain",
+       "img": "https://img.20mn.fr/nOtOp8QqTXeMagjCP-4liyk/1200x768_nanjing-chine-4-novembre-sur-cette-illustration-photo-le-logo-de-google-gemini-est-affiche-le-4-novembre-2026-a-nanjing-dans-la-province-chinoise-du-jiangsu-photo-de-vcg-vcg-photo-publiee-via-newscom-vcg-photos477887-vcg-newscom-sipa-2611060925"
+      },
+      {
        "title": "Monoprix annonce avoir été ciblé par une cyberattaque",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-monoprix-annonce-avoir-ete-cible-20261229",
@@ -2041,16 +2054,6 @@ const EDITION={
        "acc": 2,
        "desc": "Les noms, prénoms, adresse postale, adresse e-mail, numéro de téléphone, date de naissance ou encore les informations relatives au compte de fidélité Monoprix pourraient avoir été compromis, selon l’enseigne.",
        "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/1dfa08d716c1d9585b26f5771db2e58fb18327517ed032b78961c6fd85bcd7a8.jpg"
-      },
-      {
-       "title": "Cyberattaque : Plus de 35 millions d’identifiants de propriétaires potentiellement volés au cadastre",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/societe/4272655-20261229-cyberattaque-plus-35-millions-identifiants-proprietaires-potentiellement-voles-cadastre?at_medium=display&at_campaign=149",
-       "at": 1798579468,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Plus de 35 millions d’identifiants de propriétaires pourraient avoir été volés lors de la cyberattaque du cadastre, selon FrenchBreaches ce mardi. Le fisc alerte les contribuables sur les risques d’escroquerie",
-       "img": "https://img.20mn.fr/LymKae1LSnG0G7SIEUz4Pyk/1200x768_illustration-photographique-taxes-foncieres-2026-allilimages-l1030282-credit-mourad-allili-sipa-2610081535"
       },
       {
        "title": "Après la cyberattaque du cadastre, 35 millions de propriétaires potentiellement piratés, selon un site spécialisé",
@@ -2092,8 +2095,8 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kA9JnUM2ZJ-fsTZea7HT-YNtPyU=/0x0:2048x1152/800x0/images/La-premiere-rame-a-grande-vitesse-de-Velvet-sur-le-site-d-Alstom-a-La-Rochelle-2273736.jpg"
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/1dfa08d716c1d9585b26f5771db2e58fb18327517ed032b78961c6fd85bcd7a8.jpg",
-     "credit": "Le Figaro"
+     "img": "https://img.20mn.fr/nOtOp8QqTXeMagjCP-4liyk/1200x768_nanjing-chine-4-novembre-sur-cette-illustration-photo-le-logo-de-google-gemini-est-affiche-le-4-novembre-2026-a-nanjing-dans-la-province-chinoise-du-jiangsu-photo-de-vcg-vcg-photo-publiee-via-newscom-vcg-photos477887-vcg-newscom-sipa-2611060925",
+     "credit": "20 Minutes"
     }
    ]
   },
