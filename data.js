@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798526575,
- "maj": 1798571054,
+ "maj": 1798572236,
  "tabs": [
   {
    "name": "International",
@@ -20,10 +20,50 @@ const EDITION={
      "reach": 30,
      "arts": [
       {
+       "title": "EN DIRECT - Après les frappes américaines, Cuba appelle l’ONU à «empêcher toute nouvelle agression» des États-Unis",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
+       "at": 1798571683,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Le Conseil de sécurité des Nations Unies se réunit en urgence depuis 16 heures ce mardi, à la demande de la Russie et de la Chine, pour débattre des frappes américaines contre Cuba.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/0e1c8f44e6838d46b61335da6be56e25f3943c6f99cdd9a4b51339b8a5fc71a4.jpg"
+      },
+      {
+       "title": "Réunion de crise à l'ONU : le face à face tendu entre les États-Unis et Cuba",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reunion-de-crise-a-l-onu-le-face-a-face-tendu-entre-les-etats-unis-et-cuba_8348981.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798571346,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Washington et La Havane campent sur leurs positions respectives. Une réunion d’urgence du Conseil de sécurité de l’ONU avait lieu à 16 heures le mardi 29 décembre, à la demande de la Russie et de la Chine, au cours de laquelle…",
+       "img": "https://www.franceinfo.fr/pictures/2cNcVbCTiPLAHqakYhXuUJxg26w/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/29/6b34052a1dc3a610487529.png"
+      },
+      {
+       "title": "Frappes américaines sur Cuba : plusieurs opposants arrêtés… Ce qu’il faut retenir",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261229",
+       "at": 1798571042,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Une réunion d’urgence du conseil de sécurité de l’ONU se tient au lendemain du bombardement américain du port de La Havane sur ordre de Donald Trump et qui a détruit une installation militaire. Retrouvez l’actualité du mardi 29…",
+       "img": "https://i.la-croix.com/x/2026/12/29/2623912-le-president-cubain-miguel-diaz-canel-a-rejoint-un.jpg"
+      },
+      {
+       "title": "Marschall Truchot : Cuba, \"une agression lâche\" des États-Unis - 29/12",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-cuba-une-agression-lache-des-etats-unis-29-12_VN-202612290467.html",
+       "at": 1798570921,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KI9qC_tJCJtNV9diOzN7rmbfx2c=/0x0:1280x720/800x0/images/Marschall-Truchot-Cuba-une-agression-lache-des-Etats-Unis-29-12-2408468.jpg"
+      },
+      {
        "title": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html",
-       "at": 1798570806,
+       "at": 1798570805,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "Dans un entretien au « Monde », le sociologue Guillermo Grenier décrypte les inquiétudes de la communauté cubaine de Floride, qui souhaite un changement dans l’île, où la situation humanitaire est alarmante. Mais les…",
@@ -38,49 +78,10 @@ const EDITION={
        "acc": 2,
        "desc": "Menace militaire, armement « incroyablement sophistiqué », risque de blocage du détroit de Floride, point d’appui stratégique pour l’Iran, la Russie ou encore le Hamas et le Hezbollah… Le président états-unien redouble…",
        "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p12-Trump_MER.jpg?w=1200"
-      },
-      {
-       "title": "TÉMOIGNAGES. « Au début, j’ai cru que c’était de l’orage » : à Cuba, ces habitants de La Havane racontent le choc des frappes américaines",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/temoignages-a-la-havane-apres-les-frappes-americaines-la-peur-des-uns-et-les-espoirs-des-autres-d32fa4d6-03ad-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798570752,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Les bombardements américains sur la capitale cubaine, lundi 28 décembre, font craindre à certains habitants une escalade militaire. D’autres, épuisés par des années de crise économique, espèrent que Washington ira jusqu’à…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNGQwNzQ1OTAwOWY1MzBjNWIyNDM2ODBiYWVjZGM0Yzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=23f1f8f9fcbeb1dae2d2570f1ba092bc093b0ff239e5121096d3b0d821cec956"
-      },
-      {
-       "title": "Frappes américaines sur Cuba: Nathalie Arthaud, candidate \"Lutte ouvrière\" à la présidentielle, dénonce \"l'impérialisme\" des États-Unis",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/video-frappes-americaines-sur-cuba-nathalie-arthaud-candidate-lutte-ouvriere-a-la-presidentielle-denonce-l-imperialisme-des-etats-unis_VN-202612290461.html",
-       "at": 1798570633,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains. Une réunion d'urgence du conseil…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/fT_mS1fNn_7SBtWMWHkKvEWTz3Q=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-Nathalie-Arthaud-candidate-Lutte-ouvriere-a-la-presidentielle-denonce-l-imperialisme-des-Etats-Unis-2408463.jpg"
-      },
-      {
-       "title": "Qu’est-ce que le «GAESA», ce puissant conglomérat militaire qui contrôle des pans entiers de l’économie cubaine ?",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/qu-est-ce-que-le-gaesa-ce-puissant-conglomerat-militaire-qui-controle-des-pans-entiers-de-l-economie-cubaine-20261229",
-       "at": 1798570581,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Du tourisme aux banques en passant par le commerce et la logistique, ce conglomérat contrôlé par l’armée cubaine est dans le viseur de Donald Trump depuis plusieurs mois.",
-       "img": "https://i.f1g.fr/media/cms/3000x1571_crop/2026/12/29/4bd08f154a0cd3dc77a701dd813e4c443f00b137a3e5ab1bad4227c075d972d1.jpg"
-      },
-      {
-       "title": "Poutine affiche son soutien à Cuba après les frappes américaines sur La Havane",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2026/12/29/poutine-affiche-son-soutien-a-cuba-apres-les-frappes-americaines-sur-la-havane",
-       "at": 1798569943,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Maria Zakharova, porte-parole du ministère russe des Affaires étrangères, a qualifié l'attaque contre La Havane d'\"acte d'agression non provoqué\"."
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/28/426/0/5109/2554/644/322/60/0/ff401a0_ftp-1-6fg2mpvx9pbj-a9e375e8d9eb468f8b53cdf4f1126a87-0-19fdd2d02ce2464399266a5660543d6b.jpg",
-     "credit": "Le Monde"
+     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/0e1c8f44e6838d46b61335da6be56e25f3943c6f99cdd9a4b51339b8a5fc71a4.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Guerre en Ukraine",
@@ -1395,6 +1396,16 @@ const EDITION={
      "reach": 13,
      "arts": [
       {
+       "title": "Narcotrafiquant libéré par erreur : la mécanique d’un fiasco judiciaire",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/actualite-france/narcotrafiquant-libere-par-erreur-la-mecanique-d-un-fiasco-judiciaire-20261229",
+       "at": 1798571697,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "RÉCIT - Une succession d’erreurs humaines a conduit Mouez Kattoursi dehors, alors qu’il était incarcéré dans l’une des prisons les plus sécurisées de France. Il s’est totalement volatilisé depuis.",
+       "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/7ea6dde25105f50e577885a4805f3f73a43866e443f4d9d0f0dfdfb670375ccb.jpg"
+      },
+      {
        "title": "Narcotrafiquant libéré à cause d’une faute de calendrier : «C’est du bricolage, on manque d’un outil intégré qui délivre un système d’alerte permanent»",
        "media": "Libération",
        "url": "https://www.liberation.fr/societe/police-justice/narcotrafiquant-libere-a-cause-dune-faute-de-calendrier-cest-du-bricolage-on-manque-dun-outil-integre-qui-delivre-un-systeme-dalerte-permanent-20261229_BYXWLV2XCNHHNJJAVC6QBQFMEY/",
@@ -1434,16 +1445,6 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b33965bb435fdba5306536c/standard/image.jpg?v=1"
       },
       {
-       "title": "Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229",
-       "at": 1798542140,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Figure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d’arrêt a été délivré à son encontre, selon des informations du Figaro.",
-       "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/908de196b1666f42918e6a658a7b708739624ca9d155cb52a4b450b89b051fb7.JPG"
-      },
-      {
        "title": "Libéré de la prison de Condé-sur-Sarthe après une erreur judiciaire, l’un des plus gros narcotrafiquants français est désormais introuvable",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/faits-divers/trafic/narcotrafic/libere-de-la-prison-de-conde-sur-sarthe-apres-une-erreur-judiciaire-lun-des-plus-gros-narcotrafiquants-francais-est-desormais-introuvable-d2808a6e-0371-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1454,8 +1455,8 @@ const EDITION={
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMmExMjU5Y2IwM2FkMWNiYjJkZDkxZDk0ZDgzMGMwMmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2a42f86812d28c15f6d2901dc960227bdb3528ff88ddcc2f9ba282a36ea4cb1f"
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg",
-     "credit": "Le Monde"
+     "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/7ea6dde25105f50e577885a4805f3f73a43866e443f4d9d0f0dfdfb670375ccb.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "1er janvier 2027",
