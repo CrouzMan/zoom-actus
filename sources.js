@@ -96,6 +96,10 @@ const SOURCES=[
 "lesechos.fr"
 ],
 [
+"economiematin.fr",
+"economiematin.fr"
+],
+[
 "Euronews",
 "fr.euronews.com"
 ],
@@ -152,6 +156,10 @@ const SOURCES=[
 "lejdd.fr"
 ],
 [
+"Journal de Brazza",
+"journaldebrazza.com"
+],
+[
 "Le Journal des Français",
 "lejdf.fr"
 ],
@@ -162,6 +170,10 @@ const SOURCES=[
 [
 "laclepublique.fr",
 "laclepublique.fr"
+],
+[
+"Libnanews",
+"libnanews.com"
 ],
 [
 "La Libre.be",
@@ -198,6 +210,10 @@ const SOURCES=[
 [
 "Le Monde",
 "lemonde.fr"
+],
+[
+"Le Monde Informatique",
+"lemondeinformatique.fr"
 ],
 [
 "La Montagne",
@@ -264,6 +280,10 @@ const SOURCES=[
 "rtl.fr"
 ],
 [
+"Santé Cool",
+"santecool.net"
+],
+[
 "Le Soir",
 "lesoir.be"
 ],
@@ -292,6 +312,10 @@ const SOURCES=[
 "fr.tradingview.com"
 ],
 [
+"Tunisie Numérique",
+"tunisienumerique.com"
+],
+[
 "tv5monde",
 "information.tv5monde.com"
 ],
@@ -302,9 +326,5 @@ const SOURCES=[
 [
 "Yahoo Actualités",
 "fr.news.yahoo.com"
-],
-[
-"Économie Matin",
-"economiematin.fr"
 ]
 ];

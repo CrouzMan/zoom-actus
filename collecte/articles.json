@@ -1,6 +1,46 @@
 {
-"date": 1798626831,
+"date": 1798627025,
 "articles": [
+{
+"titre": "Cinéma : avec 189,8 millions d’entrées en France, 2026 établit la meilleure fréquentation en salles depuis le Covid",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798626966,
+"lien": "https://www.lefigaro.fr/cinema/cinema-avec-189-8-millions-d-entrees-en-france-2026-etablit-la-meilleure-frequentation-en-salles-depuis-le-covid-20261230",
+"google": false,
+"desc": "Portées par des blockbusters comme Spider-Man et L’Odyssée cet été, ainsi que par les productions françaises, les salles de cinéma voient leur fréquentation progresser de 18,5 % par rapport à 2025.",
+"img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/1287d2a6a3de009906c7d5dfef0e7fa402d8af961e62db303ed441e5081c79b2.jpg"
+},
+{
+"titre": "\"Il faut réfléchir\": la France n'exclut pas l’interception de missiles russes dans le ciel ukrainien, la Russie évoque une \"démarche hautement conflictuelle\"",
+"media": "BFM",
+"zone": "",
+"date": 1798626954,
+"lien": "https://www.bfmtv.com/economie/entreprises/defense/il-faut-reflechir-la-france-n-exclut-pas-l-interception-de-missiles-russes-dans-le-ciel-ukrainien-la-russie-evoque-une-demarche-hautement-conflictuelle_AV-202612300264.html",
+"google": false,
+"desc": "Dans un entretien au Figaro ce mardi, le général Jérôme Bellanger, chef d’état-major de l’armée de l’air et de l’espace, a évoqué la possibilité pour la France d'intercepter des missiles russes dans le ciel ukrainien.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SjnPjjsmWD4TawhzLaWZ2ElSkU8=/0x106:2048x1258/800x0/images/Le-chef-d-etat-major-de-l-armee-de-l-air-et-de-l-espace-general-Jerome-Bellanger-le-12-janvier-2026-2408669.jpg"
+},
+{
+"titre": "Incendie de Crans-Montana : ce que le drame a changé en France pour les établissements de nuit",
+"media": "La Croix",
+"zone": "",
+"date": 1798626947,
+"lien": "https://www.la-croix.com/societe/incendie-de-crans-montana-ce-que-le-drame-a-change-en-france-pour-les-etablissements-de-nuit-20261230",
+"google": false,
+"desc": "L’incendie du bar Le Constellation à Crans-Montana, en Suisse, avait fait 41 morts dans la nuit du Nouvel An 2026. Un drame qui a conduit à renforcer le contrôle des normes de sécurité imposées aux établissements festifs en France.",
+"img": "https://i.la-croix.com/x/2026/12/30/2621232-des-portraits-de-victimes-accroches-sur-la-devantu.jpg"
+},
+{
+"titre": "Formé au Bayern, première grosse blessure, fan de Del Piero… 5 choses à savoir sur Kenan Yildiz, l’ailier de la Juventus dans le viseur du PSG",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798626911,
+"lien": "https://www.lefigaro.fr/sports/football/forme-au-bayern-premiere-grosse-blessure-fan-de-del-piero-5-choses-a-savoir-sur-kenan-yildiz-l-ailier-de-la-juventus-dans-le-viseur-du-psg-20261230",
+"google": false,
+"desc": "PORTRAIT - Courtisé par le Paris Saint-Germain à l’approche du mercato hivernal, Kenan Yildiz, 21 ans, est l’un de ces jeunes talents qui font parler d’eux en Europe.",
+"img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/30/228faaab87e97df9b3d0cff727feaaf6e4aeec7f9fb93759956821572ab419bd.jpg"
+},
 {
 "titre": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
 "media": "France 24",
@@ -22,6 +62,42 @@
 "img": "https://focus.huffingtonpost.fr/2026/02/05/0/154/1372/772/0/0/60/0/4e131fd_upload-1-axluriqbcqdk-marsu.png"
 },
 {
+"titre": "États-Unis : des pluies torrentielles inondent les routes et l’aéroport de San Francisco",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798626677,
+"lien": "https://www.lefigaro.fr/international/etats-unis-des-pluies-torrentielles-inondent-les-routes-et-l-aeroport-de-san-francisco-20261230",
+"google": false,
+"desc": "VIDÉO - La Californie fait face à de violentes tempêtes, notamment dans la baie de San Francisco qui connaît d’importantes inondations. L’État le plus peuplé des États-Unis connaît un hiver difficile sur le plan météorologique accentué par les conditions d’El Niño.",
+"img": "https://i.f1g.fr/media/cms/617x343_crop/2026/12/30/3b444e625edee402b67e37f979920eb325d7af1ba7266cb8418276ea31f452e8.png"
+},
+{
+"titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+"media": "Le Monde.fr",
+"zone": "",
+"date": 1798626653,
+"lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTnFOOXVja2ZKYjRlZmpWZ0Z6MVRuOHItSGJQaWc3ZTVxQzdUaVZ0WHJLX1VLcVMxRm5tbjZoMGFLdWZXRFZsSnhxYURseWhaNjJtSHZvZ0x5Mzd2RDdUdnBCYmV2TW5CQzg4dU41UktFU3B2UEdxeElSU0YwYjgzYnJIRUE0aGtlSFl3MVZnN2YyT2txcExKOFBNMWRkdXplcW5kVkpCTnlEOXBzckMxeERmQTdLemN0MGpyT0xDcFZWOFpJelNXbDkwYmotMmwydDNfNE1zdHotSmQtZmI0OGY2dVl3VE1QeS15ZlE5UVNIMC16a3pEdWxBSWI5SnNSS0NmV0h3cw?oc=5",
+"google": true,
+"groupe": [
+[
+"Un site web \"défiguré\": qu'est-ce que le défaçage, l'attaque qui a permis de modifier l'apparence des sites de l'Assemblée nationale et des élections législatives",
+"BFM"
+],
+[
+"Après le cadastre, l’Assemblée nationale à son tour victime d’une cyberattaque",
+"Journal du Geek"
+],
+[
+"Les sites de l'Assemblée nationale et des élections législatives piratés",
+"franceinfo"
+],
+[
+"Le site de l’Assemblée nationale a fait l’objet d’un piratage",
+"Projet Arcadie"
+]
+]
+},
+{
 "titre": "Les 17 nouveaux hôtels et hébergements les plus excitants dans le monde en 2027",
 "media": "Euronews",
 "zone": "I",
@@ -29,16 +105,6 @@
 "lien": "https://fr.euronews.com/2026/12/30/les-17-nouveaux-hotels-et-hebergements-les-plus-excitants-dans-le-monde-en-2027",
 "google": false,
 "desc": "Un complexe hôtelier inspiré des dinosaures, une île brésilienne exclusive et un camp de luxe sur les salines de Bolivie figurent parmi les ouvertures d'hôtels et d'hébergements les plus attendues au monde en 2027."
-},
-{
-"titre": "Formé au Bayern, première grosse blessure, fan de Del Piero… 5 choses à savoir sur Kenan Yildiz, l’ailier de la Juventus dans le viseur du PSG",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798626619,
-"lien": "https://www.lefigaro.fr/sports/football/forme-au-bayern-premiere-grosse-blessure-fan-de-del-piero-5-choses-a-savoir-sur-kenan-yildiz-l-ailier-de-la-juventus-dans-le-viseur-du-psg-20261230",
-"google": false,
-"desc": "PORTRAIT - Courtisé par le Paris Saint-Germain à l’approche du mercato hivernal, Kenan Yildiz, 21 ans, est l’un de ces jeunes talents qui font parler d’eux en Europe.",
-"img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/30/228faaab87e97df9b3d0cff727feaaf6e4aeec7f9fb93759956821572ab419bd.jpg"
 },
 {
 "titre": "Guillaume Allègre, économiste : « La social-démocratie est moins un compromis qu’une double exigence »",
@@ -49,6 +115,25 @@
 "google": false,
 "desc": "La contrepartie la plus juste à l’acceptation de l’économie de marché passe par un partage des ressources et des richesses qui donne également leur chance aux moins nantis, rappelle le spécialiste de protection sociale et de fiscalité, dans une tribune au « Monde ».",
 "img": "https://img.lemde.fr/2026/02/25/124/0/1500/750/644/322/60/0/7777502_upload-1-gfclbpystwg6-frame-829.jpg"
+},
+{
+"titre": "Victor Wembanyama haut en couture : le basketteur cité parmi les célébrités les mieux habillées du monde",
+"media": "Libération",
+"zone": "",
+"date": 1798626600,
+"lien": "https://www.liberation.fr/lifestyle/mode/victor-wembanyama-haut-en-couture-le-basketteur-cite-parmi-les-celebrites-les-mieux-habillees-du-monde-20261230_ZTMKSYC7QNE33PRZKSG5ZUSB5A/",
+"google": false,
+"desc": "Consacré par la presse américaine, le joueur français des San Antonio Spurs impose sa dégaine singulière et s’affirme comme l’un des nouveaux visages de la mode masculine."
+},
+{
+"titre": "Une jeune femme meurt écrasée par une porte de parking à Nantes, les pompiers impuissants",
+"media": "franceinfo",
+"zone": "F",
+"date": 1798626577,
+"lien": "https://www.franceinfo.fr/faits-divers/une-jeune-femme-meurt-ecrasee-par-une-porte-de-parking-a-nantes-les-pompiers-impuissants_8349758.html#xtor=RSS-3-%5Bfrance%5D",
+"google": false,
+"desc": "Alors qu'elle quittait son lieu de travail en sortant par le parking, la victime s'est retrouvée coincée par la lourde porte se refermant latéralement. Une enquête est ouverte et l'inspection du travail a été saisie.",
+"img": "https://www.franceinfo.fr/pictures/CjETSZsPQHExPICzShbf-V9eIag/0x37:875x530/432x243/filters:format(jpg)/2026/12/30/6b34dc705d9b4668046663.png"
 },
 {
 "titre": "DIRECT. Présidentielle 2027 : Emmanuel Macron va faire le bilan de ses deux mandats, ce jeudi",
@@ -80,6 +165,16 @@
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b34ab04181e4a94cf038af0/standard/image.jpg?v=1"
 },
 {
+"titre": "“You Can See Everything” : pourquoi ce documentaire a connu un succès phénoménal aux États-Unis",
+"media": "Courrier international",
+"zone": "I",
+"date": 1798626485,
+"lien": "https://www.courrierinternational.com/article/cinema-you-can-see-everything-pourquoi-ce-documentaire-a-connu-un-succes-phenomenal-aux-etats-unis_293884_1",
+"google": false,
+"desc": "Le film de Nathan Fielder et Lance Oppenheim, qui sortira le 30 décembre en France, a été un triomphe aux États-Unis. La fascination pour Elizabeth Holmes, icône déchue de la Silicon Valley, explique en partie ce succès. Mais le documentaire est aussi un fascinant miroir tendu à notre époque, analyse la presse nord-américaine.",
+"img": "https://focus.courrierinternational.com/2026/12/08/0/0/1920/1080/644/0/60/0/5cee585_upload-1-yebrg5wehjob-you-can-see-everything.jpg"
+},
+{
 "titre": "Après des insultes lors d’un live TikTok, un homme grièvement blessé au couteau et son agresseur recherché en Essonne",
 "media": "Ouest-France",
 "zone": "F",
@@ -98,6 +193,14 @@
 "google": false,
 "desc": "Des frappes russes sur Kiev et sa région ont fait un mort et deux blessés mercredi matin, quelques heures après une mise en garde du président ukrainien, Volodymyr Zelensky, contre une attaque massive de la Russie avant la trêve de nouvel an.",
 "img": "https://s.france24.com/media/display/cc1cae72-043a-11f2-ba8f-59ec80bf33d0/w:1024/p:16x9/FR-20261230-110051-110243-CS.jpg"
+},
+{
+"titre": "Pensez-vous qu'Emmanuel Macron sera en mesure de se représenter à l'élection présidentielle de 2032 ?",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798626361,
+"lien": "https://www.lefigaro.fr/politique/pensez-vous-qu-emmanuel-macron-sera-en-mesure-de-se-representer-a-l-election-presidentielle-de-2032-20261230",
+"google": false
 },
 {
 "titre": "En Espagne, les prix des carburants baissent: l'inflation recule à 3,5% sur un an en décembre",
@@ -138,16 +241,6 @@
 "google": false,
 "desc": "Particulièrement inquiet devant les risques ontologiques liés à l’intelligence artificielle, Frank Herbert invente un monde dans lequel l’humanité évolue et décuple ses capacités par elle-même, sans aucune machine pensant à sa place.",
 "img": "https://www.humanite.fr/wp-content/uploads/2026/12/dune-ia-1_HD1Fran.jpg?w=1200"
-},
-{
-"titre": "Cinéma : avec 189,8 millions d’entrées en France, 2026 établit la meilleure fréquentation en salles depuis le covid",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798626101,
-"lien": "https://www.lefigaro.fr/cinema/cinema-avec-189-8-millions-d-entrees-en-france-2026-etablit-la-meilleure-frequentation-en-salles-depuis-le-covid-20261230",
-"google": false,
-"desc": "Portées par des blockbusters comme Spider-Man et L’Odyssée cet été, ainsi que par les productions françaises, les salles de cinéma voient leur fréquentation progresser de 18,5 % par rapport à 2025.",
-"img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/1287d2a6a3de009906c7d5dfef0e7fa402d8af961e62db303ed441e5081c79b2.jpg"
 },
 {
 "titre": "\"La génération kangourou\" : en Corée du Sud, les jeunes adultes retournent vivre chez leurs parents à cause du coût de la vie",
@@ -497,7 +590,7 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZDM2OGY1ZTQ4Y2QwMWFkYThiODRkMDYxOGU4NjkzMDE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=fe3a5562ea37a584ae67bc0cc739d9dfab6921902c2108c5efab101635bbcb43"
 },
 {
-"titre": "Les morts marquantes de l’année 2026 : Ginette Kolinka, Dolly Parton, Edgar Morin, Catherine Ringer…",
+"titre": "Les morts marquantes de l’année 2026 : Ginette Kolinka, Dolly Parton, Edgar Morin, Catherine Ringer, Clint Eastwood…",
 "media": "Libération",
 "zone": "",
 "date": 1798624800,
@@ -996,12 +1089,12 @@
 "L'Équipe"
 ],
 [
-"Mercato : Le PSG se lance sur la pépite turque de la Juve Kenan Yildiz pour remplacer Doué et Kvara",
-"20 Minutes"
+"Formé au Bayern, première grosse blessure, fan de Del Piero… 5 choses à savoir sur Kenan Yildiz, l’ailier de la Juventus dans le viseur du PSG",
+"Le Figaro"
 ],
 [
-"Mercato: qui est Kenan Yildiz, le prodige turc de la Juventus dont le profil plait au PSG",
-"RMC Sport"
+"Mercato : Le PSG se lance sur la pépite turque de la Juve Kenan Yildiz pour remplacer Doué et Kvara",
+"20 Minutes"
 ],
 [
 "« Il peut avoir un impact important au PSG » : qui est Kenan Yildiz, l’ailier de la Juventus que Paris veut recruter ?",
@@ -1115,12 +1208,12 @@
 "Libération"
 ],
 [
-"Leverkusen-Le bilan s'alourdit à 8 morts, une explosion volontaire soupçonnée",
-"Zonebourse Suisse"
-],
-[
 "Effondrement d'un immeuble en Allemagne : un suspect identifié alors que le bilan s'alourdit à huit morts",
 "TF1 Info"
+],
+[
+"Explosion mortelle d’un immeuble en Allemagne : un suspect identifié",
+"Le Figaro"
 ]
 ]
 },
@@ -1320,6 +1413,32 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lpn78zWNY11lL8dvUNe3vBRlKFI=/0x0:1280x720/800x0/images/David-Lisnard-candidat-a-la-presidentielle-2027-propose-de-retablir-le-septennat-renouvelable-une-fois-2408657.jpg"
 },
 {
+"titre": "NBA : trois contres à la suite, l’incroyable séquence défensive de Wembanyama",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798621169,
+"lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbHJHRjA3ekg2eTFWSERvel9fUktPNmNUV0ZkVm9veGI0N2I3STd6YnV3aXM1QkRMaTZRQzZ6QWlSVnhaS3BiMFNvakl2MXluY0JDVEZRWmlySFlheGItNVBHTFhHcnVKN3I0Y3lhdC1pYmNSTlcxQ3k3emd1UUlVOVNXOENtZHJNOVZQMWs1bzNZZy14WE9FM1pwUVN6bk5GTlRvWHJkT2doZjg4bTZlTHk2N25FUEtjR25UajMtd2VLMm8?oc=5",
+"google": true,
+"groupe": [
+[
+"Pour son retour, Victor Wembanyama lance les Spurs vers une sixième victoire de suite à Memphis",
+"L'Équipe"
+],
+[
+"Victor Wembanyama et les Spurs donnent la leçon aux Grizzlies",
+"Basket USA"
+],
+[
+"NBA: de retour de blessure, Victor Wembanyama écoeure Memphis",
+"RMC Sport"
+],
+[
+"Victor Wembanyama égale un record historique des San Antonio Spurs",
+"TrashTalk"
+]
+]
+},
+{
 "titre": "Le centre hospitalier de Montreuil-sur-Mer sensibilise aux violences contre les soignants",
 "media": "BFM",
 "zone": "",
@@ -1490,6 +1609,32 @@
 "google": false,
 "desc": "Donald Trump a affirmé mardi que les États-Unis menaient des \"discussions extrêmement bonnes\" avec Cuba après avoir bombardé le port de La Havane, alors que la majeure partie de la communauté internationale exhorte Washington à s'abstenir de toute nouvelle agression.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/x3U4ZZJNB_oytMhnnFR13i4yl4E=/0x0:1280x720/800x0/images/Cuba-des-echanges-entre-Marco-Rubio-et-le-petit-fils-de-Raul-Castro-Raul-Guillermo-Rodriguez-Castro-relates-par-la-presse-americaine-2408648.jpg"
+},
+{
+"titre": "Santos : Neymar prête son hélicoptère pour retrouver son coéquipier disparu",
+"media": "Foot Mercato",
+"zone": "",
+"date": 1798620015,
+"lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWZ0OG5Dc3A2ZkF1ZkFQbjVrMi1kUHVvWkdua1BuSnpnVV9OYl9jdklMdG5ucWcxY3VzMVo0RW5hOW9JN25UQU5hZ3g5cnR3SDB6cWZJZ3dOU0hHek9STVRWd3ZOUFdOZDZuR3hBSWJnaDVzNzR4Q2Q2VHZwSnZieG51NlJQUWM0SjBRX3ktbUlvR21vNGlsNUYtVWUyb3h0bXRwN28tZ052OHlSNUd3SG5GV0I3cEJoT0xmX1hfbw?oc=5",
+"google": true,
+"groupe": [
+[
+"Il venait d'achever la meilleure saison de sa carrière : qui est Diogenes, le gardien de Santos porté disparu en mer ?",
+"L'Équipe"
+],
+[
+"Brésil : « Montre-toi, mon pote »… Diogenes, le gardien de Santos, porté disparu après un accident en mer",
+"20 Minutes"
+],
+[
+"Circonstances du drame, soutien de Neymar, victimes, recherches... Ce que l'on sait de la disparition de Diógenes après un accident mortel de bateau",
+"RMC Sport"
+],
+[
+"Le gardien de Santos disparaît après un tragique accident de bateau, Neymar lance un appel pour le retrouver",
+"Le Figaro"
+]
+]
 },
 {
 "titre": "Porte d'entrée bloquée: une mère et sa fille enfermées chez elles pendant six jours",
@@ -1988,12 +2133,12 @@
 "google": true,
 "groupe": [
 [
-"\"Ça a duré dix ans\" : Raymond Domenech se confie sur le cancer dont a souffert Merlin, le fils qu'il a eu avec Estelle Denis",
-"Télé-Loisirs"
-],
-[
 "« Je me suis vidé de mes larmes » : Raymond Domenech évoque la maladie de son fils et les « dix ans » de souffrance jusqu’à sa guérison",
 "Le Parisien"
+],
+[
+"\"Ça a duré dix ans\" : Raymond Domenech se confie sur le cancer dont a souffert Merlin, le fils qu'il a eu avec Estelle Denis",
+"Télé-Loisirs"
 ],
 [
 "Estelle Denis et Raymond Domenech unis face à la maladie : leur fils Merlin, 19 ans, s’est battu contre le cancer pendant 10 ans",
@@ -2048,8 +2193,8 @@
 "Le Monde.fr"
 ],
 [
-"Le Pentagone soupçonne la Chine d'espionner les États-Unis depuis Cuba afin \"très certainement de recueillir des renseignements sur les activités militaires\" américaines",
-"BFM"
+"L'Europe repart de l'avant malgré les frappes à Cuba",
+"Boursorama"
 ],
 [
 "EN DIRECT Attaque contre Cuba : L'intervention américaine largement condamé…",
@@ -2099,7 +2244,7 @@
 "lien": "https://www.la-croix.com/a-vif/conflit-entre-la-russie-et-l-ukraine-une-treve-au-nom-de-noel-oblige-ceux-qui-linvoquent-20261230",
 "google": false,
 "desc": "Alors que les armes se sont tues autour du 25 décembre en Ukraine, un rabbin et un archiprêtre orthodoxe appellent à une trêve ininterrompue du 31 décembre au 8 janvier, invoquant leurs traditions respectives face au conflit russo-ukrainien.",
-"img": "https://i.la-croix.com/x/2026/12/29/2624119-un-soldat-ukrainien-et-sa-femme-en-costume-traditi.jpg"
+"img": "https://i.la-croix.com/x/2026/12/29/26241192-un-soldat-ukrainien-et-sa-femme-en-costume-traditi.jpg"
 },
 {
 "titre": "Ce que l’on sait du piratage du site de l’Assemblée nationale, mis hors service",
@@ -2207,32 +2352,6 @@
 "google": false,
 "desc": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre.",
 "img": "https://img.lemde.fr/2024/01/29/250/0/3000/1500/644/322/60/0/25fcee9_1706537776796-media-appel-ia-7.jpg"
-},
-{
-"titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
-"media": "Le Monde.fr",
-"zone": "",
-"date": 1798615802,
-"lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTnFOOXVja2ZKYjRlZmpWZ0Z6MVRuOHItSGJQaWc3ZTVxQzdUaVZ0WHJLX1VLcVMxRm5tbjZoMGFLdWZXRFZsSnhxYURseWhaNjJtSHZvZ0x5Mzd2RDdUdnBCYmV2TW5CQzg4dU41UktFU3B2UEdxeElSU0YwYjgzYnJIRUE0aGtlSFl3MVZnN2YyT2txcExKOFBNMWRkdXplcW5kVkpCTnlEOXBzckMxeERmQTdLemN0MGpyT0xDcFZWOFpJelNXbDkwYmotMmwydDNfNE1zdHotSmQtZmI0OGY2dVl3VE1QeS15ZlE5UVNIMC16a3pEdWxBSWI5SnNSS0NmV0h3cw?oc=5",
-"google": true,
-"groupe": [
-[
-"Un site web \"défiguré\": qu'est-ce que le défaçage, l'attaque qui a permis de modifier l'apparence des sites de l'Assemblée nationale et des élections législatives",
-"BFM"
-],
-[
-"Les sites de l'Assemblée nationale et des élections législatives piratés",
-"franceinfo"
-],
-[
-"Le site de l’Assemblée nationale a fait l’objet d’un piratage",
-"Projet Arcadie"
-],
-[
-"Le site de l'Assemblée nationale inaccessible après une cyberattaque",
-"20 Minutes"
-]
-]
 },
 {
 "titre": "« Toute une série de pays ont fait de l’obstruction » : 2026, annus horribilis pour le climat",
@@ -2515,25 +2634,15 @@
 "zone": "F",
 "date": 1798614000,
 "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGduanpNX3ZheTFqVDYzVlhtb2tOUUozTjAzZlpzWE5iWWhCc1dLaDFmYVM1eHBVOFUwWjdDbDd4TDNHUWlDVG5sRnhhdldBRE91WUpBNTB1cTRYTldaQ2JrWFh3REdHQWRPT3pvOVEwQ19NNFFKTGhEaFRGR2V6cHhNRk4taUN2My1VTHJlNEJGMlB0Zzd4ZXRSRWVkM0tkZFFxZk5NUkM4UVVJQ1phTlVub2JobDN2bi1HOTJPU3NWd29sWEE5VXZNNURicFRZY1Z6Y0hB?oc=5",
-"google": true,
-"groupe": [
-[
-"Téléphone au volant : « Il y aura une suspension systématique du permis de conduire », annonce le préfet de Maine-et-Loire",
-"Ouest-France"
-],
-[
-"Téléphone, grand excès de vitesse, fourrière : ce que vous risquez de plus au volant depuis un an",
-"Selectra"
-],
-[
-"GSM au volant en Moselle: 15 jours de suspension dès 2027",
-"L'essentiel"
-],
-[
-"Téléphone au volant : en Moselle, les automobilistes récidivistes risqueront gros dès le 1er janvier 2027",
-"Actu.fr"
-]
-]
+"google": true
+},
+{
+"titre": "Le meilleur d’octobre 2026 : retour sur les actualités marquantes",
+"media": "La Gazette du Midi",
+"zone": "T",
+"date": 1798614000,
+"lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNFgycjc1cmhrTTVZbFRLYkFCRHJEcmZ1VjYzZ1FISTFGclZ0cXdEbG4tZlRMbThQaXl2T3l6a1ZfZ2lVM1RVdkxHeDM0QmVkQ1BNUDZ2Wk9ySEJnWXNpUE9QY01QeW1DWjgtMGxFQVA1ZVptRU00VkFOd285YnZ3SXMtMDVmZS1aaVhTQ0dldDB3UU81WngxWThUTmxXQ3lUdGNoZG5DUElSZkU5SUJzbTRkMjg?oc=5",
+"google": true
 },
 {
 "titre": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque dans la nuit, les documents parlementaires inaccessibles ce mercredi matin",
@@ -2804,20 +2913,20 @@
 "google": true,
 "groupe": [
 [
-"L’éditorial de Laurence de Charette : « Libération d’un caïd de la drogue, la faute magistrale »",
-"Le Figaro"
-],
-[
-"Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
-"Le Monde.fr"
-],
-[
 "[Podcasts] Cavale d'un narco libéré par erreur : fiasco judiciaire ? - 30/12",
 "RMC"
 ],
 [
-"Narcotrafiquant français introuvable après sa sortie de prison sur vice de procédure : le récit d'une énorme bévue",
-"TF1 Info"
+"L’éditorial de Laurence de Charette : « Libération d’un caïd de la drogue, la faute magistrale »",
+"Le Figaro"
+],
+[
+"Libéré après une erreur de juges, un important narcotrafiquant en fuite",
+"Orange Actualités"
+],
+[
+"Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
+"Le Monde.fr"
 ]
 ]
 },
@@ -3645,12 +3754,12 @@
 "franceinfo"
 ],
 [
-"Des frappes russes font un mort à Kiev, 223 mineurs bloqués sous terre à quelques heures d'une nouvelle trève",
-"Le Dauphiné Libéré"
+"Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
+"Orange Actualités"
 ],
 [
-"DIRECT - Guerre en Ukraine: plus de 200 mineurs bloqués sous terre après des frappes russes, au moins un mort",
-"RFI"
+"Des frappes russes font un mort à Kiev, 223 mineurs bloqués sous terre à quelques heures d'une nouvelle trève",
+"Le Dauphiné Libéré"
 ]
 ]
 },
@@ -4410,25 +4519,7 @@
 "zone": "F",
 "date": 1798605010,
 "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWW5ULXQ0dUhnMXNGUDBwOVJwVlZNc01fQUNrV2ZTem1LQ0h1WjR5aUdtSFVaX3pDaDNqRW9UdDlKdzNULVRBMHhrMGFuQjVaNVc3YUdhdW9XNi15ZUl3ZE5JSEJtRzNod043MmZuMC1tbzUyVUVyTi02RzlWZ2ZSUm53SXFQWjBySVFOWHdFSVNZUm44NXA4RnBBdTBuS21KV05Ld3NpRmQxQ1dRLUlqcXVSdEU4ZFB5LVYteUxXcEZET2hfemRWT0h4UERfMnFZdDNVb1ExZTRNcXpaY2pkeU04VQ?oc=5",
-"google": true,
-"groupe": [
-[
-"Élection présidentielle 2027 : les dates avancées aux 11 et 25 avril, voici toutes les nouvelles échéances à connaître pour les électeurs et les candidats",
-"Charente Libre"
-],
-[
-"Présidentielle et législatives : jusqu’à quand peut-on s’inscrire sur les listes électorales pour pouvoir voter en 2027 ? On vous répond",
-"Ouest-France"
-],
-[
-"Isère. Le second tour de la présidentielle tombera pendant la Foire de printemps",
-"Le Dauphiné Libéré"
-],
-[
-"Présidentielle 2027 : les dates officielles",
-"info.gouv.fr"
-]
-]
+"google": true
 },
 {
 "titre": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers »",
@@ -4592,16 +4683,16 @@
 "google": true,
 "groupe": [
 [
-"Mort de Joseph Menconi à Cannes : Johann Carta, le passager blessé par balles a été opéré dans la nuit à Nice, la PJ poursuit ses investigations",
-"Nice-Matin"
+"Qui était Joseph Menconi, figure du grand banditisme Corse abattu à Cannes ?",
+"20 Minutes"
 ],
 [
 "Neuf tirs, passager blessé… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes",
 "Le Figaro"
 ],
 [
-"Joseph Menconi, figure du grand banditisme corse, a été abattu en pleine rue à Cannes",
-"franceinfo"
+"Joseph Menconi abattu à Cannes : braquages, prison, évasions... vie et mort d’un bandit corse",
+"Le Parisien"
 ],
 [
 "Roi de l'évasion, plusieurs fois acquitté... Qui était Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes?",
@@ -4879,27 +4970,9 @@
 "titre": "Le Brésil, interdit d’exporter sa viande et son miel vers l’UE, envisage des mesures de « réciprocité »",
 "media": "Le Monde.fr",
 "zone": "F",
-"date": 1798590985,
+"date": 1798590984,
 "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPMUhVckxrQUloTmQ0WVo5S1N4VmJwRlZyS00wNWJkXzlzTWc2SmVpOFlkRXN4UUJVM3NQSnNYcjNoejM0RU1QbmlkSVFfRTFFX3hqbGFkTTFEY0Z6dmtTczF3cFJZc2R2R1I2TmpuakRsX20wYzR5WkJkTWdwZ0xxcHFtRmE2bDBFN2cxUzhYYW1zdVlhQWFhSVdXRzlvcnBnd0dUZ0pLLUxPdDZPQVFHUTBCbFBXcjRldm95bll6dmZxVy1xYWdFZm00X1NkNEFqR3lWZE82WmxPa3ZOdHBDZU9adUJiVXZ0U3lpT1VHT0J1SVJaZ2ZYT3BHSm5HT2hYMlVJdHJJWGtwN04x?oc=5",
-"google": true,
-"groupe": [
-[
-"Le Brésil engage la procédure de riposte commerciale après l’interdiction par l’Union européenne des importations de volaille et de miel",
-"Zonebourse"
-],
-[
-"Interdit d'exporter sa viande vers l'UE, le Brésil envisage des mesures de \"réciprocité\"",
-"RTBF"
-],
-[
-"Brésil actionne son mécanisme interne et demande l’application de la loi de réciprocité contre l’UE",
-"Valdyerres.com"
-],
-[
-"Interdit d'exporter sa viande vers l'UE, le Brésil envisage des mesures de «réciprocité»",
-"Le Sillon Belge"
-]
-]
+"google": true
 },
 {
 "titre": "Le Brésil, interdit d’exporter sa viande et son miel vers l’UE, envisage des mesures de « réciprocité »",
@@ -5566,16 +5639,16 @@
 "google": true,
 "groupe": [
 [
-"Everton 0-0 Manchester City, Premier League : Manchester City perd des points dans la course au titre",
-"L'Équipe"
+"Premier League : Manchester City freiné à Everton avec un Rayan Cherki sans génie",
+"20 Minutes"
 ],
 [
 "\"Il est heureux, nous sommes heureux, il est prêt\" : Rulli, première réussie",
 "Eurosport"
 ],
 [
-"Premier League : «C’est encore un déplacement dans un stade compliqué», Maresca méfiant avant le déplacement de Manchester City à Everton",
-"Le Figaro"
+"\"Le meilleur joueur de City\", et si Geronimo Rulli, brillant pour sa grande première, déboulonnait Gianluigi Donnarumma?",
+"RMC Sport"
 ],
 [
 "Premier League : un tout petit Manchester City déçoit à Everton",
@@ -5940,8 +6013,8 @@
 "RCA - La Radio"
 ],
 [
-"Une jeune femme de 25 ans meurt écrasée par une porte de parking à Nantes, une enquête ouverte",
-"France 3 Régions"
+"Une jeune femme meurt écrasée par une porte de parking à Nantes, les pompiers impuissants",
+"franceinfo"
 ]
 ]
 },
@@ -6074,16 +6147,16 @@
 "Le Monde.fr"
 ],
 [
-"Mort de Joseph Menconi à Cannes : Johann Carta, le passager blessé par balles a été opéré dans la nuit à Nice, la PJ poursuit ses investigations",
-"Nice-Matin"
+"Qui était Joseph Menconi, figure du grand banditisme Corse abattu à Cannes ?",
+"20 Minutes"
 ],
 [
 "Neuf tirs, passager blessé… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes",
 "Le Figaro"
 ],
 [
-"Joseph Menconi, figure du grand banditisme corse, a été abattu en pleine rue à Cannes",
-"Franceinfo"
+"Joseph Menconi abattu à Cannes : braquages, prison, évasions... vie et mort d’un bandit corse",
+"Le Parisien"
 ]
 ]
 },
@@ -6093,25 +6166,7 @@
 "zone": "F",
 "date": 1798579091,
 "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeDBMTjcta0pFRTFUMXBJZE1MaTR6UFVmUGpaUlR0WDNMRURWenlhSGJhWVRzYkUzcV9Rekl1cnItTmkyQ3lseVc1WldtOTlQcGlmdlhPTEEtVGxfVkthcndTbUx4bUFtMzJwU2FwWUxBVHZkNU5MYjZObzZqcUtzUC1iN1Y0WHFKckkwTVU2dExLS1VQSzJmajREeEY3NWp1eDNHNUl1T1p4OW1VZUpZaUdHNE5iQllWSFNxSg?oc=5",
-"google": true,
-"groupe": [
-[
-"Strasbourg. Une jeune femme de 21 ans disparaît le 23 décembre, un appel à témoignages lancé",
-"Les Dernières Nouvelles d'Alsace"
-],
-[
-"Un appel à témoins lancé pour retrouver une jeune femme \"vulnérable\" de 21 ans portée disparue depuis le 23 décembre à Strasbourg",
-"BFM"
-],
-[
-"Disparition inquiétante à Strasbourg : Inola, 21 ans, a été vue pour la dernière fois à Homme de Fer",
-"Actu.fr"
-],
-[
-"Appel à témoin de la police après la disparition inquiétante d'une jeune femme vulnérable à Strasbourg",
-"ici.fr"
-]
-]
+"google": true
 },
 {
 "titre": "Après la cyberattaque du cadastre, 35 millions de propriétaires potentiellement piratés, selon un site spécialisé",
@@ -6646,16 +6701,16 @@
 "La Croix"
 ],
 [
-"Le président congolais Sassou gracie deux anciens rivaux accusés d’avoir amassé des armes",
-"Zonebourse Suisse"
-],
-[
 "Revue de presse Afrique - À la Une: va-t-on vers une décrispation politique au Congo?",
 "RFI"
 ],
 [
 "République du Congo : Denis Sassou Nguesso gracie Jean-Marie Michel Mokoko et André Okombi Salissa",
 "Jeune Afrique"
+],
+[
+"Le président congolais Sassou gracie deux anciens rivaux accusés d’avoir amassé des armes",
+"Zonebourse Suisse"
 ]
 ]
 },
@@ -6869,21 +6924,7 @@
 "zone": "F",
 "date": 1798573577,
 "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPOS1XajljR3VDWjFYZjB3bEtCYTFnVklPR19xZHlvbGlxb3JoVmUxdHdSbVF3aWFOMkdwTTRkMENFbG5NTVY5WVBuYV9OSlJrbXNmNWxGcTZqZjd4VmNDRGFnV3JUaWNqLXB2dnBDeURpbnpGZ1AxTmlmZlNjTXktSzVKeHFvMUZKbGJ5YXlGLVA2bElqenNzdHpUTlJsa1RZdk5VSjFKOEc4b21INjA4TW5VM09CUHhyUDh3cWpJS1JYTmM0TTNpV0hkbVBRM2tmUDQtNFFQMHZaNE1GcmJfVFFKMWRoVENYVU85V0R2eUtiSEo0N0NpWmVkT2JQZy0yMkgxVnhFN2tTeERkSGVKVzZmQTBNdENKTmlERmRsTDZNdWNwOUh5aU41NUN1Wkk?oc=5",
-"google": true,
-"groupe": [
-[
-"Futur CHU : ces opposants historiques à l’hôpital sur l’île de Nantes récidivent",
-"maville.com"
-],
-[
-"Le nouvel hôpital met les finances du CHU sous tension",
-"Informateur judiciaire"
-],
-[
-"À Nantes, le surcoût du nouveau CHU met les soignants sous haute pression",
-"Mediacités"
-]
-]
+"google": true
 },
 {
 "titre": "Bordeaux : rixe mortelle dans un centre d’hébergement d’urgence",
@@ -6909,25 +6950,7 @@
 "zone": "F",
 "date": 1798573503,
 "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQM1Fwa3J3a2pOY2NWenJ5RTV1LWNFVURaWExuSmN1Y1FwUmdSbUJDUDZaa2tMQldBRVUwZ0FyXzlJTzU4UlZGZ3JGVm9JQTJ2Qk5tMGNhVDhFLWtDYkVnS0VRclVCaGZiSmZOSmNDSXp2MHo5dW03MVJ2WlpfaWI1RHFDRzMtSU43dzl5a3E2RDFjZ3VPQ2xHUE11dzV6OTBPaC05YzVObm9lN0NMWGN6WkpQXzQ1bFl1ZzVEazJRWnpnajB4TkozOTJ0NGZ6enIxS2F4Wk81OHlqLTJHWE9OeHZTeDV1NzRJTlJjbXE5UjBVTk9GaUc0QVZ5NlhYYkJOMGNtd3AwZ2dOZU1fNmNTTWlXXzBiZzN4UlROWThfOGVBLVBDdHg4dmh6bDk5bVIzLXBrNkY3U1U?oc=5",
-"google": true,
-"groupe": [
-[
-"La préfecture ferme une semaine cette aire d'accueil des gens du voyage après une rixe au Leclerc, les résidents ont 24 heures pour partir",
-"ladepeche.fr"
-],
-[
-"« On sentait bien qu’ils préparaient une embuscade » : à Lamballe, une altercation dans un supermarché vire à la violente bagarre sur le parking",
-"Le Télégramme"
-],
-[
-"Pourquoi cette aire d'accueil des gens du voyage ferme sur décision du préfet des Côtes-d'Armor",
-"Actu.fr"
-],
-[
-"Une bagarre éclate dans un centre commercial de Lamballe avant de se poursuivre sur la route : trois blessés, l’intervention encore en cours",
-"maville.com"
-]
-]
+"google": true
 },
 {
 "titre": "Joseph Menconi, figure du grand banditisme corse, a été abattu à Cannes",
@@ -9578,20 +9601,20 @@
 "google": true,
 "groupe": [
 [
+"Jusqu’à 25 000 euros brut par mois, des primes et frais à gogo… En Corse, les privilèges lunaires de la fonctionnaire la mieux payée de France",
+"Le Point"
+],
+[
 "Directrice surpayée, népotisme, achats de barbecue et de sèche-cheveux : l'incroyable gabegie d'un centre de gestion corse",
 "Marianne"
 ],
 [
-"Salaire mirobolant, achats d’électroménager : la chambre régionale des comptes épingle une ancienne fonctionnaire corse",
-"Le Figaro"
+"Mieux payée que Macron, frais lunaires, soupçon de favoritisme pour son fils: une fonctionnaire Corse visée pour \"graves irrégularités\"",
+"RMC"
 ],
 [
 "Salaires XXL et notes de frais, l’ancienne directrice des services épinglée",
 "20 Minutes"
-],
-[
-"Près de 600 000 euros d'irrégularités : une fonctionnaire épinglée par la chambre régionale des comptes de Corse",
-"Radio France"
 ]
 ]
 },
@@ -10760,25 +10783,7 @@
 "zone": "F",
 "date": 1798561320,
 "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSUp0OVRINFZIdlU5RnB6SFJTUkFYN1JzVklRZnVHclJBT0RFZzNGTGh0REtyTUJwT1laZ3BWc2xVOGdqTTNfY0QxTTVzQU1zdVV2ODFQYWNzRTQzVmlMSkdQZThUcTllaV81blBxampiX2E1dUszNUwwMXpLRmZtVkdXMkNMQWZkSGdxTDFXRE12Qm5KU1p0TG9wd3lUU2cybUt1dGNrQkY2VjFkT3QtLVNhV3lwdW5sUTBRdXZCZTlBcExiQUpUMkhBaktReUpKT0QyN1NiS2EtcnZBLWdxZGtta0NIM0s1a0NubXd0UkxNTElBc29NakJ4S2ZLR0FnaUVQM284b3dPcE82NFA2SWN1UDlHUlFtNldhTklxU2l2R1Mx?oc=5",
-"google": true,
-"groupe": [
-[
-"[Podcasts] Un congé parental obligatoire de 20 semaines : bonne idée ? - 30/12",
-"RMC"
-],
-[
-"Présidentielle 2027 : politique familiale, crèches… Les propositions des candidats pour relancer la natalité",
-"La Croix"
-],
-[
-"Quelles mères auraient un congé plus court avec les 20 semaines de LFI ?",
-"Mediaterranee"
-],
-[
-"Congés maternité et paternité obligatoires : ce que propose Jean-Luc Mélenchon",
-"Zinfos974"
-]
-]
+"google": true
 },
 {
 "titre": "La médiation entre l'Iran et les États-Unis peine à produire des résultats",
@@ -10885,17 +10890,7 @@
 "zone": "F",
 "date": 1798560752,
 "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPdWVBX1RQSHdubWZrZU5CZGw5bmNGTFREV2JSeUVxOG52Uk9EMU56YTBELXJRSWk0RUhISVowM3BPLXp3T3JiYWNNQ0ZOU05ObWltS0FETzltN1ktVGxxb1Z4ZVhfZEpaSGtEWGlEUFBBOHZZM0hjTVBVQnd5VE1TY2JaY2NjTTZ3cXNiMnlXSzBRNElsQ1NIQ3dKME1vZkR4OHhSSVNOOGFjRmRmWVR1dzRPemNmUUZlTzRTT2ZTdk9qQnVyd2NOOE1POEwxRkFrWEQzWTdLRmkwcXlJOUpVRkRiSC1vUXRpMnNJeTgyc1A0aWlBdzFBTDlJZFR1ZWhsODBQNWpQTXBHSDREYzhib2VMbWVKckZma1N5UzZzOE13dkRlTmFRRERxYnV0Qi1SQ2p4MDBON1RIeVRIcjFnN283Y280V3FKYTJ1azVLTElQckJKeDY2N2JNaw?oc=5",
-"google": true,
-"groupe": [
-[
-"Disparition de Laure Zacchello à Urrugne : l’instruction est bouclée, les faits requalifiés en assassinat",
-"La République des Pyrénées"
-],
-[
-"Pays basque : l’enquête dans l’affaire Zacchello touche à sa fin, son mari, Alexis Juret, pourrait être renvoyé devant la cour d’assises des Pyrénées-Atlantiques en 2027",
-"Sud Ouest"
-]
-]
+"google": true
 },
 {
 "titre": "La mairie de Sofia s’attaque à un ambitieux projet de “musée du communisme”",
@@ -12569,20 +12564,20 @@
 "google": true,
 "groupe": [
 [
-"Figure importante du narcotrafic, détenu dans un quartier de haute sécurité… Qui est Mouez Kattoursi, qui s'est volatilisé après avoir été remis en liberté surveillée",
+"\"C'était inévitable\" : pourquoi des policiers redoutaient la cavale de Mouez Kattoursi après sa remise en liberté surveillée",
 "franceinfo"
 ],
 [
-"Mouez Kattoursi : ce que l’on sait de la fuite de cette figure du narcotrafic français après une erreur de procédure",
-"CNews"
+"[Podcasts] Cavale d'un narco libéré par erreur : fiasco judiciaire ? - 30/12",
+"RMC"
 ],
 [
-"Libéré à la suite d’une erreur judiciaire, l’un des plus gros narcotrafiquants de France a disparu",
-"Le HuffPost"
-],
-[
-"Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé",
+"L’éditorial de Laurence de Charette : « Libération d’un caïd de la drogue, la faute magistrale »",
 "Le Figaro"
+],
+[
+"Libéré après une erreur de juges, un important narcotrafiquant en fuite",
+"Orange Actualités"
 ]
 ]
 },
@@ -12730,17 +12725,7 @@
 "zone": "F",
 "date": 1798555740,
 "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQU92eWxQOGVOYkFySWlaYTB0SkVtMWlVb00tNUVYMzVIRWlIV1hTTFZQYXowYW4xYnZLQ2VYakdCNVRMMVMxZEtySldHaXBNcWV2M3ltTUlhQ1hjaG9MQ3BMS3NQZko1ZWhUZ3loekZVam4tc1M4aXNQTGZFUVp6c3RCazF0UFE0TUtFM0prM0g4NmxKLTVfTlNzWmpsc1d0dV8zLWM3cU00NEUyclBKVlE1NmdZLUxyYlc3Y3JHTlFISkJLZllqM2s1bloxTjYxVUxLcXdKYzhqUTVJVXNwS2UtNjN3WUtLVTRXWWJEejBKcmlTT2toZ244MEpXMmVmUWwwWm1LOFlqckN0aDdIWUt1czBEc3EtOTBIUUhFQQ?oc=5",
-"google": true,
-"groupe": [
-[
-"Le corps d’une femme retrouvé dans un lac de Lot-et-Garonne, à cinq mètres de la berge",
-"Sud Ouest"
-],
-[
-"Découverte macabre : une femme de 56 ans retrouvée morte dans un lac du Lot-et-Garonne",
-"Actu.fr"
-]
-]
+"google": true
 },
 {
 "titre": "Une femme de 56 ans extirpée d'un lac près d'Agen décède malgré l'intervention des secours, enquête en cours pour élucider les circonstances du drame",
@@ -13583,12 +13568,12 @@
 "INF la Rochelle"
 ],
 [
-"Des \"citoyens relais\" sélectionnés dans trois quartiers de La Rochelle pour prévenir les incivilités du Nouvel An",
-"ici.fr"
+"Des « citoyens relais » déployés dans trois quartiers pour prévenir les incivilités Rochellaises du Nouvel An",
+"Angers Info"
 ],
 [
-"À La Rochelle, des tirs de mortiers et deux voitures incendiées dans la nuit du 24 décembre malgré l’arrêté préfectoral",
-"Angers Info"
+"Des tirs de mortiers à La Rochelle la nuit du 24 décembre, malgré les interdictions de la préfecture",
+"ici.fr"
 ]
 ]
 },
@@ -18337,8 +18322,8 @@
 "Angers Info"
 ],
 [
-"Conduite sous stupéfiants : sanctions, permis et défense",
-"Hassan KOHEN"
+"\"Consommer des produits stupéfiants peut être fatal au volant\" : dans la Vienne, le préfet expérimente la suspension du permis de conduire",
+"France 3 Régions"
 ]
 ]
 },
@@ -19256,19 +19241,19 @@
 "groupe": [
 [
 "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
-"Franceinfo"
+"franceinfo"
 ],
 [
 "Entre David Lisnard et Sarah Knafo, une impossible idylle politique ?",
 "Le Point"
 ],
 [
-"«Plutôt proche de Marine Le Pen» : Marc Fesneau (MoDem) écarte David Lisnard et raille sa réforme des retraites",
-"Capital.fr"
-],
-[
 "Lisnard-Knafo ou l’art de l’ambiguïté stratégique",
 "l'Opinion"
+],
+[
+"Pourquoi les proches de Lisnard seraient gênés par un soutien de Knafo",
+"Le HuffPost"
 ]
 ]
 },
@@ -19936,16 +19921,16 @@
 "google": true,
 "groupe": [
 [
-"Jacques-Olivier Martin – David Lisnard et le renouveau politique : qui appartient vraiment au vieux monde ?",
-"Le Point"
+"Comment David Lisnard veut présider la France. Entretien exclusif",
+"Le Grand Continent"
 ],
 [
 "Référendum, ordonnances dès l'été, principe de précaution, « spoil system » : comment David Lisnard se voit gouverner",
 "Les Echos"
 ],
 [
-"Comment David Lisnard veut présider la France. Entretien exclusif",
-"Le Grand Continent"
+"Jacques-Olivier Martin – David Lisnard et le renouveau politique : qui appartient vraiment au vieux monde ?",
+"Le Point"
 ],
 [
 "\"J'en tirerai toutes les conséquences\" : David Lisnard n'exclut pas de démissionner faute de majorité absolue à l'Assemblée s'il gagne la présidentielle 2027",
@@ -19994,12 +19979,12 @@
 "Le Grand Continent"
 ],
 [
-"Jacques-Olivier Martin – David Lisnard et le renouveau politique : qui appartient vraiment au vieux monde ?",
-"Le Point"
-],
-[
 "Référendum, ordonnances dès l'été, principe de précaution, « spoil system » : comment David Lisnard se voit gouverner",
 "Les Echos"
+],
+[
+"Jacques-Olivier Martin – David Lisnard et le renouveau politique : qui appartient vraiment au vieux monde ?",
+"Le Point"
 ],
 [
 "Lisnard démissionnerait s’il est élu à l’Élysée mais perd les législatives",
@@ -20841,12 +20826,12 @@
 "BFM"
 ],
 [
-"À Paris, une mère invalide et sa fille prisonnières de leur appartement pendant six jours",
-"L'Humanité"
+"Paris : enfermée six jours chez elle avec sa fille à cause d’une porte bloquée, une mère enfin libérée",
+"Orange Actualités"
 ],
 [
-"Paris. Faute de remplacement de la serrure, une mère et sa fille « séquestrées » chez elles pendant 6 jours",
-"Le Dauphiné Libéré"
+"À Paris, une mère invalide et sa fille prisonnières de leur appartement pendant six jours",
+"L'Humanité"
 ]
 ]
 },
@@ -21936,6 +21921,32 @@
 "google": false,
 "desc": "\"Il y a encore une montagne à gravir\", estime mardi sur France Inter le père de Yanis, un adolescent qui s'est suicidé en mars 2025 après avoir appris par hasard la remise en liberté de l'homme qui l'avait agressé sexuellement. Une loi prévoit que les victimes soient systématiquement prévenues quand leur agresseur sort de détention.",
 "img": "https://www.franceinfo.fr/pictures/fpArAyGJixiiDqcCoNE93HUI898/0x500:4800x3200/432x243/filters:format(jpg)/2026/12/29/6b335b364afdf181615582.jpg"
+},
+{
+"titre": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+"media": "Le Monde.fr",
+"zone": "F",
+"date": 1798528116,
+"lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNc1M3eGNuRUpsMy03Ym1JNFlwdG5Jc25uTnBhMTN3cUZIRjhCcXN4cmtYdy1xbVRKbzA5dWdhX0tNUW0ydHNNWFRiT3EzRUxPcTNadllaSWdFYThMQ0pxM2M4WUkxbHVCNDVBWTlDN3FrZTVrZUpQQ1NlMThfcTd3MktTY01uMlhfRWJHVE1xeTFCcUxPcDd6WnhsZkdyRnJUVUpUVzBseWVLOTNmdFdWckt5UG1WamJzaXJ0UW8zbGpWYmNKa08wQ194MHd5UThkNXBSX3NFdjJQbVVoMHdjQ2xTZ2NUMjRYS3VtbjF5WWhvSVFIY25N?oc=5",
+"google": true,
+"groupe": [
+[
+"Condamné pour agressions sexuelles, le navigateur Kevin Escoffier ne fait pas appel",
+"France 3 Régions"
+],
+[
+"« Préserver ma famille » : condamné à deux ans de prison avec sursis pour agressions sexuelles, le skipper Kévin Escoffier ne fera pas appel",
+"Ouest-France"
+],
+[
+"Le skipper Kevin Escoffier ne fait pas appel de sa condamnation pour agressions sexuelles",
+"L'Équipe"
+],
+[
+"Le navigateur Kevin Escoffier, condamné pour agressions sexuelles, ne fait pas appel",
+"Eurosport"
+]
+]
 },
 {
 "titre": "Un narcotrafiquant français remis en liberté après une erreur des magistrats est introuvable",
@@ -23501,8 +23512,8 @@
 "Le Figaro"
 ],
 [
-"La guerre en Iran, ça dit quoi ?",
-"Franceinfo"
+"Failles de la guerre en Iran : ce rapport secret qui révèle que les États-Unis ne sont pas prêts à affronter la Chine",
+"Challenges"
 ]
 ]
 },
@@ -24773,12 +24784,12 @@
 "google": true,
 "groupe": [
 [
-"La stratégie gagnante du Président",
-"L'Expression"
-],
-[
 "Dans son discours au Parlement, Tebboune, président de comptoir, a tout promis, tout dénoncé et rien prouvé",
 "Le360 - Le média des actualités du Maroc"
+],
+[
+"La stratégie gagnante du Président",
+"L'Expression"
 ],
 [
 "Tebboune : en 2027, l’Algérie changera de « catégorie » avec un PIB de 400 milliards $",
@@ -25187,16 +25198,16 @@
 "Les Dernières Nouvelles d'Alsace"
 ],
 [
+"Viré de boîte, auditions de témoins, entraide franco-allemande critiquée : où en sont les recherches pour retrouver Luka, 21 ans, disparu en Allemagne ?",
+"RTL"
+],
+[
 "Disparition de Luka à Kehl : nouvelles fouilles, téléphone analysé… la police allemande fait le point sur l'enquête",
 "Actu.fr"
 ],
 [
 "“La pire perversion humaine” : depuis la disparition de Luka, 21 ans, en Allemagne, sa famille est victime d’appels malveillants",
 "La Montagne"
-],
-[
-"Viré de boîte, auditions de témoins, entraide franco-allemande critiquée : où en sont les recherches pour retrouver Luka, 21 ans, disparu en Allemagne ?",
-"RTL"
 ]
 ]
 },
@@ -25822,7 +25833,7 @@
 ],
 [
 "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
-"Franceinfo"
+"franceinfo"
 ],
 [
 "Grenoble. Pour Romain Gentil, « Glucksmann est le seul à avoir une vision »",
@@ -27380,10 +27391,6 @@
 "google": true,
 "groupe": [
 [
-"LIVE BLOG | Les États-Unis détruisent un drone naval iranien soupçonné de vouloir miner le détroit d'Ormuz",
-"i24NEWS"
-],
-[
 "Israël: à Jaffa, l'inquiétude des citoyens arabes face à une vague d'agressions racistes",
 "RFI"
 ],
@@ -27392,8 +27399,12 @@
 "Yahoo Actualités"
 ],
 [
-"Abbas appelle les habitants de sa ville à la « retenue » face au risque de manifestations",
+"Mansour Abbas exhorte les citoyens arabes à ne pas riposter aux attaques racistes",
 "The Times of Israël"
+],
+[
+"Racisme institutionnalisé et violences contre les Palestiniens Symptômes d'un régime d'apartheid",
+"La patrie news"
 ]
 ]
 },
@@ -32540,16 +32551,6 @@
 "date": 1798367940,
 "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRzMtVFdqVWZXdlZhLXdNSnNyRnd6S0N2VlFhUG5BMFNVbnR1S3VrcGgyaURrbWRva3dCT0xqVHlKSzRZNzU3Q01kQm5hQnQzRzRqdWNFc0NiMUZuVlJWTUhpZXRJQjBlbnloVzduT3lObTlaQU41V3NPWnpfTDZmdjJ1Yzg5MHh0MEZjNDBLcXcxNlQ4bktlVlVYdE5jZU1IVENJYXJoYXh5QWdqVDV2VTdPemJzalNHUW91bTZUNHJHNmdoQmdpRko1RjU1eU5Bb0dkaHEtQXpQd1F5Wl8yWkZicXRzWmp2eXZzYWdBM09qZUxBaGg3QlpzVWVFNEtfQUVraDgxMEZPY0dLbVpWdUxEQjJEempLSFVUUnoyMGJwY0k?oc=5",
 "google": true
-},
-{
-"titre": "Soldats ou civils le jour, secouristes volontaires la nuit : à Kiev, MedCrew-13 vole au secours des victimes des missiles russes",
-"media": "Le Figaro",
-"zone": "I",
-"date": 1798367825,
-"lien": "https://www.lefigaro.fr/international/soldats-ou-civils-le-jour-secouristes-volontaires-la-nuit-a-kiev-medcrew-13-vole-au-secours-des-victimes-des-missiles-russes-20261227",
-"google": false,
-"desc": "REPORTAGE - Dans une camionnette reconvertie en ambulance, une petite unité de jeunes veille la nuit pour secourir les victimes des frappes russes. L’été dernier, deux d’entre eux y ont laissé la vie.",
-"img": "https://i.f1g.fr/media/cms/2000x1333_crop/2026/12/27/e8962a249bba2d04e52a346344320d55e7e049007cbb59435c780c8ec970ec7c.jpg"
 }
 ]
 }
