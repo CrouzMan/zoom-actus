@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798588938,
- "maj": 1798590894,
+ "maj": 1798591752,
  "tabs": [
   {
    "name": "International",
@@ -19,6 +19,16 @@ const EDITION={
      "fresh": 0,
      "reach": 54,
      "arts": [
+      {
+       "title": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html",
+       "at": 1798591451,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Le président américain a expliqué que son secrétaire d’Etat avait exposé aux autorités cubaines les « conditions » des Etats-Unis et a assuré que Marco Rubio échangeait en permanence avec des responsables cubains.",
+       "img": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg"
+      },
       {
        "title": "Frappes américaines à Cuba: \"Ce que je vois, c'est que les gens veulent la fin du régime\", témoigne Israël, guide touristique à La Havane",
        "media": "BFM",
@@ -68,20 +78,10 @@ const EDITION={
        "acc": 2,
        "desc": "Revivez dans ce direct du mardi 29 décembre 2026 les dernières informations liées à la situation de crise à Cuba.",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b33551fa40cdf84550647ac/standard/image.png?v=1"
-      },
-      {
-       "title": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
-       "at": 1798577578,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Le Conseil de sécurité des Nations unies s'est réuni en urgence ce mardi après les frappes américaines sur Cuba. Mais que peut réellement faire cette institution quand le pays à l'origine de l'intervention militaire dispose…",
-       "img": "https://s.france24.com/media/display/055b21ec-03c7-11f2-a9df-595a5dbdf734/w:1024/p:16x9/FR-20261229-210640-211114-CS.jpg"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kte8RsVMJ2Gn_vHOrGPfAHd78Ng=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Ce-que-je-vois-c-est-que-les-gens-veulent-la-fin-du-regime-temoigne-Israel-guide-touristique-a-La-Havane-2408514.jpg",
-     "credit": "BFM"
+     "img": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Guerre en Ukraine",

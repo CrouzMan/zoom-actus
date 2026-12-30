@@ -1,6 +1,42 @@
 {
-"date": 1798591219,
+"date": 1798591748,
 "articles": [
+{
+"titre": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
+"media": "Le Monde",
+"zone": "I",
+"date": 1798591451,
+"lien": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html",
+"google": false,
+"desc": "Le président américain a expliqué que son secrétaire d’Etat avait exposé aux autorités cubaines les « conditions » des Etats-Unis et a assuré que Marco Rubio échangeait en permanence avec des responsables cubains.",
+"img": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg"
+},
+{
+"titre": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798591280,
+"lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcElGUXozRDRqaW9ueVlMS2VnM0M2b25MbFEzNjZObmpNa2xpNzZtbjlVZnhuNjFKcnBVajZFcXdoXzM0VnVmYXJaTzQ5Z05sQWxqR0RXM3NlSDNmQmt1LWk4T2tOUDg1Sko1OU1UcVpienNKMEJrQ0g4VDJyckk1OEF0amY4ZHJfQy0zbGZvRXVzWjVNVUpsT3M5THI2WFFOUVoyN1Y0YndkbFhHUkkweFM0a1k0b1ljZ3RHckRLSjVVLXFFczlDbndZb0w2RTQ1UDBHRHgwSy1iakdjUC1uaUo3Q2F4TUNXY1ZuZ20xcHJNRjMySWhoU2VLX3o4OERKR01jRTEtUkkzOGFU?oc=5",
+"google": true,
+"groupe": [
+[
+"“Notre soutien aux Cubains sera entendu” : plus d’une centaine de personnes rassemblées à Limoges contre la politique de Trump",
+"Le Populaire du Centre"
+],
+[
+"À La Havane, « il y a comme une sorte de calme tendu »",
+"Mediapart"
+],
+[
+"\"Une approche tout droit sortie du manuel de Vladimir Poutine\" : le coup de force de Trump à Cuba décrypté par la presse étrangère",
+"L'Express"
+],
+[
+"« Si l'objectif est de libérer Cuba, c'est un espoir » : après les frappes aériennes décidées par Donald Trump sur La Havane, Dariel Bernal raconte le quotidien de son pays",
+"L'Équipe"
+]
+]
+},
 {
 "titre": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
 "media": "Le Monde",
@@ -218,8 +254,8 @@
 "franceinfo"
 ],
 [
-"La France et ses partenaires saluent les cessez-le-feu en Ukraine pour les fêtes",
-"La France au Royaume-Uni"
+"Guerre en Ukraine : des frappes russes font au moins quatre morts à Zaporijjia",
+"Le Figaro"
 ]
 ]
 },
@@ -528,7 +564,7 @@
 "L'Équipe"
 ],
 [
-"Rulli à la hauteur, City ennuyé mais bien payé",
+"\"Il est heureux, nous sommes heureux, il est prêt\" : Rulli, première réussie",
 "Eurosport"
 ],
 [
@@ -910,12 +946,12 @@
 "Le Figaro"
 ],
 [
-"« La porte passager était ouverte, j’ai vu le cadavre » : des témoins racontent la fusillade en plein Cannes qui a coûté la vie à Joseph Menconi, figure du grand banditisme corse",
-"Nice-Matin"
-],
-[
 "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
 "Le Parisien"
+],
+[
+"Assassinat de Joseph Menconi : retour sur le parcours d'un voltigeur du banditisme corse",
+"Corse Matin"
 ]
 ]
 },
@@ -1102,12 +1138,12 @@
 "Le Figaro"
 ],
 [
-"« La porte passager était ouverte, j’ai vu le cadavre » : des témoins racontent la fusillade en plein Cannes qui a coûté la vie à Joseph Menconi, figure du grand banditisme corse",
-"Nice-Matin"
-],
-[
 "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
 "Le Parisien"
+],
+[
+"Joseph Menconi abattu en pleine rue à Cannes : un parcours qui passe par le Var et les Alpes-Maritimes",
+"Nice-Matin"
 ]
 ]
 },
@@ -1427,12 +1463,12 @@
 "Selectra"
 ],
 [
-"Deux IA de Google se font pirater, des «copies» de leur code dans la nature",
-"Le Figaro"
-],
-[
 "Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
 "next.ink"
+],
+[
+"Google confirme une cyberattaque contre son IA Gemini",
+"Cyberattaque.org"
 ]
 ]
 },
@@ -6146,16 +6182,16 @@
 "Le Parisien"
 ],
 [
-"Insolite. Photographié tout nu sur son balcon : une image de Google Maps fait le tour des réseaux sociaux",
-"Le Dauphiné Libéré"
-],
-[
 "Vosges. Saint-Dié : la photo d’un homme nu sur Google Street View fait le buzz sur les réseaux sociaux",
 "Vosges Matin"
 ],
 [
 "\"Allez voir sur Google Maps\" : pourquoi plusieurs internautes se partagent une adresse à Saint-Dié-des-Vosges depuis quelques jours",
 "ladepeche.fr"
+],
+[
+"Capturé par Google Street View, le cliché d'un sexagénaire nu sur son balcon devient viral sur les réseaux sociaux",
+"BFM"
 ]
 ]
 },
@@ -6982,7 +7018,7 @@
 ]
 },
 {
-"titre": "Dès le 1er janvier 2027, vous risquez une amende de 135 euros si vous stationnez sur l'un de ces emplacements en France",
+"titre": "Dès le 1er janvier 2027, vous risquez une amende de 135 euros si vous stationnez sur l’un de ces emplacements en France",
 "media": "Nice-Matin",
 "zone": "F",
 "date": 1798554602,
@@ -7471,32 +7507,6 @@
 "google": false,
 "desc": "Après avoir traversé l’Atlantique en solitaire, la jeune navigatrice brésilienne Tamara Klink a hiverné huit mois à bord de son voilier pris dans la banquise arctique. Une aventure qui a nourri ses réflexions sur nos modes de vie.",
 "img": "https://i.la-croix.com/x/2026/12/29/2621726-a-bord-de-son-voilier-sardinha-2-tamara-klink-a-re.jpg"
-},
-{
-"titre": "« Erstein aux Ersteinois » : après un courrier raciste envoyé à un habitant d’une commune d’Alsace, le gouvernement saisit la justice",
-"media": "Le Monde.fr",
-"zone": "F",
-"date": 1798553332,
-"lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV1lWZnp6bjgtUjVNUzZJQjJQejV5eUlkYlAteng2UUMtcWsyRjhFcFZtWFJlODFvRlNIdUluc1VXUlhuWnZpV1lkV0tUSGJkVFZwcGtsYTY0V05VelFKOV9MeUtRVTBJMUJIY3hBVERjTC1lMU9nVFIyMTdZM0tOaElOczBqQXp4N1RuWm56WFEzeFAwNXRSLUJhRmsxR214R2RMQlgwZXlMYXZ5OEZNSHVUWWVFeFh5UHBVbXQ3dnVmQjRSbEtNb3I1S3VNdnZlbVEyWTJaZUFBTlBmQ0ZlQV8tbE52T3MyQ1QyUzZfWEp3ZjA?oc=5",
-"google": true,
-"groupe": [
-[
-"« Tu es indésirable » : en Alsace, un père de famille visé par plusieurs menaces racistes",
-"Mediapart"
-],
-[
-"Aurore Bergé saisit la justice après des menaces racistes par courrier à l'encontre d'un habitant d'une commune alsacienne",
-"BFM"
-],
-[
-"Un père de famille menacé dans une lettre raciste signée d'une croix gammée, la procureure de la République ouvre une enquête",
-"France 3 Régions"
-],
-[
-"Un père de famille menacé par un courrier raciste dans le Bas-Rhin : le gouvernement saisit la justice, une enquête ouverte",
-"Ouest-France"
-]
-]
 },
 {
 "titre": "« Erstein aux Ersteinois » : après un courrier raciste envoyé à un habitant d’une commune d’Alsace, le gouvernement saisit la justice",
@@ -11600,16 +11610,16 @@
 "Le Monde.fr"
 ],
 [
+"Nigeria : 41 morts et 71 blessés dans un accident de la route",
+"Anadolu Ajansı"
+],
+[
+"Nigeria: 41 morts dans l'accident d'un camion surchargé dans l'État de Niger",
+"Yahoo Actualités"
+],
+[
 "Nigeria : au moins 41 morts dans un accident impliquant un camion surchargé",
 "Europe 1"
-],
-[
-"Nigéria : Un accident mortel de camion et un crash d'avion surviennent le même jour, faisant plus de 100 victimes.",
-"Vietnam.vn"
-],
-[
-"Nigeria : 41 morts dans le dérapage d’un camion",
-"Mosaique FM"
 ]
 ]
 },
@@ -12018,8 +12028,16 @@
 "Angers Info"
 ],
 [
+"Trafic de stupéfiants : peines, garde à vue et défense",
+"Hassan KOHEN"
+],
+[
 "Stupéfiants, la Vienne instaure la suspension du permis indépendamment de la conduite",
 "le7.info"
+],
+[
+"Conduite sous stupéfiants : sanctions, permis et défense",
+"Hassan KOHEN"
 ]
 ]
 },
@@ -14854,20 +14872,20 @@
 "google": true,
 "groupe": [
 [
-"EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième trêve",
-"Le Monde.fr"
-],
-[
 "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
 "franceinfo"
 ],
 [
-"Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
-"franceinfo"
+"L’Ukraine a mené un raid aérien contre l’usine de construction aéronautique de Smolensk",
+"Actualités Ukrinform"
 ],
 [
-"Guerre en Ukraine : Frappes meurtrières en plein jour, Kiev revendique un tir de missile balistique en Russie",
-"Yahoo Actualités"
+"Pourquoi le nouveau missile ukrainien pourrait peser sur la guerre",
+"7sur7.be"
+],
+[
+"L'Ukraine dit avoir frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
+"TF1 Info"
 ]
 ]
 },
@@ -16352,13 +16370,13 @@
 "google": true
 },
 {
-"titre": "Attaque contre Cuba : La Havane dénonce un « acte criminel » et accuse Washington de préparer une « guerre insensée »",
+"titre": "EN DIRECT Attaque contre Cuba : La Havane dénonce un « acte criminel », Trump évoque des discussions « extrêmement bonnes »...",
 "media": "20 Minutes",
 "zone": "",
 "date": 1798524709,
 "lien": "https://www.20minutes.fr/monde/etats-unis/4272491-20261229-direct-attaque-contre-cuba-reunion-conseil-securite-mardi-agression-injustifiee-inacceptable-havane?at_medium=display&at_campaign=149",
 "google": false,
-"desc": "Revivez avec nous les dernières informations concernant l’offensive américaine contre l’île de Cuba en ce mardi 29 décembre 2026",
+"desc": "Suivez avec nous les dernières informations concernant l’offensive américaine contre l’île de Cuba en ce mardi 29 décembre 2026",
 "img": "https://img.20mn.fr/6ThGcxN4TNOsJLTUg1VB1Ck/1200x768_l-ambassadeur-de-cuba-aupres-des-nations-unies-ernesto-soberon-guzman-prend-la-parole-lors-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies-au-siege-des-nations-unies-le-mardi-29-decembre-2026-photo-ap-heather-khalifa-ndb123-26363619514567-2612291814"
 },
 {
@@ -17958,6 +17976,32 @@
 "google": false,
 "desc": "Les États-Unis ont frappé des cibles militaires dans le port de La Havane à Cuba, suscitant de vives réactions à l'international. Alors que l'ONU, la Chine, l'Iran et la Russie condamnent une \"agression\", l'UE a appelé lundi à la retenue, à l'instar du Canada, de la France et de l'Espagne. La Colombie et l'Argentine ont publiquement soutenu l'action militaire.",
 "img": "https://s.france24.com/media/display/b5ada4a4-0320-11f2-b178-c96e65c7c051/w:1024/p:16x9/2026-12-28T183150Z-1531298667-RC25HPA6URBJ-RTRMADP-3-CUBA-CRISIS-BRITAIN.jpg"
+},
+{
+"titre": "« Erstein aux Ersteinois » : après un courrier raciste envoyé à un habitant d’une commune d’Alsace, le gouvernement saisit la justice",
+"media": "Le Monde.fr",
+"zone": "F",
+"date": 1798504917,
+"lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV1lWZnp6bjgtUjVNUzZJQjJQejV5eUlkYlAteng2UUMtcWsyRjhFcFZtWFJlODFvRlNIdUluc1VXUlhuWnZpV1lkV0tUSGJkVFZwcGtsYTY0V05VelFKOV9MeUtRVTBJMUJIY3hBVERjTC1lMU9nVFIyMTdZM0tOaElOczBqQXp4N1RuWm56WFEzeFAwNXRSLUJhRmsxR214R2RMQlgwZXlMYXZ5OEZNSHVUWWVFeFh5UHBVbXQ3dnVmQjRSbEtNb3I1S3VNdnZlbVEyWTJaZUFBTlBmQ0ZlQV8tbE52T3MyQ1QyUzZfWEp3ZjA?oc=5",
+"google": true,
+"groupe": [
+[
+"« Tu es indésirable » : en Alsace, un père de famille visé par plusieurs menaces racistes",
+"Mediapart"
+],
+[
+"Aurore Bergé saisit la justice après des menaces racistes par courrier à l'encontre d'un habitant d'une commune alsacienne",
+"BFM"
+],
+[
+"Un père de famille menacé dans une lettre raciste signée d'une croix gammée, la procureure de la République ouvre une enquête",
+"France 3 Régions"
+],
+[
+"Un père de famille menacé par un courrier raciste dans le Bas-Rhin : le gouvernement saisit la justice, une enquête ouverte",
+"Ouest-France"
+]
+]
 },
 {
 "titre": "Adji Sarr, poussée à fuir le Sénégal après avoir accusé Ousmane Sonko de viol, poursuit son combat en exil : « Les juges m’ont sacrifiée pour que la paix revienne »",
@@ -21625,12 +21669,12 @@
 "TSA - Tout Sur l'Algérie"
 ],
 [
-"Abdallah Zekri étrille les lubies de Zemmour et la croisade vestimentaire de Lisnard",
-"Algerie Patriotique"
+"Refus d’entrée ou amende pour une abaya : que contester dès maintenant, et Lisnard pourrait-il l’interdire dans la rue après la présidentielle 2027",
+"Hassan KOHEN"
 ],
 [
-"En cas de nouveaux attentats, David Lisnard envisage une loi visant l’abaya et cite la croix gammée",
-"Mediaterranee"
+"Abdallah Zekri étrille les lubies de Zemmour et la croisade vestimentaire de Lisnard",
+"Algerie Patriotique"
 ]
 ]
 },
@@ -23093,16 +23137,16 @@
 "google": true,
 "groupe": [
 [
+"Guerre en Ukraine : trafic maritime paralysé, sites de drones repliés… La Crimée va-t-elle devenir militairement inutile pour la Russie",
+"Midi Libre"
+],
+[
 "La capacité de la Russie à utiliser la Crimée à des fins militaires fortement réduite - Kyiv",
 "Boursorama"
 ],
 [
 "Les frappes ont « considérablement réduit » l’utilisation militaire russe de la Crimée, affirme le chef des forces ukrainiennes de drones",
 "Zonebourse Suisse"
-],
-[
-"Guerre en Ukraine : trafic maritime paralysé, sites de drones repliés… La Crimée va-t-elle devenir militairement inutile pour la Russie",
-"Midi Libre"
 ],
 [
 "Guerre en Ukraine : coup dur pour le Kremlin, l'utilisation militaire de la Crimée par la Russie \"considérablement réduite\" par les frappes ukrainiennes",
