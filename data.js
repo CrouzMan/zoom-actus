@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798608971,
- "maj": 1798624934,
+ "maj": 1798626835,
  "tabs": [
   {
    "name": "International",
@@ -20,67 +20,67 @@ const EDITION={
      "reach": 23,
      "arts": [
       {
-       "title": "DIRECT. Attaque américaine sur Cuba : le pape Léon XIV appelle à un « dialogue constructif »",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261230",
-       "at": 1798624753,
-       "site": "la-croix.com",
+       "title": "Le rêve d’une transition pacifique et démocratique pour Cuba",
+       "media": "Mediapart",
+       "url": "https://www.mediapart.fr/journal/international/301226/le-reve-d-une-transition-pacifique-et-democratique-pour-cuba",
+       "at": 1798626530,
+       "site": "mediapart.fr",
        "acc": 2,
-       "desc": "Léon XIV a appelé à un « dialogue constructif ». Donald Trump qualifie d’« extrêmement bonnes » les discussions entre Rubio et Cuba. L’espace aérien cubain rouvre progressivement. Suivez l’actualité du mercredi 30 décembre 2026…",
-       "img": "https://i.la-croix.com/x/2026/12/30/2624592-des-manifestations-de-solidarite-avec-cuba-ont-eu-.jpg"
+       "desc": "Jorge Masetti, dont le père, journaliste et guérilléro argentin, était proche de Fidel Castro et Che Guevara, a lutté pour la révolution cubaine avant de s’exiler en France. Renvoyant le régime à ses responsabilités, il espère un…"
       },
       {
-       "title": "À Miami, une diaspora cubaine tiraillée après les frappes américaines sur La Havane",
+       "title": "Frappes américaines sur Cuba : Donald Trump affirme mener des \"discussions extrêmement bonnes\" avec les dirigeants de l'île",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/30/frappes-americaines-sur-cuba-donald-trump-affirme-mener-des-discussions-extremement-bonnes-avec-les-dirigeants-de-lile-13724868.php",
+       "at": 1798626525,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Revivez dans ce direct du mardi 29 décembre 2026 les dernières informations liées à la situation de crise à Cuba.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b34ab04181e4a94cf038af0/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
        "media": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-%C3%A0-miami-une-diaspora-cubaine-tiraill%C3%A9e-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-la-havane",
-       "at": 1798624388,
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
+       "at": 1798626346,
        "site": "france24.com",
        "acc": 1,
-       "desc": "Les frappes américaines contre un chantier naval de La Havane, lundi, ont marqué la première intervention militaire directe des États-Unis à Cuba depuis le débarquement raté de la baie des Cochons en 1961. À Miami, la diaspora…",
-       "img": "https://s.france24.com/media/display/e34c1678-0430-11f2-ae9b-59ec80bf33d0/w:1024/p:16x9/2026-12-29T194606Z-1736288047-RC2SHPA45M8G-RTRMADP-3-CUBA-CRISIS-USA-REACTIONS.jpg"
+       "desc": "La communauté internationale a exhorté les États-Unis à s'abstenir de toute nouvelle attaque contre Cuba, mardi à l'ONU, quand Washington, isolé, a insisté sur la \"menace militaire\" que représente à ses yeux l'île communiste.",
+       "img": "https://s.france24.com/media/display/eeb251a8-043a-11f2-a325-595a5dbdf734/w:1024/p:16x9/FR-20261230-110307-110412-CS.jpg"
       },
       {
-       "title": "EN DIRECT - Cuba : «Le peuple cubain mérite […] de pouvoir déterminer qui le dirige et quelle direction son pays peut prendre», affirme Marco Rubio",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230",
-       "at": 1798624322,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Lors du dîner dans la résidence de Donald Trump à Mar-a-Lago en Floride, le secrétaire d’État américain Marco Rubio a assuré que Washington cherchait à favoriser une évolution vers la démocratie à Cuba, jugeant «inacceptable» que…",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/587e6967fffdd338ba60331dde8a16b88093de1ef047828dbeec78d3d876a8bd.jpg"
-      },
-      {
-       "title": "« Nous allons continuer, Cuba sera libre » : face aux critiques, Trump réaffirme sa promesse de libérer l'île castriste",
+       "title": "Après les frappes sur Cuba, le Congrès cherche la parade face au bellicisme de Trump",
        "media": "Les Echos",
-       "url": "https://www.lesechos.fr/monde/ameriques/nous-allons-continuer-nous-aurons-un-cuba-libre-face-aux-critiques-trump-reaffirme-sa-promesse-de-liberer-lile-castriste-2269784",
-       "at": 1798624010,
+       "url": "https://www.lesechos.fr/monde/etats-unis/apres-les-frappes-sur-cuba-le-congres-cherche-la-parade-face-au-bellicisme-de-trump-2269743",
+       "at": 1798625920,
        "site": "lesechos.fr",
        "acc": 2,
-       "desc": "Lors d'un sommet de ses alliés latino-américains en Floride, le président américain a promis d'éradiquer le communisme dans cette partie du monde. Et confirmé que des discussions étaient en cours.",
-       "img": "https://media.lesechos.com/api/v1/images/view/6b34b951d060eb342f072fa0/640x360/0220203325054-web-tete.jpg"
+       "desc": "Une résolution condamnant les opérations militaires à Cuba pourrait être votée dès la semaine prochaine. Les démocrates veulent augmenter la pression sur la Maison-Blanche avec le prochain budget.",
+       "img": "https://media.lesechos.com/api/v1/images/view/6b33e1a433eb9bf1ca0a3103/640x360/0220187201467-web-tete.jpg"
       },
       {
-       "title": "Donald Trump évoque de \"très bonnes discussions\" avec Cuba",
+       "title": "DIRECT. Frappes américaines à Cuba : le pape appelle à un \"dialogue constructif\" entre les deux pays",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/donald-trump-evoque-de-tres-bonnes-discussions-avec-cuba_8349671.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798621963,
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798625913,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Donald Trump a affirmé, mardi 29 décembre, que les Etats-Unis menaient des “discussions extrêmement bonnes” avec Cuba, deux jours après avoir bombardé le port de La Havane.",
-       "img": "https://www.franceinfo.fr/pictures/eDPuiOmq4cA4MUPZ2WA6IgftqFM/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/30/6b34caef9ac74392929621.jpg"
+       "desc": "Le souverain pontife, de nationalité américaine, a également appelé au \"respect de la souveraineté nationale\", deux jours après les frappes des Etats-Unis sur l'île.",
+       "img": "https://www.franceinfo.fr/pictures/O53kiQ5SBjq37iSp68QS3wPAghw/0x126:1200x801/432x243/filters:format(jpg)/2026/12/30/6b34daee03f7c190093698.jpg"
       },
       {
-       "title": "À la Une: le régime cubain va-t-il tomber?",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261230-%C3%A0-la-une-le-r%C3%A9gime-cubain-va-t-il-tomber",
-       "at": 1798621933,
-       "site": "rfi.fr",
+       "title": "Le Pentagone soupçonne la Chine d'espionner les États-Unis depuis Cuba afin \"très certainement de recueillir des renseignements sur les activités militaires\" américaines",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/economie/entreprises/defense/le-pentagone-soupconne-la-chine-d-espionner-les-etats-unis-depuis-cuba-afin-tres-certainement-de-recueillir-des-renseignements-sur-les-activites-militaires-americaines_AN-202612300250.html",
+       "at": 1798625565,
+       "site": "bfmtv.com",
        "acc": 1,
-       "img": "https://s.rfi.fr/media/display/0d21cb00-038c-11f2-b3c9-dda51d11c6f2/w:1024/p:16x9/2026-12-28T213051Z-1198043344-RC28HPAFJNMO-RTRMADP-3-CUBA-CRISIS-USA-PROTEST.jpg"
+       "desc": "D'après un rapport du Pentagone publié ce mardi, \"Cuba revêt d'une importance stratégique majeure pour la collecte de renseignements d’origine électromagnétique, en raison de sa proximité avec le sud des États-Unis\".",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/QYH3r9WwnQ158BDbJl02IpN_FrY=/0x106:2048x1258/800x0/images/Une-vue-aerienne-du-Pentagone-qui-abrite-le-siege-du-ministere-americain-de-la-Defense-a-Arlington-en-Virginie-le-31-mai-2026-2302052.jpg"
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/12/30/2624592-des-manifestations-de-solidarite-avec-cuba-ont-eu-.jpg",
-     "credit": "La Croix"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34ab04181e4a94cf038af0/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Guerre en Ukraine",
@@ -96,14 +96,34 @@ const EDITION={
      "reach": 21,
      "arts": [
       {
+       "title": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
+       "at": 1798626400,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Des frappes russes sur Kiev et sa région ont fait un mort et deux blessés mercredi matin, quelques heures après une mise en garde du président ukrainien, Volodymyr Zelensky, contre une attaque massive de la Russie avant la trêve…",
+       "img": "https://s.france24.com/media/display/cc1cae72-043a-11f2-ba8f-59ec80bf33d0/w:1024/p:16x9/FR-20261230-110051-110243-CS.jpg"
+      },
+      {
        "title": "La difficile évacuation de 223 mineurs piégés sous terre en Ukraine après des frappes russes sur le réseau électrique : ce que l’on sait",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/europe/ukraine/la-difficile-evacuation-de-223-mineurs-bloques-sous-terre-en-ukraine-apres-des-frappes-russes-sur-le-reseau-electrique-ce-que-lon-sait-ba2b3b4c-0422-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798623600,
+       "at": 1798625447,
        "site": "ouest-france.fr",
        "acc": 2,
        "desc": "Une coupure de courant généralisée a touché, dans la nuit de mardi 29 à mercredi 20 décembre, plusieurs régions d’Ukraine, après des attaques russes contre les infrastructures énergétiques. À Kryvyï Rih, dans le centre du pays…",
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTQxNjFhY2ZiNjNkNGEzMzQwMmQ1YTViYjk5YzdmODc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=1e14f2171325566ead8351335e4a4d19a24232340801071b6c42b77ea2a1c92e"
+      },
+      {
+       "title": "Plus de 50 missiles, 350 drones d'attaque... Après une vaste attaque en Ukraine, Volodymyr Zelensky redoute d'autres offensives russes avant la trêve de Nouvel An",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/europe/ukraine/plus-de-50-missiles-350-drones-d-attaque-apres-une-vaste-attaque-en-ukraine-volodymyr-zelensky-redoute-d-autres-offensives-russes-avant-la-treve-de-nouvel-an_AD-202612300242.html",
+       "at": 1798625036,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Le président ukrainien Volodymyr Zelensky a détaillé l'attaque russe sur les installations énergétiques en Ukraine, une vaste opération qui laisse craindre au chef de l'État de nouvelles offensives russes, avant une trêve censée…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg"
       },
       {
        "title": "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes",
@@ -126,37 +146,18 @@ const EDITION={
        "img": "https://www.franceinfo.fr/pictures/8mrulW2wj2rHphlnJJQTsWbsdVM/0x118:1472x946/432x243/filters:format(jpg)/2026/12/30/6b34c40e9a4dc050354860.png"
       },
       {
-       "title": "EN DIRECT, guerre en Ukraine : Kiev attaque Sébastopol, en Crimée ; le bilan de l’attaque nocturne dans la capitale s’alourdit",
+       "title": "EN DIRECT, guerre en Ukraine : la Russie a envoyé plus de 50 missiles, dont 15 missiles balistiques, annonce Volodymyr Zelensky",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-le-pays-attaque-sebastopol-en-crimee-occupee-le-bilan-de-l-attaque-nocturne-a-kiev-s-alourdit_6825724_3210.html",
        "at": 1798620681,
        "site": "lemonde.fr",
        "acc": 2,
-       "desc": "Des explosions ont été entendues à Sébastopol au cours de la nuit. Le gouverneur installé par Moscou affirmait encore, mercredi matin, que la défense antiaérienne et des groupes mobiles repoussaient des drones ukrainiens dans la…",
-       "img": "https://img.lemde.fr/2026/12/30/85/0/1200/600/644/322/60/0/986b86f_ftp-1-b4zfkd7mcw1r-2026-12-30t074237z-642063648-rc27ipanhwpi-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
-      },
-      {
-       "title": "Un Conseil de sécurité de l’ONU sur Cuba, l’Ukraine craint une « attaque massive », les codes IA de Google piratés… Notre récap de l’actu internationale",
-       "media": "L'Humanité",
-       "url": "https://www.humanite.fr/monde/cuba/un-conseil-de-securite-de-lonu-sur-cuba-lukraine-craint-une-attaque-massive-les-codes-ia-de-google-pirates-notre-recap-de-lactu-internatio",
-       "at": 1798619502,
-       "site": "humanite.fr",
-       "acc": 2,
-       "desc": "Du Conseil de sécurité de l’ONU suite à l’agression à Cuba par les États-Unis, au piratage des codes d’IA de Google, en passant par les bombardements russes à quelques heures de la trêve du Nouvel An en Ukraine : notre récap de…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0891701698h.jpg?w=1200"
-      },
-      {
-       "title": "Guerre en Ukraine : Kyiv attaqué quelques heures avant la trêve du nouvel an",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-attaque-quelques-heures-avant-la-treve-du-nouvel-an-20261230_5WR2ZULIDVFEZGRIFEJ4SMT2SM/",
-       "at": 1798618520,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Au moins quatre fortes explosions ont été entendues dans la capitale ukrainienne ce mercredi 30 décembre, provoquant notamment des coupures d’électricité dans plusieurs régions. L’Ukraine redoute que la situation à Cuba «détourne…"
+       "desc": "Le président ukrainien a fait état, mercredi, de 15 missiles balistiques lancés par la Russie sur le territoire depuis mardi soir à 18 heures, mais aussi « jusqu’à 40 missiles de croisière et environ 350 drones d’attaque, pour la…",
+       "img": "https://img.lemde.fr/2026/12/30/654/0/8640/4320/644/322/60/0/7093614_ftp-1-orah3c0bwdmz-28256a60498643cba78e1363e581bcf8-0-ace85737de9b4547b37a4cefa0107f11.jpg"
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTQxNjFhY2ZiNjNkNGEzMzQwMmQ1YTViYjk5YzdmODc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=1e14f2171325566ead8351335e4a4d19a24232340801071b6c42b77ea2a1c92e",
-     "credit": "Ouest-France"
+     "img": "https://s.france24.com/media/display/cc1cae72-043a-11f2-ba8f-59ec80bf33d0/w:1024/p:16x9/FR-20261230-110051-110243-CS.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Iran et États-Unis",
@@ -390,6 +391,16 @@ const EDITION={
      "reach": 10,
      "arts": [
       {
+       "title": "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html",
+       "at": 1798624808,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Les producteurs ivoiriens exportant du cacao vers l’Union européenne devront désormais veiller à ce que les fèves mises sur le marché ne soient pas issues de parcelles déboisées après 2020. Une vaste entreprise de traçabilité…",
+       "img": "https://img.lemde.fr/2026/12/29/504/0/4032/2016/644/322/60/0/514a3a7_upload-1-ol8wau2xp193-2023-10-04t111708z-1006132211-rc2yk3ap7vo2-rtrmadp-3-cocoa-ivorycoast-output.JPG"
+      },
+      {
        "title": "Les entreprises devront prouver par image satellite qu'elles ne déforestent pas: Bruxelles interdit désormais les produits issus de terres déboisées après 2020",
        "media": "BFM",
        "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/les-entreprises-devront-prouver-par-image-satellite-qu-elles-ne-deforestent-pas-bruxelles-interdit-desormais-les-produits-issus-de-terres-deboisees-apres-2020_AD-202612300199.html",
@@ -429,16 +440,6 @@ const EDITION={
        "img": "https://media.lesechos.com/api/v1/images/view/6b349002f13241cda704bcf3/640x360/022077091046-web-tete.jpg"
       },
       {
-       "title": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
-       "at": 1798603207,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.",
-       "img": "https://img.lemde.fr/2026/12/29/247/0/6058/3029/644/322/60/0/522c292_upload-1-g8u1hvwxu0dg-afp-20261223-e3b33t4-v1-highres-filesbrazileuclimatedeforestationagriculturecat.jpg"
-      },
-      {
        "title": "La loi anti-déforestation de l’UE, qui interdit la vente de café, cacao ou soja provenant de terres déboisées, entre en vigueur",
        "media": "Le Parisien",
        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNODZGd0k2UkJ6UzFoVjhRQmZ3Z1ZrQkdqNVN2OWttMEdzY2lzYTNPTWN3YlNqMlhWMnE1R3pKU1lmNlg0elVCdFpaUmtyTUsxdmJueURyVWN1TURzRnF3cDZnZ2M5UFZ4c1pLVDNBQWJuc0x5ejJ4ZDhHMEh4eEFPLUJnbDBhYXhJbGpSTTJnSWI0elV5dWppXy1TdmJHSHFxZW94NkVBVVQ0X29Vc2RpeGQ2OFZuZ3VyUlVLc09OWjMtU2tqTEtiYkwwenBjN2tiSVBpQ056emV3SThmVnlya0ZRbFNVeG1Fa25yNTh5Y0VzbjA3NmZsbHVlSmFMRi03bVVsLVlrR3RaVTd4SWlUNThreWNGQ3R4R1Zfb2JkZ1ZVS0MwWUd0NTBFU3JCQQ?oc=5",
@@ -447,8 +448,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/R0aONjbvHb5gOFYpdD2nmD-9bys=/0x106:2048x1258/800x0/images/La-deforestation-dans-l-ouest-de-l-Etat-de-Bahia-au-Bresil-le-25-septembre-2023-1913272.jpg",
-     "credit": "BFM"
+     "img": "https://img.lemde.fr/2026/12/29/504/0/4032/2016/644/322/60/0/514a3a7_upload-1-ol8wau2xp193-2023-10-04t111708z-1006132211-rc2yk3ap7vo2-rtrmadp-3-cocoa-ivorycoast-output.JPG",
+     "credit": "Le Monde"
     },
     {
      "label": "Espagne",
@@ -567,6 +568,14 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/2768x1848_crop/2026/12/30/8d735e9b57aabc831d38d0249b8040a03ca0da662d0657ce241894058755a8c1.jpg"
       },
       {
+       "title": "Les images inhabituelles d’une Californie en pleine tempête et recouverte de neige, en raison du phénomène climatique El Niño",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQR2lXbExjLUFYdC1TeHhhYmt1MktsS3hjdG8wTnc3LUxaY3NjRGVJSlVxSlRuQ3NrblpRUFNJTk1uZE93TzBqZEYxcWdRUW5YdEtxMEZJVVBoZ0k5ci0tSzkwR1JNRkl6MWdOQWpIblNjLVdQVnc0X0JicHQwWl9VVHRPbmRFdlJuWWpOQVQtcHQydmlIZnhBN3hzckNKT05rYlRCd2JyZGRrNkNmaGhnOEFlcDFBbW5NOVdPWjRsU1RNbE05bFdjN1Vtc1hxOW15bG01TW4wM3RyNnpnZi1KQWNOYkpaVFBwLUdyOTdOc2ZYMU51Y3hZczd6YjVqSmhHNTR5ZG9xTkwzVzZXNzdKaGFDazkyaDNBd3pPRVlMTmhDdFdtSldGb0ZzRHhMeWxHWTVDb0pTN2lfZXY4?oc=5",
+       "at": 1798588440,
+       "site": "leparisien.fr",
+       "acc": 2
+      },
+      {
        "title": "La Californie retient son souffle et s’attend à essuyer de violentes tempêtes",
        "media": "maville.com",
        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPclMxNjNxMW1hOTZyaUhMTVc1bmlmb1JobWNPMG4wcXFtZXdnWXNWX3VHcFpyU2NpbG9hanVPclEtRHV2ZWxhUEkxNHhPS0duT0gtRmhqLUJmT0Nla3g1TDd1NGFsOGdMMUxGcnRCWklLSjhQMWFUWjl5eFgxTTlMTkFUaFlUQko1Y25oSURTZ3ZkSXJvcVBISWVFUXBvUEpoaUZCODUxdkxWTTg4Z0hESEVVTEZrWHBpVGlvaDYxOTMxcE1zVjVPek9rU0RtNHRoX2ZsdXZjSQ?oc=5",
@@ -581,14 +590,6 @@ const EDITION={
        "at": 1798580594,
        "site": "lesoir.be",
        "acc": 0
-      },
-      {
-       "title": "États-Unis : une tempête meurtrière à l’Est, la Californie à son tour menacée",
-       "media": "La Chaîne Météo",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1k3bFl2V0lYdng3UjYyOGgwbEk5SjU0X2JXRmZsT2ZfYWxRa3JGeGJWM3NyM2JNd1Q5VVp1ZFZyMWhuMGpuejVHWmVRZE1zb2ZzV1ZWUm16S1kwanlINlRfY2JuRlh6OWxoeXh4Z2s3X3RJcnVLLVk2STlTeXRuU2RIS1E3MGd2YzctMGl2V2tmQXBhREJZdHhxdnBfTXMzWXVpQ3ZLdm9RTks3TWlZRUVqWTZWaV85QXZUMlFGeHhmRkxhZ2RmT2c1TmtpSG9IVm1SZGZOVEs1MFU?oc=5",
-       "at": 1798554593,
-       "site": "actualite.lachainemeteo.com",
-       "acc": 1
       }
      ],
      "img": "https://s.france24.com/media/display/0d1c54e4-952d-11ed-b252-005056bfb2b6/w:1024/p:16x9/2023-01-14T195557Z_1893079200_RC2JQY9C5A5R_RTRMADP_3_USA-WEATHER-CALIFORNIA.JPG",
@@ -983,6 +984,14 @@ const EDITION={
        "desc": "Le chef du gouvernement israélien sortant met en avant «des travaux de sécurité» qui l’empêchent pour le moment de regagner sa résidence privée."
       },
       {
+       "title": "Imbroglio en Israël, où Benyamin Netanyahou refuse de quitter le logement dévolu au Premier ministre, invoquant des raisons de sécurité",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPNDBmV1pzVnlGWmE2R2NBZ2prcVlOUXpINzR2c2JfVk9uS09YZi14X2VDaFJCYXZEbldxekY0VzEtaVpuTnJySTdiUHIzYkhaaE5wV3dERzFZTmdtdTlvb1NsRi01cS1oYkd3QUNYdVB2Q1h2YTBacE5BdVh5VVIwaXBZdDJWQWV5a25BT3RFSWFMV0NJSm5rVkhrUVoyaUU2dE9zZFRMVDM5MlJEQTJES3FnWnU3bmtwM0lfdFRsM0lzeWN3c3lYemxLTGtWdk5WR0ZUVG0wV040NEhJVjVDV0FLNk0tM1k2QThZdG82SXd5c1VtNlEzdXUtWmdTQ09YSWVXcE5NM0pUcklEdThzdUh1dHJyMkNTV185NzRCWVFPTjR2Rm1nUnkyNy01TGEzbFczcmxfUjdJU25oMUFiSGU3S0Y?oc=5",
+       "at": 1798604281,
+       "site": "leparisien.fr",
+       "acc": 2
+      },
+      {
        "title": "En Israël, Benyamin Nétanyahou refuse de quitter la résidence officielle du Premier ministre, invoquant des travaux de sécurisation de sa maison privée",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/israel/en-israel-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-invoquant-des-travaux-de-securisation-de-sa-maison-privee_8348333.html#xtor=RSS-3-%5Bmonde%5D",
@@ -1019,14 +1028,6 @@ const EDITION={
        "at": 1798574932,
        "site": "rtbf.be",
        "acc": 1
-      },
-      {
-       "title": "Netanyahou refuse de quitter la résidence officielle du Premier ministre",
-       "media": "Le Soir",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlY1Y00zZmtOUFhVTWNiTFlvLWFQb3A1cHFrMEhybnNDcjRaelg2UjFhNF8tRFN5VWNuNUxlU29NZDZVY3NYeDRpWDZBdXRXUFhJZllIM0w0cGphOTBIeEpvUzBmcUJrTmp4R0JEZnlIaDl6a041SWQwdEJST3ZOeXhPVHlwdVRNdGgtOXRNcHMya3o5ejZ6c0cwbDV2akFQSWF5QlYtNWFxRVVsTDRVdWFRYWtiQzZFOV9wRA?oc=5",
-       "at": 1798572168,
-       "site": "lesoir.be",
-       "acc": 0
       }
      ],
      "img": "https://www.franceinfo.fr/pictures/c5DH7NM50tLUj7xd4ayIFSowG00/0x0:5743x3230/432x243/filters:format(jpg)/2026/12/29/6b33c946bd4e0706155576.jpg",
@@ -1274,6 +1275,16 @@ const EDITION={
      "reach": 46,
      "arts": [
       {
+       "title": "DIRECT. Présidentielle 2027 : Emmanuel Macron va faire le bilan de ses deux mandats, ce jeudi",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
+       "at": 1798626540,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce mercredi 30 décembre 2026 sur Ladepeche.fr.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b34b5fc258645fc2809aeda/standard/image.jpg?v=1"
+      },
+      {
        "title": "Présidentielle 2027. Marine Le Pen condamnée à gagner pour bénéficier de l’immunité judiciaire",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-condamnee-a-gagner-pour-beneficier-de-limmunite-judiciaire-9d2cd116-0433-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1292,16 +1303,6 @@ const EDITION={
        "acc": 1,
        "desc": "En tête des sondages dans son camp, David Lisnard traverse pourtant une zone de turbulences. Entre ses explications confuses sur les retraites, son flou sur l'interdiction du voile et ses éloges envers Sarah Knafo, le maire de…",
        "img": "https://www.franceinfo.fr/pictures/YNAZHdWjXbl3geSdHwl7eB514Oc/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/29/6b341fb98b7be359719998.jpg"
-      },
-      {
-       "title": "Présidentielle 2027 : la France Insoumise revendique \"4 000 soutiens supplémentaires\" à la candidature de Jean-Luc Mélenchon sur son site de campagne, rapporte Antoine Léaument",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/presidentielle-2027-la-france-insoumise-revendique-4-000-soutiens-supplementaires-a-la-candidature-de-jean-luc-melenchon-sur-son-site-de-campagne-13724908.php",
-       "at": 1798623663,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "La France insoumise affirme avoir recueilli 4 000 nouveaux parrainages citoyens en faveur de Jean-Luc Mélenchon depuis le 24 décembre, après avoir appelé ses sympathisants à convaincre leurs proches pendant les fêtes.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b34cb5b06c73079b8025110/standard/image.jpg?v=1"
       },
       {
        "title": "Présidentielle 2027 : ces anciens tweets qui embarrassent les candidats",
@@ -1334,8 +1335,8 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lpn78zWNY11lL8dvUNe3vBRlKFI=/0x0:1280x720/800x0/images/David-Lisnard-candidat-a-la-presidentielle-2027-propose-de-retablir-le-septennat-renouvelable-une-fois-2408657.jpg"
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGI1ZjAzNjNlY2RhMmQ5ZjkwZTlmNWIyZmJiOTdlNDc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=848763f29f9265206aa7886f429ce062009f70c11199a38f77924be7ef29df4e",
-     "credit": "Ouest-France"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34b5fc258645fc2809aeda/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Justice",
@@ -1473,8 +1474,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/12/30/2624637-le-cnc-a-revele-mercredi-30-decembre-2026-que-pres.jpg",
-     "credit": "La Croix"
+     "img": "https://focus.huffingtonpost.fr/2026/02/05/0/154/1372/772/0/0/60/0/4e131fd_upload-1-axluriqbcqdk-marsu.png",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Fusillade à Cannes",
@@ -1489,6 +1490,16 @@ const EDITION={
      "fresh": 0,
      "reach": 52,
      "arts": [
+      {
+       "title": "Roi de l'évasion, plusieurs fois acquitté... Qui était Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes?",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/roi-de-l-evasion-plusieurs-fois-acquitte-qui-etait-joseph-menconi-figure-du-grand-banditisme-corse-assassine-a-cannes_AV-202612300249.html",
+       "at": 1798625425,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Roi de la belle et figure du grand banditisme corse impliqué dans plusieurs affaires de braquage, Joseph Menconi est mort à 61 ans, assassiné à Cannes. Il laisse derrière lui de nombreuses rencontres avec la justice, bien qu'il a…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UIEvBlqHyOtWXLMova2nu2lAyUs=/104x4:1944x1039/800x0/images/Joseph-Manconi-le-10-janvier-2003-2408428.jpg"
+      },
       {
        "title": "Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse",
        "media": "Le Figaro",
@@ -1530,16 +1541,6 @@ const EDITION={
        "img": "https://img.lemde.fr/2026/12/29/329/0/1400/700/644/322/60/0/ccc9fcb_ftp-1-aahi7h1gy7im-afp-e3lp3wk.jpg"
       },
       {
-       "title": "INFO BFMTV. Mort de Jospeh Menconi: \"il voulait sa tranquillité, il n'avait aucune vendetta à faire\", selon son avocat",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/info-bfmtv-mort-de-jospeh-menconi-il-voulait-sa-tranquilite-il-n-avait-aucune-vendetta-a-faire-selon-son-avocat_AN-202612290487.html",
-       "at": 1798574916,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Ce mardi 29 décembre, Joseph Menconi a été abattu par balles dans le centre-ville de Cannes. Selon son avocat, \"il n'avait aucune vendetta à faire\".",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zkVcHjuadnnDIQi4SK0eoqPQrZI=/0x0:1920x1080/800x0/images/Croquis-d-audience-de-Joseph-Menconi-realise-le-17-novembre-2006-lors-du-proces-de-l-attaque-d-un-fourgon-de-la-Brink-s-fin-2000-a-Gentilly-Val-de-Marne-devant-la-cour-d-assises-de-Paris-2408482.jpg"
-      },
-      {
        "title": "Joseph Menconi, figure du grand banditisme corse, a été abattu à Cannes",
        "media": "Le HuffPost",
        "url": "https://www.huffingtonpost.fr/france/article/joseph-menconi-figure-du-grand-banditisme-corse-a-ete-abattu-a-cannes_380261.html",
@@ -1550,8 +1551,8 @@ const EDITION={
        "img": "https://focus.huffingtonpost.fr/2026/12/29/0/89/2762/1554/0/0/60/0/0ed00fb_upload-1-qx52ro8plfm8-afp-20030308-app2003030842500-v1-highres-corseprisonevasionmenconi.jpg"
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x1891_crop/2026/12/29/de5f2f3aefb9a7e3f1e02cd7b80091db9e8d395568421701a1cb9c63f1cc3bbd.jpg",
-     "credit": "Le Figaro"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UIEvBlqHyOtWXLMova2nu2lAyUs=/104x4:1944x1039/800x0/images/Joseph-Manconi-le-10-janvier-2003-2408428.jpg",
+     "credit": "BFM"
     },
     {
      "label": "La Grande-Motte",
@@ -1768,14 +1769,12 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/2768x1848_crop/2026/12/30/8d735e9b57aabc831d38d0249b8040a03ca0da662d0657ce241894058755a8c1.jpg"
       },
       {
-       "title": "Météo : \"Air polaire\", neige sur les Pyrénées, pluie… Le jour de l'An sera hivernal",
-       "media": "France 3 Régions",
-       "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/meteo-air-polaire-neige-sur-les-pyrenees-pluie-le-jour-de-l-an-sera-hivernal-3472673.html",
-       "at": 1798534804,
-       "site": "france3-regions.franceinfo.fr",
-       "acc": 1,
-       "desc": "Finies les températures douces et les journées ensoleillées, le froid arrive. Et avec lui, pluie, neige en altitude et températures au-dessous de zéro.",
-       "img": "https://france3-regions.franceinfo.fr/image/i3lg2IMEASjfmNlGi0Cbq4mJgR4/930x620/filters:format(webp)/regions/2026/12/29/6b337304123e0968879283.jpg"
+       "title": "Les images inhabituelles d’une Californie en pleine tempête et recouverte de neige, en raison du phénomène climatique El Niño",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQR2lXbExjLUFYdC1TeHhhYmt1MktsS3hjdG8wTnc3LUxaY3NjRGVJSlVxSlRuQ3NrblpRUFNJTk1uZE93TzBqZEYxcWdRUW5YdEtxMEZJVVBoZ0k5ci0tSzkwR1JNRkl6MWdOQWpIblNjLVdQVnc0X0JicHQwWl9VVHRPbmRFdlJuWWpOQVQtcHQydmlIZnhBN3hzckNKT05rYlRCd2JyZGRrNkNmaGhnOEFlcDFBbW5NOVdPWjRsU1RNbE05bFdjN1Vtc1hxOW15bG01TW4wM3RyNnpnZi1KQWNOYkpaVFBwLUdyOTdOc2ZYMU51Y3hZczd6YjVqSmhHNTR5ZG9xTkwzVzZXNzdKaGFDazkyaDNBd3pPRVlMTmhDdFdtSldGb0ZzRHhMeWxHWTVDb0pTN2lfZXY4?oc=5",
+       "at": 1798588440,
+       "site": "leparisien.fr",
+       "acc": 2
       }
      ],
      "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/upKHjA5ohDOwINaSYfNV5L9CXEI=/0x0:1280x720/800x0/images/Tempete-du-1er-janvier-en-France-pourquoi-n-a-t-elle-toujours-pas-de-nom-2408663.jpg",
