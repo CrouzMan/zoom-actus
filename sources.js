@@ -8,6 +8,10 @@ const SOURCES=[
 "actu.fr"
 ],
 [
+"Africa Intelligence",
+"africaintelligence.fr"
+],
+[
 "africaradio.com",
 "africaradio.com"
 ],
@@ -164,6 +168,14 @@ const SOURCES=[
 "liberation.fr"
 ],
 [
+"LSi Africa",
+"lsi-africa.com"
+],
+[
+"maville.com",
+"lille.maville.com"
+],
+[
 "Mediapart",
 "mediapart.fr"
 ],
@@ -202,6 +214,10 @@ const SOURCES=[
 [
 "Numerama",
 "numerama.com"
+],
+[
+"Les Numériques",
+"lesnumeriques.com"
 ],
 [
 "L'Opinion Indépendante",
@@ -282,5 +298,9 @@ const SOURCES=[
 [
 "Yahoo Actualités",
 "fr.news.yahoo.com"
+],
+[
+"Économie Matin",
+"economiematin.fr"
 ]
 ];
