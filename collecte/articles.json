@@ -1,5 +1,5 @@
 {
-"date": 1798591748,
+"date": 1798591863,
 "articles": [
 {
 "titre": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
@@ -930,7 +930,7 @@
 ]
 },
 {
-"titre": "Joseph Menconi abattu en pleine rue à Cannes : un parcours qui passe par le Var et les Alpes-Maritimes",
+"titre": "Attaque à Saint-Laurent, perquisition à Gassin, maison à Saint-Tropez... Joseph Menconi : un parcours qui passe par le Var et les Alpes-Maritimes",
 "media": "Nice-Matin",
 "zone": "F",
 "date": 1798579394,
@@ -1142,7 +1142,7 @@
 "Le Parisien"
 ],
 [
-"Joseph Menconi abattu en pleine rue à Cannes : un parcours qui passe par le Var et les Alpes-Maritimes",
+"Attaque à Saint-Laurent, perquisition à Gassin, maison à Saint-Tropez... Joseph Menconi : un parcours qui passe par le Var et les Alpes-Maritimes",
 "Nice-Matin"
 ]
 ]
@@ -1463,12 +1463,12 @@
 "Selectra"
 ],
 [
-"Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
-"next.ink"
+"Deux IA de Google se font pirater, des «copies» de leur code dans la nature",
+"Le Figaro"
 ],
 [
-"Google confirme une cyberattaque contre son IA Gemini",
-"Cyberattaque.org"
+"Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+"next.ink"
 ]
 ]
 },
@@ -2346,6 +2346,10 @@
 "google": true,
 "groupe": [
 [
+"Décès de Paul Jorion, l'un des rares économistes à avoir prédit la crise des subprimes",
+"Les Echos"
+],
+[
 "L'économiste Paul Jorion, qui avait anticipé la crise de 2008, est mort",
 "franceinfo"
 ],
@@ -2356,10 +2360,6 @@
 [
 "France: l'économiste belge Paul Jorion, qui avait anticipé la crise des subprimes de 2008, est mort",
 "RFI"
-],
-[
-"Décès de Paul Jorion, l'un des rares économistes à avoir prédit la crise des subprimes",
-"Les Echos"
 ]
 ]
 },
@@ -3551,7 +3551,7 @@
 "Mediapart"
 ],
 [
-"Scandale Theranos : que devient Elizabeth Holmes depuis sa condamnation à 11 ans de prison",
+"Changement d'avocats, demande d'annulation de peine… Que devient Elizabeth Holmes depuis sa condamnation à 11 ans de prison",
 "Les Echos"
 ],
 [
@@ -4425,6 +4425,32 @@
 [
 "BHV : ce que la fermeture du grand magasin dit de l'évolution de Paris",
 "l'Opinion"
+]
+]
+},
+{
+"titre": "110.000 personnes n'ont pas encore effectué la démarche : l'expiration des cartes papier d'invalidité repoussée à 2032",
+"media": "RTL",
+"zone": "F",
+"date": 1798563645,
+"lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWS1RM3JXX3A3MGo0RkYtdGc4WXZ3aGQ0REt1OEdjU2NiUlVJcmhHa01mVUJfWGtUclhxNzI4MGc1WDAyVk45V25hYno4QnhHRldKeVhwOW81V2pwMXpETVZDQ0NKYVZXMTg5SzZLdm5OSENLbnMtSXUtUHgtTk9PMXpVOE1GREZXZERHMTFxb0JlSHBEY1EycFhVMXhmTEdQSUNNS1ZJaktabFNCX2JXTUM3ek84MEJmRF94RzE5Z1VNNjdNNV85UDFPMUdzeS1zeUdxbzE3eDhZT1NmWDVnX2ptV3VsdGFZRWlyQ2R3?oc=5",
+"google": true,
+"groupe": [
+[
+"Handicap : les cartes d’invalidité en papier devraient rester valables jusqu’en 2032",
+"Le Figaro"
+],
+[
+"Elle devait expirer au 1er janvier : la carte invalidité restera finalement valable encore un bon moment",
+"Actu.fr"
+],
+[
+"Anciennes cartes d'invalidité, de priorité et de stationnement: un sursis accordé au 1er janvier 2027",
+"BFM"
+],
+[
+"Handicap : les anciennes cartes d’invalidité ne seront plus valables au 1er janvier, voici comment les remplacer dans l’Yonne",
+"L'Yonne Républicaine"
 ]
 ]
 },
@@ -11326,20 +11352,20 @@
 "google": true,
 "groupe": [
 [
+"Une tempête est prévue pour ce vendredi : rafales à plus de 120 km/h, fortes vagues… Voici ce qui est attendu",
+"Ouest-France"
+],
+[
 "Météo : voici où il fera le plus froid la nuit du 31 décembre",
 "CNews"
 ],
 [
-"Météo en Loire-Atlantique. Pluie et rafales à 60 km/h mercredi, avant un risque de tempête à 110 km/h vendredi : voici ce qui nous attend",
-"Ouest-France"
-],
-[
-"Une tempête en France pour le Nouvel An 2027 : jusqu'à 130 km/h attendus",
+"Pluie, vent, neige : un week-end du Nouvel An sous haute surveillance",
 "La Chaîne Météo"
 ],
 [
-"Météo très venteuse et pluvieuse pour le changement d’année",
-"meteo france"
+"Météo : vers une tempête en France au Nouvel An ?",
+"Sud Ouest"
 ]
 ]
 },
@@ -12028,7 +12054,7 @@
 "Angers Info"
 ],
 [
-"Trafic de stupéfiants : peines, garde à vue et défense",
+"Trafic de stupéfiants : peines, garde à vue, saisies et défense",
 "Hassan KOHEN"
 ],
 [
@@ -22554,16 +22580,16 @@
 "Charente Libre"
 ],
 [
-"Maisons fissurées : Méru reconnue, Andeville veut faire valoir ses droits",
-"Courrier picard"
+"Sécheresse : 40 communes du Gers reconnues en état de catastrophe naturelle",
+"Actu.fr"
+],
+[
+"La commune de La Dominelais, en Ille-et-Vilaine, reconnue en état de catastrophe naturelle",
+"Ouest-France"
 ],
 [
 "Ils ont eu leur maison fissurée : le « soulagement des familles » de 25 communes d’Ille-et-Vilaine après la reconnaissance de l’état de catastrophe naturelle",
 "Le Télégramme"
-],
-[
-"Sécheresse : 42 communes de l'Ain reconnues en état de catastrophe naturelle",
-"Radio SCOOP"
 ]
 ]
 },

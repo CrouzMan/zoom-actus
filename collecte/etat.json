@@ -1,5 +1,5 @@
 {
- "date": 1798591748,
+ "date": 1798591863,
  "flux": [
   {
    "media": "franceinfo",
@@ -236,7 +236,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/NATION?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 70,
+   "articles": 69,
    "photos": 0
   },
   {

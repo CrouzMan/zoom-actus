@@ -76,6 +76,10 @@ const SOURCES=[
 "cyberattaque.org"
 ],
 [
+"Demócrata",
+"democrata.es"
+],
+[
 "La Dépêche",
 "ladepeche.fr"
 ],
@@ -190,6 +194,10 @@ const SOURCES=[
 [
 "Nice-Matin",
 "nicematin.com"
+],
+[
+"Le nouvel Économiste",
+"lenouveleconomiste.fr"
 ],
 [
 "Numerama",
