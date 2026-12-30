@@ -12,12 +12,20 @@ const SOURCES=[
 "africaradio.com"
 ],
 [
+"Afrik",
+"afrik.com"
+],
+[
 "Anadolu Ajansı",
 "aa.com.tr"
 ],
 [
 "Angers Info",
 "my-angers.info"
+],
+[
+"arabcanadanews.ca",
+"arabcanadanews.ca"
 ],
 [
 "Autonews",
@@ -44,6 +52,10 @@ const SOURCES=[
 "actualite.lachainemeteo.com"
 ],
 [
+"ClassiqueNews",
+"classiquenews.com"
+],
+[
 "Clubic.com",
 "clubic.com"
 ],
@@ -60,6 +72,10 @@ const SOURCES=[
 "la-croix.com"
 ],
 [
+"Cyberattaque.org",
+"cyberattaque.org"
+],
+[
 "La Dépêche",
 "ladepeche.fr"
 ],
@@ -70,6 +86,10 @@ const SOURCES=[
 [
 "Euronews",
 "fr.euronews.com"
+],
+[
+"Europe 1",
+"europe1.fr"
 ],
 [
 "Le Figaro",
@@ -86,6 +106,10 @@ const SOURCES=[
 [
 "franceinfo",
 "franceinfo.fr"
+],
+[
+"French Breaches",
+"frenchbreaches.com"
 ],
 [
 "Génération NT",
@@ -140,8 +164,16 @@ const SOURCES=[
 "mediapart.fr"
 ],
 [
+"Mediaterranee",
+"mediaterranee.com"
+],
+[
 "Midi Libre",
 "midilibre.fr"
+],
+[
+"Mizane Info",
+"mizane.info"
 ],
 [
 "Le Monde",
@@ -184,6 +216,14 @@ const SOURCES=[
 "lepoint.fr"
 ],
 [
+"Le Progrès",
+"leprogres.fr"
+],
+[
+"putsch.media",
+"putsch.media"
+],
+[
 "RFI",
 "rfi.fr"
 ],
@@ -198,6 +238,10 @@ const SOURCES=[
 [
 "Le Soir",
 "lesoir.be"
+],
+[
+"Sortir à Paris",
+"sortiraparis.com"
 ],
 [
 "Stéphane Larue News",
@@ -226,5 +270,9 @@ const SOURCES=[
 [
 "Univers-Simu.com",
 "univers-simu.com"
+],
+[
+"Yahoo Actualités",
+"fr.news.yahoo.com"
 ]
 ];

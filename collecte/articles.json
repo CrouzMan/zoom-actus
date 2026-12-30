@@ -1,5 +1,5 @@
 {
-"date": 1798588609,
+"date": 1798588962,
 "articles": [
 {
 "titre": "Google annonce qu’un pirate a copié des secrets de fabrication de son Intelligence Artificielle",
@@ -80,6 +80,32 @@
 "google": false,
 "desc": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains. Ce mardi 29 décembre, le Conseil de sécurité des Nations Unies s'est réunit en urgence, à la demande de la Russie et de la Chine, pour débattre des frappes américaines sur Cuba.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lIYVgzImb7x6MGmr5jb0i4sKsZg=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-le-jour-d-apres-2408512.jpg"
+},
+{
+"titre": "Benfica s'impose face au Sporting Portugal et inflige une deuxième défaite à Paulo Fonseca",
+"media": "L'Équipe",
+"zone": "",
+"date": 1798585620,
+"lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2wwTVVrVUlDMzlfQU0yMTU2YWZJYUh1R0lKX1BNbVN6SlVQNnFrZVBxeVNnVzRvSHAxSTRtNWk0SjhfUXpMMG9ZZVFKOXU4ZUEwbUo0aFBNMVo5UktPWS1VZ0tKQ04teG4ySXFSUjNnM1k5Y05VS0JFelRIM1RmMmRMX1lxN2NZT2RvbWJrcG1EQXBBU2c0OE1mS0NpV2xjcWlkcUpOWmxSazlaeVFOTGxxNjVLU09mbTJBbUJiZVZjRk9uOTFFVEpkSGFjN19Td3dBM2ZIc18?oc=5",
+"google": true,
+"groupe": [
+[
+"Benfica 3-1 Sporting Portugal, Liga Portugal Betclic (ex Liga Nos) : Le Benfica renverse le Sporting",
+"L'Équipe"
+],
+[
+"Benfica domine le Sporting dans le derby",
+"SO FOOT.com"
+],
+[
+"SL Benfica - Sporting Portugal en direct - Liga Portugaise : Football Scores & Résultats - 29/12/2026",
+"Eurosport"
+],
+[
+"Paris sportifs du 29 décembre 2026 : matchs phares et cotes",
+"Paris Sportifs LeFigaro"
+]
+]
 },
 {
 "titre": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
@@ -244,32 +270,6 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/E9FIcSAllpcMOVdKdylhdfRTfcA=/0x103:2048x1255/800x0/images/Le-chef-de-l-opposition-cubaine-Manuel-Cuesta-Morua-pose-pour-une-photo-lors-d-un-entretien-avec-l-AFP-a-La-Havane-le-26-septembre-2023-2408499.jpg"
 },
 {
-"titre": "EN DIRECT, Cuba : devant l’ONU, les Etats-Unis affirment qu’ils ne laisseront pas les soldats cubains devenir les « houthistes des Caraïbes »",
-"media": "Le Monde.fr",
-"zone": "I",
-"date": 1798583030,
-"lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOWVF0azZGTmNaZUVHaGRhTlhsYkxaZFFRSFlWYV9MWEpWSDVPU3p5aXpJV05ROTFFUmdTNzlvcXZtMTJKY1BOdUxjTTN1ZlBlWWMtbjBsQmROTmlYX2hRaEFXbzlEYmgyMkZ2SG15b0dJYkRrWVA2MXNXazBxODkybVZ0YTBFeVlITXZSdFpNMC04eHRGVXBOUmV4T2x2eEZhendjbng0M0JOTFZYdnVWZlQ1VWc0bWxBUlA5M3FIcVp0QTBNaVZUbTdWcEdKdWFrUXRDdjJqQzhOU0ZvcmZSYVI1aWRLaDRybFJqdGtaV2tLTzd3WmlqUnlzSkR0aVBIZjVUUUpfZHJacmMtdE1jMlZDdFJHNlUwTEluc2c2cDdlbnR2cGZ0V3h1TFFJSHplSnVLQmRjQ1N1Z2VLeFE?oc=5",
-"google": true,
-"groupe": [
-[
-"\"Une approche tout droit sortie du manuel de Vladimir Poutine\" : le coup de force de Trump à Cuba décrypté par la presse étrangère",
-"L'Express"
-],
-[
-"«Nous n’avons pas de bouton d’arrêt» : les options limitées des démocrates pour empêcher une nouvelle attaque contre Cuba",
-"Le Figaro"
-],
-[
-"Frappes américaines à Cuba : condamnation du Conseil de sécurité de l’ONU, réouverture de l’espace aérien cubain… Les dernières infos",
-"Ouest-France"
-],
-[
-"De quels moyens militaires dispose réellement Cuba face aux frappes américaines ?",
-"franceinfo"
-]
-]
-},
-{
 "titre": "Premier League. Manchester City cale à Everton, Leeds au pied du podium… Ce qu’il faut retenir de ce début de 18e journée",
 "media": "Ouest-France",
 "zone": "F",
@@ -414,6 +414,32 @@
 "google": false,
 "desc": "À Toulouse (Haute-Garonne), les fusillades liées au trafic de drogue se multiplient et font craindre aux habitants d’être victimes de balles perdues. Avec sept décès liés au narcotrafic et 55 tentatives de meurtre recensées cette année, la Ville rose dépasse désormais Marseille (Bouches-du-Rhône) en nombre de narchomicides. Une situation qui inquiète riverains, commerçants et forces de l’ordre.",
 "img": "https://www.franceinfo.fr/pictures/vogsC2uNew8yTUp49SiQAcsJrGY/20x0:1357x752/432x243/filters:format(jpg)/2026/12/29/6b340fe8564aa013745084.jpg"
+},
+{
+"titre": "DIRECT. Everton-Manchester City: Cherki et les Skyblues accrochés, suivez le match en live",
+"media": "RMC Sport",
+"zone": "",
+"date": 1798582138,
+"lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObzcwOTBiV0ZuX1hmSXpKbHNBLWQtaWZWOUlrd2dCcC00MlczY1RJWjFsUmhhY2VWR1N0MWZONWU5Y2xuQmFxMUFlV2NaS0w2SmVMV0ZOeFlpWkdhOVFFTWFRNk52WGNMbWJkXzhzcFM5a2xvWTlVRzF0eWxjOTdmS3Q0bHc4Z0dpbW5aOU81WmY2UEVwc3dHM2s0WmlyTlk4N3VMd2FXcy1sXzdnZzNLUUh2WWVTakplVDlVS2JCakNZTWJaY3gwNWhJRVhkR1pXMjlTWkJ4M2h0MFd3amNjSlQzY0EwMkhNbXp6V1hDdWFxa0xPT3RBek9UcTZPbmp4WkJMVHZqbkRvTFE4TG5CdG5RSUZrSmVGVlRwX2lIbW9qQQ?oc=5",
+"google": true,
+"groupe": [
+[
+"Everton 0-0 Manchester City, Premier League : Manchester City perd des points dans la course au titre",
+"L'Équipe"
+],
+[
+"\"Il est heureux, nous sommes heureux, il est prêt\" : Rulli, première réussie",
+"Eurosport"
+],
+[
+"Premier League : «C’est encore un déplacement dans un stade compliqué», Maresca méfiant avant le déplacement de Manchester City à Everton",
+"Le Figaro"
+],
+[
+"Angleterre : Manchester City freiné, Leeds au pied du podium",
+"France 24"
+]
+]
 },
 {
 "titre": "Violences conjugales : au Royaume-Uni, un homme condamné à 11 ans de prison grâce à un geste discret d'appel à l'aide",
@@ -742,6 +768,32 @@
 "img": "https://img.20mn.fr/LymKae1LSnG0G7SIEUz4Pyk/1200x768_illustration-photographique-taxes-foncieres-2026-allilimages-l1030282-credit-mourad-allili-sipa-2610081535"
 },
 {
+"titre": "Plus de 35 millions d’identifiants potentiellement volés au cadastre",
+"media": "20 Minutes",
+"zone": "",
+"date": 1798579440,
+"lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdTFZelNHQVJlZ2FyTWZhM0ltWFJXTVltZk1WN0VITmo1NndRS2JLTHZrVnd3VDJDX3pZZU1Fem9IclB4dEI3WFRIYzg4ZGtLa0MtNE11QjVKV2hwZU4xUUdlMlNWS3hBelp0bVlsZE5IOGlCUE5aOFlsQWtRR1dVZmJPUkowcXNHa1dKWHlqSlh3RGdmRS14elNhalp0by1JSmt3V2VfM1h6Y2NTVUZUMzdBOHo1VEN2QjVKS1FEdXFnaDZ1X283bGRSUzI4YllHRkdR?oc=5",
+"google": true,
+"groupe": [
+[
+"Après la cyberattaque du cadastre, 35 millions de propriétaires potentiellement piratés, selon un site spécialisé",
+"franceinfo"
+],
+[
+"Nouveau bug (de trop) à Bercy",
+"Les Echos"
+],
+[
+"Bercy annonce un «vol de données» après une «intrusion» sur le site de consultation du cadastre",
+"Le Figaro"
+],
+[
+"Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+"Le Monde.fr"
+]
+]
+},
+{
 "titre": "Joseph Menconi abattu en pleine rue à Cannes : un parcours qui passe par le Var et les Alpes-Maritimes",
 "media": "Nice-Matin",
 "zone": "F",
@@ -754,7 +806,7 @@
 "Le Monde.fr"
 ],
 [
-"Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes au volant de sa voiture",
+"Neuf tirs, passager blessé… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes",
 "Le Figaro"
 ],
 [
@@ -764,6 +816,32 @@
 [
 "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
 "Le Parisien"
+]
+]
+},
+{
+"titre": "EN DIRECT, Cuba : devant l’ONU, les Etats-Unis affirment qu’ils ne laisseront pas les soldats cubains devenir les « houthistes des Caraïbes »",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798579275,
+"lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOWVF0azZGTmNaZUVHaGRhTlhsYkxaZFFRSFlWYV9MWEpWSDVPU3p5aXpJV05ROTFFUmdTNzlvcXZtMTJKY1BOdUxjTTN1ZlBlWWMtbjBsQmROTmlYX2hRaEFXbzlEYmgyMkZ2SG15b0dJYkRrWVA2MXNXazBxODkybVZ0YTBFeVlITXZSdFpNMC04eHRGVXBOUmV4T2x2eEZhendjbng0M0JOTFZYdnVWZlQ1VWc0bWxBUlA5M3FIcVp0QTBNaVZUbTdWcEdKdWFrUXRDdjJqQzhOU0ZvcmZSYVI1aWRLaDRybFJqdGtaV2tLTzd3WmlqUnlzSkR0aVBIZjVUUUpfZHJacmMtdE1jMlZDdFJHNlUwTEluc2c2cDdlbnR2cGZ0V3h1TFFJSHplSnVLQmRjQ1N1Z2VLeFE?oc=5",
+"google": true,
+"groupe": [
+[
+"«Nous n’avons pas de bouton d’arrêt» : les options limitées des démocrates pour empêcher une nouvelle attaque contre Cuba",
+"Le Figaro"
+],
+[
+"Cobalt, nickel, terres rares… Ces trésors du sous-sol cubain qui pourraient expliquer les ambitions de Donald Trump",
+"Le Point"
+],
+[
+"Frappes américaines à Cuba : condamnation du Conseil de sécurité de l’ONU, réouverture de l’espace aérien cubain… Les dernières infos",
+"Ouest-France"
+],
+[
+"De quels moyens militaires dispose réellement Cuba face aux frappes américaines ?",
+"franceinfo"
 ]
 ]
 },
@@ -818,8 +896,8 @@
 "Courrier picard"
 ],
 [
-"Monoprix visé par une cyberattaque",
-"Le Monde.fr"
+"Monoprix piraté : un vol de données des clients après une cyberattaque",
+"KultureGeek"
 ]
 ]
 },
@@ -896,32 +974,6 @@
 ]
 },
 {
-"titre": "DIRECT. Everton-Manchester City: Cherki et les Skyblues accrochés, suivez le match en live",
-"media": "RMC Sport",
-"zone": "",
-"date": 1798578275,
-"lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObzcwOTBiV0ZuX1hmSXpKbHNBLWQtaWZWOUlrd2dCcC00MlczY1RJWjFsUmhhY2VWR1N0MWZONWU5Y2xuQmFxMUFlV2NaS0w2SmVMV0ZOeFlpWkdhOVFFTWFRNk52WGNMbWJkXzhzcFM5a2xvWTlVRzF0eWxjOTdmS3Q0bHc4Z0dpbW5aOU81WmY2UEVwc3dHM2s0WmlyTlk4N3VMd2FXcy1sXzdnZzNLUUh2WWVTakplVDlVS2JCakNZTWJaY3gwNWhJRVhkR1pXMjlTWkJ4M2h0MFd3amNjSlQzY0EwMkhNbXp6V1hDdWFxa0xPT3RBek9UcTZPbmp4WkJMVHZqbkRvTFE4TG5CdG5RSUZrSmVGVlRwX2lIbW9qQQ?oc=5",
-"google": true,
-"groupe": [
-[
-"Everton 0-0 Manchester City, Premier League : Manchester City perd des points dans la course au titre",
-"L'Équipe"
-],
-[
-"\"Il est heureux, nous sommes heureux, il est prêt\" : Rulli, première réussie",
-"Eurosport"
-],
-[
-"Premier League : «C’est encore un déplacement dans un stade compliqué», Maresca méfiant avant le déplacement de Manchester City à Everton",
-"Le Figaro"
-],
-[
-"Angleterre : Manchester City freiné, Leeds au pied du podium",
-"France 24"
-]
-]
-},
-{
 "titre": "« Ce n’est pas ce que les supporters pensent » : Ibrahima Konaté revient sur son départ de Liverpool et sa dernière saison compliquée",
 "media": "Ouest-France",
 "zone": "F",
@@ -972,7 +1024,7 @@
 "Le Monde.fr"
 ],
 [
-"Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes au volant de sa voiture",
+"Neuf tirs, passager blessé… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes",
 "Le Figaro"
 ],
 [
@@ -1757,7 +1809,7 @@
 "google": true,
 "groupe": [
 [
-"Une fillette de 6 ans meurt après un grave accident de manège à La Grande-Motte",
+"\"Elle a chuté de la nacelle\": ce que l'on sait de la mort d'une fillette de 6 ans après un grave accident de manège à La Grande-Motte",
 "BFM"
 ],
 [
@@ -1765,8 +1817,8 @@
 "Le Parisien"
 ],
 [
-"Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte",
-"franceinfo"
+"La Grande-Motte : trois personnes mises en examen après la mort d'une fillette éjectée d'un manège",
+"Orange Actualités"
 ],
 [
 "Mort d’une fillette dans un manège à La Grande-Motte : trois personnes mises en examen, des interrogations sur la ceinture de sécurité",
@@ -3283,6 +3335,32 @@
 [
 "Scandale Theranos : que devient Elizabeth Holmes depuis sa condamnation à 11 ans de prison",
 "Les Echos"
+]
+]
+},
+{
+"titre": "Mort de Clint Eastwood : Sa fille Francesca dévoile la dernière photo qu’elle a prise de l'acteur",
+"media": "Télé-Loisirs",
+"zone": "",
+"date": 1798565400,
+"lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWWtlaXBSYzRpNUVSclphT0JEN0dJdEZ6WjJqQ21fakMzZ0E0ZlhYNDZlNl9mNUVMRDBESXpibFRmRGNlYmVTUW5zQy10b182TElfOWdtckdDY0N3bWd2OEdKQ2E4aEpwTlNUZGFmY3dSYkJaajI4eGdnckE3Q080Vk9fNlhqTVpSbXhlVGxCM0FSczY1emhFQVpaUTdpd2JUZExReVBEaFZOUnRRY3J0OFdlWVkzbGhzRkJaSTlTNG8zcFFobk04NFdMS0JCd0lxbjNsakl0LWtZd0U?oc=5",
+"google": true,
+"groupe": [
+[
+"Clint Eastwood, un dur au « cœur tendre » pour ses enfants",
+"20 Minutes"
+],
+[
+"\"Mon chuchotement lui a plu\" : il y a 27 ans, c'est ce comédien français que Clint Eastwood voulait à tout prix",
+"AlloCiné"
+],
+[
+"«On ne manquait jamais de me rappeler qu’il était un \"vieux papa”» : l’hommage vibrant de Morgan, la dernière fille de Clint Eastwood",
+"Madame Figaro"
+],
+[
+"Après la mort du réalisateur Eastwood, retour sur l'arrivée du rugby à Hollywood avec Invictus",
+"Rugbyrama"
 ]
 ]
 },
@@ -5183,6 +5261,10 @@
 [
 "L’éditorial. L’IA fait son cinéma",
 "Les Dernières Nouvelles d'Alsace"
+],
+[
+"« Les IA sont devenues dangereuses » : le cri d’alerte d’une chercheuse après le « mariage » d’agents d’OpenAI",
+"Le Point"
 ]
 ]
 },
@@ -6696,16 +6778,16 @@
 "Le Figaro"
 ],
 [
-"Stationnement : les automobilistes s'exposeront à 135 euros d'amende s'ils se garent sans respecter cette nouvelle obligation",
-"CNews"
-],
-[
 "Stationnements près des passages piétons: cette nouvelle règle vous coûtera cher dès le 1er janvier",
 "RMC"
 ],
 [
 "Stationnement : ces places de parking interdites dès le 1er janvier, attention à l'amende",
 "Orange Actualités"
+],
+[
+"Stationnement : les automobilistes s'exposeront à 135 euros d'amende s'ils se garent sans respecter cette nouvelle obligation",
+"CNews"
 ]
 ]
 },
@@ -7450,16 +7532,16 @@
 "Le Monde.fr"
 ],
 [
+"Un garçon de 11 ans devient le chef spirituel du bouddhisme mongol, susceptible d'irriter Pékin",
+"Le Figaro"
+],
+[
+"En Mongolie, un garçon de 11 ans intronisé nouveau chef spirituel bouddhiste",
+"RFI"
+],
+[
 "\"Puisse la Mongolie prospérer éternellement\": un garçon de 11 ans devient le chef spirituel du bouddhisme mongol, au risque d'irriter Pékin",
 "BFM"
-],
-[
-"La Chine exhorte la Mongolie à tenir compte de ses positions sur le dalaï-lama",
-"Zonebourse Suisse"
-],
-[
-"À 11 ans, il devient le nouveau chef spirituel de la Mongolie",
-"Euronews.com"
 ]
 ]
 },
@@ -8161,20 +8243,20 @@
 "google": true,
 "groupe": [
 [
-"Une première dans l'histoire du Vatican : le pape Léon XIV a désormais un chien de compagnie prénommé Max",
+"Max, un chiot au sein de la famille pontificale",
+"Vatican News"
+],
+[
+"Les adorables clichés de Max, le chow-chow du pape Léon XIV, gambadant au Vatican",
+"Paris Match"
+],
+[
+"\"Ce n'est pas vraiment le chien du pape\" : pourquoi Max, le chow-chow offert à Léon XIV, fait-il tant parler au Vatican ?",
 "RTL"
 ],
 [
-"Mais qui a offert un chow chow au pape Léon XIV ?",
-"Vanity Fair"
-],
-[
-"Un « cadeau anonyme pour Léon XIV » : qui est Max, le chiot blanc du Vatican qui affole les réseaux sociaux ?",
-"La Croix"
-],
-[
-"Max, un chiot au sein de la famille pontificale",
-"Vatican News"
+"Le pape Léon XIV a adopté Max, un chien chow-chow qui va vivre au Vatican",
+"20 Minutes"
 ]
 ]
 },
@@ -8197,12 +8279,12 @@
 "google": true,
 "groupe": [
 [
-"INFO BFMTV. Une église profanée dans les Côtes-d'Armor, trois personnes mises en fuite par des employés des pompes funèbres",
-"BFM"
-],
-[
 "Cierges disposés en cercle, nappe d'autel brûlée… Deux hommes interpellés après la profanation d'une église dans les Côtes-d'Armor",
 "Orange Actualités"
+],
+[
+"INFO BFMTV. Une église profanée dans les Côtes-d'Armor, trois personnes mises en fuite par des employés des pompes funèbres",
+"BFM"
 ],
 [
 "Côtes-d’Armor : deux hommes interpellés après la profanation d'une église et d’un cimetière",
@@ -9945,6 +10027,32 @@
 [
 "À La Rochelle, des tirs de mortiers et deux voitures incendiées dans la nuit du 24 décembre malgré l’arrêté préfectoral",
 "Angers Info"
+]
+]
+},
+{
+"titre": "À quelle heure et sur quelle chaîne voir les huitièmes de finale du Championnat du monde de fléchettes ?",
+"media": "L'Équipe",
+"zone": "",
+"date": 1798544700,
+"lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdV9Pc2UwenI3QXZwclFPNGFsSWJsSDJGQmN3SzlBc3pwLXlSU3FkeHNSSXhVLU5sem5RV1QtVDFoX3hDQjNSSk9GbWJQM0xWbHRUSEt2ME9kYUR6ZElWYVRFTHR6RDZNVVVCcUlaUjBmeW5hY1Vzdi0ycmNxTnpkT1I3OXJleTV1OV9MS1lXeGhKdTc2ZER6QjhqY1ZWY0g1ME4tcEY4R0tyT0RhUXl4bGNIZkR3LXJkRXJxa1VleG9QckNGSzB2WnFzMXc4ZDQ4dE1uUUlpelQyNW0xZFlVcnBoZ25Vdmtrd3Nn?oc=5",
+"google": true,
+"groupe": [
+[
+"DIRECT. Championnat du monde PDC : 3e et 4e tours, session du soir",
+"L'Équipe"
+],
+[
+"Fin de parcours pour Beau Greaves, stoppée en 8es de finale du Championnat du monde par Rob Cross",
+"L'Équipe"
+],
+[
+"Cinq choses à savoir sur Beau Greaves, pionnière et révélation des Mondiaux de fléchettes",
+"Ouest-France"
+],
+[
+"Qui est Beau Greaves, cette joueuse britannique de 22 ans entrée dans l'histoire des Mondiaux de fléchettes ?",
+"RTL"
 ]
 ]
 },
@@ -11788,20 +11896,20 @@
 "google": true,
 "groupe": [
 [
-"Un avion Air France reliant Paris à Miami inspecté après son atterrissage en raison d’une « menace » potentielle",
-"Ouest-France"
-],
-[
 "Un vol Air France reliant Paris à Miami immobilisé après une menace anonyme",
 "20 Minutes"
 ],
 [
-"États-Unis : Un Boeing 777 d'Air France reliant Paris à Miami immobilisé à son arrivée après une « menace potentielle",
-"Yahoo Actualités"
+"Un avion Air France reliant Paris à Miami inspecté après son atterrissage en raison d’une « menace » potentielle",
+"Ouest-France"
 ],
 [
-"Alerte sur un vol Air France reliant Paris à Miami : l'avion escorté par des F-16 et les passagers évacués",
-"Actu.fr"
+"Menace à bord d'un vol Air France Paris-Miami : un important dispositif de sécurité déployé à l'arrivée",
+"La Libre.be"
+],
+[
+"États-Unis : Un Boeing 777 d'Air France reliant Paris à Miami immobilisé à son arrivée après une « menace potentielle",
+"Yahoo Actualités"
 ]
 ]
 },
@@ -12142,12 +12250,12 @@
 "BFM"
 ],
 [
-"Après le décès de Madeleine Dellamonica à 114 ans, qui sont désormais le doyen et la doyenne des Français ?",
-"20 Minutes"
-],
-[
 "La doyenne connue des Français, Madeleine Dellamonica, est morte à 114 ans",
 "franceinfo"
+],
+[
+"Mort de la doyenne des Français à 114 ans : les conseils d’un gériatre pour vivre plus longtemps en bonne santé",
+"La Montagne"
 ]
 ]
 },
@@ -13229,8 +13337,8 @@
 "Le Figaro"
 ],
 [
-"Libéré après une erreur de juges, un important narcotrafiquant en fuite",
-"Orange Actualités"
+"Libéré de la prison de Condé-sur-Sarthe après une erreur judiciaire, l’un des plus gros narcotrafiquants français est désormais introuvable",
+"Ouest-France"
 ]
 ]
 },
@@ -15976,13 +16084,13 @@
 "google": true
 },
 {
-"titre": "EN DIRECT Attaque contre Cuba : La Havane dénonce un « acte criminel » et accuse Washington de préparer une « guerre insensée »…",
+"titre": "Attaque contre Cuba : La Havane dénonce un « acte criminel » et accuse Washington de préparer une « guerre insensée »",
 "media": "20 Minutes",
 "zone": "",
 "date": 1798524709,
 "lien": "https://www.20minutes.fr/monde/etats-unis/4272491-20261229-direct-attaque-contre-cuba-reunion-conseil-securite-mardi-agression-injustifiee-inacceptable-havane?at_medium=display&at_campaign=149",
 "google": false,
-"desc": "Suivez avec nous les dernières informations concernant l’offensive américaine contre l’île de Cuba en ce mardi 29 décembre 2026",
+"desc": "Revivez avec nous les dernières informations concernant l’offensive américaine contre l’île de Cuba en ce mardi 29 décembre 2026",
 "img": "https://img.20mn.fr/6ThGcxN4TNOsJLTUg1VB1Ck/1200x768_l-ambassadeur-de-cuba-aupres-des-nations-unies-ernesto-soberon-guzman-prend-la-parole-lors-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies-au-siege-des-nations-unies-le-mardi-29-decembre-2026-photo-ap-heather-khalifa-ndb123-26363619514567-2612291814"
 },
 {
@@ -18787,7 +18895,7 @@
 "guadeloupe.franceantilles.fr"
 ],
 [
-"Carnaval 2027 : le calendrier des parades en Guadeloupe",
+"Carnaval Guadeloupe 2027 : dates et lieux des parades",
 "Guadeloupe Actu"
 ],
 [
@@ -19527,12 +19635,12 @@
 "Le Parisien"
 ],
 [
-"Dans le pays de Lorient, vos coquilles d’huîtres, réduites en poudre, sont utiles dans la construction, la cosmétologie",
-"Ouest-France"
-],
-[
 "Bègles : après les fêtes, comment recycler ses coquilles de fruits de mer et son sapin ?",
 "Sud Ouest"
+],
+[
+"Dans le pays de Lorient, vos coquilles d’huîtres, réduites en poudre, sont utiles dans la construction, la cosmétologie",
+"Ouest-France"
 ],
 [
 "À Lanester, on peut déposer ses coquilles d’huîtres jusqu’au 4 janvier 2027",
@@ -20071,6 +20179,14 @@
 "zone": "F",
 "date": 1798476300,
 "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUF9jSVdzWFVabWZva0w1UHdPY2RWczR6NDRNTk9ESHFrOGZKaVd0dUNYZTJRMzFPTW41MG1sWEpWeVU4NEdJeUQ3cHVrbVNqMjVYWkJwbVNyZnNKbUZOS0JZdnNEMHVQZTFzQUZGNjh5SVBpOEtjdHRSQUVhVU5GVWFCSHNzYl9MWnM0bjZMMlo4X1I1WHl2NUk5WnlJMFp2NkRTLWRlbTl4aHhWdG1hSFFnaC1ZZlhTWENwamRJMG1YUnlVZDc3Uno5U2RwWV9iWWlYX1g4WG50MXAxSkpBa3VEMERRdS1UVGhPdFowQU80OTFUWkVHcUpLREZVUQ?oc=5",
+"google": true
+},
+{
+"titre": "Ils s’appelaient père Yves et père André : qui étaient les deux prêtres décédés dans un accident près de Limoges",
+"media": "Le Populaire du Centre",
+"zone": "F",
+"date": 1798476300,
+"lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaUJfOVpRZkdKSE9ocW92dHF3eHBPNW84MWVSMk9QSUd1b2ZJcGNvOTg0TjBFcHhjWWN5WTJ3MlZrRzNkVlRDSkROOEFLdlg1RFVsbHpxTmI4aE0xUzM4dEV6aWg5LTRSUmxXZS1wNXY5T0ttbGtMTXBIR3BtZlB1SlBMT25feEE5R3RGSkFjYXJGQUZkVTNyU25nd3o5U1I3dkJwRDRleDBPUUlIQ2hrQnFEZFpMcExjSndDTng4N1dsZ3hGczg0REIzQ1I2Y0xWRnYyNDFLcE50ZWs2M2VnU2RfQlVGbVJjbnFnZEVwaGZfVHBLWndlX041WEJoV0Zx?oc=5",
 "google": true
 },
 {
@@ -20955,7 +21071,7 @@
 "google": true
 },
 {
-"titre": "Jusqu'à 70% de l'économie cubaine sous son contrôle: comment l'armée a fait main basse sur les richesses de l'île et bâti un empire financier de près de 18 milliards de dollars dans le viseur de Washington",
+"titre": "Jusqu'à 70% de l’économie cubaine sous son contrôle: comment l’armée a fait main basse sur les richesses de l’île et bâti un empire financier de près de 18 milliards de dollars dans le viseur de Washington",
 "media": "BFM",
 "zone": "I",
 "date": 1798472846,
@@ -25628,14 +25744,6 @@
 "zone": "T",
 "date": 1798347841,
 "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdE5rS2VJTFQtdnlNVENjNk5qeFhTMzFQbzBTUlhSWHdqOUpkbndtTDJCUk5tZEhTZEk1R3V1cEtJWE9OeU5xcDZPU2txWUZRWmd2RGdnbTAwUmtSQjFGcUVLUHpxcUJOaVotRVlyOVpyZDY0WFdSenlOaUpBMFN2WlR5eGVocGZWcmFsc0o0Y2NvTTN0aFk4VEtNYlFtSWJwZW4xWUJmbVIwWGtzRy00WkhXQTNMcXFTUnF2V25PS3NBTFZPeUlBMjNtMTRTUk5oYWpvVUFtNDI3NzJpci03QmptNS1uZlFMbmc?oc=5",
-"google": true
-},
-{
-"titre": "Insee : L’Occitanie, 4e région la plus peuplée, Toulouse 3e en France, Montpellier veut les imiter",
-"media": "Dis-Leur!",
-"zone": "T",
-"date": 1798329625,
-"lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjJ3RTFnTDRXZEZQN3ZxcmRINExzVGlta1BkNUp6dGotWHNuNFdCWHpCZHFRVTNuaGJoYjZPMXozRldDcmdjUllaZ2R4Y1pfUTNKWmpVbDd0Y2YteE9uQVlTejVaVUdicG1EMl93ajhkOXBVcUVYSE1VdDRXNE41TDRwcDVZWkxfdGhzUVNOVnVZMkRDRU5jWXVxUXRURFdaVWEwV2RaSEV2eWoxRmJOag?oc=5",
 "google": true
 }
 ]
