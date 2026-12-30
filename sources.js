@@ -4,6 +4,10 @@ const SOURCES=[
 "20minutes.fr"
 ],
 [
+"actu-locale.fr",
+"actu-locale.fr"
+],
+[
 "Actu.fr",
 "actu.fr"
 ],
@@ -148,6 +152,10 @@ const SOURCES=[
 "idnfinancials.com"
 ],
 [
+"L'Indépendant",
+"lindependant.fr"
+],
+[
 "info.gouv.fr",
 "info.gouv.fr"
 ],
@@ -170,6 +178,10 @@ const SOURCES=[
 [
 "laclepublique.fr",
 "laclepublique.fr"
+],
+[
+"lecourrier.vn",
+"lecourrier.vn"
 ],
 [
 "Libnanews",
@@ -266,6 +278,14 @@ const SOURCES=[
 [
 "putsch.media",
 "putsch.media"
+],
+[
+"Le Quotidien du Médecin",
+"lequotidiendumedecin.fr"
+],
+[
+"Radio Totem",
+"radiototem.net"
 ],
 [
 "RFI",

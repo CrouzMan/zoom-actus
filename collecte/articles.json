@@ -1,6 +1,56 @@
 {
-"date": 1798648425,
+"date": 1798648640,
 "articles": [
+{
+"titre": "Iran : la télévision d’État accuse Israël d’avoir assassiné un scientifique, dans une explosion de voiture près de Téhéran",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798648577,
+"lien": "https://www.ouest-france.fr/monde/iran/iran-la-television-detat-accuse-israel-davoir-assassine-un-scientifique-dans-une-explosion-de-voiture-pres-de-teheran-ba30f8c2-0457-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Ce mercredi 30 décembre, la télévision d’État iranienne a accusé Israël d’être à l’origine il y a dix jours, de l’assassinat, près de Téhéran, d’une personne présentée comme un scientifique lié à la force paramilitaire du Bassidj, dans l’explosion d’une voiture. Israël n’a pas revendiqué son implication.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyM2JjOTZkOTE4YmVjMTkyNDViYjA1ODhlY2U1YzE0NTc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=87a9f692f38ad30cdf1756cce2199448a16bff9d536ebc348e0a17ba987422de"
+},
+{
+"titre": "Tempête Eric : rafales jusqu’à 130 km/h, « intensités pluvieuses »… À quoi s’attendre pour le Nouvel an ?",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798648466,
+"lien": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-rafales-jusqua-130-km-h-intensites-pluvieuses-a-quoi-sattendre-pour-le-nouvel-an-3661b9b2-045e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Météo France prévoit pour cette première tempête de l’année 2027 des rafales atteignant 100 à 120 km/h sur les côtes, voire 130 km/h, notamment entre la Bretagne et le Cotentin, ainsi que des cumuls de pluie de l’ordre de 10 à 20 mm, et jusqu’à 40 à 60 mm dans certains endroits.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk4MGU0MTQ2Zjk5NTk0MjM2YjU4M2JmNDM2OGQyNWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=02bf89111465a4aa7821aeedcd0afac5b6e054f7c0c32f6a1663eca448aca7d7"
+},
+{
+"titre": "Qui est le vrai gagnant de la guerre menée par la Russie ? L’essayiste Iegor Gran livre une réponse incisive et argumentée",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798648419,
+"lien": "https://www.ouest-france.fr/culture/livres/lire-magazine/qui-est-le-vrai-gagnant-de-la-guerre-menee-par-la-russie-lessayiste-iegor-gran-livre-une-reponse-incisive-et-argumentee-dc7a86f4-046c-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Dans un essai incisif, Iegor Gran démonte les ressorts d’une guerre qui profite d’abord au maître du Kremlin.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmQwMmQ5NzkyYzE4NWZlMzQyNjg1MmFlN2UwZDdmYzY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6d2478163dd36cba521a2b63a156bd7d68d4dc582573558b3f587ab79d287e04"
+},
+{
+"titre": "Libération par erreur d'un narcotrafiquant désormais en fuite: Gérald Darmanin estime que c'est aux magistrats \"qu'il revient de s'exprimer sur cette affaire\"",
+"media": "BFM",
+"zone": "",
+"date": 1798648399,
+"lien": "https://www.bfmtv.com/police-justice/video-liberation-par-erreur-d-un-narcotrafiquant-desormais-en-fuite-gerald-darmanin-estime-que-c-est-aux-magistrats-qu-il-revient-de-s-exprimer-sur-cette-affaire_VN-202612300399.html",
+"google": false,
+"desc": "Le narcotrafiquant Mouez Kattoursi, libéré de prison à la faveur d'une erreur, et assigné à résidence dans l'attente de son procès en appel, s'est volatilisé depuis le 24 décembre. Un mandat d'arrêt a été émis à son encontre. Le ministre de la Justice s'est exprimé dans un communiqué de presse ce 30 décembres sur ces faits qu'il juge \"incompréhensibles\".",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UpVIJAysH0udQ3BhPj5CZcj8xMk=/0x0:1280x720/800x0/images/Liberation-par-erreur-d-un-narcotrafiquant-desormais-en-fuite-Gerald-Darmanin-estime-que-c-est-aux-magistrats-qu-il-revient-de-s-exprimer-sur-cette-affaire-2408806.jpg"
+},
+{
+"titre": "DIRECT. Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
+"media": "franceinfo",
+"zone": "I",
+"date": 1798648366,
+"lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D",
+"google": false,
+"desc": "Moscou a annoncé la tenue de ces nouvelles discussions à la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine qui a duré une quarantaine de minutes.",
+"img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
+},
 {
 "titre": "La question du jour. Les gros clients qualifiés de « vaches à lait » par le DG de Kering : les prix du luxe vous paraissent-ils abusifs ?",
 "media": "Ouest-France",
@@ -60,7 +110,7 @@
 "TF1 Info"
 ],
 [
-"DIRECT. Guerre en Ukraine : de nouvelles frappes meurtrières, Trump dit avoir « la forte impression » que Poutine veut « la paix »",
+"DIRECT. Guerre en Ukraine : Donald Trump dit avoir « fortement l’impression » que Vladimir Poutine veut « la paix »",
 "Ouest-France"
 ]
 ]
@@ -96,16 +146,6 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZDMxNTlkMTc2ODJiM2NlZjc2YTc1OTdkOGRmYjRlYWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=aa2c841e31a200b38127eea7aebec071e771ff8c92fddaf5ac2fb02305ecbf5c"
 },
 {
-"titre": "DIRECT. Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
-"media": "franceinfo",
-"zone": "I",
-"date": 1798648041,
-"lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D",
-"google": false,
-"desc": "Moscou a annoncé la tenue de ces nouvelles discussions à la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine qui a duré une quarantaine de minutes.",
-"img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
-},
-{
 "titre": "Guerre en Iran: au moins 400 civils tués par des frappes israéliennes, selon le New York Times",
 "media": "BFM",
 "zone": "",
@@ -114,6 +154,16 @@
 "google": false,
 "desc": "Une enquête du « New York Times », publiée ce mercredi 30 décembre, révèle qu'Israël a mené des frappes ayant coûté la vie à 400 civils iraniens, en affirmant cibler des responsables militaires et des bâtiments stratégiques. Pendant neuf mois, les journalistes ont recoupé des images satellites, des vidéos et des témoignages de familles pour identifier les victimes. Depuis le début de la guerre en ",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bQr_a2WLwCaIGQJTdieJ_lnlnFE=/0x0:1280x720/800x0/images/Guerre-en-Iran-au-moins-400-civils-tues-par-des-frappes-israeliennes-selon-le-New-York-Times-2408804.jpg"
+},
+{
+"titre": "L’Équateur est submergé par El Niño, et “le pire est à venir”",
+"media": "Courrier international",
+"zone": "I",
+"date": 1798647964,
+"lien": "https://www.courrierinternational.com/article/climat-l-equateur-est-submerge-par-el-nino-et-le-pire-est-a-venir_298851",
+"google": false,
+"desc": "En Équateur, les glissements de terrain et les inondations ont déjà causé la mort de 111 morts en quatre mois. Les experts préviennent que le pire reste à venir, avec un phénomène climatique El Niño particulièrement intense cette année. La presse locale critique, quant à elle, le manque de prévoyance des autorités.",
+"img": "https://focus.courrierinternational.com/2026/12/27/0/0/6500/4335/644/0/60/0/434ae8f_ftp-1-zjyvxgdun85z-2026-12-27t205035z-467339952-rc2hgpatiwbp-rtrmadp-3-ecuador-landslides.JPG"
 },
 {
 "titre": "Chez LVMH, «nous respectons et nous aimons nos clients», assure Antoine Arnault après les propos du patron de Kering",
@@ -231,16 +281,6 @@
 "google": false,
 "desc": "Deux jours après les frappes américaines sur des sites militaro-industriels en zone portuaire à La Havane, le président de Cuba a assuré que les drones cubains n'ont représenté une menace \"à aucun moment\".",
 "img": "https://www.franceinfo.fr/pictures/pxXkZd3bL_e0Kx1bS2rSj_UpA8Q/0x179:4647x2793/432x243/filters:format(jpg)/2026/12/28/6b32d13ff1395737615783.jpg"
-},
-{
-"titre": "Tempête Eric : rafales jusqu’à 130 km/h, « intensités pluvieuses »… À quoi s’attendre pour le Nouvel an ?",
-"media": "Ouest-France",
-"zone": "F",
-"date": 1798647375,
-"lien": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-rafales-jusqua-130-km-h-intensites-pluvieuses-a-quoi-sattendre-pour-le-nouvel-an-3661b9b2-045e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-"google": false,
-"desc": "Météo France prévoit pour cette première tempête de l’année 2027 des rafales atteignant 100 à 120 km/h sur les côtes, voire 130 km/h, notamment entre la Bretagne et le Cotentin, ainsi que des cumuls de pluie de l’ordre de 10 à 20 mm, et jusqu’à 40 à 60 mm dans certains endroits.",
-"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk4MGU0MTQ2Zjk5NTk0MjM2YjU4M2JmNDM2OGQyNWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=02bf89111465a4aa7821aeedcd0afac5b6e054f7c0c32f6a1663eca448aca7d7"
 },
 {
 "titre": "EN DIRECT - Frappes à Cuba : Poutine a évoqué les attaques américaines lors de son échange téléphonique avec Trump",
@@ -998,16 +1038,16 @@
 "Le Figaro"
 ],
 [
-"\"Je suis allé trop loin\" : Luca de Meo, directeur général du groupe de luxe Kering, s'excuse après avoir qualifié ses plus gros clients de \"fous\"",
-"franceinfo"
+"Le Cac 40 reste au point mort pendant que le Stoxx 600 s'offre un plus haut, Kering accentue sa chute annuelle",
+"Investir Les Echos"
 ],
 [
 "Connu pour son franc-parler, Luca de Meo fait amende honorable après ses propos polémiques sur les clients de Gucci",
 "Le Figaro"
 ],
 [
-"Kering, la maladie de la vache à fuites",
-"Les Echos"
+"La question du jour. Les gros clients qualifiés de « vaches à lait » par le DG de Kering : les prix du luxe vous paraissent-ils abusifs ?",
+"Ouest-France"
 ]
 ]
 },
@@ -1707,6 +1747,14 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OPdjHYjJUTuYnPhHie63H_2-GU8=/0x0:1280x720/800x0/images/Etats-Unis-le-nouveau-bebe-hippopotame-pygmee-du-zoo-de-Metro-Richmond-a-fait-sa-premiere-apparition-publique-2408758.jpg"
 },
 {
+"titre": "DIRECT. Guerre en Ukraine : Moscou va déployer 4 000 soldats supplémentaires dans son exclave de Kaliningrad, selon un général de l’Otan",
+"media": "Ouest-France",
+"zone": "I",
+"date": 1798640650,
+"lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWks2MFBDeVJITVBfMGhjZGR5dnRIYW4xd3hUcHVpcGR6QWp3Wm1FSWs3RXM3MklrT2Zab1JJUVZPbXg2Q09MYVliT2JSaHdIeE1IVERoQ3NjUnZuMkd2ZmNudUs4SE40Vk5HRXd5TjFDejNrOWNmSVRwWk1LVzZQLWtlVWNRMHBqdFZSWmJwZHgyZEdNUUdreXR1Wi1QRGNqeEhTTF92M1R3T1l3VURZWlpfQU5TZ3R5RTRaM2hBZE5hWnR3T3g2NTd0Ui1ZNENmMHV2VVV3Z0JqZGZHM0JmOGFnR2NwbUVyT09FUjNVMUtwdnNwMWpKbVNUT3VzeVh6VzNZeUZiNXZHOG9hREVyQw?oc=5",
+"google": true
+},
+{
 "titre": "La tempête Éric va toucher la France, des rafales de vent jusqu'à 130km/h localement attendues",
 "media": "BFM",
 "zone": "",
@@ -2033,16 +2081,16 @@
 "Le Monde.fr"
 ],
 [
-"Cyberattaque : le parquet ouvre une enquête après le piratage des sites de l’Assemblée nationale",
-"Le Parisien"
-],
-[
-"Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
-"Le Figaro"
+"Cyberattaques : Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
+"20 Minutes"
 ],
 [
 "Le site Internet de l'Assemblée nationale victime d'une cyberattaque, une enquête a été ouverte",
 "LCP-Assemblée nationale"
+],
+[
+"Cyberattaque : le parquet ouvre une enquête après le piratage des sites de l’Assemblée nationale",
+"Le Parisien"
 ]
 ]
 },
@@ -2593,8 +2641,8 @@
 "Le Point"
 ],
 [
-"Présidentielle 2027 : septennat, syndicat de la Magistrature, démission... les grandes annonces de David Lisnard",
-"Orange Actualités"
+"Lisnard démissionnerait s’il est élu à l’Élysée mais perd les législatives",
+"20 Minutes"
 ],
 [
 "Guerre numérique et astroturfing : plongée dans la campagne en ligne de David Lisnard",
@@ -2625,6 +2673,32 @@
 "google": false,
 "desc": "Dans une enquête publiée mercredi 30 décembre, le « New York Times » démontre comment Israël a délibérément tué 400 civils iraniens sous prétexte de viser des haut gradés de l’armée et des commissariats. Pendant des mois, Tel-Aviv a multiplié les bombardements sur des résidences en pleine nuit, dans des rues bondées et dans des zones commerciales.",
 "img": "https://www.humanite.fr/wp-content/uploads/2026/12/REA11677668_pr-2.jpg?w=1200"
+},
+{
+"titre": "Alain Jérôme, figure emblématique de l'émission \"Les Dossiers de l'écran\", est mort à 90 ans",
+"media": "franceinfo",
+"zone": "",
+"date": 1798637471,
+"lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOanVxQWp2cE5DNklzdE8zZGFpOFVSRXpKSUUzNWZZVVVueGhmdjNQcEdOT1ZMT0xaWEN4TkNCOHdDaUltMWhlSGh5X2RfWkxzNk93RWFabl9CSXhfRmJ4WDdhUUpmZmxMaDh2QjhuUHlyVUtwSjdoVXo2QlJRLVZzZEVLd2tIRktLcWxhWHhENmYyNklwMUk2Si1oZXNqYldZbUlXUFB4U1g0c3c0b3RFa2RFMUdnRTM5a0FJUVdNZ1ZyLVJ4cDJUc0JpTC00R3NiU01QQ043VVZEXzkxQm9QVw?oc=5",
+"google": true,
+"groupe": [
+[
+"Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
+"Le Monde.fr"
+],
+[
+"Disparition. Alain Jérôme, présentateur des Dossiers de l'écran, est mort à l'âge de 90 ans",
+"Le Dauphiné Libéré"
+],
+[
+"L'animateur Alain Jérôme, qui pouvait réunir 19 millions de téléspectateurs, s'est éteint à 90 ans : l’un de ses 5 enfants précise les circonstances",
+"Purepeople"
+],
+[
+"Mort d'Alain Jérôme, figure emblématique de l'émission \"Les Dossiers de l'écran\"",
+"BFM"
+]
+]
 },
 {
 "titre": "REPORTAGE. \"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane",
@@ -2701,6 +2775,32 @@
 "google": false,
 "desc": "Près de deux ans après l’adoption d’une loi portée par les députés communistes, l’arrêté fixant les modalités de prise en charge intégrale de la dermopigmentation mammaire par l’Assurance maladie a été publié ce mercredi 30 décembre.",
 "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p5-Bonne-nouvelle_JEU-edited.jpg?w=1200"
+},
+{
+"titre": "EN DIRECT, guerre en Ukraine : la Russie a envoyé plus de 50 missiles, dont 15 missiles balistiques, annonce Volodymyr Zelensky",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798637162,
+"lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOME9kZXlGU1R0eDhoYjFkT2xnRjZLcFlpRjdQOVI2UmFuMWJMS2E5RHExNjhwcUxVMTlvZnJqdUgyS01md0k3X0xKc2l4bzVFZHpaOFVCNWVVaWRGSmw3cUIzSUdLT1d1cUFFZEZwaXJXM3g0SnkxUWpvMld6OGp4UTB3Vm9Rc3lHczdzNmZxYXN1N2tJZFJPR2dhQlFaQjhfZC1VeWZZaFg0dmNPVlBFNnA3NVVCVVk2TWFPSjdUN0pFeDlXUjJ0UE1CLXFKNDlSNlFidmZQT1UtSXlBVVJIb2ZOMlowQ1NKa0JGN1oybjJPam9nUTNOQU5SVEpIa2pqNi1CYU05SDZUOVFUMk9MR2oxb2hvS2FoT0l5MQ?oc=5",
+"google": true,
+"groupe": [
+[
+"Trois trêves de la Russie avec l’Ukraine… pour mieux faire la guerre",
+"l'Opinion"
+],
+[
+"Une frappe ukrainienne dans la région de Koursk en Russie fait dix morts et 27 blessés",
+"BFM"
+],
+[
+"EN DIRECT Guerre en Ukraine : Un échange de 350 prisonniers dans chaque camp a eu lieu, selon la Russie...",
+"20 Minutes"
+],
+[
+"« C’est un génocide énergétique » : d’Odessa à Dnipro, avec les sauveteurs du réseau électrique ukrainien visé par Moscou",
+"Le Figaro"
+]
+]
 },
 {
 "titre": "Bombardements américains à Cuba : les démocrates comptent mettre la pression sur Donald Trump au Congrès",
@@ -3324,32 +3424,6 @@
 "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p17-The-last-pickpocket-in-.jpg?w=1200"
 },
 {
-"titre": "EN DIRECT, guerre en Ukraine : la Russie a envoyé plus de 50 missiles, dont 15 missiles balistiques, annonce Volodymyr Zelensky",
-"media": "Le Monde.fr",
-"zone": "I",
-"date": 1798634363,
-"lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOME9kZXlGU1R0eDhoYjFkT2xnRjZLcFlpRjdQOVI2UmFuMWJMS2E5RHExNjhwcUxVMTlvZnJqdUgyS01md0k3X0xKc2l4bzVFZHpaOFVCNWVVaWRGSmw3cUIzSUdLT1d1cUFFZEZwaXJXM3g0SnkxUWpvMld6OGp4UTB3Vm9Rc3lHczdzNmZxYXN1N2tJZFJPR2dhQlFaQjhfZC1VeWZZaFg0dmNPVlBFNnA3NVVCVVk2TWFPSjdUN0pFeDlXUjJ0UE1CLXFKNDlSNlFidmZQT1UtSXlBVVJIb2ZOMlowQ1NKa0JGN1oybjJPam9nUTNOQU5SVEpIa2pqNi1CYU05SDZUOVFUMk9MR2oxb2hvS2FoT0l5MQ?oc=5",
-"google": true,
-"groupe": [
-[
-"« Tout le monde a peur, mais nous devons le faire » : d’Odessa à Dnipro, avec les sauveteurs du réseau électrique ukrainien visé par Moscou",
-"Le Figaro"
-],
-[
-"Une frappe ukrainienne dans la région de Koursk en Russie fait dix morts et 27 blessés",
-"BFM"
-],
-[
-"Guerre en Ukraine : des frappes ukrainiennes font au moins 10 morts et 27 blessés en Russie",
-"Ouest-France"
-],
-[
-"EN DIRECT Guerre en Ukraine : Moscou aurait lancé plus de 50 missiles, Zelensky redoute « d'autres attaques »...",
-"20 Minutes"
-]
-]
-},
-{
 "titre": "L’archevêque de Rabat, le cardinal Cristobal Lopez Romero, démissionne après des accusations de violences sexuelles",
 "media": "Le Monde",
 "zone": "F",
@@ -3582,8 +3656,8 @@
 "Actu.fr"
 ],
 [
-"Avis de tempête pour le Nouvel An : à quoi s'attendre en Auvergne-Rhône-Alpes ?",
-"Radio SCOOP"
+"Tempête Éric pour le Nouvel An : vent violent, fortes pluies et neige, quelles sont les régions les plus touchées ?",
+"RTL"
 ]
 ]
 },
@@ -3995,6 +4069,14 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/DKnWgniHBdQzrebprBZqSfPO3bk=/0x0:1280x720/800x0/images/Clint-Eastwood-2408702.jpg"
 },
 {
+"titre": "Visite guidée \"Regard sur l'Art Contemporain\"",
+"media": "Toulouse Mairie Métropole, site officiel.",
+"zone": "T",
+"date": 1798631239,
+"lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM2wxbHdEN1NVTWhMdDdDV2Q3VlE4Wk9RYmVfYUZPbWxjSW1fU1BLdlY2ZUdHUTgxdVlIU3BSbzg5X0ZJUXQ0RWM4MUVRMTNOVGpkOW9OdHpxeEY2dnZNVm5vVU9NelpsbWNEOEtsaTlUWXV2NldFaFY0TUJ4bG42TU1WUVlkZzM0TXc?oc=5",
+"google": true
+},
+{
 "titre": "\"Ils ont pris du retard, on essaie de le pallier\" : la FCPE d'Ivry-sur-Seine organise des séances de soutien scolaire à destination des lycéens",
 "media": "franceinfo",
 "zone": "F",
@@ -4222,16 +4304,16 @@
 "L'Équipe"
 ],
 [
-"Mercato: qui est Kenan Yildiz, le prodige turc de la Juventus dont le profil plait au PSG",
-"RMC Sport"
+"Mercato PSG : pourquoi la piste menant à Kenan Yildiz (Juventus) paraît surprenante au vu de l'objectif du triplé en Ligue des champions ?",
+"RTL"
 ],
 [
 "Formé au Bayern, première grosse blessure, fan de Del Piero… 5 choses à savoir sur Kenan Yildiz, l’ailier de la Juventus dans le viseur du PSG",
 "Le Figaro"
 ],
 [
-"Mercato : Le PSG se lance sur la pépite turque de la Juve Kenan Yildiz pour remplacer Doué et Kvara",
-"20 Minutes"
+"Mercato: qui est Kenan Yildiz, le prodige turc de la Juventus dont le profil plait au PSG",
+"RMC Sport"
 ]
 ]
 },
@@ -4347,16 +4429,16 @@
 "franceinfo"
 ],
 [
-"Alpes-Maritimes. Qui était Joseph Menconi, figure du grand banditisme corse, abattu dans la rue à Cannes ?",
-"Le Dauphiné Libéré"
-],
-[
-"Un suspect interpellé après l’assassinat de José Menconi, figure du banditisme et « Roi de l’évasion », à Cannes, en plein centre-ville",
-"Le Monde.fr"
+"Un assassinat à visage découvert: une figure du grand banditisme corse abattue au cœur de Cannes",
+"RMC"
 ],
 [
 "Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse",
 "Le Figaro"
+],
+[
+"Attaque à Saint-Laurent, perquisition à Gassin, maison à Saint-Tropez... Joseph Menconi : un parcours qui passe par le Var et les Alpes-Maritimes",
+"Nice-Matin"
 ]
 ]
 },
@@ -6607,8 +6689,8 @@
 "Les Echos"
 ],
 [
-"Comment la cession par la Turquie de ses systèmes de défense russes S-400 pourrait redéfinir ses relations ave",
-"Boursorama"
+"La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
+"France 24"
 ]
 ]
 },
@@ -8481,6 +8563,32 @@
 "img": "https://images.ladepeche.fr/api/v1/images/view/6b33c13b278f3c867d0deb3e/standard/image.jpg?v=1"
 },
 {
+"titre": "REPORTAGE. Vingt ans après l’exécution de Saddam Hussein, les Irakiens se réapproprient les palais du dictateur",
+"media": "Ouest-France",
+"zone": "I",
+"date": 1798612228,
+"lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc2w1RDItN1hpcUJ3WkN6ZjlmRVY4dVZRSVNTTHZBanJRLTlhd2dQVDIxdHFXRGgzbkJpX1VUYmpjSjdBTXNJQ0M1RVZEMWZsNjRQWVc4Z2VGYlJZeXI1bDFlNTlHMllWU3REdWpvRWFPbjNFanUzNDVYZW9QekJmM0xqTW8zeC1QNU5QbUVJVWJiWnBUTloyM3FMM3FnOG1SWG8wVUpxeExwbGZZMkN0RmVaTXQwVUNqeDhFdEVCZVI1RzRyLV9BVTQ1YVdUVlZDWm5NRXFsT1RSQkpBY1AwbmtUa0lYSDBuVnZTaDlsbl9aQlpqWFRHYVp3NTctS1FIdDVlVS1EZ2phUUw2X2pFVmtR?oc=5",
+"google": true,
+"groupe": [
+[
+"Irak: Saddam Hussein, l'ami des grandes puissances devenu l'ennemi à abattre",
+"RFI"
+],
+[
+"ENTRETIEN. « La démocratie existe, mais elle est corrompue » : vingt ans après la mort de Saddam Hussein, les illusions perdues de l’Irak",
+"maville.com"
+],
+[
+"20 ans après la pendaison de Saddam Hussein, où en est l'Irak ?",
+"CNews"
+],
+[
+"Irak : la guerre d’influence que se livrent Washington et Téhéran pour contrôler Bagdad",
+"lejdd.fr"
+]
+]
+},
+{
 "titre": "Avec « Les Cœurs affamés », Nanni Moretti filme l’amour et le temps qui passe",
 "media": "La Croix",
 "zone": "",
@@ -8853,6 +8961,16 @@
 "date": 1798610708,
 "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPQTItazBlNVJ3Q3FCNUtLR25IdzBiRTJLRkJyc3laUEM1V1JrTEgzeUxkV2ZueTlsY3RYaE4tUE9ldkFDYU9EaG1abHpPdFlxaDBIUjRZMm9uVllyeGJzWk9sU21jeU9mc3JaajVoWXhRWnRQMmxmbEU1VHNaZjllZEhHSk9rdF9WWWZPZ2xtb19TeC01am9TM0p6ZFhLNkNJTGh0bFBZQlJIQkRubzNQYTFpcFc2QzdKLTlzN2pveDJ0a3BrOGVMWG5lYlk0RDNZYjN0b1B1VkhVRHpuTmkxeXhFRmxGTmpCeTVaYzhNYUVWSmZJVy1fNjJzRk93ZmpnVURZcGdpMHpsWEFxUktkdWlzNFZBbXE3VFBtQXhybw?oc=5",
 "google": true
+},
+{
+"titre": "Numéros de parcelles, locaux, noms: plus de 35 millions de propriétaires ont potentiellement été piratés lors de la cyberattaque du site du cadastre",
+"media": "BFM",
+"zone": "",
+"date": 1798610685,
+"lien": "https://www.bfmtv.com/tech/cybersecurite/numeros-de-parcelle-locaux-noms-plus-de-35-millions-de-proprietaires-ont-potentiellement-ete-pirates-lors-de-la-cyberattaque-du-site-du-cadastre_AD-202612300066.html",
+"google": false,
+"desc": "Plus de 35 millions d'identifiants de propriétaires particuliers pourraient avoir été volés lors de la cyberattaque visant le service de consultation du plan cadastral de l'administration fiscale, dans la nuit du 23 au 24 décembre, a indiqué mardi un site spécialisé.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/1GMbn_w73FdjkPrb4Hx3FC0Z-9U=/4x57:1252x759/800x0/images/1107633.jpg"
 },
 {
 "titre": "À Rome, le nouveau musée des thermes de Trajan suscite l’engouement : « Ça fait presque trente ans qu’on attend ! »",
@@ -11921,7 +12039,7 @@
 {
 "titre": "Israël: le chef de la diplomatie recadre les liens des ambassades avec les partis extrémistes étrangers",
 "media": "RFI",
-"zone": "F",
+"zone": "I",
 "date": 1798580284,
 "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZnhLZnp5czFQMDl6cXp6RHB5T01nTzBsaUN1Rmk4WjZQU3NEZ052T3Q4SDRQVTh6QWVxZE5sNUNicjVCZEk2bHItQkVkZnlBLWczNmRlZlplU0E5ZFZHcm1FUHBTdmdGY2tGTHpaTjBwd0F2TUZ2ZlRuMV9DVkQ1aWZTZDVYQnpiYVd5QU95eDE2U1N4YTM0ZUtEOXZSbHZ2RzlUUmJkdEN6M0tqekFMcE5vTU1RMk8zRkxaOF94QnIwNGFmRHJIXzRLNzc1bHVpTjQzYlZGZzVHM0tiMkFxbkdNeUhoRThYT1pGaVZobFYwWEk?oc=5",
 "google": true,
@@ -20637,16 +20755,16 @@
 "Le Monde.fr"
 ],
 [
-"Espagne: chargé de former un gouvernement par le roi, le conservateur Alberto Nuñez Feijoo lance les négociations avec Vox",
-"RFI"
+"Le roi Felipe VI interrompt ses vacances de Noël pour deux jours de consultations politiques",
+"Histoires Royales"
+],
+[
+"En Espagne, l’entrée de l’extrême droite dans le gouvernement toujours en suspens",
+"Courrier international"
 ],
 [
 "Le dirigeant conservateur espagnol Feijóo accepte sa nomination comme candidat au poste de président du gouvernement",
 "Zonebourse Suisse"
-],
-[
-"Espagne : l’union des droites, naturellement",
-"Causeur"
 ]
 ]
 },
@@ -20941,16 +21059,16 @@
 "Vatican News"
 ],
 [
-"Les adorables clichés de Max, le chow-chow du pape Léon XIV, gambadant au Vatican",
-"Paris Match"
-],
-[
-"Le pape Léon XIV a adopté Max, un chien chow-chow qui va vivre au Vatican",
-"20 Minutes"
+"\"Ce n'est pas vraiment le chien du pape\" : pourquoi Max, le chow-chow offert à Léon XIV, fait-il tant parler au Vatican ?",
+"RTL"
 ],
 [
 "Mais qui a offert un chow chow au pape Léon XIV ?",
 "Vanity Fair"
+],
+[
+"Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ?",
+"Radio France"
 ]
 ]
 },
@@ -22114,8 +22232,8 @@
 "Le Monde.fr"
 ],
 [
-"La “fuite en avant” du Hezbollah pousse le Liban au bord de la confrontation",
-"Courrier international"
+"Liban : l'armée israélienne dit avoir frappé une cargaison d'armes destinée au Hezbollah",
+"Boursorama"
 ]
 ]
 },
@@ -22648,20 +22766,20 @@
 "google": true,
 "groupe": [
 [
+"Football : une légende du PSG devait monter dans un avion qui s'est crashé",
+"CNews"
+],
+[
 "Crash d'un ERJ-145, un ancien avion de HOP!, au Nigeria : quatre membres d'équipage tués, le copilote seul survivant",
 "Air Journal"
 ],
 [
+"Il attendait son vol vers Lagos à l’aéroport d’Owerri : l’Embraer de l’ex-star du PSG Jay-Jay Okocha s’écrase, cinq membres d’équipage tués",
+"Midi Libre"
+],
+[
 "Nigeria : quatre morts dans l’accident d’un Embraer ERJ-145 de XE Jet",
 "Le Journal de l’Aviation"
-],
-[
-"Crash au Nigeria près d’Owerri : quatre membres d’équipage tués",
-"Around Prague"
-],
-[
-"Nigeria : au moins quatre morts dans le crash d'un petit avion près d'Owerri",
-"CNews"
 ]
 ]
 },
@@ -26943,6 +27061,14 @@
 "desc": "Le préfet du Lot-et-Garonne a refusé la demande de dérogation « espèces protégées » déposée par la société CPES Grand Oustaou (filiale de QENERGY France) pour installer une centrale photovoltaïque flottante à Montesquieu. En cause : la richesse écologique exceptionnelle de ce plan d’eau et des insuffisances dans le dossier pour prouver l’absence d’alternative et […]"
 },
 {
+"titre": "La Jazz Week à Toulouse fête sa dixième édition",
+"media": "RTS FM",
+"zone": "T",
+"date": 1798534620,
+"lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsYW8yUnpZUFRXU1p2Z1pZVlNZNE5nWDV3VjJ0MllUYkc4bWwzRXBhNVRGb3JiY2FtY2dUN0xxOGRlVUd2eG1mZzZ6XzFtZmU4UENMa2RMcXRWNzlGenlnLU1CYUw5dURYT3pQYWwybWFvNjRYbmNybQ?oc=5",
+"google": true
+},
+{
 "titre": "La Clusaz porte plainte après la diffusion d'une fausse vidéo annonçant un accident mortel",
 "media": "franceinfo",
 "zone": "F",
@@ -29319,28 +29445,10 @@
 {
 "titre": "Présidentielle 2027 : chez les Ecologistes toulousains, l'onde de choc du soutien à Jean-Luc Mélenchon",
 "media": "ladepeche.fr",
-"zone": "F",
+"zone": "T",
 "date": 1798524720,
 "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOTBBMzQyUUJ4WngzUlprdm1fdTZINkIzWXJGUFBmcExiaWdlaWg5Ym5NMWlmR1VLZWsteHF1MnpvM2xuSFhSS25vY01CeDRuaWFoVjBZNlJ2OVItbU1Ocm0wSnpOa21BZ3dmRDVtbjRpY0ZwZzFIZEhiNjg1TTJ0N21sWnJDaEd2d3ZUdWxLUXk4ODlIcGJWR0JmZEFHV0ZlMGhTalcwNDhwb0lSdm9lMmNlUHptUndXUTQtZnMwM3IyM1B3cGVvSzNFM2t4aFBNZl95MGFRbzVSdWNhZEl5MA?oc=5",
-"google": true,
-"groupe": [
-[
-"Ève Szeftel : \"Ces ralliements à Raphaël Glucksmann qui peuvent peser\"",
-"Marianne"
-],
-[
-"Amine Kessaci, visé par des menaces sur X, reçoit le soutien de Glucksmann",
-"Le HuffPost"
-],
-[
-"« L’unité est un levier pour gagner » : les Écologistes de Dieppe se réjouissent de l’accord avec La France Insoumise",
-"Actu.fr"
-],
-[
-"François de Voyer : « L’écologie punitive est morte, vive l’écologie ! »",
-"Valeurs actuelles"
-]
-]
+"google": true
 },
 {
 "titre": "Attaque contre Cuba : La Havane dénonce un « acte criminel », Trump évoque des discussions « extrêmement bonnes »",
