@@ -1,5 +1,5 @@
 {
- "date": 1798591927,
+ "date": 1798603927,
  "flux": [
   {
    "media": "franceinfo",
@@ -242,8 +242,8 @@
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/geo/Toulouse?hl=fr&gl=FR&ceid=FR:fr",
-   "resultat": "ok",
-   "articles": 70,
+   "resultat": "HTTP 429",
+   "articles": 0,
    "photos": 0
   }
  ]

@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798591846,
- "maj": 1798591867,
+ "maj": 1798603931,
  "tabs": [
   {
    "name": "International",
@@ -19,6 +19,45 @@ const EDITION={
      "fresh": 0,
      "reach": 53,
      "arts": [
+      {
+       "title": "«Elle m’a simplement dit merci» : à bord du dernier avion parti de Cuba avant les frappes américaines",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/elle-ma-simplement-dit-merci-a-bord-du-dernier-avion-parti-de-cuba-avant-les-frappes-americaines-20261230_PHFZQ7LBONA6JPWBXWW4QDZXHY/",
+       "at": 1798603440,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Après trois semaines passées à La Havane, Chiu Kwong Man a appris en plein vol que les Etats-Unis bombardaient la capitale cubaine. Il raconte à «Libération» la stupeur du moment et l’évolution d’une île qu’il a visitée à…"
+      },
+      {
+       "title": "EN DIRECT - Frappes américaines à Cuba : Trump juge «extrêmement bonnes» les discussions menées par Rubio avec La Havane",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
+       "at": 1798603249,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Le président américain a assuré que son secrétaire d’État échangeait «quotidiennement» avec des responsables cubains, auxquels il a exposé les «conditions» de Washington.",
+       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/8b48ffda56a269688c858ef5796f465986f7371786d060eb3e75ad9c6b452c55.jpg"
+      },
+      {
+       "title": "Entre Cuba et Trump, le jeu délicat du secrétaire d’État, Marco Rubio",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/analyse-entre-cuba-et-trump-le-jeu-delicat-du-secretaire-d-etat-marco-rubio_298788",
+       "at": 1798602249,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "Le renversement du régime castriste est un objectif de longue date du secrétaire d’État américain, lui-même d’origine cubaine. Mais, comme le souligne “The New York Times”, l’intervention militaire américaine décidée lundi 28…",
+       "img": "https://focus.courrierinternational.com/2026/12/28/0/0/5500/3667/644/0/60/0/2c45158_ftp-1-i0drt245688q-2026-12-28t164136z-967581545-rc23hpap97xq-rtrmadp-3-usa-trump.JPG"
+      },
+      {
+       "title": "En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
+       "at": 1798599134,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "À l'occasion d'un dîner en Floride avec des dirigeants alliés d'Amérique latine, Donald Trump a assuré que le chef de la diplomatie américaine Marco Rubio menait des \"discussions extrêmement bonnes\" avec Cuba. Il a expliqué que…",
+       "img": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg"
+      },
       {
        "title": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
        "media": "Le Monde",
@@ -38,50 +77,10 @@ const EDITION={
        "acc": 1,
        "desc": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains. Ce mardi 29 décembre, le Conseil…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kte8RsVMJ2Gn_vHOrGPfAHd78Ng=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Ce-que-je-vois-c-est-que-les-gens-veulent-la-fin-du-regime-temoigne-Israel-guide-touristique-a-La-Havane-2408514.jpg"
-      },
-      {
-       "title": "Frappes américaines à Cuba : condamnation du Conseil de sécurité de l’ONU, réouverture de l’espace aérien cubain… Les dernières infos",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-a-cuba-condamnation-du-conseil-de-securite-de-lonu-reouverture-de-lespace-aerien-cubain-les-dernieres-infos-f9c688de-03d6-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798585952,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Alors que Washington assure que les missiles tirés contre Cuba étaient destinés à protéger les États-Unis de toute menace militaire cubaine, la communauté internationale et la Corée du Nord ont condamné ces frappes lors de la…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODRiOTAxZTM1OTM5MGM4MmRjZTE5NmQzNzgzNmE3ODI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b27fa15419cb56e4de2d848f25b92a815e7fd8ee7b431c440302f1dcbf17a40e"
-      },
-      {
-       "title": "EN DIRECT - Après les frappes américaines, Cuba appelle l’ONU à «empêcher toute nouvelle agression» des États-Unis",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
-       "at": 1798584302,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le Conseil de sécurité des Nations Unies se réunit en urgence depuis 16 heures ce mardi, à la demande de la Russie et de la Chine, pour débattre des frappes américaines contre Cuba.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/0e1c8f44e6838d46b61335da6be56e25f3943c6f99cdd9a4b51339b8a5fc71a4.jpg"
-      },
-      {
-       "title": "VIDEO. Après les frappes américaines, Cuba tourne au ralenti",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798582362,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Après les frappes américaines, La Havane retient son souffle. Dans les rues désertes de la capitale cubaine, la tension est palpable, tandis que les pénuries, les files d’attente et le manque d’essence aggravent un quotidien déjà…",
-       "img": "https://www.franceinfo.fr/pictures/-HYSp1R1JahaO5B44RNY4e-nFTo/63x0:1298x695/432x243/filters:format(jpg)/2026/12/29/6b34121aa6f16112018637.jpg"
-      },
-      {
-       "title": "REPLAY. Frappe américaines sur Cuba : Poutine a exprimé sa \"solidarité\" avec La Havane lors d'un échange téléphonique avec le président cubain",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/29/direct-frappe-americaines-sur-cuba-lile-sous-la-menace-de-nouvelles-frappes-de-donald-trump-le-conseil-de-securite-des-nations-unies-se-reunit-en-13723607.php",
-       "at": 1798581062,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Revivez dans ce direct du mardi 29 décembre 2026 les dernières informations liées à la situation de crise à Cuba.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b33551fa40cdf84550647ac/standard/image.png?v=1"
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg",
-     "credit": "Le Monde"
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/8b48ffda56a269688c858ef5796f465986f7371786d060eb3e75ad9c6b452c55.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Guerre en Ukraine",
@@ -117,14 +116,14 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7UB8rRTsA_-Ow_fnYX3ivKgIra0=/0x106:2048x1258/800x0/images/Un-immeuble-d-habitations-frappe-par-l-armee-russe-a-Kiev-le-23-decembre-2026-2406282.jpg"
       },
       {
-       "title": "DIRECT - Guerre en Ukraine: des explosions retentissent à Kiev après une alerte aux missiles russes",
+       "title": "DIRECT - Guerre en Ukraine: des frappes russes font au moins un mort, plusieurs villes privées d'électricité",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
        "at": 1798584396,
        "site": "rfi.fr",
        "acc": 1,
-       "desc": "Des explosions ont retenti dans la capitale ukrainienne, Kiev, dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l'entrée en vigueur d'une nouvelle trêve entre la Russie et l'Ukraine. Plus tôt dans la…",
-       "img": "https://s.rfi.fr/media/display/9451b31e-03d8-11f2-8a92-c96e65c7c051/w:1024/p:16x9/AFP-20261229-E3LV3KE-v1-HighRes-UkraineRussiaConflictWarEnergyBlackout.jpg"
+       "desc": "Des frappes russes ont fait au moins un mort et plusieurs blessés en Ukraine dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l'entrée en vigueur de la trêve du Nouvel An. Plusieurs villes ukrainiennes…",
+       "img": "https://s.rfi.fr/media/display/5fd8533c-0404-11f2-9185-c96e65c7c051/w:1024/p:16x9/AFP-20261230-E3M26GF-v1-MidRes-UkraineRussiaConflictWar.jpg"
       },
       {
        "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
@@ -1263,6 +1262,16 @@ const EDITION={
      "reach": 49,
      "arts": [
       {
+       "title": "Présidentielle 2027 : François Hollande candidat, François Ouh là !",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/a-vif/presidentielle-2027-francois-hollande-candidat-francois-ouh-la-20261229",
+       "at": 1798599620,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "En fin observateur de la campagne pour la présidentielle, notre chroniqueur Alain Rémond remarque le (faux) suspense que François Hollande laisse planer autour de sa candidature.",
+       "img": "https://i.la-croix.com/x/2026/11/12/2586994-alain-remond-chroniqueur-pour-la-croix.jpg"
+      },
+      {
        "title": "Une alliance entre Lisnard et Knafo, \"ligne rouge\" ? - 29/12",
        "media": "BFM",
        "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-une-alliance-entre-lisnard-et-knafo-ligne-rouge-29-12_VN-202612290533.html",
@@ -1303,16 +1312,6 @@ const EDITION={
        "img": "https://s.rfi.fr/media/display/48cf9e6a-03ab-11f2-bc40-b345180e84f4/w:1024/p:16x9/AP26352755856169.jpg"
       },
       {
-       "title": "Présidentielle 2027 : algorithmes et IA vont-ils dicter nos votes ?",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/a-vif/presidentielle-2027-algorithmes-et-ia-vont-ils-dicter-nos-votes-20261229",
-       "at": 1798565625,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Pour la première fois en France, les contenus générés à l’aide de l’intelligence artificielle pourraient jouer un rôle primordial lors de la prochaine élection présidentielle.",
-       "img": "https://i.la-croix.com/x/2026/11/30/2602359-loup-besmond-de-senneville-redacteur-en-chef-adjoi.jpg"
-      },
-      {
        "title": "Présidentielle 2027 : Total, ArcelorMittal… Peut-on vraiment nationaliser les grands groupes ?",
        "media": "L'Humanité",
        "url": "https://www.humanite.fr/social-et-economie/arcelormittal/presidentielle-2027-total-arcelormittal-peut-on-vraiment-nationaliser-les-grands-groupes",
@@ -1323,8 +1322,8 @@ const EDITION={
        "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p10-nationalisations_MER.jpg?w=1200"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GN_Gp8f0MZg5LEymbZyrpVbQNN8=/0x0:1280x720/800x0/images/Une-alliance-entre-Lisnard-et-Knafo-ligne-rouge-29-12-2408509.jpg",
-     "credit": "BFM"
+     "img": "https://i.la-croix.com/x/2026/11/12/2586994-alain-remond-chroniqueur-pour-la-croix.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "La Grande-Motte",
@@ -1492,6 +1491,16 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
+       "title": "José Menconi, figure du banditisme et « roi de l’évasion », abattu dans le centre de Cannes, un suspect interpellé",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
+       "at": 1798603205,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Le sexagénaire à l’abondante chevelure poivre et sel, proche de la bande criminelle de La Brise de mer, a été tué par balles, mardi, au volant de sa voiture.",
+       "img": "https://img.lemde.fr/2026/12/29/329/0/1400/700/644/322/60/0/ccc9fcb_ftp-1-aahi7h1gy7im-afp-e3lp3wk.jpg"
+      },
+      {
        "title": "Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229",
@@ -1540,20 +1549,10 @@ const EDITION={
        "acc": 1,
        "desc": "Il a été assassiné au volant de sa voiture dans le centre-ville. L'auteur des coups de feu a été interpellé, selon le procureur de Grasse.",
        "img": "https://www.franceinfo.fr/pictures/h7zCIw-rqg_POAL64jDBmai0rWE/287x0:3050x1554/432x243/filters:format(jpg)/2026/12/29/6b33fc2993fa5574702451.jpg"
-      },
-      {
-       "title": "Corse : Figure du grand banditisme, Joseph Menconi a été assassiné à Cannes",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/faits_divers/4272648-20261229-corse-figure-grand-banditisme-joseph-menconi-assassine-cannes?at_medium=display&at_campaign=149",
-       "at": 1798569560,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "José Menconi, figure du grand banditisme corse, a été abattu ce mardi près de la Croisette à Cannes, ce mardi. Le tireur présumé a été interpellé",
-       "img": "https://img.20mn.fr/G7LHd23TQCiyd8RiGBcfjSk/1200x768_joseph-menconi-evade-de-la-prison-de-borgo-haute-corse-le-07mars-2003-accuse-de-quatre-assassinnats-en-corse-il-avait-tur-a-calvi-un-legionnaire-en-1997-et-s-etait-deja"
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x1891_crop/2026/12/29/de5f2f3aefb9a7e3f1e02cd7b80091db9e8d395568421701a1cb9c63f1cc3bbd.jpg",
-     "credit": "Le Figaro"
+     "img": "https://img.lemde.fr/2026/12/29/329/0/1400/700/644/322/60/0/ccc9fcb_ftp-1-aahi7h1gy7im-afp-e3lp3wk.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "1er janvier 2027",
@@ -1713,8 +1712,16 @@ const EDITION={
      ],
      "scene": "hop",
      "fresh": 0,
-     "reach": 6,
+     "reach": 7,
      "arts": [
+      {
+       "title": "Grippe, Covid, décompensations, manque de lits : les urgences des deux centres hospitaliers des Deux-Sèvres sont sous tension",
+       "media": "Ouest-France",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQUEtkQjM3VzZlNzdXbmhaeFlHVFNqQ3hGRzBxS0Ixa29jU1JfVXNTZnpRX1BvZEloMU82Qm16dTFBMFVRUzdJaWtiNzhKaGdFM2ZlVm5xMjlvWGhnUjlsY1NtcUIxWVFJQmxaN2dESDdKVG9UM3BfUVA5RGhzZWZBSFplc3FPeVJkTDczV2ZnLUhfSnhCUDUtbFByYTJ3MVUtS3NGWkdBNnBLSkVyU29tWXlVSThuaWs4MjZKcTRsbHlHNjQ5NVpfVEVxSGhFUnE2Z2d6aHllQWVRVmdtRzF1S1E1TGYteVZPTk05cXgyVnMxWnh6UnNlUldHU0ptNEpaTmVKY1ZlUVdVeWlxal9ENXFFQ19rOGg1?oc=5",
+       "at": 1798536852,
+       "site": "ouest-france.fr",
+       "acc": 2
+      },
       {
        "title": "\"Grippe, Covid, bronchiolite, les trois virus circulent en même temps\" prévient le chef des urgences de Montélimar",
        "media": "ICI",
@@ -1754,14 +1761,6 @@ const EDITION={
        "at": 1798392861,
        "site": "sudouest.fr",
        "acc": 2
-      },
-      {
-       "title": "« Très tendu dans les structures d’urgence » : grippe, bronchiolite et Covid mettent sous pression les hôpitaux, alerte la porte-parole du Samu",
-       "media": "Le Parisien",
-       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQNi0xOEhpTUpSa0lqX3ZuMm5LOHVTbzhTT0M0R3kyd0JjMTVKNmRYSFduX3d2ckpPSm95TWlJVjVJRTFSaGpIdWdFbUtzUkI2UWxnVFVLYlBuLTlWX0NSak8xVEtqNndiZzh2bU1WMnVSOWRUaUZSQmZDU0hkZERYTjRnelhHZEdIcktmUGRWVG1McHRsbmZsa3VKNGNLOUZqNlhERV96SmdfbTVZSlpwLWIzWjkzY2pnR25QMFNHNmNkNC1wX0Y5NThGTVhfeFJGVGM2TUpKdldZZzY4N0MzaWpjZExFX0tkRDZrazM2em5PaFVCa0xyY1p1VFY0a3FRTk5DY3pwT2NUdHJmY2ZRa0lHU1QyX1dqUFhZbVpDN0dUU3NPdW9hZGNDNUVaRWpJblNHSzlqOGpmclc2?oc=5",
-       "at": 1798380854,
-       "site": "leparisien.fr",
-       "acc": 2
       }
      ],
      "img": "https://www.franceinfo.fr/pictures/mstYK0e6d1yBIQQ9m667DH6uq_8/0x246:4724x2903/432x243/filters:format(jpg)/2026/12/29/6b33f7c7cceb8954268343.jpg",
@@ -1780,24 +1779,34 @@ const EDITION={
      "reach": 27,
      "arts": [
       {
-       "title": "Des rafales jusqu’à 130 km/h attendues sur les côtes françaises : faut-il craindre une tempête pour inaugurer 2027 ?",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/meteo/des-rafales-jusqu-a-130-km-h-attendues-sur-les-cotes-francaises-faut-il-craindre-une-tempete-pour-inaugurer-2027-20261229",
-       "at": 1798565125,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le passage à la nouvelle année pourrait s’accompagner de fortes pluies, de vents violents et d’abondantes chutes de neige en montagne.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/2da28283e154a78ff19cb9e3cebd9745722c7699c700c12b3943d524e1793ec4.JPG"
+       "title": "Pluies, rafales de vent et chutes de neige : la Californie s'attend à essuyer de violentes tempêtes",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-etats-unis-californie-attend-essuyer-violentes-tempetes-neige-vents-pluies-el-nino-meteo-los-angeles",
+       "at": 1798603039,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Des tempêtes, qualifiées d'\"implacables\" par les services météorologiques américains, sont attendues dès mardi sur la côte ouest des États-Unis. Alimentées par un phénomène de rivières atmosphériques, elles devraient perdurer…",
+       "img": "https://s.france24.com/media/display/0d1c54e4-952d-11ed-b252-005056bfb2b6/w:1024/p:16x9/2023-01-14T195557Z_1893079200_RC2JQY9C5A5R_RTRMADP_3_USA-WEATHER-CALIFORNIA.JPG"
       },
       {
-       "title": "Des rafales jusqu’à 130 km/h envisagées sur les côtes : la Bretagne pourrait commencer l’année 2027 par une tempête",
+       "title": "La Californie retient son souffle et s’attend à essuyer de violentes tempêtes",
        "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/meteo/tempete/des-rafales-jusqua-130-km-h-envisagees-sur-les-cotes-la-bretagne-pourrait-commencer-lannee-2027-par-une-tempete-9f4c9038-0363-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798539207,
+       "url": "https://www.ouest-france.fr/monde/etats-unis/la-californie-retient-son-souffle-et-sattend-a-essuyer-de-violentes-tempetes-b22c60a6-03f0-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798600682,
        "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "Les sites spécialisés dans les prévisions météorologiques annoncent une potentielle tempête traversant la Bretagne vendredi 1er janvier 2027. Les modélisations restent à affiner mais le vent pourrait souffler fort, notamment sur…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjRiOGQxMTE1N2NhOTdmZDA5YWFhOTYyOTMzOWYwYWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0c6b2224b04d61586ee1e27e3b63666580a165f7803d0edfd09a3bc6b2a89572"
+       "desc": "Une violente dépression s’apprête à toucher la Californie au cours des quatre prochains jours et devrait entraîner d’importantes inondations sur une grande partie de la côte, ainsi de conséquentes chutes de neige dans la Sierra…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk1N2U0NjhkM2FjNzM0ZWM3ZmMzMzYxODM1ZGNiOTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e2a77dea5bb234b8fc5c4725553acd15d8d2e26ecd71380ae3cc4d10de7c7d28"
+      },
+      {
+       "title": "Pluies torrentielles, vents violents et chutes de neige… La Californie en état d’alerte",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/pluies-torrentielles-vents-violents-et-chutes-de-neige-la-californie-en-etat-d-alerte-20261230",
+       "at": 1798592558,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Une succession de violentes tempêtes doit frapper la côte ouest des États-Unis, faisant craindre d’importantes inondations et des avalanches.",
+       "img": "https://i.f1g.fr/media/cms/2768x1848_crop/2026/12/30/8d735e9b57aabc831d38d0249b8040a03ca0da662d0657ce241894058755a8c1.jpg"
       },
       {
        "title": "Météo : \"Air polaire\", neige sur les Pyrénées, pluie… Le jour de l'An sera hivernal",
@@ -1824,18 +1833,10 @@ const EDITION={
        "at": 1798547690,
        "site": "actu.fr",
        "acc": 0
-      },
-      {
-       "title": "Météo : vers une tempête en France au Nouvel An ?",
-       "media": "Sud Ouest",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVUY4dXdGZzh3dG12S1JQRTJub0pQOWw4VDJ4U3doSDQteWJRWlRPY256RndwZmhnNkFtLTFJR2pWXzNBV3hKazR2TUVRV1BfQlVqQml1ckVjTEJiWjhDT1psNmkzTUV0amZxMzdDc3NkaXl4b1FQSGtEa181cmsyZ19jdmUyUXdpTVpoQVVYaUpTNkxOWUdFRTFqSkVrUllFM0s2NDdzOTR5cldxaXFWaXhDVTk3WFdYdGdJczBHUWo?oc=5",
-       "at": 1798538744,
-       "site": "sudouest.fr",
-       "acc": 2
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/2da28283e154a78ff19cb9e3cebd9745722c7699c700c12b3943d524e1793ec4.JPG",
-     "credit": "Le Figaro"
+     "img": "https://s.france24.com/media/display/0d1c54e4-952d-11ed-b252-005056bfb2b6/w:1024/p:16x9/2023-01-14T195557Z_1893079200_RC2JQY9C5A5R_RTRMADP_3_USA-WEATHER-CALIFORNIA.JPG",
+     "credit": "France 24"
     },
     {
      "label": "Lycées",
