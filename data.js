@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798591846,
- "maj": 1798603931,
+ "maj": 1798608828,
  "tabs": [
   {
    "name": "International",
@@ -20,67 +20,68 @@ const EDITION={
      "reach": 53,
      "arts": [
       {
-       "title": "«Elle m’a simplement dit merci» : à bord du dernier avion parti de Cuba avant les frappes américaines",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/elle-ma-simplement-dit-merci-a-bord-du-dernier-avion-parti-de-cuba-avant-les-frappes-americaines-20261230_PHFZQ7LBONA6JPWBXWW4QDZXHY/",
-       "at": 1798603440,
-       "site": "liberation.fr",
+       "title": "Donald Trump affirme que les États-Unis sont en pourparlers avec Cuba après les frappes",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/donald-trump-affirme-que-les-etats-unis-sont-en-pourparlers-avec-cuba-apres-les-frappes-ded9434e-040e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798608712,
+       "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "Après trois semaines passées à La Havane, Chiu Kwong Man a appris en plein vol que les Etats-Unis bombardaient la capitale cubaine. Il raconte à «Libération» la stupeur du moment et l’évolution d’une île qu’il a visitée à…"
+       "desc": "Le président souffle le chaud et le froid au sujet de Cuba. Au lendemain du bombardement du port de la Havane, Donald Trump a assuré que la diplomatie américaine menait des discussions avec les autorités cubaines.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGUxZjlkM2Y3YTI0MWQyYWY5NjNjYjU4ZTljYWVmN2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9ef1035aca8c9cb927f9cd59365d0eaee481b450ed9e45ace65cd1e8868c779a"
       },
       {
-       "title": "EN DIRECT - Frappes américaines à Cuba : Trump juge «extrêmement bonnes» les discussions menées par Rubio avec La Havane",
+       "title": "Frappes américaines à Cuba : Trump juge «extrêmement bonnes» les discussions menées par Rubio avec La Havane",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
-       "at": 1798603249,
+       "at": 1798608260,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Le président américain a assuré que son secrétaire d’État échangeait «quotidiennement» avec des responsables cubains, auxquels il a exposé les «conditions» de Washington.",
        "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/8b48ffda56a269688c858ef5796f465986f7371786d060eb3e75ad9c6b452c55.jpg"
       },
       {
-       "title": "Entre Cuba et Trump, le jeu délicat du secrétaire d’État, Marco Rubio",
-       "media": "Courrier international",
-       "url": "https://www.courrierinternational.com/article/analyse-entre-cuba-et-trump-le-jeu-delicat-du-secretaire-d-etat-marco-rubio_298788",
-       "at": 1798602249,
-       "site": "courrierinternational.com",
-       "acc": 2,
-       "desc": "Le renversement du régime castriste est un objectif de longue date du secrétaire d’État américain, lui-même d’origine cubaine. Mais, comme le souligne “The New York Times”, l’intervention militaire américaine décidée lundi 28…",
-       "img": "https://focus.courrierinternational.com/2026/12/28/0/0/5500/3667/644/0/60/0/2c45158_ftp-1-i0drt245688q-2026-12-28t164136z-967581545-rc23hpap97xq-rtrmadp-3-usa-trump.JPG"
-      },
-      {
-       "title": "En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
-       "at": 1798599134,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "À l'occasion d'un dîner en Floride avec des dirigeants alliés d'Amérique latine, Donald Trump a assuré que le chef de la diplomatie américaine Marco Rubio menait des \"discussions extrêmement bonnes\" avec Cuba. Il a expliqué que…",
-       "img": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg"
-      },
-      {
-       "title": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html",
-       "at": 1798591451,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Le président américain a expliqué que son secrétaire d’Etat avait exposé aux autorités cubaines les « conditions » des Etats-Unis et a assuré que Marco Rubio échangeait en permanence avec des responsables cubains.",
-       "img": "https://img.lemde.fr/2026/12/30/1286/0/8179/4089/644/322/60/0/daad6df_ftp-1-nh794r4ptf2a-afp-e3m67h7.jpg"
-      },
-      {
-       "title": "Frappes américaines à Cuba: \"Ce que je vois, c'est que les gens veulent la fin du régime\", témoigne Israël, guide touristique à La Havane",
+       "title": "Donald Trump évoque des \"discussions extrêmement bonnes\" avec Cuba",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-ce-que-je-vois-c-est-que-les-gens-veulent-la-fin-du-regime-temoigne-israel-guide-touristique-a-la-havane_VN-202612290540.html",
-       "at": 1798586325,
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-donald-trump-evoque-des-discussions-extremement-bonnes-avec-cuba_VN-202612300034.html",
+       "at": 1798607967,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains. Ce mardi 29 décembre, le Conseil…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kte8RsVMJ2Gn_vHOrGPfAHd78Ng=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Ce-que-je-vois-c-est-que-les-gens-veulent-la-fin-du-regime-temoigne-Israel-guide-touristique-a-La-Havane-2408514.jpg"
+       "desc": "Donald Trump a assuré que le chef de la diplomatie américaine Marco Rubio menait des \"discussions extrêmement bonnes\" avec Cuba, après les frappes menées par les États-Unis. Il a expliqué que le secrétaire d'État avait exposé aux…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Xhrw5ApKwHP3GzxIHgOCTke2IoU=/0x0:1280x720/800x0/images/Donald-Trump-evoque-des-discussions-extremement-bonnes-avec-Cuba-2408526.jpg"
+      },
+      {
+       "title": "DIRECT - Frappes états-uniennes à Cuba: Washington affirme être en pourparlers avec La Havane",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
+       "at": 1798607929,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Le président états-unien Donald Trump a affirmé mardi 29 décembre que les États-Unis menaient des « discussions extrêmement bonnes » avec Cuba après avoir bombardé le port de La Havane. Cela alors que la majeure partie de la…",
+       "img": "https://s.rfi.fr/media/display/10fda404-0410-11f2-98fa-59ec80bf33d0/w:1024/p:16x9/2026-12-30T024037Z-2099517158-RC21IPAB7REQ-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg"
+      },
+      {
+       "title": "Les États-Unis isolés à l’ONU après leur attaque contre Cuba",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/geopolitique-les-etats-unis-isoles-a-l-onu-apres-leur-attaque-contre-cuba_298818",
+       "at": 1798607546,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "La quasi-totalité des pays siégeant au Conseil de sécurité de l’ONU ont condamné mardi, en termes parfois vifs, les frappes américaines contre Cuba. Entouré de dirigeants latino-américains alliés, Donald Trump a assuré dans la…",
+       "img": "https://focus.courrierinternational.com/2026/12/29/0/0/5553/3702/644/0/60/0/decaa95_ftp-1-sa9iat0stso7-2026-12-29t173134z-1055705187-rc2thpa4zpjo-rtrmadp-3-cuba-crisis-usa-un.JPG"
+      },
+      {
+       "title": "Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
+       "at": 1798607118,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. À la tribune, le représentant américain Mike Waltz a affirmé que les frappes avaient pour objectif de \"protéger le…",
+       "img": "https://s.france24.com/media/display/8afeac18-03ce-11f2-9648-dda51d11c6f2/w:1024/p:16x9/2026-12-29T173152Z-1856304771-RC2THPAWOTYZ-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg"
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/8b48ffda56a269688c858ef5796f465986f7371786d060eb3e75ad9c6b452c55.jpg",
-     "credit": "Le Figaro"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGUxZjlkM2Y3YTI0MWQyYWY5NjNjYjU4ZTljYWVmN2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9ef1035aca8c9cb927f9cd59365d0eaee481b450ed9e45ace65cd1e8868c779a",
+     "credit": "Ouest-France"
     },
     {
      "label": "Guerre en Ukraine",
@@ -96,68 +97,68 @@ const EDITION={
      "reach": 22,
      "arts": [
       {
-       "title": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
-       "at": 1798589395,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Au moins quatre fortes explosions ont retenti à Kiev, peu après minuit mercredi. Ces frappes interviennent avant une pause de 48 heures dans les combats entre l'Ukraine et la Russie, la deuxième des trois trêves de Noël et du…",
-       "img": "https://s.france24.com/media/display/70c6bb2c-03e4-11f2-88d1-c96e65c7c051/w:1024/p:16x9/2026-12-28T090044Z-1544699869-RC2VGPARS426-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg"
-      },
-      {
-       "title": "Guerre en Ukraine: plusieurs explosions à Kiev après une alerte annonçant une attaque de missiles russes",
+       "title": "Guerre en Ukraine: une panne totale d'électricité frappe le centre du pays, 223 mineurs bloqués sous terre",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-plusieurs-explosions-a-kiev-apres-une-alerte-annoncant-une-attaque-de-missiles-russes_AN-202612290532.html",
-       "at": 1798584701,
+       "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-une-panne-totale-d-electricite-frappe-le-centre-du-pays-223-mineurs-bloques-sous-terre_AD-202612300035.html",
+       "at": 1798608061,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Quelques minutes après le signalement de l'arrivée de missiles et des sirènes d'alerte aérienne, au moins quatre fortes explosions ont retenti à Kiev peu après minuit dans la nuit de mardi à mercredi.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7UB8rRTsA_-Ow_fnYX3ivKgIra0=/0x106:2048x1258/800x0/images/Un-immeuble-d-habitations-frappe-par-l-armee-russe-a-Kiev-le-23-decembre-2026-2406282.jpg"
+       "desc": "La ville industrielle du centre de l'Ukraine Kryvy Rig a été frappée par une panne totale d'électricité ce mercredi, après des frappes contre le système énergétique du pays à quelques heures d'une trêve avec la Russie. 223…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/orBX26h_f6OGtiNX2ESHcjICDfY=/0x105:2048x1257/800x0/images/Un-drapeau-ukrainien-hisse-a-Stoyanka-pres-de-Kiev-en-Ukraine-le-4-mars-2022-1381859.jpg"
       },
       {
-       "title": "DIRECT - Guerre en Ukraine: des frappes russes font au moins un mort, plusieurs villes privées d'électricité",
+       "title": "Patrons de l’IA, Congo-Brazzaville, Ukraine et Corée du Nord : les informations de la nuit",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-patrons-de-l-ia-congo-brazzaville-ukraine-et-coree-du-nord-les-informations-de-la-nuit_298819",
+       "at": 1798606531,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+       "img": "https://focus.courrierinternational.com/2026/09/29/0/0/4000/2672/644/0/60/0/3aa0f08_ftp-1-1110bqoh6uul-2026-09-29t172248z-1668426209-rc25tnam4052-rtrmadp-3-ai-openai.JPG"
+      },
+      {
+       "title": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an",
+       "at": 1798606503,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "L'Ukraine est une fois de plus visée par des frappes russes, avant l'entrée en vigueur de la trêve du Nouvel an. Une série de fortes explosions ont retenti à Kiev, dans la nuit de mardi à mercredi. Juste avant, le président…",
+       "img": "https://s.france24.com/media/display/818d4f2a-040c-11f2-8992-dda51d11c6f2/w:1024/p:16x9/FR-20261230-054015-054213-CS.jpg"
+      },
+      {
+       "title": "Guerre en Ukraine. Frappes sur Kiev, crainte d’une attaque massive, cinq morts à Zaporijia… Le point sur la nuit",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-sur-kiev-crainte-dune-attaque-massive-cinq-morts-a-zaporijia-le-point-sur-la-nuit-b8c9a130-024c-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798605973,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "La Russie a frappé la capitale ukrainienne quelques heures avant l’entrée en vigueur de la deuxième des trois trêves prévues durant les fêtes et alors qu’un échange de prisonniers entre les belligérants doit se tenir mercredi et…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWJhMjM0NDM2NDk3NTY5NzE5N2VlYjM1NjBmODUzNzA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=773bb75a2fbcdf57c23f64483bf1343f6a4ec773f9a34aeac4082f567f3f1bb1"
+      },
+      {
+       "title": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html",
+       "at": 1798604127,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Une pause de 48 heures dans les combats – la deuxième des trois trêves de Noël et du Nouvel An négociées par les Etats-Unis – doit entrer en vigueur mercredi soir.",
+       "img": "https://img.lemde.fr/2026/12/30/487/0/5842/2921/644/322/60/0/7166343_ftp-1-aqmoxd3fupau-afp-e3m38tc.jpg"
+      },
+      {
+       "title": "DIRECT - Guerre en Ukraine: plus de 200 mineurs bloqués sous terre après des frappes russes, au moins un mort",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
        "at": 1798584396,
        "site": "rfi.fr",
        "acc": 1,
        "desc": "Des frappes russes ont fait au moins un mort et plusieurs blessés en Ukraine dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l'entrée en vigueur de la trêve du Nouvel An. Plusieurs villes ukrainiennes…",
-       "img": "https://s.rfi.fr/media/display/5fd8533c-0404-11f2-9185-c96e65c7c051/w:1024/p:16x9/AFP-20261230-E3M26GF-v1-MidRes-UkraineRussiaConflictWar.jpg"
-      },
-      {
-       "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798582744,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Un nouveau cessez-le-feu est prévu du 31 décembre au 2 janvier pour le Nouvel An. Mais avant son entrée en vigueur, le président ukrainien affirme que Moscou a préparé \"environ 70 missiles\" pour frapper son voisin.",
-       "img": "https://www.franceinfo.fr/pictures/IsKvDKShFJzL77Z2qVStxrmsnVA/0x267:4648x2881/432x243/filters:format(jpg)/2026/12/29/6b342fd1bbf70192449811.jpg"
-      },
-      {
-       "title": "REPLAY. Guerre en Ukraine : Volodymyr Zelensky craint une \"attaque massive\" de la Russie avant la trêve du Nouvel An, Trump annonce un échange de 1 400 prisonniers",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/29/guerre-en-ukraine-volodymyr-zelensky-craint-une-attaque-massive-de-la-russie-avant-la-treve-du-nouvel-an-trump-annonce-un-echange-de-1-400-prisonniers-13724070.php",
-       "at": 1798581098,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Revivez dans ce replay les dernières informations liées à la guerre en Ukraine de ce mardi 29 décembre sur LaDépêche.fr.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b33ca60594b79a97f0afc90/standard/image.jpg?v=1"
-      },
-      {
-       "title": "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/dans-quelques-mois-kramatorsk-sera-entierement-rasee-dans-le-donbass-les-ukrainiens-s-accrochent-aux-villes-forteresses-pilonnees-par-les-russes-20261229",
-       "at": 1798577940,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "REPORTAGE - L’armée ukrainienne tient le front, mais, à coups de bombes, de missiles et de drones, la Russie étend de plus en plus loin les ravages de la guerre. Elle cherche à faire plier la population civile.",
-       "img": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/dea418f9533cb7379486e6af9f9800b1f54c4810ca3411b68693cde40e399fd2.jpg"
+       "img": "https://s.rfi.fr/media/display/45cd6a60-0411-11f2-8ce4-dda51d11c6f2/w:1024/p:16x9/2026-12-29T133314Z-252974592-RC2LHPAMN9FU-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg"
       }
      ],
-     "img": "https://s.france24.com/media/display/70c6bb2c-03e4-11f2-88d1-c96e65c7c051/w:1024/p:16x9/2026-12-28T090044Z-1544699869-RC2VGPARS426-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
-     "credit": "France 24"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/orBX26h_f6OGtiNX2ESHcjICDfY=/0x105:2048x1257/800x0/images/Un-drapeau-ukrainien-hisse-a-Stoyanka-pres-de-Kiev-en-Ukraine-le-4-mars-2022-1381859.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Guerre à Gaza",
@@ -745,6 +746,16 @@ const EDITION={
      "reach": 15,
      "arts": [
       {
+       "title": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+       "at": 1798607075,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des techniques trompeuses d’ingénierie…",
+       "img": "https://img.lemde.fr/2026/12/30/0/0/7977/3988/644/322/60/0/d8e3b13_upload-1-9oey2resln9i-2026-11-04t034248z-137470403-rc2qgoa5hrpg-rtrmadp-3-finance-crypto-binance-northkorea.JPG"
+      },
+      {
        "title": "La Corée du Nord aurait volé le montant record de 7 milliards de dollars en cryptomonnaies en 2026, selon Séoul",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/economie/cryptomonnaie/la-coree-du-nord-aurait-vole-le-montant-record-de-7-milliards-de-dollars-en-cryptomonnaies-en-2026-selon-seoul-9a140dfc-03e1-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -791,18 +802,10 @@ const EDITION={
        "at": 1798566049,
        "site": "democrata.es",
        "acc": 0
-      },
-      {
-       "title": "Cryptos volées : le butin record de 6,95 milliards de dollars attribué à la Corée du Nord",
-       "media": "Le nouvel Économiste",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbDB1ejNIR18tU2hab3QwRWEwRzcwOHpuMHFTMUh4V0RReklKQXY0LXg0c29QQUd5TWtDZUloV1BsdjF0anRPNDRzUjN6WHNpeGMyUkVhcVNuLW80anhPYzRZckNoWko4cWFQVlQ5WGpGVHhOT3ZvNFNVNVBVUS00cEYySE1mV2ZSMmNtbGRhaEVabUFvclVuaXFvT3MwdjltLXVLbk8xZzZ5Z3ZaeS11akJOcjZYdk82YVktT1ZYX3A5UlExMGNNNzZGUlJTc2wtWnZ2ZVVQS1Q?oc=5",
-       "at": 1798554809,
-       "site": "lenouveleconomiste.fr",
-       "acc": 0
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjI3NDg0MDE1ZWQwZjNiZmQ2YTcyOTgyMmVkOGU3YWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cd5d7dbc4f779839e57018f7fc3c2e66994291ec9beaaf3b3b57a293c03a0e77",
-     "credit": "Ouest-France"
+     "img": "https://img.lemde.fr/2026/12/30/0/0/7977/3988/644/322/60/0/d8e3b13_upload-1-9oey2resln9i-2026-11-04t034248z-137470403-rc2qgoa5hrpg-rtrmadp-3-finance-crypto-binance-northkorea.JPG",
+     "credit": "Le Monde"
     },
     {
      "label": "Climat en 2026",
@@ -1262,6 +1265,36 @@ const EDITION={
      "reach": 49,
      "arts": [
       {
+       "title": "DÉCRYPTAGE. Présidentielle 2027 : David Lisnard veut créer des provinces, à quoi pourrait ressembler l’Occitanie ?",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/30/decryptage-presidentielle-2027-david-lisnard-veut-creer-des-provinces-a-quoi-pourrait-ressembler-loccitanie-13723636.php",
+       "at": 1798608673,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Voulant remplacer les régions et les départements, David Lisnard veut s’inspirer d’une carte de France imaginée en 1947 par Michel Debré. Un redécoupage qui réserverait quelques surprises dans le Sud-Ouest, faisant...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b335f27d253938090013871/standard/image.jpg?v=1"
+      },
+      {
+       "title": "François Hollande en Marty McFly et dans « La Flamme » : on décrypte ses vidéos de Noël avec une spécialiste",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/politique/article/francois-hollande-en-marty-mcfly-et-dans-la-flamme-on-decrypte-ses-videos-de-noel-avec-une-specialiste_380237.html",
+       "at": 1798606813,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "En cette période de fêtes, François Hollande multiplie les vidéos humoristiques sur son éventuelle candidature. Mais elles ne visent pas qu’à faire rire, affirme Émilie Zapalski.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/29/0/0/1920/1080/0/0/60/0/d50b845_upload-1-rs0ekcdtjexi-hollande.jpg"
+      },
+      {
+       "title": "Présidentielle 2027 : les contraintes que créent les nouvelles dates du scrutin",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html",
+       "at": 1798605010,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Au-delà des difficultés logistiques, l’avancement d’une semaine des dates du scrutin présidentiel, aux 11 et 25 avril, allonge le délai qui devrait séparer l’élection du successeur d’Emmanuel Macron de sa prise officielle de…",
+       "img": "https://img.lemde.fr/2026/12/23/683/708/7257/3629/644/322/60/0/93f5655_upload-1-qrwu3mp2zjyx-afp-20260925-c9bx2bk-v2-highres-francevaticanreligionpope.jpg"
+      },
+      {
        "title": "Présidentielle 2027 : François Hollande candidat, François Ouh là !",
        "media": "La Croix",
        "url": "https://www.la-croix.com/a-vif/presidentielle-2027-francois-hollande-candidat-francois-ouh-la-20261229",
@@ -1282,16 +1315,6 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GN_Gp8f0MZg5LEymbZyrpVbQNN8=/0x0:1280x720/800x0/images/Une-alliance-entre-Lisnard-et-Knafo-ligne-rouge-29-12-2408509.jpg"
       },
       {
-       "title": "REPLAY. Présidentielle 2027 : Emmanuel Macron s'apprête à faire son bilan devant les Français pour ses derniers vœux : \"Je serai, jusqu’à la dernière seconde, au travail\"",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/29/direct-presidentielle-2027-emmanuel-macron-sapprete-a-faire-son-bilan-devant-les-francais-pour-ses-derniers-voeux-je-serai-jusqua-la-derniere-seconde-13723634.php",
-       "at": 1798581018,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Revivez dans ce replay les dernières informations de la campagne de la présidentielle 2027 de ce mardi 29 décembre 2026 sur Ladepeche.fr.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b336026941276285c045a58/standard/image.jpg?v=1"
-      },
-      {
        "title": "Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-soutien-de-david-lisnard-guillaume-kasbarian-fixe-une-ligne-rouge-au-ralliement-de-sarah-knafo-20261229",
@@ -1300,30 +1323,10 @@ const EDITION={
        "acc": 2,
        "desc": "Le député macroniste, désormais en soutien de la candidature de David Lisnard à la présidentielle, a estimé que l’alliance européenne de Sarah Knafo avec l’AfD pourrait bloquer un ralliement au candidat Nouvelle Énergie.",
        "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/29/65ab66a7bce71565f8fc0f8de56611784e5879cc5af6215073e9d2ae9d0bc1bf.JPG"
-      },
-      {
-       "title": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale",
-       "at": 1798568495,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Avant un retour annoncé autour du 11 janvier, Marine Le Pen observe une diète médiatique en cette fin d'année. En 2026, la candidate du Rassemblement national a vu sa campagne marquée par les rebondissements judiciaires, et cela…",
-       "img": "https://s.rfi.fr/media/display/48cf9e6a-03ab-11f2-bc40-b345180e84f4/w:1024/p:16x9/AP26352755856169.jpg"
-      },
-      {
-       "title": "Présidentielle 2027 : Total, ArcelorMittal… Peut-on vraiment nationaliser les grands groupes ?",
-       "media": "L'Humanité",
-       "url": "https://www.humanite.fr/social-et-economie/arcelormittal/presidentielle-2027-total-arcelormittal-peut-on-vraiment-nationaliser-les-grands-groupes",
-       "at": 1798561484,
-       "site": "humanite.fr",
-       "acc": 2,
-       "desc": "La quinzaine de nationalisations prévues par Fabien Roussel et les trois proposées dans le programme de Jean-Luc Mélenchon se heurtent aux cris d’effroi des libéraux. Loin des discours alarmistes, l’État dispose pourtant de…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p10-nationalisations_MER.jpg?w=1200"
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/11/12/2586994-alain-remond-chroniqueur-pour-la-croix.jpg",
-     "credit": "La Croix"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b335f27d253938090013871/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "La Grande-Motte",
@@ -1491,24 +1494,24 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
+       "title": "Neuf tirs, passager blessé… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+       "at": 1798608046,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "INFO LE FIGARO - Les tirs ont eu lieu aux alentours de 17 heures. La figure du grand banditisme corse a été tuée sur le coup au volant de son véhicule et son passager, Johann Carta, transporté à l’hôpital sous escorte. Une…",
+       "img": "https://i.f1g.fr/media/cms/3000x1529_crop/2026/12/30/8bb5ca9297c227395e0bc2517d89c99813655b23dd8a9887f72e64913ce0c8d3.jpg"
+      },
+      {
        "title": "José Menconi, figure du banditisme et « roi de l’évasion », abattu dans le centre de Cannes, un suspect interpellé",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
-       "at": 1798603205,
+       "at": 1798603202,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "Le sexagénaire à l’abondante chevelure poivre et sel, proche de la bande criminelle de La Brise de mer, a été tué par balles, mardi, au volant de sa voiture.",
        "img": "https://img.lemde.fr/2026/12/29/329/0/1400/700/644/322/60/0/ccc9fcb_ftp-1-aahi7h1gy7im-afp-e3lp3wk.jpg"
-      },
-      {
-       "title": "Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229",
-       "at": 1798580937,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "PORTRAIT - L’homme, considéré pendant longtemps comme un membre éminent de la bande criminelle de la Brise de mer, a été assassiné mardi, à Cannes, alors qu’il était au volant de sa voiture.",
-       "img": "https://i.f1g.fr/media/cms/3000x1891_crop/2026/12/29/de5f2f3aefb9a7e3f1e02cd7b80091db9e8d395568421701a1cb9c63f1cc3bbd.jpg"
       },
       {
        "title": "INFO BFMTV. Mort de Jospeh Menconi: \"il voulait sa tranquillité, il n'avait aucune vendetta à faire\", selon son avocat",
@@ -1551,8 +1554,8 @@ const EDITION={
        "img": "https://www.franceinfo.fr/pictures/h7zCIw-rqg_POAL64jDBmai0rWE/287x0:3050x1554/432x243/filters:format(jpg)/2026/12/29/6b33fc2993fa5574702451.jpg"
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/29/329/0/1400/700/644/322/60/0/ccc9fcb_ftp-1-aahi7h1gy7im-afp-e3lp3wk.jpg",
-     "credit": "Le Monde"
+     "img": "https://i.f1g.fr/media/cms/3000x1529_crop/2026/12/30/8bb5ca9297c227395e0bc2517d89c99813655b23dd8a9887f72e64913ce0c8d3.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "1er janvier 2027",
@@ -1566,6 +1569,16 @@ const EDITION={
      "fresh": 0,
      "reach": 69,
      "arts": [
+      {
+       "title": "\"Jusqu'à 1,40 euro de plus par paquet \" : hausse du prix du tabac et baisse du nombre de cigarettes importées, ce qui change pour les fumeurs en 2027",
+       "media": "France 3 Régions",
+       "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/jusqu-a-1-40-euro-de-plus-par-paquet-hausse-du-prix-du-tabac-et-baisse-du-nombre-de-cigarettes-importees-ce-qui-change-pour-les-fumeurs-en-2027-3472922.html",
+       "at": 1798564803,
+       "site": "france3-regions.franceinfo.fr",
+       "acc": 1,
+       "desc": "Les tarifs de plusieurs marques de cigarettes vont augmenter au 1er janvier 2027. En parallèle, l'UE réduit la quantité de tabac qu'une personne peut transporter d'un pays à un autre passant de 800 à 200 cigarettes par personne…",
+       "img": "https://france3-regions.franceinfo.fr/image/zZlXf2O0zYAqUojRz9fDhJUq-6A/930x620/filters:format(webp)/regions/2026/12/29/6b33c6831927d107406070.jpg"
+      },
       {
        "title": "Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
        "media": "Le Figaro",
@@ -1613,18 +1626,10 @@ const EDITION={
        "at": 1798559971,
        "site": "ici.fr",
        "acc": 1
-      },
-      {
-       "title": "Lutte contre le tabagisme : nouvelle hausse du prix des cigarettes au 1er janvier",
-       "media": "Sud Ouest",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFdkQmo3WEV3cGxrYVc3RGZRLWN4djJaNk9TQUhYcEdScWZUdklQYWFkbmYwUkdiXzdoRnpQZkhBRjdhTlFXQU14a0dmRGZaWVhEa0NaU2k3VGFEM0I5d0owNy16VXg4djJ1bl9PTzdpMERjQlhJeHpiTXhOaHp0b21TS3RpcmtSaS1oeElJSmI2X2JBNmVjTEhVMURtTUZ1b3JRY0t5OFZWNGZwTjhjOUpCUFlXbUllNUdFZHlQSUlPbFRJbHVz?oc=5",
-       "at": 1798551500,
-       "site": "sudouest.fr",
-       "acc": 2
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/24/29915c61d96730cd0d9e1aba179156785db314e42e9f9608d590c953005c4ee3.jpg",
-     "credit": "Le Figaro"
+     "img": "https://france3-regions.franceinfo.fr/image/zZlXf2O0zYAqUojRz9fDhJUq-6A/930x620/filters:format(webp)/regions/2026/12/29/6b33c6831927d107406070.jpg",
+     "credit": "France 3 Régions"
     },
     {
      "label": "SNCF",
@@ -2592,6 +2597,16 @@ const EDITION={
      "reach": 7,
      "arts": [
       {
+       "title": "Le métro circule toute la nuit à Toulouse pendant le Nouvel An : que pensent les usagers de ces horaires prolongées ?",
+       "media": "Actu.fr",
+       "url": "https://actu.fr/occitanie/toulouse_31555/le-metro-circule-toute-la-nuit-a-toulouse-pendant-le-nouvel-an-que-pensent-les-usagers-de-ces-horaires-prolongees_65230230.html",
+       "at": 1798608122,
+       "site": "actu.fr",
+       "acc": 0,
+       "desc": "Les lignes A et B du métro fonctionneront toute la nuit à Toulouse à l'occasion du Nouvel An. Les usagers donnent leurs avis sur cette mesure particulière.",
+       "img": "https://static.actu.fr/uploads/2026/02/metro-ligne-b-arret-total-toulouse-1024x557.jpg"
+      },
+      {
        "title": "Toulouse : les marchés changent leurs horaires pour le Nouvel An, voici ce qu'il faut savoir",
        "media": "L'Opinion Indépendante",
        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGwzb18tYUZyN1BCVklrQkJMWE9TZDFUV0dKdU1PeHVZSHh4R0hRQ2Z3YW04WmxHWElxSWluaEc3cy1OR3Vqbmpqd1VpNTRrNlJ1ODBRM3VhWExsWWdFakdZUnVDeTV2MHZSS2JoNGRTYkR4Yk9fZHExQVlNMEkwRmxwNmlyR1J0emhRZlY5bUdONTliMlIwbXZfM1c2UnVkbmtoVEJldVBxa2NmczE4R0tPWEFxWmI4QUdRcFE5NW9mak9XRzdVMlFBZGFpWmvSAdQBQVVfeXFMUHZXeUVUMG01Q3FRc29nRDBMSFFzOHh0OWlrbW9ZaFNHOWhkRTIyTHFpM283ek1LdWlJQ1ZxTjRyTExYeU1EYVlTTlMxWDlSenBuVGdlYnpHQTM4QWIwQlRTd2djcENEV0VYZThQZWJyLXQ0ZHJ4c3VNUlJGekVITjNOeUNkRExrNW1zdlhPVlJiSmx1ck9RaHlxa1ROV3dscjJqMXFtUktuSEJmZEpJQkFNZlpWcERldHAtQ2FzbjJCeXFZNWJpaHBNNGwwcmRCSFpwdWs?oc=5",
@@ -2630,17 +2645,9 @@ const EDITION={
        "at": 1798347605,
        "site": "france3-regions.franceinfo.fr",
        "acc": 1
-      },
-      {
-       "title": "CRITIQUE, danse. TOULOUSE, Théâtre du Capitole (du 19 au 31 décembre 2026). « Les 3 Mousquetaires » par Benjamin PECH et le Ballet du Théâtre du Capitole",
-       "media": "ClassiqueNews",
-       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQOHRXaWlBckN2SjlRVEZseEdKb3VXY25Qd213djFPU3RsUTRpcXBiX1A1ak5IZDNNRDdKekhBOWlEU2FmajBMMXZqN1R2RUJOUTFBNEt5cFZaT3N2QmVBQzJGUzVYZ2hGUk5zT0NUUkFoenl1Yk9kNUZJV1h6TWVBWUhWXzA5Zk15RFgySmpQRFFVYmYwR3QtZ3lKNzd2WmpkSWNYYnlNRkpwc0FyQVM0QW1RdFBmMGlQSm1vdnUycmtDWEE4ZE1CQ0Q0aXp1eE05MHJYRVJBVHpGTUZxYUVfTUgwTlVIZnF3VEk0b0U1NEs4eDNtaTF6VGg4RUg1MWZsbGYzRw?oc=5",
-       "at": 1798240034,
-       "site": "classiquenews.com",
-       "acc": 0
       }
      ],
-     "img": "https://static.actu.fr/uploads/2026/12/station-labege-madron-ligne-b-toulouse-metro-prolongement-1024x557.jpg",
+     "img": "https://static.actu.fr/uploads/2026/02/metro-ligne-b-arret-total-toulouse-1024x557.jpg",
      "credit": "Actu.fr"
     },
     {
