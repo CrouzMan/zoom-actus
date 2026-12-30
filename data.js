@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798626978,
- "maj": 1798627030,
+ "maj": 1798640039,
  "tabs": [
   {
    "name": "International",
@@ -20,67 +20,68 @@ const EDITION={
      "reach": 46,
      "arts": [
       {
-       "title": "Le rêve d’une transition pacifique et démocratique pour Cuba",
-       "media": "Mediapart",
-       "url": "https://www.mediapart.fr/journal/international/301226/le-reve-d-une-transition-pacifique-et-democratique-pour-cuba",
-       "at": 1798626530,
-       "site": "mediapart.fr",
+       "title": "DIRECT. Attaque américaine sur Cuba : le pape Léon XIV appelle à un « dialogue constructif »",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261230",
+       "at": 1798639948,
+       "site": "la-croix.com",
        "acc": 2,
-       "desc": "Jorge Masetti, dont le père, journaliste et guérilléro argentin, était proche de Fidel Castro et Che Guevara, a lutté pour la révolution cubaine avant de s’exiler en France. Renvoyant le régime à ses responsabilités, il espère un…"
+       "desc": "Léon XIV a appelé à un « dialogue constructif ». Donald Trump qualifie d’« extrêmement bonnes » les discussions entre Rubio et Cuba. L’espace aérien cubain rouvre progressivement. Suivez l’actualité du mercredi 30 décembre 2026…",
+       "img": "https://i.la-croix.com/x/2026/12/30/2624592-des-manifestations-de-solidarite-avec-cuba-ont-eu-.jpg"
       },
       {
-       "title": "Frappes américaines sur Cuba : Donald Trump affirme mener des \"discussions extrêmement bonnes\" avec les dirigeants de l'île",
+       "title": "EN DIRECT - Frappes américaines à Cuba : La Havane ne se rendra ni ne s’agenouillera «face à l’empire», affirme le président Diaz-Canel",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230",
+       "at": 1798639927,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Le président cubain a également assuré ce mercredi que les drones, montrés sur des photos par les États-Unis pour justifier les frappes américaines de lundi sur l’île, n’ont représenté «à aucun moment» une menace.",
+       "img": "https://i.f1g.fr/media/cms/3000x1680_crop/2026/12/30/44ed96efafac6e5c9013945fbee3cc7f6ae10f6e24ba99174fbe33683834f896.jpg"
+      },
+      {
+       "title": "TÉMOIGNAGE. Frappes américaines sur Cuba : \"La population cubaine a surtout faim\", raconte un Lot-et-Garonnais qui séjourne à Trinidad",
        "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/frappes-americaines-sur-cuba-donald-trump-affirme-mener-des-discussions-extremement-bonnes-avec-les-dirigeants-de-lile-13724868.php",
-       "at": 1798626525,
+       "url": "https://www.ladepeche.fr/2026/12/30/temoignage-frappes-americaines-sur-cuba-la-population-cubaine-a-surtout-faim-raconte-un-lot-et-garonnais-qui-sejourne-a-trinidad-13724953.php",
+       "at": 1798639789,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Revivez dans ce direct du mardi 29 décembre 2026 les dernières informations liées à la situation de crise à Cuba.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b34ab04181e4a94cf038af0/standard/image.jpg?v=1"
+       "desc": "Un Lot-et-Garonnais, en séjour à Trinidad, témoigne. Au-delà des frappes américaines ordonnées par l'administration Trump, il décrit l'état de pauvreté de la plus grande île des Caraïbes. \"Les Cubains ont surtout...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b34ccde2335302d3b00891c/standard/image.jpg?v=1"
       },
       {
-       "title": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
-       "at": 1798626346,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "La communauté internationale a exhorté les États-Unis à s'abstenir de toute nouvelle attaque contre Cuba, mardi à l'ONU, quand Washington, isolé, a insisté sur la \"menace militaire\" que représente à ses yeux l'île communiste.",
-       "img": "https://s.france24.com/media/display/eeb251a8-043a-11f2-a325-595a5dbdf734/w:1024/p:16x9/FR-20261230-110307-110412-CS.jpg"
-      },
-      {
-       "title": "Après les frappes sur Cuba, le Congrès cherche la parade face au bellicisme de Trump",
-       "media": "Les Echos",
-       "url": "https://www.lesechos.fr/monde/etats-unis/apres-les-frappes-sur-cuba-le-congres-cherche-la-parade-face-au-bellicisme-de-trump-2269743",
-       "at": 1798625920,
-       "site": "lesechos.fr",
-       "acc": 2,
-       "desc": "Une résolution condamnant les opérations militaires à Cuba pourrait être votée dès la semaine prochaine. Les démocrates veulent augmenter la pression sur la Maison-Blanche avec le prochain budget.",
-       "img": "https://media.lesechos.com/api/v1/images/view/6b33e1a433eb9bf1ca0a3103/640x360/0220187201467-web-tete.jpg"
-      },
-      {
-       "title": "DIRECT. Frappes américaines à Cuba : le pape appelle à un \"dialogue constructif\" entre les deux pays",
+       "title": "Après les frappes américaines sur Cuba, de nombreuses incertitudes sur les discussions entre Washington et La Havane",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798625913,
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-sur-cuba-de-nombreuses-incertitudes-sur-les-discussions-entre-washington-et-la-havane_8349917.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798639194,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Le souverain pontife, de nationalité américaine, a également appelé au \"respect de la souveraineté nationale\", deux jours après les frappes des Etats-Unis sur l'île.",
-       "img": "https://www.franceinfo.fr/pictures/O53kiQ5SBjq37iSp68QS3wPAghw/0x126:1200x801/432x243/filters:format(jpg)/2026/12/30/6b34daee03f7c190093698.jpg"
+       "desc": "Après les frappes américaines sur La Havane, le président des États-Unis assure être en pourparlers avec des responsables cubains. Une phase de discussion floue face à un régime qui ne semble pas prêt à négocier.",
+       "img": "https://www.franceinfo.fr/pictures/wORlaxs81uYB_c5tZUl7lybE4Jo/0x409:7852x4825/432x243/filters:format(jpg)/2026/12/30/6b34f8c9dded3976062832.jpg"
       },
       {
-       "title": "Le Pentagone soupçonne la Chine d'espionner les États-Unis depuis Cuba afin \"très certainement de recueillir des renseignements sur les activités militaires\" américaines",
+       "title": "Cuba : Trump est-il le président américain qui est le plus intervenu militairement à l'étranger ?",
+       "media": "Les Echos",
+       "url": "https://www.lesechos.fr/monde/etats-unis/cuba-trump-est-il-le-president-americain-qui-est-le-plus-intervenu-militairement-a-letranger-2269618",
+       "at": 1798639057,
+       "site": "lesechos.fr",
+       "acc": 2,
+       "desc": "En frappant Cuba, les Etats-Unis ouvrent un nouveau front, sachant que Donald Trump a multiplié les cibles depuis le début de son deuxième mandat. Mais d'autres présidents américains se sont montrés aussi interventionnistes…",
+       "img": "https://media.lesechos.com/api/v1/images/view/6b328fd7c45d49dcc70c0fd1/640x360/0220165719981-web-tete.jpg"
+      },
+      {
+       "title": "Frappes américaines à La Havane: le pape Léon XIV appelle à \"un dialogue constructif\" entre les États-Unis et Cuba",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/economie/entreprises/defense/le-pentagone-soupconne-la-chine-d-espionner-les-etats-unis-depuis-cuba-afin-tres-certainement-de-recueillir-des-renseignements-sur-les-activites-militaires-americaines_AN-202612300250.html",
-       "at": 1798625565,
+       "url": "https://www.bfmtv.com/international/amerique-latine/frappes-americaines-a-la-havane-le-pape-leon-xiv-appelle-a-un-dialogue-constructif-entre-les-etats-unis-et-cuba_AD-202612300336.html",
+       "at": 1798637279,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "D'après un rapport du Pentagone publié ce mardi, \"Cuba revêt d'une importance stratégique majeure pour la collecte de renseignements d’origine électromagnétique, en raison de sa proximité avec le sud des États-Unis\".",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/QYH3r9WwnQ158BDbJl02IpN_FrY=/0x106:2048x1258/800x0/images/Une-vue-aerienne-du-Pentagone-qui-abrite-le-siege-du-ministere-americain-de-la-Defense-a-Arlington-en-Virginie-le-31-mai-2026-2302052.jpg"
+       "desc": "Le pape Léon XIV a réagi aux frappes américaines contre Cuba lors de son audience hebdomadaire, appelant au dialogue, tandis que Donald Trump fait état de \"discussions extrêmement bonnes\".",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/jkRrh3a-1JbX5ylZ3NTqj8wXHqA=/0x0:2048x1152/800x0/images/Leon-XIV-2355577.jpg"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34ab04181e4a94cf038af0/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://i.la-croix.com/x/2026/12/30/2624592-des-manifestations-de-solidarite-avec-cuba-ont-eu-.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Guerre en Ukraine",
@@ -96,68 +97,68 @@ const EDITION={
      "reach": 23,
      "arts": [
       {
-       "title": "\"Il faut réfléchir\": la France n'exclut pas l’interception de missiles russes dans le ciel ukrainien, la Russie évoque une \"démarche hautement conflictuelle\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/economie/entreprises/defense/il-faut-reflechir-la-france-n-exclut-pas-l-interception-de-missiles-russes-dans-le-ciel-ukrainien-la-russie-evoque-une-demarche-hautement-conflictuelle_AV-202612300264.html",
-       "at": 1798626954,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Dans un entretien au Figaro ce mardi, le général Jérôme Bellanger, chef d’état-major de l’armée de l’air et de l’espace, a évoqué la possibilité pour la France d'intercepter des missiles russes dans le ciel ukrainien.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SjnPjjsmWD4TawhzLaWZ2ElSkU8=/0x106:2048x1258/800x0/images/Le-chef-d-etat-major-de-l-armee-de-l-air-et-de-l-espace-general-Jerome-Bellanger-le-12-janvier-2026-2408669.jpg"
-      },
-      {
-       "title": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
-       "at": 1798626400,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Des frappes russes sur Kiev et sa région ont fait un mort et deux blessés mercredi matin, quelques heures après une mise en garde du président ukrainien, Volodymyr Zelensky, contre une attaque massive de la Russie avant la trêve…",
-       "img": "https://s.france24.com/media/display/cc1cae72-043a-11f2-ba8f-59ec80bf33d0/w:1024/p:16x9/FR-20261230-110051-110243-CS.jpg"
-      },
-      {
-       "title": "La difficile évacuation de 223 mineurs piégés sous terre en Ukraine après des frappes russes sur le réseau électrique : ce que l’on sait",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/la-difficile-evacuation-de-223-mineurs-bloques-sous-terre-en-ukraine-apres-des-frappes-russes-sur-le-reseau-electrique-ce-que-lon-sait-ba2b3b4c-0422-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798625447,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Une coupure de courant généralisée a touché, dans la nuit de mardi 29 à mercredi 20 décembre, plusieurs régions d’Ukraine, après des attaques russes contre les infrastructures énergétiques. À Kryvyï Rih, dans le centre du pays…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTQxNjFhY2ZiNjNkNGEzMzQwMmQ1YTViYjk5YzdmODc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=1e14f2171325566ead8351335e4a4d19a24232340801071b6c42b77ea2a1c92e"
-      },
-      {
-       "title": "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes",
+       "title": "« Tout le monde a peur, mais nous devons le faire » : d’Odessa à Dnipro, avec les sauveteurs du réseau électrique ukrainien visé par Moscou",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/dans-quelques-mois-kramatorsk-sera-entierement-rasee-dans-le-donbass-les-ukrainiens-s-accrochent-aux-villes-forteresses-pilonnees-par-les-russes-20261229",
-       "at": 1798622888,
+       "url": "https://www.lefigaro.fr/conjoncture/tout-le-monde-a-peur-mais-nous-devons-le-faire-d-odessa-a-dnipro-avec-les-sauveteurs-du-reseau-electrique-ukrainien-vise-par-moscou-20261230",
+       "at": 1798639087,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "REPORTAGE - L’armée ukrainienne tient le front, mais, à coups de bombes, de missiles et de drones, la Russie étend de plus en plus loin les ravages de la guerre. Elle cherche à faire plier la population civile.",
-       "img": "https://i.f1g.fr/media/cms/2693x1515_crop/2026/12/30/5f98a79a9db7e28d69581c033f2a461a7a7f723f4936bfce7ecfe1550d2610b3.jpg"
+       "desc": "REPORTAGE - En près de cinq ans, DTEK, premier énergéticien privé d’Ukraine, a rétabli le courant plus de 80 millions de fois. Sous la menace permanente des drones et des bombardements, et alors que la population doit s’adapter à…",
+       "img": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/30/922583e05db83b3107d134fe832fe1fcb47a18e9f7f7546644682734acd7f73b.jpg"
       },
       {
-       "title": "Guerre en Ukraine : \"Ce qui frappe, c'est que les attaques réciproques sont de plus en plus en profondeur\", commente le géopolitologue Thierry Garcin",
+       "title": "Guerre en Ukraine : des frappes ukrainiennes font au moins 10 morts et 27 blessés en Russie",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-des-frappes-ukrainiennes-font-au-moins-10-morts-et-27-blesses-en-russie-a4abf59c-0452-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798639076,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Dans les dernières heures avant l’entrée en vigueur de la trêve de 48 heures pour le Nouvel an, Kiev a bombardé la région russe de Koursk, faisant au moins 10 morts et 27 blessés. La Russie, de son côté, a envoyé plus de 50…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTNjNTMxMmM4NDc5MzM5NTJiOTAxNGFlMmY0OTE5ZWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=89c27caba2e5cdd6f9828c1b74a975e8820e08a5a93a85dcb5f244394ebdd561"
+      },
+      {
+       "title": "Guerre en Ukraine : de nouvelles frappes mortelles à quelques heures de la trêve du Nouvel An.",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/guerre-en-ukraine-ce-qui-frappe-c-est-que-les-attaques-reciproques-sont-de-plus-en-plus-en-profondeur-commente-le-geopolitologue-thierry-garcin_8349608.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798622159,
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-de-nouvelles-frappes-mortelles-a-quelques-heures-de-la-treve-du-nouvel-an_8350043.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798638862,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Thierry Garcin, géopolitologue et chercheur associé à l’Université Paris Cité, était l'invité actu de franceinfo, ce mercredi 30 décembre. Il s'exprime notamment sur la guerre en Ukraine, après que de nouveaux bombardements ont…",
-       "img": "https://www.franceinfo.fr/pictures/8mrulW2wj2rHphlnJJQTsWbsdVM/0x118:1472x946/432x243/filters:format(jpg)/2026/12/30/6b34c40e9a4dc050354860.png"
+       "desc": "La Russie et l’Ukraine échangent des frappes avant le début de la trêve du Nouvel An. Dix personnes ont été tuées et 27 autres blessées mercredi dans une frappe ukrainienne dans la région russe de Koursk. Selon Volodymyr…",
+       "img": "https://www.franceinfo.fr/pictures/54ugEndnNF3_qlu7vIV4QR8Q594/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/30/6b350ce6931a9289051171.jpg"
       },
       {
-       "title": "EN DIRECT, guerre en Ukraine : la Russie a envoyé plus de 50 missiles, dont 15 missiles balistiques, annonce Volodymyr Zelensky",
+       "title": "EN DIRECT, guerre en Ukraine : un premier échange de 350 prisonniers de guerre russes et ukrainiens a eu lieu en Biélorussie, selon Moscou",
        "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-le-pays-attaque-sebastopol-en-crimee-occupee-le-bilan-de-l-attaque-nocturne-a-kiev-s-alourdit_6825724_3210.html",
-       "at": 1798620681,
+       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html",
+       "at": 1798637340,
        "site": "lemonde.fr",
        "acc": 2,
-       "desc": "Le président ukrainien a fait état, mercredi, de 15 missiles balistiques lancés par la Russie sur le territoire depuis mardi soir à 18 heures, mais aussi « jusqu’à 40 missiles de croisière et environ 350 drones d’attaque, pour la…",
+       "desc": "Trois cent cinquante prisonniers de guerre russes « ont été rapatriés » depuis l’Ukraine et « se trouvent actuellement » en Biélorussie, a annoncé le ministère de la défense russe. « En échange, 350 prisonniers de guerre des…",
        "img": "https://img.lemde.fr/2026/12/30/654/0/8640/4320/644/322/60/0/7093614_ftp-1-orah3c0bwdmz-28256a60498643cba78e1363e581bcf8-0-ace85737de9b4547b37a4cefa0107f11.jpg"
+      },
+      {
+       "title": "Guerre en Ukraine : frappes mortelles avant la trêve du Nouvel an ; 350 prisonniers échangés",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1771-point-conflit-ukrainien-poutine-aujourdhui-20261230",
+       "at": 1798637300,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Quelques heures avant la trêve du Nouvel An, la Russie a lancé dans la nuit plus de 50 missiles et 350 drones sur l’Ukraine. À Kryvyï Rig, au centre du pays, 223 mineurs se sont retrouvés bloqués sous terre. Suivez l’actualité de…",
+       "img": "https://i.la-croix.com/x/2026/12/30/2624680-un-pompier-combat-un-feu-dans-une-station-essence-.jpg"
+      },
+      {
+       "title": "Ukraine : la bataille souterraine, nouveau visage du front",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-la-bataille-souterraine-nouveau-visage-du-front",
+       "at": 1798634824,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "En Ukraine, les combats ne se jouent pas seulement dans les tranchées. Sous terre, tunnels et abris sont devenus des positions stratégiques pour les soldats ukrainiens.",
+       "img": "https://s.france24.com/media/display/5fe2907c-044a-11f2-a8f2-c96e65c7c051/w:1024/p:16x9/FR-20261230-120307-120459-CS.jpg"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SjnPjjsmWD4TawhzLaWZ2ElSkU8=/0x106:2048x1258/800x0/images/Le-chef-d-etat-major-de-l-armee-de-l-air-et-de-l-espace-general-Jerome-Bellanger-le-12-janvier-2026-2408669.jpg",
-     "credit": "BFM"
+     "img": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/30/922583e05db83b3107d134fe832fe1fcb47a18e9f7f7546644682734acd7f73b.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Iran et États-Unis",
@@ -172,6 +173,16 @@ const EDITION={
      "fresh": 0,
      "reach": 25,
      "arts": [
+      {
+       "title": "La Corée du Sud déploie ses navires au sud d’Oman, près d’Ormuz",
+       "media": "L'Humanité",
+       "url": "https://www.humanite.fr/monde/coree-du-sud/la-coree-du-sud-deploie-ses-navires-au-sud-doman-pres-dormuz",
+       "at": 1798628400,
+       "site": "humanite.fr",
+       "acc": 2,
+       "desc": "Le Parlement sud-coréen a voté le 28 décembre l'expansion des opérations navales de Séoul au voisinage du détroit d'Ormuz. L'Iran dénonce \"une action qui contribue aux actes de guerre américains\".",
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/Lee-Jae-myung.jpg?w=1200"
+      },
       {
        "title": "Guerre au Moyen-Orient : 37 morts au Yémen, J.D. Vance rencontre le conseiller israélien à la sécurité nationale… Les dernières infos",
        "media": "Ouest-France",
@@ -217,20 +228,10 @@ const EDITION={
        "acc": 2,
        "desc": "Quatre personnes sont mortes à Gaza dans des tirs israéliens dont une fillette de 11 ans. L’Iran indique avoir reçu un « message » des États-Unis pour entamer des négociations. Retrouvez l’actualité de la guerre au Moyen-Orient…",
        "img": "https://i.la-croix.com/x/2026/12/28/2623213-a-gaza-quatre-personnes-ont-ete-tuees-par-des-tirs.jpg"
-      },
-      {
-       "title": "La guerre leur a volé l’horizon : sur les rives du détroit d’Ormuz, les Iraniens s’accrochent à la vie",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/la-guerre-leur-a-vole-l-horizon-sur-les-rives-du-detroit-d-ormuz-les-iraniens-s-accrochent-a-la-vie-20261228",
-       "at": 1798434000,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "RÉCIT - Derrière la brume de la guerre qui continue à sévir au cœur du détroit d’Ormuz, des Iraniens de cette région largement méconnue cherchent à se réapproprier sa culture, faite de rites ancestraux, de musique aux accents du…",
-       "img": "https://i.f1g.fr/media/cms/3000x1979_crop/2026/12/26/58372fa491ce10abab68eff53af19e107631391f9505f0beb586fbfd8a5cf0ac.jpg"
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNGVjMTUxOGZkYWY3ZDg5M2JiODE5Y2I0NGFiODRkY2Q?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7f6e4138a340ca399da1d67889394e049f13486867a1dc29a769682f9e49a4ef",
-     "credit": "Ouest-France"
+     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/Lee-Jae-myung.jpg?w=1200",
+     "credit": "L'Humanité"
     },
     {
      "label": "Immeuble de Leverkusen",
@@ -320,6 +321,16 @@ const EDITION={
      "reach": 15,
      "arts": [
       {
+       "title": "À Gaza, la barre des 75 000 morts atteinte : “Vous êtes-vous habitués à notre mort ?”",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/guerre-a-gaza-la-barre-des-75-000-morts-atteinte-vous-etes-vous-habitues-a-notre-mort_298918",
+       "at": 1798631112,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "C’est avec le décès, lundi 28 décembre, d’un homme tué par l’armée israélienne alors qu’il franchissait la “ligne jaune” que le nombre de victimes a franchi cette barre symbolique. Et ce, malgré le cessez-le-feu conclu il y a…",
+       "img": "https://focus.courrierinternational.com/2026/12/29/0/0/7971/5316/644/0/60/0/c1cac23_ftp-1-gnu2hzi8xshz-afp-e3kt3zv.jpg"
+      },
+      {
        "title": "Gaza : le bilan de la guerre dépasse les 75 000 morts, selon les autorités sanitaires",
        "media": "Euronews",
        "url": "https://fr.euronews.com/2026/12/29/gaza-le-bilan-de-la-guerre-depasse-les-75-000-morts-selon-les-autorites-sanitaires",
@@ -366,20 +377,10 @@ const EDITION={
        "acc": 2,
        "desc": "Ce bilan est dressé un peu plus d’un an après l’entrée en vigueur, en octobre 2025, du cessez-le-feu négocié par les Etats-Unis ; les bombardements israéliens sur le territoire palestinien ont diminué, sans jamais cesser.",
        "img": "https://img.lemde.fr/2026/12/28/639/0/7668/3834/644/322/60/0/efb528b_ftp-1-89b6e92z3u6v-2c98acdfaafb4066854e2af7ac7fdf7f-2-e54205053efe4919891e697fbe198dd8.jpg"
-      },
-      {
-       "title": "Gaza : le bilan des morts atteint 75 000, selon le ministère de la santé",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/gaza-le-bilan-des-morts-atteint-75-000-selon-le-ministere-de-la-sante-20261228",
-       "at": 1798493408,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Le ministère de la santé de Gaza a annoncé lundi 28 décembre que le conflit israélo-palestinien a fait 75 000 morts depuis le 7 octobre 2023, un chiffre qui exclut les décès liés à la malnutrition ou aux maladies.",
-       "img": "https://i.la-croix.com/x/2026/12/28/2623795-deux-hommes-palestiniens-fouillent-les-decombres-d.jpg"
       }
      ],
-     "img": "https://s.rfi.fr/media/display/ea75ab5a-f9de-11f1-a356-dda51d11c6f2/w:1024/p:16x9/AP26344382293066.jpg",
-     "credit": "RFI"
+     "img": "https://focus.courrierinternational.com/2026/12/29/0/0/7971/5316/644/0/60/0/c1cac23_ftp-1-gnu2hzi8xshz-afp-e3kt3zv.jpg",
+     "credit": "Courrier international"
     },
     {
      "label": "Turquie",
@@ -537,6 +538,36 @@ const EDITION={
      "reach": 16,
      "arts": [
       {
+       "title": "\"C'est une vraie avancée\" : la loi contre la déforestation importée dans l'UE est saluée par les ONG, même si elle reste \"incomplète\"",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/c-est-une-vraie-avancee-la-loi-contre-la-deforestation-importee-dans-l-ue-est-saluee-par-les-ong-meme-si-elle-reste-incomplete_8349635.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798639218,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "C'est un règlement qui avait été reporté depuis 2023 et qui entre enfin en vigueur au sein de l'Union Européenne. Les ONG environnementales s'en félicitent même si la loi demeure imparfaite.",
+       "img": "https://www.franceinfo.fr/pictures/7b-bU2wlxIKYWj8tUwRS5ahl6rQ/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/30/6b34d6d4d6faa707385184.jpg"
+      },
+      {
+       "title": "L’Union européenne interdit l’importation de produits liés à la déforestation",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/environnement/20261230-l-union-europ%C3%A9enne-interdit-l-importation-de-produits-li%C3%A9s-%C3%A0-la-d%C3%A9forestation",
+       "at": 1798636742,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "À partir de mercredi 30 décembre, il n'est plus possible d'importer dans l'Union européenne (UE) certains produits agricoles liés à la déforestation. Publié en 2023 et deux fois reporté, le règlement européen sur la déforestation…",
+       "img": "https://s.rfi.fr/media/display/3250884c-14db-11ee-80b4-005056bfb2b6/w:1024/p:16x9/AP23031721177498.jpg"
+      },
+      {
+       "title": "Le règlement européen anti-déforestation entre enfin en vigueur, vidé de justice sociale par Bruxelles",
+       "media": "L'Humanité",
+       "url": "https://www.humanite.fr/environnement/bresil/le-reglement-europeen-anti-deforestation-entre-enfin-en-vigueur-vide-de-justice-sociale-par-bruxelles",
+       "at": 1798628805,
+       "site": "humanite.fr",
+       "acc": 2,
+       "desc": "Après plusieurs reports, le texte concocté par la Commission pour lutter contre le déboisement importé entre enfin en vigueur ce mercredi 30 décembre. Un cadeau empoisonné car détricoté et dénué de justice sociale.",
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_93728PT.jpg?w=1200"
+      },
+      {
        "title": "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html",
@@ -557,16 +588,6 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/R0aONjbvHb5gOFYpdD2nmD-9bys=/0x106:2048x1258/800x0/images/La-deforestation-dans-l-ouest-de-l-Etat-de-Bahia-au-Bresil-le-25-septembre-2023-1913272.jpg"
       },
       {
-       "title": "La loi anti-déforestation de l'UE est \"une victoire historique\", salue l'ONG Mighty Earth, qui estime que \"l'Europe envoie un signal fort\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/crise-climatique/forets/la-loi-anti-deforestation-de-l-ue-est-une-victoire-historique-salue-l-ong-mighty-earth-qui-estime-que-l-europe-envoie-un-signal-fort_8349563.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798616345,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Ce texte interdit la commercialisation en Europe de matières premières issues de terres déforestées après 2020. Elle entre en application mercredi pour les grandes entreprises et à partir du 30 juin pour les petites.",
-       "img": "https://www.franceinfo.fr/pictures/-WedctntdnF83dgb0EL--dXcAKs/0x129:1800x1142/432x243/filters:format(jpg)/2026/12/30/6b34b4f92ae75882151958.jpg"
-      },
-      {
        "title": "Après des années de labeur, le règlement européen anti-déforestation entre en vigueur : «Une formidable avancée pour les forêts et les populations autochtones»",
        "media": "Libération",
        "url": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/",
@@ -574,28 +595,10 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Ce texte pionnier, qui interdit l’importation de cacao, de café ou d’huile de palme issus de terres déforestées, pourrait permettre de protéger chaque année plus de 200 000 hectares boisés."
-      },
-      {
-       "title": "Café, cacao, soja… La loi européenne pour freiner la déforestation, une première mondiale",
-       "media": "Les Echos",
-       "url": "https://www.lesechos.fr/monde/europe/cafe-cacao-soja-la-loi-europeenne-pour-freiner-la-deforestation-une-premiere-mondiale-2269762",
-       "at": 1798606852,
-       "site": "lesechos.fr",
-       "acc": 2,
-       "desc": "Ce 30 décembre marque un tournant pour la lutte contre la déforestation. L'Europe bannit cacao, café, soja et autres produits issus de terres déboisées. Ce règlement inédit promet des bénéfices environnementaux majeurs, mais…",
-       "img": "https://media.lesechos.com/api/v1/images/view/6b349002f13241cda704bcf3/640x360/022077091046-web-tete.jpg"
-      },
-      {
-       "title": "Cacao, café, bois, bœuf... Ce que va changer la loi anti-déforestation de l'Union européenne, qui entre partiellement en vigueur ce mercredi",
-       "media": "RTL",
-       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQZTBMX3FuUkNLNWQ0VWROc0w4ckd5Qi16VVM2cmxIV2RjOWxaVGNzOXNJdDVVUVJEOWQzQzR0c0xPTkJQMC04N2VkUHUzemxMYnR2dUlTdWFfTlV1RU9LV0ZiNGYzbkJfWkN3WlNlTDdJS3pJbEh1ZDd4WWdVLVdsX2VlV1hCQTR0d3Z3SFBjdWZZY2dTR0NGcVM1OW9FVVZTaGE2eWw0QWNfTEFDNlJwQmZKTzYyLVRER0NyUjFUVWVadGJOenVzMHJyc3JaZThJUWV1dmkzcm9Pbk1PcTVDbE8yRjlDLUZ2Q25CZVFMM3RwSEpHMkdDZy1ZZjVZcEhCX3BUb00tT2ZzSkFYZUYtaGU1MmdUY1dzekNVbGI3WGI?oc=5",
-       "at": 1798624147,
-       "site": "rtl.fr",
-       "acc": 1
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/29/504/0/4032/2016/644/322/60/0/514a3a7_upload-1-ol8wau2xp193-2023-10-04t111708z-1006132211-rc2yk3ap7vo2-rtrmadp-3-cocoa-ivorycoast-output.JPG",
-     "credit": "Le Monde"
+     "img": "https://www.franceinfo.fr/pictures/7b-bU2wlxIKYWj8tUwRS5ahl6rQ/0x430:8256x5074/432x243/filters:format(jpg)/2026/12/30/6b34d6d4d6faa707385184.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Corée du Nord",
@@ -609,6 +612,16 @@ const EDITION={
      "fresh": 1,
      "reach": 22,
      "arts": [
+      {
+       "title": "Cryptomonnaies : 7 milliards de dollars volés en 2026 par des pirates nord-coréens",
+       "media": "L'Humanité",
+       "url": "https://www.humanite.fr/monde/coree-du-nord/cryptomonnaies-7-milliards-de-dollars-voles-en-2026-par-des-pirates-nord-coreens",
+       "at": 1798626600,
+       "site": "humanite.fr",
+       "acc": 2,
+       "desc": "D'après le renseignement sud-coréen, la Corée du Nord a dérobé un montant record en 2026, essentiellement lors du piratage de Binance en octobre.",
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/binance.jpg?w=1200"
+      },
       {
        "title": "La Corée du Nord accusée d'avoir volé sept milliards de dollars en cryptomonnaies en 2026, un record",
        "media": "franceinfo",
@@ -658,18 +671,10 @@ const EDITION={
        "acc": 2,
        "desc": "La majorité des sommes dérobées par Pyongyang proviennent de la cyberattaque «historique» ayant ciblé la plateforme d’échange de cryptomonnaies Binance, le 29 octobre 2026.",
        "img": "https://i.f1g.fr/media/cms/3000x1993_crop/2026/12/29/9272dba2705e83f5944f607d72206915fb1b6449fa21f4991db94de718ecf0c2.JPG"
-      },
-      {
-       "title": "\"Le plus important butin jamais obtenu\" : Séoul accuse la Corée du Nord d'avoir dérobé 7 milliards de dollars en cryptomonnaies à des entreprises étrangères en 2026",
-       "media": "RTL",
-       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQbV8xZWlsUjFHS2tLWmVPWHNRLWtDcFRvSjR3ak9JTW1zS2pQNVJvM3ZydmZkY2tCRE93NXJLam83VmJMekl0ZlFBSU1fZnlxY1pYQV9YbENVckluWWVFR2ZYa3RqTHFBQ0xNeTk3cEk0UGNORXVzazV3eXFxWHdfcXJoSHpxZzlGaHJkcU5QM08ycDdpbEVvNWJtWFQtV0pPN05lZzZEQ1psVjNDOWlVTVJTalBNd3JZX2NndnQtUTc0b0NSUmJpdnBxN0FDODJYV1lzcHJITWVQUEpvb2lRajR0SHEtY0U4dWk3S0FXLXlweTZkc2FVTDlhSjZWZ2tSNmM5U0psblhRUk00eEdKTjloUzFYNHpFdjFfdGJLb3N1TFEtTnNWeDlqN201YjVNT21F?oc=5",
-       "at": 1798609663,
-       "site": "rtl.fr",
-       "acc": 1
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/m06jmIjt0QMwr_tThpbz_MGQfec/0x269:5173x3179/432x243/filters:format(jpg)/2026/12/30/6b34d8a8bd644734360377.jpg",
-     "credit": "franceinfo"
+     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/binance.jpg?w=1200",
+     "credit": "L'Humanité"
     },
     {
      "label": "Espagne",
@@ -758,6 +763,16 @@ const EDITION={
      "reach": 40,
      "arts": [
       {
+       "title": "Gemini, l’IA de Google, victime d’une cyberattaque",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/tech-gemini-l-ia-de-google-victime-d-une-cyberattaque_298927",
+       "at": 1798632011,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "Google a révélé qu’un “intrus” avait “exfiltré” des copies du code source de Gemini 4 Hydrogen et Gemini 4 Carbon, ses deux derniers modèles d’intelligence artificielle. L’incident constitue l’un des premiers cas connus d’accès…",
+       "img": "https://focus.courrierinternational.com/2026/02/17/0/0/6285/4190/644/0/60/0/dcb50dd_upload-1-pxqqxh0iufi4-075-radecka-illustra250920-npd3g.jpg"
+      },
+      {
        "title": "Un Conseil de sécurité de l’ONU sur Cuba, l’Ukraine craint une « attaque massive », les codes IA de Google piratés… Notre récap de l’actu internationale",
        "media": "L'Humanité",
        "url": "https://www.humanite.fr/monde/cuba/un-conseil-de-securite-de-lonu-sur-cuba-lukraine-craint-une-attaque-massive-les-codes-ia-de-google-pirates-notre-recap-de-lactu-internatio",
@@ -806,20 +821,10 @@ const EDITION={
        "acc": 1,
        "desc": "Google a été victime d’une cyberattaque à Noël, a révélé l’entreprise ce mardi. Un pirate a dérobé une partie du code de deux modèles d’IA Gemini",
        "img": "https://img.20mn.fr/nOtOp8QqTXeMagjCP-4liyk/1200x768_nanjing-chine-4-novembre-sur-cette-illustration-photo-le-logo-de-google-gemini-est-affiche-le-4-novembre-2026-a-nanjing-dans-la-province-chinoise-du-jiangsu-photo-de-vcg-vcg-photo-publiee-via-newscom-vcg-photos477887-vcg-newscom-sipa-2611060925"
-      },
-      {
-       "title": "Deux IA de Google se font pirater, des «copies» de leur code dans la nature",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/deux-ia-de-google-se-font-pirater-des-copies-de-leur-code-dans-la-nature-20261229",
-       "at": 1798582426,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le géant Google a annoncé dans un communiqué que le code de deux modèles d’IA, Gemini 4 Carbon et Gemini 4 Hydrogen, a été dérobé lors d’une cyberattaque commise durant Noël.",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/aa5ab68063ff0860ec1855b1afbdaf3e084800c55ef511734c7126792f1a7a30.jpg"
       }
      ],
-     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0891701698h.jpg?w=1200",
-     "credit": "L'Humanité"
+     "img": "https://focus.courrierinternational.com/2026/02/17/0/0/6285/4190/644/0/60/0/dcb50dd_upload-1-pxqqxh0iufi4-075-radecka-illustra250920-npd3g.jpg",
+     "credit": "Courrier international"
     },
     {
      "label": "Tempêtes en Californie",
@@ -833,6 +838,26 @@ const EDITION={
      "fresh": 0,
      "reach": 10,
      "arts": [
+      {
+       "title": "Inondations, chutes de neige, vent... De violentes tempêtes touchent la Californie",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/inondations-chutes-de-neige-vent-de-violentes-tempetes-touchent-la-californie_AD-202612300348.html",
+       "at": 1798639439,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "La semaine va être marquée par de nombreuses intempéries dans plusieurs secteurs de la Californie, jusqu'au Nouvel An. Pluie, chutes abondantes de neige, rafales de vent... Le phénomène est dangereux pour la population. Plusieurs…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZeAIQJ6NEtXl2DCoVpPRx6RDQOg=/0x106:2048x1258/800x0/images/Une-voiture-prise-dans-des-inondations-a-Kentflied-en-Californie-aux-Etats-Unis-ce-mardi-29-decembre-2026-2408740.jpg"
+      },
+      {
+       "title": "États-Unis : la Californie sous la menace d’une tempête «gigantesque», alors que la côte est se remet à peine de la sienne",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/sciences/etats-unis-la-californie-sous-la-menace-d-une-tempete-gigantesque-alors-que-la-cote-est-se-remet-a-peine-de-la-sienne-20261229",
+       "at": 1798629853,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "D’importantes chutes de neige et des pluies torrentielles sont à prévoir dans tout l’État, faisant craindre des inondations et des glissements de terrain.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/51fe81f0febde2cc8ba494260cd33d665a7cebb150490d6524cbe1d801032b2e.JPG"
+      },
       {
        "title": "Pluies, rafales de vent et chutes de neige : la Californie s'attend à essuyer de violentes tempêtes",
        "media": "France 24",
@@ -854,16 +879,6 @@ const EDITION={
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk1N2U0NjhkM2FjNzM0ZWM3ZmMzMzYxODM1ZGNiOTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e2a77dea5bb234b8fc5c4725553acd15d8d2e26ecd71380ae3cc4d10de7c7d28"
       },
       {
-       "title": "Pluies torrentielles, vents violents et chutes de neige… La Californie en état d’alerte",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/pluies-torrentielles-vents-violents-et-chutes-de-neige-la-californie-en-etat-d-alerte-20261230",
-       "at": 1798592558,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Une succession de violentes tempêtes doit frapper la côte ouest des États-Unis, faisant craindre d’importantes inondations et des avalanches.",
-       "img": "https://i.f1g.fr/media/cms/2768x1848_crop/2026/12/30/8d735e9b57aabc831d38d0249b8040a03ca0da662d0657ce241894058755a8c1.jpg"
-      },
-      {
        "title": "Pluies, rafales de vent et chutes de neige : la Californie face à des tempêtes \"implacables\" pour la fin de l'année",
        "media": "TF1 Info",
        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNc1FMRF8tWEZKZThMdlU5ZmtxNDhEWXVoeGJhY0VkbWlveGh0cmNJVDdpSXBqWm5WVEdvdy1tT2pvcWEzSEc2Q3VaenVjb0tnTzAwOFkzR1FQeEFLNzBON0FpYXlwQjdyNVNiX2NSeUllTk9oYUJ5SzBmcmR3SVE4eWl5Q190MmFyWTg4T3FqNWVtN3ZoMm9Tb0l5NnI1MTg4Ti1vX2xqZVBYSm9xcGFzU2hBZmRHd196X2VUc2E5MUhHQzhGNjY5Nmk4UXdNMGFLR0lwM2RSdzFVVTVpSmhBNllIM0tTRk5aSWhtaE9ZSnRYQTBxdl8wdktzdDd4NzBxSG9VVTljUnowUmVf?oc=5",
@@ -878,18 +893,10 @@ const EDITION={
        "at": 1798588440,
        "site": "leparisien.fr",
        "acc": 2
-      },
-      {
-       "title": "La Californie retient son souffle et s’attend à essuyer de violentes tempêtes",
-       "media": "maville.com",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPclMxNjNxMW1hOTZyaUhMTVc1bmlmb1JobWNPMG4wcXFtZXdnWXNWX3VHcFpyU2NpbG9hanVPclEtRHV2ZWxhUEkxNHhPS0duT0gtRmhqLUJmT0Nla3g1TDd1NGFsOGdMMUxGcnRCWklLSjhQMWFUWjl5eFgxTTlMTkFUaFlUQko1Y25oSURTZ3ZkSXJvcVBISWVFUXBvUEpoaUZCODUxdkxWTTg4Z0hESEVVTEZrWHBpVGlvaDYxOTMxcE1zVjVPek9rU0RtNHRoX2ZsdXZjSQ?oc=5",
-       "at": 1798604280,
-       "site": "lille.maville.com",
-       "acc": 0
       }
      ],
-     "img": "https://s.france24.com/media/display/0d1c54e4-952d-11ed-b252-005056bfb2b6/w:1024/p:16x9/2023-01-14T195557Z_1893079200_RC2JQY9C5A5R_RTRMADP_3_USA-WEATHER-CALIFORNIA.JPG",
-     "credit": "France 24"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZeAIQJ6NEtXl2DCoVpPRx6RDQOg=/0x106:2048x1258/800x0/images/Une-voiture-prise-dans-des-inondations-a-Kentflied-en-Californie-aux-Etats-Unis-ce-mardi-29-decembre-2026-2408740.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Route migratoire",
@@ -1126,6 +1133,45 @@ const EDITION={
      "reach": 57,
      "arts": [
       {
+       "title": "Le site internet de l’Assemblée nationale débranché après une cyberattaque",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/politique/institutions/assemblee-nationale/le-site-internet-de-lassemblee-nationale-debranche-apres-une-cyberattaque-15893060-0456-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798638932,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Le site internet de l’Assemblée nationale et celui des élections législatives ont subi une cyberattaque par « défaçage » (modification de l’apparence du site) dans la nuit de mardi à mercredi. Le parquet de Paris a ouvert une…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYzIwMjM0NjMwZmYyMmRlOTMxMzEyOTg1YjZkMjFmZDM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7e9063162b582ad86190aa1ca3d880970af8149ee3b3265da469c868da51c54d"
+      },
+      {
+       "title": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
+       "at": 1798634160,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre. Une enquête a été ouverte par la section…"
+      },
+      {
+       "title": "Ce que l’on sait du piratage du site de l’Assemblée nationale, mis hors service",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/france/article/ce-que-l-on-sait-du-piratage-du-site-de-l-assemblee-nationale-mis-hors-service_380426.html",
+       "at": 1798632930,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Les sites de l’Assemblée nationale et des élections législatives ont été piratés. Devenus inaccessibles, ils affichaient le pseudonyme « 0xRuby » ainsi qu’une photo.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/30/53/0/1024/576/0/0/60/0/48953e8_upload-1-r4ng7dlzsdou-afp-20261218-hl-xbouzas-3425097-v1-midres-francepoliticsnationalassemblynoconfi.jpg"
+      },
+      {
+       "title": "Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-[lestitres]",
+       "at": 1798631553,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Dans la nuit de mardi à mercredi, les deux sites ont subi une attaque par \"défaçage\", qui a modifié leur page d'accueil avec un message signé du hacker.",
+       "img": "https://www.franceinfo.fr/pictures/-VaGKT8yVNxtv6iP0ZA09KnA5DM/0x285:4931x3059/432x243/filters:format(jpg)/2026/12/30/6b34f01d58b97357848677.jpg"
+      },
+      {
        "title": "Un site web \"défiguré\": qu'est-ce que le défaçage, l'attaque qui a permis de modifier l'apparence des sites de l'Assemblée nationale et des élections législatives?",
        "media": "BFM",
        "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/un-site-web-defigure-qu-est-ce-que-le-defacage-l-attaque-qui-a-permis-de-modifier-l-apparence-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_AN-202612300228.html",
@@ -1136,15 +1182,6 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/nwlB_cK-Uawjpy8QBU3Hg4-njmU=/5x56:1669x992/800x0/images/Cyberattaque-du-site-de-l-Assemblee-nationale-le-30-decembre-2026-2408553.jpg"
       },
       {
-       "title": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
-       "at": 1798622739,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre."
-      },
-      {
        "title": "France: le site de l'Assemblée nationale inaccessible après une cyberattaque",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/france/20261230-france-le-site-de-l-assembl%C3%A9e-nationale-inaccessible-apr%C3%A8s-une-cyberattaque",
@@ -1153,39 +1190,10 @@ const EDITION={
        "acc": 1,
        "desc": "Le site internet de l'Assemblée nationale française a été victime d'une cyberattaque dans la nuit du mardi 29 au mercredi 30 décembre et n'était plus accessible mercredi 30 décembre matin. Ce hacking intervient après une très…",
        "img": "https://s.rfi.fr/media/display/410dba50-0436-11f2-a0ba-dda51d11c6f2/w:1024/p:16x9/Capture-ture.png"
-      },
-      {
-       "title": "Le site de l’Assemblée nationale victime d’une cyberattaque",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/societe/le-site-de-l-assemblee-nationale-inaccessible-apres-une-cyberattaque-20261230",
-       "at": 1798617386,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Dans la nuit de mardi à mercredi 30 décembre, le site de l’Assemblée nationale et celui du portail des élections législatives ont été victimes d’une cyberattaque et rendus inaccessibles.",
-       "img": "https://i.la-croix.com/x/2026/12/30/2624586-le-site-de-l-assemblee-nationale-a-ete-vise-dans-l.jpg"
-      },
-      {
-       "title": "Ce que l’on sait du piratage du site de l’Assemblée nationale, mis hors service",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/ce-que-l-on-sait-du-piratage-du-site-de-l-assemblee-nationale-mis-hors-service_380426.html",
-       "at": 1798616752,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Les sites de l’Assemblée nationale et des élections législatives ont été piratés. Devenus inaccessibles, ils affichaient le pseudonyme « 0xRuby » ainsi qu’une photo.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/30/53/0/1024/576/0/0/60/0/48953e8_upload-1-r4ng7dlzsdou-afp-20261218-hl-xbouzas-3425097-v1-midres-francepoliticsnationalassemblynoconfi.jpg"
-      },
-      {
-       "title": "Les sites de l’Assemblée nationale et des élections législatives piratés",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2026/12/30/les-sites-de-lassemblee-nationale-et-des-elections-legislatives-pirates",
-       "at": 1798616677,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Les deux sites officiels ont fait l’objet d’une cyberattaque dans la nuit de mardi à mercredi. Un message du pirate informatique s’affiche en lieu et place des pages d’accueil."
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/nwlB_cK-Uawjpy8QBU3Hg4-njmU=/5x56:1669x992/800x0/images/Cyberattaque-du-site-de-l-Assemblee-nationale-le-30-decembre-2026-2408553.jpg",
-     "credit": "BFM"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYzIwMjM0NjMwZmYyMmRlOTMxMzEyOTg1YjZkMjFmZDM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7e9063162b582ad86190aa1ca3d880970af8149ee3b3265da469c868da51c54d",
+     "credit": "Ouest-France"
     },
     {
      "label": "Piratage du cadastre",
@@ -1275,68 +1283,68 @@ const EDITION={
      "reach": 24,
      "arts": [
       {
+       "title": "François Hollande en Marty McFly et dans « La Flamme » : on décrypte ses vidéos de Noël avec une spécialiste",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/politique/article/francois-hollande-en-marty-mcfly-et-dans-la-flamme-on-decrypte-ses-videos-de-noel-avec-une-specialiste_380237.html",
+       "at": 1798636036,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "En cette période de fêtes, François Hollande multiplie les vidéos humoristiques sur son éventuelle candidature. Mais elles ne visent pas qu’à faire rire, affirme Émilie Zapalski.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/29/0/0/1920/1080/0/0/60/0/d50b845_upload-1-rs0ekcdtjexi-hollande.jpg"
+      },
+      {
        "title": "DIRECT. Présidentielle 2027 : Emmanuel Macron va faire le bilan de ses deux mandats, ce jeudi",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
-       "at": 1798626540,
+       "at": 1798635992,
        "site": "ladepeche.fr",
        "acc": 2,
        "desc": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce mercredi 30 décembre 2026 sur Ladepeche.fr.",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b34b5fc258645fc2809aeda/standard/image.jpg?v=1"
       },
       {
-       "title": "Présidentielle 2027. Marine Le Pen condamnée à gagner pour bénéficier de l’immunité judiciaire",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-condamnee-a-gagner-pour-beneficier-de-limmunite-judiciaire-9d2cd116-0433-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798624871,
-       "site": "ouest-france.fr",
+       "title": "À bord de sa voiture volante, François Hollande a une mémoire bien sélective",
+       "media": "L'Humanité",
+       "url": "https://www.humanite.fr/politique/francois-hollande/a-bord-de-sa-voiture-volante-francois-hollande-a-une-memoire-bien-selective",
+       "at": 1798635570,
+       "site": "humanite.fr",
        "acc": 2,
-       "desc": "Marine Le Pen est actuellement la favorite des sondages pour l’élection présidentielle de 2027 avec 31 % à 35 % des voix. Elle fait face à un recours en cassation concernant l’affaire des assistants parlementaires européens, dont…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGI1ZjAzNjNlY2RhMmQ5ZjkwZTlmNWIyZmJiOTdlNDc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=848763f29f9265206aa7886f429ce062009f70c11199a38f77924be7ef29df4e"
+       "desc": "C’est rarement une bonne idée pour un homme âgé de vouloir faire le jeune homme. Au mieux, ça donne un vieux beau et c’est de toute manière pathétique. On peut se demander quelle mouche hallucinogène a piqué les petits génies de…",
+       "img": "https://www.humanite.fr/wp-content/uploads/2024/02/Vignette_2024_bilet_maurice_ebf473.png?w=1200"
       },
       {
-       "title": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-[lestitres]",
-       "at": 1798624560,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "En tête des sondages dans son camp, David Lisnard traverse pourtant une zone de turbulences. Entre ses explications confuses sur les retraites, son flou sur l'interdiction du voile et ses éloges envers Sarah Knafo, le maire de…",
-       "img": "https://www.franceinfo.fr/pictures/YNAZHdWjXbl3geSdHwl7eB514Oc/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/29/6b341fb98b7be359719998.jpg"
-      },
-      {
-       "title": "Présidentielle 2027 : ces anciens tweets qui embarrassent les candidats",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/politique/presidentielle-2027-ces-anciens-tweets-qui-embarrassent-les-candidats-20261229",
-       "at": 1798621957,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "À l’approche de l’élection présidentielle de 2027, les archives des candidats sont un nouveau terrain d’affrontement. Certaines publications sur les réseaux sociaux, datant parfois d’il y a plus de dix ans, remontent à la…",
-       "img": "https://i.la-croix.com/x/2026/12/29/2624378-les-anciennes-publications-des-candidats-a-l-elect.jpg"
-      },
-      {
-       "title": "Présidentielle 2027 : «Le moment Lisnard est déjà passé», selon Franck Allisio (RN)",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-le-moment-lisnard-est-deja-passe-selon-franck-allisio-rn-20261230",
-       "at": 1798621682,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le député RN des Bouches-du-Rhône estime que le candidat Nouvelle Énergie s’inscrit dans la continuité du macronisme et lui prédit un score à la présidentielle «entre 10 et 15%».",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/5c82e51d8d3edcfbc86056101b66662c2029ce0b1a40097ee5bb33d56e506616.JPG"
-      },
-      {
-       "title": "David Lisnard, candidat à la présidentielle 2027, propose de rétablir le septennat \"renouvelable une fois\"",
+       "title": "Clip IA en référence à Retour vers le futur, parodie de La Flamme...quel objectif derrière les dernières vidéos partagées par François Hollande?",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-a-la-presidentielle-2027-propose-de-retablir-le-septennat-renouvelable-une-fois_VN-202612300213.html",
-       "at": 1798621184,
+       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-clip-ia-en-reference-a-retour-vers-le-futur-parodie-de-la-flamme-quel-objectif-derriere-les-dernieres-videos-partagees-par-francois-hollande_VN-202612300306.html",
+       "at": 1798631570,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Au coude-à-coude dans les sondages avec l'insoumis Jean-Luc Mélenchon pour accéder au second tour, l'ex-LR et maire de Cannes, au programme très libéral et très droitier, défend notamment un retour au septennat, estimant que le…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lpn78zWNY11lL8dvUNe3vBRlKFI=/0x0:1280x720/800x0/images/David-Lisnard-candidat-a-la-presidentielle-2027-propose-de-retablir-le-septennat-renouvelable-une-fois-2408657.jpg"
+       "desc": "L'ancien président de la République, François Hollande, qui ne s'est toujours pas déclaré candidat à l'élection présidentielle de 2027, a publié dans la nuit du réveillon de Noël, une vidéo qui a tout d'un clip de campagne.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HCWKADpXvsJ7PSvv0TGHx_bNQQc=/0x0:1280x720/800x0/images/Clip-IA-en-reference-a-Retour-vers-le-futur-parodie-de-La-Flamme-quel-objectif-derriere-les-dernieres-videos-partagees-par-Francois-Hollande-2408716.jpg"
+      },
+      {
+       "title": "Présidentielle 2027 : les candidats à la recherche des 500 parrainages",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-pr%C3%A9sidentielle-2027-les-candidats-%C3%A0-la-recherche-des-500-parrainages",
+       "at": 1798630655,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature.",
+       "img": "https://s.france24.com/media/display/bd0be5d6-0441-11f2-bd7a-dda51d11c6f2/w:1024/p:16x9/FR-20261230-110734-110841-CS.jpg"
+      },
+      {
+       "title": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
+       "at": 1798628400,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une…",
+       "img": "https://img.lemde.fr/2026/12/11/163/0/4724/2362/644/322/60/0/50fb0ef_upload-1-lvejnidb4zvo-mmagnin-lheure-de-verite-david-lisnard-2.jpg"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34b5fc258645fc2809aeda/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://focus.huffingtonpost.fr/2026/12/29/0/0/1920/1080/0/0/60/0/d50b845_upload-1-rs0ekcdtjexi-hollande.jpg",
+     "credit": "Le HuffPost"
     },
     {
      "label": "1er janvier 2027",
@@ -1424,66 +1432,68 @@ const EDITION={
      "reach": 29,
      "arts": [
       {
-       "title": "Tempête du 1er janvier en France: pourquoi n'a-t-elle toujours pas de nom?",
+       "title": "Inondations, chutes de neige, vent... De violentes tempêtes touchent la Californie",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/meteo/video-tempete-du-1er-janvier-en-france-pourquoi-n-a-t-elle-toujours-pas-de-nom_VN-202612300219.html",
-       "at": 1798622053,
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/inondations-chutes-de-neige-vent-de-violentes-tempetes-touchent-la-californie_AD-202612300348.html",
+       "at": 1798639439,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Alors qu'une tempête va balayer une bonne partie de la France le 1er janvier, celle-ci n'a toujours pas été nommée comme le veut la tradition. Explications avec Kevin Floury, journaliste Météo et climat à BFMTV.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/upKHjA5ohDOwINaSYfNV5L9CXEI=/0x0:1280x720/800x0/images/Tempete-du-1er-janvier-en-France-pourquoi-n-a-t-elle-toujours-pas-de-nom-2408663.jpg"
+       "desc": "La semaine va être marquée par de nombreuses intempéries dans plusieurs secteurs de la Californie, jusqu'au Nouvel An. Pluie, chutes abondantes de neige, rafales de vent... Le phénomène est dangereux pour la population. Plusieurs…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZeAIQJ6NEtXl2DCoVpPRx6RDQOg=/0x106:2048x1258/800x0/images/Une-voiture-prise-dans-des-inondations-a-Kentflied-en-Californie-aux-Etats-Unis-ce-mardi-29-decembre-2026-2408740.jpg"
       },
       {
-       "title": "Prévoir la météo jusqu'à un mois à l'avance : les nouvelles promesses de l'intelligence artificielle",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/prevoir-la-meteo-jusqu-a-un-mois-a-l-avance-les-nouvelles-promesses-de-l-intelligence-artificielle_8314791.html#xtor=RSS-3-[lestitres]",
-       "at": 1798617533,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Mieux anticiper la trajectoire des cyclones ou l'arrivée des canicules : l'intelligence artificielle a permis de nouvelles avancées en 2026. Reste à savoir si elle pourra nous aider à anticiper les conséquences du réchauffement…",
-       "img": "https://www.franceinfo.fr/pictures/-GBGjlqbdRHfgk8ciObmxKJOlDQ/432x243/filters:format(jpg)/2026/12/19/6b26c6cd8142d539253801.jpg"
-      },
-      {
-       "title": "Pluies, rafales de vent et chutes de neige : la Californie s'attend à essuyer de violentes tempêtes",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-etats-unis-californie-attend-essuyer-violentes-tempetes-neige-vents-pluies-el-nino-meteo-los-angeles",
-       "at": 1798603039,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Des tempêtes, qualifiées d'\"implacables\" par les services météorologiques américains, sont attendues dès mardi sur la côte ouest des États-Unis. Alimentées par un phénomène de rivières atmosphériques, elles devraient perdurer…",
-       "img": "https://s.france24.com/media/display/0d1c54e4-952d-11ed-b252-005056bfb2b6/w:1024/p:16x9/2023-01-14T195557Z_1893079200_RC2JQY9C5A5R_RTRMADP_3_USA-WEATHER-CALIFORNIA.JPG"
-      },
-      {
-       "title": "La Californie retient son souffle et s’attend à essuyer de violentes tempêtes",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/etats-unis/la-californie-retient-son-souffle-et-sattend-a-essuyer-de-violentes-tempetes-b22c60a6-03f0-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798600682,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Une violente dépression s’apprête à toucher la Californie au cours des quatre prochains jours et devrait entraîner d’importantes inondations sur une grande partie de la côte, ainsi de conséquentes chutes de neige dans la Sierra…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk1N2U0NjhkM2FjNzM0ZWM3ZmMzMzYxODM1ZGNiOTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e2a77dea5bb234b8fc5c4725553acd15d8d2e26ecd71380ae3cc4d10de7c7d28"
-      },
-      {
-       "title": "Pluies torrentielles, vents violents et chutes de neige… La Californie en état d’alerte",
+       "title": "Tempête Eric et rafales jusqu’à 130 km/h sur les côtes : faut-il craindre un début 2027 sous un ciel agité ?",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/pluies-torrentielles-vents-violents-et-chutes-de-neige-la-californie-en-etat-d-alerte-20261230",
-       "at": 1798592558,
+       "url": "https://www.lefigaro.fr/meteo/des-rafales-jusqu-a-130-km-h-attendues-sur-les-cotes-francaises-faut-il-craindre-une-tempete-pour-inaugurer-2027-20261229",
+       "at": 1798639208,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "Une succession de violentes tempêtes doit frapper la côte ouest des États-Unis, faisant craindre d’importantes inondations et des avalanches.",
-       "img": "https://i.f1g.fr/media/cms/2768x1848_crop/2026/12/30/8d735e9b57aabc831d38d0249b8040a03ca0da662d0657ce241894058755a8c1.jpg"
+       "desc": "Le passage à la nouvelle année pourrait s’accompagner de fortes pluies, de vents violents et d’abondantes chutes de neige en montagne.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/2da28283e154a78ff19cb9e3cebd9745722c7699c700c12b3943d524e1793ec4.JPG"
       },
       {
-       "title": "Elle s'appelle Éric : Météo France vient de nommer la tempête qui va balayer la France au Nouvel An",
+       "title": "Tempête Éric : la circulation des trains TER complètement stoppée le 1er janvier 2027 dans les Pays de la Loire",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-la-circulation-des-trains-ter-completement-stoppee-le-1er-janvier-2027-dans-les-pays-de-la-loire-67629460-0453-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798638639,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "La SNCF a annoncé, ce mercredi 30 décembre 2026, que la circulation des trains sera entièrement stoppée ce vendredi 1er janvier 2027, dans toute la région des Pays de la Loire, à cause de la tempête Éric.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTBmOGViNDdiMGQ2ZThiMTU2OTQwMjNiNzM0NzJhNzY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b339a0b6aae222b1c54849c1ab7b8ffd2b99e2be9fa8d74b6550a63c144844e7"
+      },
+      {
+       "title": "Tempête Éric : rafales jusqu'à 130 km/h, fortes pluies, trains à l'arrêt... à quoi faut-il s'attendre pour le Nouvel An ?",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/30/tempete-eric-rafales-jusqua-130-kmh-fortes-pluies-trains-a-larret-a-quoi-faut-il-sattendre-pour-le-nouvel-an-13725272.php",
+       "at": 1798638549,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "L'année 2027 devrait débuter sous des conditions météorologiques particulièrement agitées. Une tempête est attendue vendredi 1er janvier sur une grande partie de la France, contraignant déjà la SNCF à prendre des...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b350b85d1bf43c8b40116d8/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Des vents à 115 km/h attendus pour le Nouvel An sur le littoral de Vendée et de Loire-Atlantique en raison de la tempête Eric",
+       "media": "franceinfo",
+       "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/ile-d-yeu/tempete-eric-des-vents-a-115-km-h-annonces-pour-le-nouvel-an-sur-le-littoral-de-vendee-et-loire-atlantique-3472925.html#xtor=RSS-3-[lestitres]",
+       "at": 1798638150,
+       "site": "france3-regions.franceinfo.fr",
+       "acc": 1,
+       "desc": "Le temps se dégrade au fur et à mesure de la semaine : de la pluie, de la fraîcheur et surtout des vents qui forcissent. Des pointes sont attendues entre 110 et 115 km/h sur la façade Atlantique. Des rafales à 95 km/h sont même…",
+       "img": "https://www.franceinfo.fr/pictures/um4EDAH01GMo8vaaCAkNtYQjwPY/432x243/filters:format(jpg)/2026/12/30/6b34c8025e69c753660512.jpg"
+      },
+      {
+       "title": "La tempête Eric va aborder la France pour le jour de l'An : à quelle vitesse le vent va-t-il souffler à Toulouse ?",
        "media": "Actu.fr",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORlB1cWU1TWRuQnNORXdHZUZVQ0o4NTM5ZDQ5VS02d0FaenpGU2ViOWR4a3dJMXFnQ3hmVHhsdnBXbW12RlZNV21SZ090al9XSUdaT1QxRTNNcHhIV0dDVklXV2VnQllNVGNHSlNfNFg4YVB1R0o0SFRnQU9yU3FZNlRfU3d3eTBGLW9aLVhBRjVkZER2M3JTS0YySW8wZXFvWEpvLXB4QTlEdTFWcjN3MmhNMGRFcW1yay00dVNxMTl3aDFaNFRNRHpfNHAzUQ?oc=5",
-       "at": 1798622993,
+       "url": "https://actu.fr/occitanie/toulouse_31555/la-tempete-eric-va-aborder-la-france-pour-le-jour-de-l-an-a-quelle-vitesse-le-vent-va-t-il-souffler-a-toulouse_65232345.html",
+       "at": 1798627076,
        "site": "actu.fr",
-       "acc": 0
+       "acc": 0,
+       "desc": "La tempête Eric doit aborder la France le 1er janvier 2027, Météo France prévoit plusieurs jours de vent soutenu à Toulouse et en Occitanie. A quoi faut-il s'attendre?",
+       "img": "https://static.actu.fr/uploads/2026/12/vent-boulevard-gare-toulouse-arbre-deracine-gk-2-960x640-1-1024x557.jpg"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/upKHjA5ohDOwINaSYfNV5L9CXEI=/0x0:1280x720/800x0/images/Tempete-du-1er-janvier-en-France-pourquoi-n-a-t-elle-toujours-pas-de-nom-2408663.jpg",
-     "credit": "BFM"
+     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/2da28283e154a78ff19cb9e3cebd9745722c7699c700c12b3943d524e1793ec4.JPG",
+     "credit": "Le Figaro"
     },
     {
      "label": "Virus de l'hiver",
@@ -1639,6 +1649,36 @@ const EDITION={
      "reach": 58,
      "arts": [
       {
+       "title": "Mort de Joseph Menconi à Cannes : une enquête ouverte pour assassinat en bande organisée",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/mort-de-joseph-menconi-a-cannes-une-enquete-ouverte-pour-assassinat-en-bande-organisee_8349944.html#xtor=RSS-3-%5Bfrance%5D",
+       "at": 1798634002,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes. La juridiction interrégionale spécialisée de Marseille s'est saisie de l'affaire.",
+       "img": "https://www.franceinfo.fr/pictures/BdVe9GV-NqFLrct1xWjpD1lQUuk/0x126:1200x801/432x243/filters:format(jpg)/2026/12/30/6b34f9ee89f67749198488.jpg"
+      },
+      {
+       "title": "Joseph Menconi abattu à Cannes : braquages, roi de l'évasion, gang de la Brise de mer... Qui était \"José\", figure du grand banditisme corse ?",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/30/joseph-menconi-abattu-a-cannes-braquages-roi-de-levasion-gang-de-la-brise-de-mer-qui-etait-jose-figure-du-grand-banditisme-corse-13724974.php",
+       "at": 1798632531,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Joseph Menconi, figure du grand banditisme corse, a été abattu ce mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé. Qui est ce \"bandit corse\" de 61 ans, lié au célèbre...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b34efda7a7df1b5f80b460f/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Qui était Joseph Menconi, figure du grand banditisme Corse, abattu à Cannes ?",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/societe/4272683-20261230-joseph-menconi-figure-grand-banditisme-corse-abattu-cannes?at_medium=display&at_campaign=149",
+       "at": 1798626379,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Âgé de 61 ans, Joseph Menconi, réputé proche de la Brise de mer, était connu pour des attaques de fourgons blindés notamment au côté du braqueur Antonio Ferrara. Il a été abattu ce mardi à Cannes",
+       "img": "https://img.20mn.fr/G7LHd23TQCiyd8RiGBcfjSk/1200x768_joseph-menconi-evade-de-la-prison-de-borgo-haute-corse-le-07mars-2003-accuse-de-quatre-assassinnats-en-corse-il-avait-tur-a-calvi-un-legionnaire-en-1997-et-s-etait-deja"
+      },
+      {
        "title": "Roi de l'évasion, plusieurs fois acquitté... Qui était Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes?",
        "media": "BFM",
        "url": "https://www.bfmtv.com/police-justice/roi-de-l-evasion-plusieurs-fois-acquitte-qui-etait-joseph-menconi-figure-du-grand-banditisme-corse-assassine-a-cannes_AV-202612300249.html",
@@ -1667,40 +1707,10 @@ const EDITION={
        "acc": 2,
        "desc": "Figure du grand banditisme corse lié à la Brise de mer, Joseph Menconi, 61 ans, a été assassiné mardi 29 décembre à Cannes dans un règlement de comptes. Son passager, Yohann Carta, a été grièvement blessé. Le tireur a été…",
        "img": "https://i.la-croix.com/x/2024/05/04/1144007-un-homme-est-decede-et-un-autre-se-trouve-en-urgence-absolue-a-la-suite-d-une-fu.jpg"
-      },
-      {
-       "title": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-       "media": "Mediapart",
-       "url": "https://www.mediapart.fr/journal/france/301226/joseph-menconi-figure-du-grand-banditisme-corse-assassine-cannes",
-       "at": 1798613381,
-       "site": "mediapart.fr",
-       "acc": 2,
-       "desc": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi 29 décembre au volant de sa voiture, à Cannes, dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Éric…",
-       "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/30/261230-img-joseph-menconi-figure-du-grand-banditisme-corse-assassine-cannes.jpg"
-      },
-      {
-       "title": "Un suspect interpellé après l’assassinat de José Menconi, figure du banditisme et « Roi de l’évasion », à Cannes, en plein centre-ville",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
-       "at": 1798603202,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Le sexagénaire à l’abondante chevelure poivre et sel, proche de la bande criminelle de La Brise de mer, a été tué par balles, mardi, au volant de sa voiture.",
-       "img": "https://img.lemde.fr/2026/12/29/329/0/1400/700/644/322/60/0/ccc9fcb_ftp-1-aahi7h1gy7im-afp-e3lp3wk.jpg"
-      },
-      {
-       "title": "Joseph Menconi, figure du grand banditisme corse, a été abattu à Cannes",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/joseph-menconi-figure-du-grand-banditisme-corse-a-ete-abattu-a-cannes_380261.html",
-       "at": 1798573492,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Mis en cause dans une dizaine d’affaires criminelles, notamment son évasion de la prison de Borgo en 2003, Joseph Menconi avait été acquité en juillet dans un procès pour un double assassinat.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/29/0/89/2762/1554/0/0/60/0/0ed00fb_upload-1-qx52ro8plfm8-afp-20030308-app2003030842500-v1-highres-corseprisonevasionmenconi.jpg"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UIEvBlqHyOtWXLMova2nu2lAyUs=/104x4:1944x1039/800x0/images/Joseph-Manconi-le-10-janvier-2003-2408428.jpg",
-     "credit": "BFM"
+     "img": "https://www.franceinfo.fr/pictures/BdVe9GV-NqFLrct1xWjpD1lQUuk/0x126:1200x801/432x243/filters:format(jpg)/2026/12/30/6b34f9ee89f67749198488.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "APL des étudiants",
@@ -2142,6 +2152,16 @@ const EDITION={
      "reach": 16,
      "arts": [
       {
+       "title": "Erstein: un Alsacien reçoit une lettre raciste, Aurore Bergé saisit la justice",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/video-erstein-un-alsacien-recoit-une-lettre-raciste-aurore-berge-saisit-la-justice_VN-202612300310.html",
+       "at": 1798632208,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Un courrier anonyme rempli de propos racistes et signé d’une croix gammée, voilà ce qu'a reçu un père de famille vivant à Ertsein, une ville au sud de Strasbourg. La procureure de la République de Strasbourg a confirmé avoir…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zo1Va-3RLbEJJd5I_yHznRcncqE=/0x0:1280x720/800x0/images/Erstein-un-Alsacien-recoit-une-lettre-raciste-Aurore-Berge-saisit-la-justice-2408719.jpg"
+      },
+      {
        "title": "Un père de famille menacé par un courrier raciste dans le Bas-Rhin : le gouvernement saisit la justice, une enquête ouverte",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/societe/racisme/un-pere-de-famille-menace-par-un-courrier-raciste-dans-le-bas-rhin-le-gouvernement-saisit-la-justice-une-enquete-ouverte-2cdd09c4-03a9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -2171,16 +2191,6 @@ const EDITION={
        "img": "https://img.lemde.fr/2026/12/04/497/0/5967/2983/644/322/60/0/5ccb1a0_ftp-1-jwmmsqmphrcm-2026-12-04t103024z-1294497371-rc2x0pahdffo-rtrmadp-3-france-security-shooting-tribute.JPG"
       },
       {
-       "title": "Aurore Bergé saisit la justice après des menaces racistes par courrier à l'encontre d'un habitant d'une commune alsacienne",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/alsace/faits-divers/aurore-berge-saisit-la-justice-apres-des-menaces-racistes-par-courrier-a-l-encontre-d-un-habitant-d-une-commune-alsacienne_AD-202612290291.html",
-       "at": 1798549540,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Un habitant d'Erstein, en Alsace, a reçu des menaces racistes dans une lettre anonyme. La justice a été saisie, a annoncé ce mardi 29 décembre Aurore Berge, ministre chargée de la Lutte contre les discriminations. Une enquête a…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/t3GboWdjcq9prhNOn_Q33J3gyDc=/0x106:2048x1258/800x0/images/Aurore-Berge-a-Saint-Thegonnec-dans-le-departement-du-Finistere-le-16-janvier-2026-2264406.jpg"
-      },
-      {
        "title": "La ministre Aurore Bergé saisit la justice après un courrier raciste en Alsace",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/politique/la-ministre-aurore-berge-saisit-la-justice-apres-un-courrier-raciste-en-alsace-20261229",
@@ -2201,8 +2211,8 @@ const EDITION={
        "img": "https://www.franceinfo.fr/pictures/PudEmSKucYMLGyAUudkxWpxxRSE/432x243/filters:format(jpg)/2026/12/28/6b329dee1adca575155740.jpg"
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzUwNThhOTUzOTZkMzcyNTJhNmYxOWVkNzRhODFkY2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7bec6251452c0fd323e47777be58c664ae4fedbfd2f9143034508f1741d3601f",
-     "credit": "Ouest-France"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zo1Va-3RLbEJJd5I_yHznRcncqE=/0x0:1280x720/800x0/images/Erstein-un-Alsacien-recoit-une-lettre-raciste-Aurore-Berge-saisit-la-justice-2408719.jpg",
+     "credit": "BFM"
     }
    ]
   },
@@ -2265,14 +2275,14 @@ const EDITION={
      "reach": 5,
      "arts": [
       {
-       "title": "Fusillades à Empalot : après un face-à-face armé avec un policier, deux jeunes de 18 ans déférés pour \"tentative de meurtre en bande organisée\"",
+       "title": "Fusillades à Empalot : la présence policière va être renforcée face aux règlements de comptes liés au trafic de drogue, qu'en dit le maire de Toulouse ?",
        "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/29/fusillades-a-empalot-apres-un-face-a-face-arme-avec-un-policier-deux-jeunes-de-18-ans-deferes-pour-tentative-de-meurtre-en-bande-organisee-13723637.php",
-       "at": 1798563547,
+       "url": "https://www.ladepeche.fr/2026/12/30/fusillades-a-empalot-face-aux-reglements-de-comptes-lies-au-trafic-de-drogue-la-presence-policiere-va-etre-renforcee-dans-ce-quartier-de-toulouse-13725043.php",
+       "at": 1798635378,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Deux jeunes de 18 ans sont déférés devant un juge d'instruction de Toulouse, ce mardi, en vue d'une mise en examen pour \"tentative de meurtre en bande organisée\". Suspectés d'avoir ouvert le feu en direction d'un...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b336543b32c03ee6c0dc4d0/standard/image.jpg?v=1"
+       "desc": "Depuis le mois d'octobre 2026, le quartier d'Empalot à Toulouse est confronté à une recrudescence de violences armées liées au trafic de drogue. Le préfet Fabrice Rigoulet-Roze s'est rendu sur place le 29 décembre,...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b34e15eb2244292150dbcd4/standard/image.jpg?v=1"
       },
       {
        "title": "\"Ça tire de partout\" : à Toulouse, les habitants du quartier Empalot vivent dans la peur des balles perdues",
@@ -2313,7 +2323,7 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b336543b32c03ee6c0dc4d0/standard/image.jpg?v=1",
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34e15eb2244292150dbcd4/standard/image.jpg?v=1",
      "credit": "La Dépêche"
     },
     {
@@ -2732,8 +2742,17 @@ const EDITION={
      "pts": [],
      "scene": "usine",
      "fresh": 0,
-     "reach": 1,
+     "reach": 2,
      "arts": [
+      {
+       "title": "Stocker du CO₂ à 2 500 mètres sous terre : ce projet qui inquiète les élus du Comminges",
+       "media": "Le Journal Toulousain",
+       "url": "https://www.lejournaltoulousain.fr/occitanie/haute-garonne/actualites-haute-garonne/stocker-co%e2%82%82-2500-metres-sous-terre-projet-inquiete-elus-comminges-408402/",
+       "at": 1798633620,
+       "site": "lejournaltoulousain.fr",
+       "acc": 1,
+       "desc": "Le projet CapCO2mminges prévoit de stocker sous terre le CO₂ émis par la cimenterie de Martres-Tolosane. Dans le Comminges, cette initiative à 600 millions d’euros suscite des inquiétudes chez plusieurs élus et habitants. La…"
+      },
       {
        "title": "Projet de captage de CO₂ au sud de la Haute-Garonne : un permis de recherche vient d'être attribué et il fait débat",
        "media": "Actu.fr",

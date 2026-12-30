@@ -1,5 +1,5 @@
 {
- "date": 1798627025,
+ "date": 1798640036,
  "flux": [
   {
    "media": "franceinfo",
@@ -12,8 +12,8 @@
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/titres.rss",
    "resultat": "ok",
-   "articles": 31,
-   "photos": 31
+   "articles": 30,
+   "photos": 30
   },
   {
    "media": "franceinfo",
@@ -26,8 +26,8 @@
    "media": "Le Monde",
    "flux": "https://www.lemonde.fr/rss/une.xml",
    "resultat": "ok",
-   "articles": 16,
-   "photos": 16
+   "articles": 15,
+   "photos": 15
   },
   {
    "media": "Le Monde",
@@ -55,7 +55,7 @@
    "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
    "resultat": "ok",
    "articles": 18,
-   "photos": 17
+   "photos": 18
   },
   {
    "media": "Le Figaro",
@@ -75,8 +75,8 @@
    "media": "20 Minutes",
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "resultat": "ok",
-   "articles": 28,
-   "photos": 28
+   "articles": 27,
+   "photos": 27
   },
   {
    "media": "BFM",
@@ -139,7 +139,7 @@
    "flux": "https://www.mediapart.fr/articles/feed",
    "resultat": "ok",
    "articles": 10,
-   "photos": 9
+   "photos": 10
   },
   {
    "media": "Les Echos",
@@ -194,8 +194,8 @@
    "media": "France 3 Régions",
    "flux": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/rss",
    "resultat": "ok",
-   "articles": 16,
-   "photos": 16
+   "articles": 15,
+   "photos": 15
   },
   {
    "media": "ICI",
@@ -235,8 +235,8 @@
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/NATION?hl=fr&gl=FR&ceid=FR:fr",
-   "resultat": "ok",
-   "articles": 70,
+   "resultat": "HTTP 429",
+   "articles": 0,
    "photos": 0
   },
   {
