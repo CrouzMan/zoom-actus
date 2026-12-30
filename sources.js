@@ -40,6 +40,10 @@ const SOURCES=[
 "bfmtv.com"
 ],
 [
+"BFM",
+"rmc.bfmtv.com"
+],
+[
 "Bourse Direct",
 "boursedirect.fr"
 ],

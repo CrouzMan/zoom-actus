@@ -1,5 +1,5 @@
 {
- "date": 1798609001,
+ "date": 1798624931,
  "flux": [
   {
    "media": "franceinfo",
@@ -12,8 +12,8 @@
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/titres.rss",
    "resultat": "ok",
-   "articles": 28,
-   "photos": 28
+   "articles": 32,
+   "photos": 32
   },
   {
    "media": "franceinfo",
@@ -54,8 +54,8 @@
    "media": "Le Figaro",
    "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
    "resultat": "ok",
-   "articles": 20,
-   "photos": 19
+   "articles": 18,
+   "photos": 17
   },
   {
    "media": "Le Figaro",
@@ -222,14 +222,14 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 33,
+   "articles": 34,
    "photos": 0
   },
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=fr&gl=FR&ceid=FR:fr",
-   "resultat": "ok",
-   "articles": 70,
+   "resultat": "HTTP 429",
+   "articles": 0,
    "photos": 0
   },
   {
@@ -242,8 +242,8 @@
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/geo/Toulouse?hl=fr&gl=FR&ceid=FR:fr",
-   "resultat": "ok",
-   "articles": 70,
+   "resultat": "HTTP 429",
+   "articles": 0,
    "photos": 0
   }
  ]
