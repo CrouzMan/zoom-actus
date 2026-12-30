@@ -1,6 +1,6 @@
 # Zoom Actus
 
-Application web d'actualités pensée pour l'iPhone : trois focus (International, France, Toulouse), des thèmes classés, et un glissement pour zoomer du thème au résumé, puis à l'article.
+Application web d'actualités pensée pour l'iPhone : trois focus (International, France, Toulouse), des thèmes classés, et des cartes qui montent du bas pour lire le résumé, puis ouvrir l'article.
 
 - `index.html`, `app.js`, `scenes.js` : l'application
 - `meteo.js` : météo de Toulouse (données Open-Meteo, CC BY 4.0, demandées par le téléphone)

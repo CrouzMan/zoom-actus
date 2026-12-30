@@ -1,6 +1,6 @@
 # Feuille de route de Zoom Actus
 
-Version actuelle : v2.0 (29 décembre 2026).
+Version actuelle : v2.1 (30 décembre 2026).
 
 ## Actus
 - [ ] Éditions des jours précédents
@@ -31,6 +31,7 @@ Version actuelle : v2.0 (29 décembre 2026).
 - Réglage « animations réduites » (l'application suit déjà celui de l'iPhone)
 
 ## Déjà fait
+- v2.1 : cartes à ressort (elles montent du bas, on les tire ou on les pince pour fermer), page ou carte entre les news, onglets qui glissent sans boucle, courbes colorées avec échelles, barre des jours toujours visible
 - v2.0 : éditions par Claude trois fois par jour et au bouton, carte animée des pluies, courbes pluie, vent, humidité, lune et soleil, frise des jours, zoom avec rebond et flou de vitesse
 - v1.9 : zoom en plongée dans la photo , blocs plus bas, photos en paysage
 - v1.8 : onglets en blocs, photos encadrées et numérotées, highlight recentré, résumés plus grands
