@@ -318,14 +318,14 @@ $('set').addEventListener('change',e=>{const D=e.target.dataset;
 
 // Bouton de mise à jour : lance la collecte sur GitHub, puis attend que la nouvelle version soit en ligne
 function cle(v){try{if(v===undefined)return localStorage.getItem('zoom-cle')||'';v?localStorage.setItem('zoom-cle',v):localStorage.removeItem('zoom-cle')}catch{}return''}
-// Le bouton lance GitHub (articles, 1 minute), qui réveille Claude (thèmes et résumés, une dizaine de minutes)
+// Le bouton lance GitHub (articles, 1 minute), qui réveille Claude (thèmes et résumés, environ 5 minutes)
 const LIMITE=18e5;let attente=0,tic=0;
 const JOUR=$('day').textContent;
 const tourne=x=>{$('maj').classList.toggle('on',x);$('maj').setAttribute('aria-label',x?'Mise à jour en cours':'Mettre à jour l’édition');clearInterval(tic);tic=0;if(!x)$('day').textContent=JOUR};
 const marque=v=>{try{v?localStorage.setItem('zoom-maj',v):localStorage.removeItem('zoom-maj')}catch{}};
 async function enLigne(){try{return await(await fetch('version.json?'+Date.now(),{cache:'no-store'})).json()}catch{return null}}
-// Pourcentage restant : estimé d'après la durée de la dernière mise à jour (10 minutes au départ)
-const reste=ms=>{const d=mem.duree||6e5,x=ms/d;return Math.max(1,Math.round(x<.9?100-100*x:10*Math.exp(-(x-.9)/.35)))};
+// Pourcentage restant : estimé d'après la durée de la dernière mise à jour (5 minutes au départ)
+const reste=ms=>{const d=mem.duree||3e5,x=ms/d;return Math.max(1,Math.round(x<.9?100-100*x:10*Math.exp(-(x-.9)/.35)))};
 function compte(t0){const f=()=>$('day').textContent=`Mise à jour · ${reste(Date.now()-t0)} %`;f();clearInterval(tic);tic=setInterval(f,1000)}
 function fini(s){clearTimeout(attente);attente=0;marque('');tourne(false);if(s)toast(s)}
 const affiche=(id,s)=>{const f=()=>location.replace('./?v='+id);if(id===ID)return toast(s);level||inSet()||s!=='Nouvelle édition prête'?toast(s,f,'Afficher'):f()};
