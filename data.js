@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798648595,
- "maj": 1798648643,
+ "maj": 1798653425,
  "tabs": [
   {
    "name": "International",
@@ -23,60 +23,60 @@ const EDITION={
        "title": "DIRECT. Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798648366,
+       "at": 1798653132,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Moscou a annoncé la tenue de ces nouvelles discussions à la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine qui a duré une quarantaine de minutes.",
        "img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
       },
       {
-       "title": "DIRECT. Guerre en Ukraine : Donald Trump assure avoir \"fortement l'impression\" que Vladimir Poutine souhaite la paix",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/direct-guerre-en-ukraine-donald-trump-assure-avoir-fortement-limpression-que-vladimir-poutine-souhaite-la-paix-13725368.php",
-       "at": 1798647879,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Suivez dans ce direct du mercredi 30 décembre les dernières informations liées à la guerre en Ukraine.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3510c2efaf52b33804553e/standard/image.jpg?v=4"
-      },
-      {
-       "title": "Guerre en Ukraine : frappes mortelles avant la trêve du Nouvel an ; 350 prisonniers échangés",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1771-point-conflit-ukrainien-poutine-aujourdhui-20261230",
-       "at": 1798646529,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Quelques heures avant la trêve du Nouvel An, la Russie a lancé dans la nuit plus de 50 missiles et 350 drones sur l’Ukraine. À Kryvyï Rig, au centre du pays, 223 mineurs se sont retrouvés bloqués sous terre. Suivez l’actualité de…",
-       "img": "https://i.la-croix.com/x/2026/12/30/2624680-un-pompier-combat-un-feu-dans-une-station-essence-.jpg"
-      },
-      {
-       "title": "Guerre en Ukraine: 350 prisonniers ukrainiens ont été libérés par la Russie dans le cadre d'un échange",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-350-prisonniers-ukrainiens-ont-ete-liberes-par-la-russie-dans-le-cadre-d-un-echange_VN-202612300377.html",
-       "at": 1798644701,
-       "site": "bfmtv.com",
+       "title": "Guerre en Ukraine: à qui profitent vraiment les trêves entre Kiev et Moscou?",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou",
+       "at": 1798653113,
+       "site": "rfi.fr",
        "acc": 1,
-       "desc": "La Russie a indiqué mercredi avoir procédé à un échange de prisonniers de guerre avec l'Ukraine au format \"350 pour 350\", dans le cadre d'un accord conclu lors des négociations avec Kiev sous médiation américaine en novembre…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OaQKeM7wcrDhh4V1qWST87yoRqQ=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-350-prisonniers-ukrainiens-ont-ete-liberes-par-la-Russie-dans-le-cadre-d-un-echange-2408779.jpg"
+       "desc": "Des frappes meurtrières ont été lancées par la Russie et l’Ukraine à quelques heures seulement de la nouvelle trêve prévue entre les deux pays. Une pause des combats prévue à 21h (TU) ce mercredi 30 décembre, insuffisante aux…",
+       "img": "https://s.rfi.fr/media/display/c677be88-0478-11f2-ad3e-59ec80bf33d0/w:1024/p:16x9/AP26316751739828.jpg"
       },
       {
-       "title": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/",
-       "at": 1798641470,
-       "site": "liberation.fr",
+       "title": "Guerre en Ukraine : « Pendant que des missiles tombent sur Kiev, des femmes accouchent dans les abris »",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/30/guerre-en-ukraine-pendant-que-des-missiles-tombent-sur-kiev-des-femmes-accouchent-dans-les-abris_6826628_3210.html",
+       "at": 1798651806,
+       "site": "lemonde.fr",
        "acc": 2,
-       "desc": "Le candidat insoumis à la présidentielle, Jean-Luc Mélenchon, très actif après les bombardements américains sur La Havane, lundi 28 décembre, s’expose aux critiques et aux comparaisons avec sa position sur l’invasion russe de…"
+       "desc": "A la maternité numéro 5 de Kiev, familles et personnels soignants doivent gérer le stress et les difficultés matérielles dus au conflit, en plus des angoisses des grossesses à risque et de l’arrivée de prématurés. En décembre, le…",
+       "img": "https://img.lemde.fr/2026/12/29/174/0/2953/1476/644/322/60/0/2dd5d39_upload-1-h9kmjpur3zzi-2026-12-14-heg-ukraine-0266.JPG"
       },
       {
-       "title": "« C’est un génocide énergétique » : d’Odessa à Dnipro, avec les sauveteurs du réseau électrique ukrainien visé par Moscou",
+       "title": "«Une course contre la montre» : dans la ville natale de Zelensky, l’épineux sauvetage de 332 mineurs pris au piège après une frappe russe",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/tout-le-monde-a-peur-mais-nous-devons-le-faire-d-odessa-a-dnipro-avec-les-sauveteurs-du-reseau-electrique-ukrainien-vise-par-moscou-20261230",
-       "at": 1798640422,
+       "url": "https://www.lefigaro.fr/international/une-course-contre-la-montre-dans-la-ville-natale-de-zelensky-l-epineux-sauvetage-de-332-mineurs-pris-au-piege-apres-une-frappe-russe-20261230",
+       "at": 1798651397,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "REPORTAGE - En près de cinq ans, DTEK, premier énergéticien privé d’Ukraine, a rétabli le courant plus de 80 millions de fois. Sous la menace permanente des drones et des bombardements, et alors que la population doit s’adapter à…",
-       "img": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/30/922583e05db83b3107d134fe832fe1fcb47a18e9f7f7546644682734acd7f73b.jpg"
+       "desc": "RÉCIT - À Kryvyï Rih, les ouvriers se sont retrouvés sans courant, bloqués à plusieurs centaines de mètres sous terre après une attaque sur les centrales électriques.",
+       "img": "https://i.f1g.fr/media/cms/1916x1078_crop/2026/12/30/511c798be29abb11b5088ac7baec49249fdea9d7a91cd5dc213f4cfabbf7f6a6.jpg"
+      },
+      {
+       "title": "Russie-Ukraine : 350 prisonniers de chaque camp échangés mercredi",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2026/12/30/russie-ukraine-700-prisonniers-echanges-de-chaque-cote-avant-la-treve",
+       "at": 1798650893,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "Le dernier échange fait suite au retour de 2 004 prisonniers à la mi-décembre. Les deux pays poursuivent ainsi les échanges de combattants capturés, plus de quatre ans après le début de l'invasion russe à grande échelle."
+      },
+      {
+       "title": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-derni%C3%A8re-phase-du-plus-grand-%C3%A9change-de-prisonniers-avec-la-russie",
+       "at": 1798650128,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "La Russie et l'Ukraine ont procédé mercredi à un échange de 350 prisonniers de guerre de chaque camp, dans le cadre d'un accord conclu sous médiation américaine en novembre, et impliquant au total 3.404 personnes.",
+       "img": "https://s.france24.com/media/display/90850016-0472-11f2-ad10-dda51d11c6f2/w:1024/p:16x9/Screenshot-2026-12-30-174652.png"
       }
      ],
      "img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg",
@@ -96,68 +96,67 @@ const EDITION={
      "reach": 36,
      "arts": [
       {
-       "title": "Frappes américaines à Cuba : le président cubain, Miguel Diaz-Canel, assure que son pays n'est pas \"disposé\" à \"s'agenouiller devant l'empire\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
-       "at": 1798647505,
-       "site": "franceinfo.fr",
+       "title": "Frappes américaines sur Cuba : Donald Trump veut « discuter » avec la Havane, le régime castriste ne veut pas « céder devant l’empire »",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-sur-cuba-donald-trump-veut-discuter-avec-la-havane-le-regime-castriste-ne-veut-pas-ceder-devant-lempire-fc104d68-046d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798652898,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Le président cubain Miguel Díaz-Canel a assuré mercredi que son pays n’allait pas « s’agenouiller devant l’empire » après les frappes américaines de lundi. Donald Trump affirme pourtant que son secrétaire d’État Marco Rubio est…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjg4YjQ1NzY1Y2Y4NzRhYTA3NWY3MDAyNmU1MmNiYmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6515c1738ecd0075bd76f2b11ab3f05e1c38670988fab92c6bb457577402d806"
+      },
+      {
+       "title": "Cuba le prouve : plus Trump est faible, plus il met le monde en péril",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/opinion-cuba-le-prouve-plus-trump-est-faible-plus-il-met-le-monde-en-peril_298930",
+       "at": 1798650672,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "Paraître fort : telle est l’obsession d’un président des États-Unis prisonnier de ses peurs, selon ce chroniqueur du “Financial Times”. De plus en plus impotent à Washington, Trump s’est donc lancé dans une nouvelle aventure dans…",
+       "img": "https://focus.courrierinternational.com/2026/12/30/0/0/2400/1600/644/0/60/0/357922c_upload-1-kkjel7o6gzbx-glez-cuba-web.jpg"
+      },
+      {
+       "title": "Pour justifier les frappes à Cuba, Donald Trump et son administration dramatisent à l’excès la réalité",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/video/pour-justifier-les-frappes-a-cuba-donald-trump-et-son-administration-dramatisent-a-l-exces-la-realite_380690.html",
+       "at": 1798650309,
+       "site": "huffingtonpost.fr",
        "acc": 1,
-       "desc": "Deux jours après les frappes américaines sur des sites militaro-industriels en zone portuaire à La Havane, le président de Cuba a assuré que les drones cubains n'ont représenté une menace \"à aucun moment\".",
-       "img": "https://www.franceinfo.fr/pictures/pxXkZd3bL_e0Kx1bS2rSj_UpA8Q/0x179:4647x2793/432x243/filters:format(jpg)/2026/12/28/6b32d13ff1395737615783.jpg"
+       "desc": "Le président américain a installé le narratif d’un arsenal « sophistiqué » possédé par Cuba, que plusieurs experts contredisent.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/30/0/0/1920/1080/0/0/60/0/4dc5230_upload-1-n1cgysgk8jmp-cap-ecran.png"
+      },
+      {
+       "title": "Après les frappes contre Cuba, Trump n'obtient qu'un soutien mitigé de ses alliés d'Amérique latine",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine",
+       "at": 1798650292,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Donald Trump a réuni mardi en Floride les représentants des pays d’Amérique latine membres de l'alliance Bouclier des Amériques. Alors que certains convives étaient loin de manifester un soutien sans faille au président des…",
+       "img": "https://s.france24.com/media/display/359e038a-045b-11f2-bb18-595a5dbdf734/w:1024/p:16x9/AP26364010451038.jpg"
+      },
+      {
+       "title": "Cuba : plusieurs ONG dont Amnesty International réclament la libération des opposants arrêtés depuis l’attaque des Etats-Unis",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/a-cuba-des-ong-alertent-sur-plusieurs-arrestations-dopposants-politiques-apres-les-frappes-americaines-20261229_A7LB3I57TRAMFEOGAVUQGG3SCA/",
+       "at": 1798649130,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Sept personnes ont été interpellées par le régime castriste depuis lundi, selon les associations Cubalex et Justicia 11J. Seule l’une d’entre elles a été libérée."
       },
       {
        "title": "EN DIRECT - Frappes à Cuba : Poutine a évoqué les attaques américaines lors de son échange téléphonique avec Trump",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230",
-       "at": 1798647362,
+       "at": 1798649043,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Le président russe et son homologue américain ont évoqué ce mercredi les frappes américaines qui ont touché des entrepôts militaires situés sur le port de La Havane lundi 28 décembre.",
        "img": "https://i.f1g.fr/media/cms/3000x2032_crop/2026/12/30/62c333001c1dab25b50a11a1913981875a0f39dc2384fa0eeee19edc4cdabad8.jpg"
-      },
-      {
-       "title": "TÉMOIGNAGE. Frappes américaines sur Cuba : \"La population cubaine a surtout faim\", raconte un Lot-et-Garonnais qui séjourne à Trinidad",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/temoignage-frappes-americaines-sur-cuba-la-population-cubaine-a-surtout-faim-raconte-un-lot-et-garonnais-qui-sejourne-a-trinidad-13724953.php",
-       "at": 1798646771,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Un Lot-et-Garonnais, en séjour à Trinidad, témoigne. Au-delà des frappes américaines ordonnées par l'administration Trump, il décrit l'état de pauvreté de la plus grande île des Caraïbes. \"Les Cubains ont surtout...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b34ccde2335302d3b00891c/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Attaque de Cuba : « J’ai honte de la réaction de la France » – C. Balavoine (PCF)",
-       "media": "L'Humanité",
-       "url": "https://www.humanite.fr/monde/cuba/attaque-de-cuba-jai-honte-de-la-reaction-de-la-france-c-balavoine-pcf",
-       "at": 1798646626,
-       "site": "humanite.fr",
-       "acc": 2,
-       "desc": "Après le bombardement états-unien contre Cuba dans la nuit du 27 au 28 décembre, quelle riposte politique et diplomatique la France doit-elle engager ? Invitée au micro de l'Humanité, Charlotte Balavoine, responsable des…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/x480-8.jpeg?w=853"
-      },
-      {
-       "title": "DIRECT. Attaque américaine sur Cuba : le pape Léon XIV appelle à un « dialogue constructif »",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261230",
-       "at": 1798646457,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Léon XIV a appelé à un « dialogue constructif ». Donald Trump qualifie d’« extrêmement bonnes » les discussions entre Rubio et Cuba. L’espace aérien cubain rouvre progressivement. Suivez l’actualité du mercredi 30 décembre 2026…",
-       "img": "https://i.la-croix.com/x/2026/12/30/2624592-des-manifestations-de-solidarite-avec-cuba-ont-eu-.jpg"
-      },
-      {
-       "title": "Frappes sur Cuba : Donald Trump peut-il appliquer la même recette qu'au Venezuela ?",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappe-cuba-trump-peut-appliquer-m%C3%AAme-recette-venezuela",
-       "at": 1798646121,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Après avoir imposé une transition politique au Venezuela dans la foulée de l'enlèvement de Nicolas Maduro, les États-Unis pourront-ils faire de même à Cuba après les frappes sur la Havane ? Pour les experts interrogés par France…",
-       "img": "https://s.france24.com/media/display/8088e21c-045a-11f2-a03b-c96e65c7c051/w:1024/p:16x9/AFP-20261228-E3J48GR-v1-HighRes-776612799.jpg"
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/pxXkZd3bL_e0Kx1bS2rSj_UpA8Q/0x179:4647x2793/432x243/filters:format(jpg)/2026/12/28/6b32d13ff1395737615783.jpg",
-     "credit": "franceinfo"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjg4YjQ1NzY1Y2Y4NzRhYTA3NWY3MDAyNmU1MmNiYmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6515c1738ecd0075bd76f2b11ab3f05e1c38670988fab92c6bb457577402d806",
+     "credit": "Ouest-France"
     },
     {
      "label": "Iran et États-Unis",
@@ -248,6 +247,16 @@ const EDITION={
      "reach": 45,
      "arts": [
       {
+       "title": "Allemagne : après l'effondrement d'un immeuble, un mandat d'arrêt émis contre un résident",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261230-allemagne-apr%C3%A8s-effondrement-immeuble-mandat-arr%C3%AAt-%C3%A9mis-contre-r%C3%A9sident",
+       "at": 1798653102,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Un mandat d'arrêt a été émis mercredi contre un résident de 56 ans suspecté d'être à l'origine de l'explosion qui a détruit lundi un bâtiment à Leverkusen, dans l'ouest de l'Allemagne, faisant huit morts.",
+       "img": "https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg"
+      },
+      {
        "title": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html#xtor=RSS-3-%5Bmonde%5D",
@@ -294,19 +303,10 @@ const EDITION={
        "site": "fr.euronews.com",
        "acc": 1,
        "desc": "Après l'effondrement d'un immeuble d'habitation, les équipes de secours ont dégagé des décombres deux autres victimes décédées."
-      },
-      {
-       "title": "Allemagne : l’effondrement d’un immeuble fait au moins huit morts, la police soupçonne un acte criminel",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/europe/en-allemagne-leffondrement-dun-immeuble-fait-quatre-morts-20261229_I6M7UTESY5DNJFNUOFTZ2GQY4Q/",
-       "at": 1798616307,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Un résident de 56 ans est suspecté d’être à l’origine de l’explosion qui a détruit lundi un bâtiment à Leverkusen, dans l’ouest du pays. Ce mercredi 30 décembre, les recherches dans les décombres sont toujours en cours."
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/9v_2hUBMOMndmt4h6FM6WWOr6Tw/0x14:1024x590/432x243/filters:format(jpg)/2026/12/30/6b34d086a46cb688093362.jpg",
-     "credit": "franceinfo"
+     "img": "https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Guerre à Gaza",
@@ -396,6 +396,16 @@ const EDITION={
      "reach": 28,
      "arts": [
       {
+       "title": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
+       "at": 1798651426,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Après plusieurs semaines de tractations, le ministère turc de la Défense a annoncé mercredi 30 décembre 2026 que le système de défense aérienne russe S-400 a quitté le territoire turc. Un pas en direction de Washington, qui…",
+       "img": "https://s.rfi.fr/media/display/8b3dc6a8-0466-11f2-a292-b345180e84f4/w:1024/p:16x9/AFP-20151126-DV2188546-v2-MidRes.jpg"
+      },
+      {
        "title": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
        "media": "France 24",
        "url": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
@@ -441,20 +451,10 @@ const EDITION={
        "at": 1798642800,
        "site": "leparisien.fr",
        "acc": 2
-      },
-      {
-       "title": "Pourquoi l'abandon des systèmes antimissiles russes par la Turquie ouvre la voie aux F-35 américains",
-       "media": "Les Echos",
-       "url": "https://www.lesechos.fr/monde/enjeux-internationaux/pourquoi-labandon-des-systemes-antimissiles-russes-par-la-turquie-ouvre-la-voie-aux-f-35-americains-2269824",
-       "at": 1798632626,
-       "site": "lesechos.fr",
-       "acc": 2,
-       "img": "https://media.lesechos.com/api/v1/images/view/6b34f4bb7713e2ba77091a7c/640x360/0220206064665-web-tete.jpg",
-       "desc": "Cette décision pourrait permettre à Ankara de réintégrer le programme américain des F-35. Le sort des S-400 reste toutefois flou, aucune information sur leur destination n'étant pour l'heure disponible."
       }
      ],
-     "img": "https://s.france24.com/media/display/c32c6906-043a-11f2-b396-59ec80bf33d0/w:1024/p:16x9/AP26364303778597.jpg",
-     "credit": "France 24"
+     "img": "https://s.rfi.fr/media/display/8b3dc6a8-0466-11f2-a292-b345180e84f4/w:1024/p:16x9/AFP-20151126-DV2188546-v2-MidRes.jpg",
+     "credit": "RFI"
     },
     {
      "label": "Soudan",
@@ -544,7 +544,7 @@ const EDITION={
        "title": "En Israël, Netanyahou refuse de quitter la résidence officielle du premier ministre, Eisenkot logé à l’hôtel",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/en-israel-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-eisenkot-loge-a-l-hotel-20261230",
-       "at": 1798644585,
+       "at": 1798649709,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "L’ancien chef du gouvernement battu aux élections invoque des travaux destinés à renforcer sa sécurité personnelle dans sa résidence privée. Son successeur est pour l’heure contraint de se contenter d’un hébergement provisoire.",
@@ -833,6 +833,16 @@ const EDITION={
      "reach": 44,
      "arts": [
       {
+       "title": "Cyberattaques: des secrets de l'IA de Google piratés, l'ampleur du vol encore inconnue",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/technologies/20261230-cyberattaques-des-secrets-de-l-ia-de-google-pirat%C3%A9s-l-ampleur-du-vol-encore-inconnue",
+       "at": 1798652472,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Google a révélé mardi 29 décembre que ses secrets de fabrication de modèles d'intelligence artificielle, dont le plus puissant, ont été volés. Même les géants de l'intelligence artificielle n'échappent donc pas aux piratages…",
+       "img": "https://s.rfi.fr/media/display/a94f6766-046e-11f2-8b15-b345180e84f4/w:1024/p:16x9/AP26343571520430.jpg"
+      },
+      {
        "title": "Cadeau de Noël empoisonné pour Google : un pirate dérobe des secrets de fabrication de son IA Gemini",
        "media": "Libération",
        "url": "https://www.liberation.fr/economie/economie-numerique/cadeau-de-noel-empoisonne-pour-google-un-pirate-derobe-des-secrets-de-fabrication-de-son-ia-gemini-20261230_TIFBIGDFMZBHRNHISPEN65QBRM/",
@@ -880,20 +890,10 @@ const EDITION={
        "acc": 1,
        "desc": "L'intrus a accédé à \"des copies de code\" de deux modèles, baptisés Gemini 4 Hydrogen et Gemini 4 Carbon. La maison mère de Google a déclaré l'intrusion dans la catégorie boursière des incidents de cybersécurité \"importants\".",
        "img": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg"
-      },
-      {
-       "title": "Google annonce qu’un pirate a copié des secrets de fabrication de son Intelligence Artificielle",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/high-tech/google/google-annonce-quun-pirate-a-copie-des-secrets-de-fabrication-de-son-intelligence-artificielle-7e28d414-03dd-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798587664,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Alphabet, la maison mère de Google, a révélé qu’un pirate informatique est parvenu à dérober les codes des instructions informatiques de deux modèles de Gemini, son intelligence artificielle.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWQwMzJkYzFkNjUxNDgyOTEwMmE5M2M3ODllMzg0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ae079cba1e2a8d151058177109dda4c059c7883f283c4e2d32e4c4fdbbfa2558"
       }
      ],
-     "img": "https://focus.courrierinternational.com/2026/02/17/0/0/6285/4190/644/0/60/0/dcb50dd_upload-1-pxqqxh0iufi4-075-radecka-illustra250920-npd3g.jpg",
-     "credit": "Courrier international"
+     "img": "https://s.rfi.fr/media/display/a94f6766-046e-11f2-8b15-b345180e84f4/w:1024/p:16x9/AP26343571520430.jpg",
+     "credit": "RFI"
     },
     {
      "label": "Corée du Nord",
@@ -1134,6 +1134,16 @@ const EDITION={
      "reach": 71,
      "arts": [
       {
+       "title": "Cyberattaque des sites de l'Assemblée nationale: Yaël Braun-Pivet annonce qu'une plainte sera déposée \"à l'issue des investigations\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/cyberattaque-des-sites-de-l-assemblee-nationale-yael-braun-pivet-annonce-qu-une-plainte-sera-deposee-a-l-issue-des-investigations_AD-202612300429.html",
+       "at": 1798651490,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Victime d'une cyberattaque, dans la nuit du 29 au 30 décembre, l'Assemblée nationale, par la voix de sa présidente, Yaël Braun-Pivet, annonce qu'elle va porter plainte \"à l'issue des investigations\". Une enquête a été ouverte par…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4SvEIMM3DiwzMnyGwzrCvgNHJZ4=/0x106:2048x1258/800x0/images/Yael-Braun-Pivet-2241216.jpg"
+      },
+      {
        "title": "Le hacker qui revendique les cyberattaques contre l'Assemblée nationale affirme avoir agi \"pour l'argent\" et \"pour le fun\"",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/document-franceinfo-le-hacker-qui-revendique-les-cyberattaques-contre-l-assemblee-nationale-et-le-cadastre-affirme-avoir-agi-pour-l-argent-et-pour-le-fun_8350052.html#xtor=RSS-3-[lestitres]",
@@ -1142,16 +1152,6 @@ const EDITION={
        "acc": 1,
        "desc": "Celui qui se fait appeler 0xRuby assure mercredi dans un échange avec franceinfo que les sites étaient \"faciles à pirater\". Ce dernier revendique notamment avoir dérobé 35 millions de lignes de données sur les sites de…",
        "img": "https://www.franceinfo.fr/pictures/z6DY-Ki46RnPojMNerhErycQwQ8/0x0:4929x2772/432x243/filters:format(jpg)/2026/12/30/6b351202ce914726751627.jpg"
-      },
-      {
-       "title": "Piratage du site de l'Assemblée nationale: Yaël Braun-Pivet annonce qu'une plainte sera déposée \"à l'issue des investigations\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/video-piratage-du-site-de-l-assemblee-nationale-yael-braun-pivet-annonce-qu-une-plainte-sera-deposee-a-l-issue-des-investigations_VN-202612300367.html",
-       "at": 1798643253,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Les sites web officiels de l'Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre. La présidente de l'Assemblée nationale, Yaël Braun-Pivet, a annoncé qu'une plainte sera…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4LNL-VWYknr9h4kG5YJxnXcEwVU=/0x0:1280x720/800x0/images/Piratage-du-site-de-l-Assemblee-nationale-Yael-Braun-Pivet-annonce-qu-une-plainte-sera-deposee-a-l-issue-des-investigations-2408773.jpg"
       },
       {
        "title": "Le site internet de l’Assemblée nationale débranché après une cyberattaque",
@@ -1193,8 +1193,8 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/980fe91a8d490033d453e2a398574c18842934875e13567b5e48f080e9027a65.JPG"
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/z6DY-Ki46RnPojMNerhErycQwQ8/0x0:4929x2772/432x243/filters:format(jpg)/2026/12/30/6b351202ce914726751627.jpg",
-     "credit": "franceinfo"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4SvEIMM3DiwzMnyGwzrCvgNHJZ4=/0x106:2048x1258/800x0/images/Yael-Braun-Pivet-2241216.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Météo",
@@ -1210,14 +1210,44 @@ const EDITION={
      "reach": 51,
      "arts": [
       {
-       "title": "Tempête Eric : rafales jusqu’à 130 km/h, « intensités pluvieuses »… À quoi s’attendre pour le Nouvel an ?",
+       "title": "Rafales de vent jusqu’à 95 km/h : Des squares, parcs et jardins fermés à Nantes en raison des conditions météo",
        "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-rafales-jusqua-130-km-h-intensites-pluvieuses-a-quoi-sattendre-pour-le-nouvel-an-3661b9b2-045e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798648466,
+       "url": "https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/rafales-de-vent-jusqua-95-km-h-des-squares-parcs-et-jardins-fermes-a-nantes-en-raison-des-conditions-meteo-6ad16c22-0474-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798652565,
        "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "Météo France prévoit pour cette première tempête de l’année 2027 des rafales atteignant 100 à 120 km/h sur les côtes, voire 130 km/h, notamment entre la Bretagne et le Cotentin, ainsi que des cumuls de pluie de l’ordre de 10 à 20…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk4MGU0MTQ2Zjk5NTk0MjM2YjU4M2JmNDM2OGQyNWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=02bf89111465a4aa7821aeedcd0afac5b6e054f7c0c32f6a1663eca448aca7d7"
+       "desc": "Les squares, parcs et jardins de Nantes seront exceptionnellement fermés vendredi 1er janvier, en raison des conditions météo. Ça devrait souffler fort.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTU1NGNjMjM0ZTYyYzc1YWEyNTNiNTQ0NTVhNGJkMDI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=daf3ea407c77240dff83aca919e68a118fd127cc2bcb7f60621d42075e32f8a2"
+      },
+      {
+       "title": "Tempête Eric: aucun train ne circulera en Normandie le 1er janvier, reprise estimée samedi \"en milieu d'après-midi\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/normandie/tempete-eric-aucun-train-ne-circulera-en-normandie-le-1er-janvier-reprise-estimee-samedi-en-milieu-d-apres-midi_AN-202612300437.html",
+       "at": 1798651991,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Ce 1er janvier, les trains ne circuleront pas dans toute la Normandie en raison du passage de la tempête Eric dans la région.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oDDnA_vVy3mtG-iF9fTMc8a0rXw=/84x0:1172x612/800x0/images/Les-reservations-bientot-obligatoires-dans-les-trains-normands-1432662.jpg"
+      },
+      {
+       "title": "Tempête Eric : la circulation des trains interrompue en Normandie vendredi et le trafic perturbé dans d’autres régions",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/transports/sncf/tempete-eric-la-circulation-des-trains-interrompue-en-normandie-vendredi-et-le-trafic-perturbe-dans-d-autres-regions_8350259.html#xtor=RSS-3-[lestitres]",
+       "at": 1798651882,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "La SNCF annonce notamment la suspension de tous les trains en Normandie vendredi. En raison de la tempête, la circulation sera aussi perturbée en Bourgogne, ou encore dans les Pays de la Loire par exemple.",
+       "img": "https://www.franceinfo.fr/pictures/Jm8g9ad2NUGTLi_8NJOH4AnLrh4/0x0:3872x2178/432x243/filters:format(jpg)/2026/12/30/6b353c21a53d9453279656.jpg"
+      },
+      {
+       "title": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
+       "at": 1798649048,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude…",
+       "img": "https://img.lemde.fr/2026/12/20/786/0/5264/2632/644/322/60/0/b2ef664_ftp-1-snbfmbov2ssv-2026-12-20t140645z-800051295-rc2obpa12px7-rtrmadp-3-europe-weather-france.JPG"
       },
       {
        "title": "Tempête Eric et rafales jusqu’à 130 km/h sur les côtes : un début 2027 agité en perspective",
@@ -1230,16 +1260,6 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/2da28283e154a78ff19cb9e3cebd9745722c7699c700c12b3943d524e1793ec4.JPG"
       },
       {
-       "title": "Des rafales jusqu'à 130 km/h: la circulation des TER risque d'être fortement perturbée le 1er janvier dans les Pays de la Loire, en Bourgogne-Franche-Comté et dans les Hauts-de-France",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/economie/entreprises/transports/des-rafales-jusqu-a-130-km-h-la-circulation-des-ter-risque-d-etre-fortement-perturbee-le-1er-janvier-dans-les-pays-de-la-loire-en-bourgogne-franche-comte-et-dans-les-hauts-de-france_AD-202612300392.html",
-       "at": 1798647724,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "La circulation des trains régionaux risque d'être fortement perturbée en raison de l'arrivée de la tempête Eric le 1er janvier. Des interruptions de trafic sont déjà prévues dans les Hauts-de-France, et d'autres sont redoutées…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XbGVgKX97dTLIlV3AzcNv2jgLt4=/0x106:2048x1258/800x0/images/Des-trains-TER-dans-la-Loire-2369350.jpg"
-      },
-      {
        "title": "Tempête Eric : vent jusqu’à 130 km/h, pluies abondantes et neige dès 700 m d’altitude au menu du réveillon",
        "media": "Libération",
        "url": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
@@ -1247,29 +1267,9 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera…"
-      },
-      {
-       "title": "Avec la tempête Eric, la météo de fin 2026 et de début 2027 sera très agitée",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/avec-la-tempete-eric-la-meteo-de-fin-2026-et-de-debut-2027-sera-agitee_380624.html",
-       "at": 1798646242,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "La perturbation est déjà présente en France, mais se transformera en tempête le 1er janvier. Le trafic SNCF sera aussi touché dans certaines régions.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/30/0/0/1920/1080/0/0/60/0/51c710c_upload-1-zfweqhtd2voj-infographie-20261230-eric-vent.jpg"
-      },
-      {
-       "title": "Météo : À quoi s’attendre avec la tempête Eric, prévue vendredi dans une grande partie de la France ?",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/societe/4272772-20261230-meteo-quoi-attendre-tempete-eric-prevue-vendredi-grande-partie-france?at_medium=display&at_campaign=149",
-       "at": 1798645378,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "La tempête Eric arrive depuis l’Atlantique et devrait traverser de nombreuses régions de l’Ouest pour le premier jour de 2027",
-       "img": "https://img.20mn.fr/tAQs02bDQYKDTz-LeAMqwCk/1200x768_ploemeur-morbihan-23-octobre-2026-vagues-au-large-de-lomener-lors-de-la-tempete-austen-uig-photos613205-hamonic-y-andia-universal-images-group-newscom-sipa-2610281450"
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk4MGU0MTQ2Zjk5NTk0MjM2YjU4M2JmNDM2OGQyNWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=02bf89111465a4aa7821aeedcd0afac5b6e054f7c0c32f6a1663eca448aca7d7",
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTU1NGNjMjM0ZTYyYzc1YWEyNTNiNTQ0NTVhNGJkMDI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=daf3ea407c77240dff83aca919e68a118fd127cc2bcb7f60621d42075e32f8a2",
      "credit": "Ouest-France"
     },
     {
@@ -1285,6 +1285,25 @@ const EDITION={
      "fresh": 1,
      "reach": 34,
      "arts": [
+      {
+       "title": "Cancer du pancréas : la Haute Autorité de santé donne son feu vert au remboursement du Rasonque, un médicament prometteur",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-la-haute-autorite-de-sante-donne-son-feu-vert-au-remboursement-du-rasonque-un-medicament-prometteur-20261230_INI3TCB3CBG7TAN3QCCOCEBBNU/",
+       "at": 1798652516,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "L’autorité indépendante a donné un avis favorable, mercredi 30 décembre, à une prise en charge par la Sécu de la molécule innovante daraxonrasib. Une décision qui devrait permettre «un accès accéléré» dès début janvier, promet le…"
+      },
+      {
+       "title": "Cancer du pancréas : quel est ce médicament qui devrait prolonger la survie des milliers de malades français ?",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/30/cancer-du-pancreas-quel-est-ce-medicament-qui-devrait-prolonger-la-survie-des-milliers-de-malades-francais-13725541.php",
+       "at": 1798649430,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "La Haute Autorité de santé a donné son feu vert ce mercredi 30 décembre au remboursement du Rasonque, un traitement innovant pour le cancer du pancréas métastatique, disponible dès janvier. Ce médicament, qui double...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b35344196c550f8d0028c01/standard/image.jpg?v=1"
+      },
       {
        "title": "Cancer du pancréas : La Haute Autorité de santé favorable au remboursement du médicament Rasonque",
        "media": "20 Minutes",
@@ -1316,7 +1335,7 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hVAeeYZZTP_jiC88xh6u0HIaclg=/0x106:2048x1258/800x0/images/HAS-2234303.jpg"
       },
       {
-       "title": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie",
+       "title": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement du Rasonque par l’Assurance-maladie",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html",
        "at": 1798643244,
@@ -1324,30 +1343,10 @@ const EDITION={
        "acc": 2,
        "desc": "Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.",
        "img": "https://img.lemde.fr/2026/12/22/322/0/5512/2756/644/322/60/0/f468c71_upload-1-rhalkv33mr1w-2026-05-31t132934z-1016476251-rc2cjlamlvv4-rtrmadp-3-revolution-cancer-pancreatic.JPG"
-      },
-      {
-       "title": "Cancer du pancréas : le remboursement du Rasonque validé par la Haute Autorité de Santé",
-       "media": "L'Humanité",
-       "url": "https://www.humanite.fr/societe/cancer/cancer-du-pancreas-le-medicament-miracle-pourrait-arriver-en-france-debut-janvier",
-       "at": 1798641707,
-       "site": "humanite.fr",
-       "acc": 2,
-       "desc": "Réunie exceptionnellement ce 30 décembre, la Haute Autorité de Santé a décidé de rembourser ce médicament, qui pourrait prolonger la vie de malades atteints de cancer du pancréas. La ministre de la Santé, Stéphanie Rist, a…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/REA4131621_pr.jpg?w=800"
-      },
-      {
-       "title": "Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d'obtenir le feu vert de la Haute Autorité de santé",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/cancer/prix-disponibilite-esperance-de-vie-quatre-questions-sur-le-rasonque-ce-traitement-contre-le-cancer-du-pancreas-qui-vient-d-obtenir-le-feu-vert-de-la-haute-autorite-de-sante_8349677.html#xtor=RSS-3-[lestitres]",
-       "at": 1798641502,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Après une forte mobilisation des patients et une pression de l'exécutif, le laboratoire américain Revolution Medicines a lancé une procédure accélérée pour permettre l'autorisation de ce médicament en France. Il devrait donc être…",
-       "img": "https://www.franceinfo.fr/pictures/QKgP1jZjlYL5kPpZeR5S_dzG6v4/0x228:4450x2732/432x243/filters:format(jpg)/2026/12/30/6b350b63446f7998035912.jpg"
       }
      ],
-     "img": "https://img.20mn.fr/BzGfrTWPRoy375QA2kmayyk/1200x768_france-veranne-26-decembre-2026-illustration-sur-un-ecran-de-telephone-montrant-un-traitement-oral-ciblant-l-oncogene-ras-le-daraxonrasib-pour-le-traitement-du-cancer-du-pancreas-metastatique-photographie-de-romain-doucelin-hans-lucas-francia-veranne-26-12-2026-illustration-sur-telephone-de-la-therapie-rasonque-daraxonrasib-par-voie-orale-contre-le-cancer-du-pancreas-metastatique-photographie-par-romain-doucelin-hans-lucas-photo-de-romain-doucelin-hans-lucas-via-afp",
-     "credit": "20 Minutes"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b35344196c550f8d0028c01/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Présidentielle 2027",
@@ -1366,7 +1365,7 @@ const EDITION={
        "title": "DIRECT. Présidentielle 2027 : \"Le moment Lisnard est déjà passé\", affirme le député RN des Bouches-du-Rhône, Franck Allisio",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
-       "at": 1798642699,
+       "at": 1798650426,
        "site": "ladepeche.fr",
        "acc": 2,
        "desc": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce mercredi 30 décembre 2026 sur Ladepeche.fr.",
@@ -1439,6 +1438,26 @@ const EDITION={
      "reach": 18,
      "arts": [
       {
+       "title": "Les chiffres de l'épidémie de grippe en baisse en ville et à l'hôpital",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/sante/video-les-chiffres-de-l-epidemie-de-grippe-en-baisse-en-ville-et-a-l-hopital_VN-202612300410.html",
+       "at": 1798649926,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Les urgences en France sont sous tension alors que le pic de de la grippe semble avoir été atteint.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Xsw6yMFQSOi5ToYss3r7OsEavYM=/0x0:1280x720/800x0/images/Les-chiffres-de-l-epidemie-de-grippe-en-baisse-en-ville-et-a-l-hopital-2408814.jpg"
+      },
+      {
+       "title": "L’épidémie de grippe marque le pas en France, le Covid recule, mais la bronchiolite continue sa progression",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/sante/article/2026/12/30/l-epidemie-de-grippe-marque-le-pas-en-france-le-covid-recule-mais-la-bronchiolite-continue-sa-progression_6826619_1651302.html",
+       "at": 1798649197,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Du 21 au 27 décembre, le recours aux soins pour grippe ou syndrome grippal a diminué en ville et s’est stabilisé à l’hôpital.",
+       "img": "https://img.lemde.fr/2026/12/30/474/0/5691/2845/644/322/60/0/76a7350_upload-1-mvxifsh8i1pu-afp-20260108-923j3ll-v1-highres-francepoliticsgovernmenthealthhospital.jpg"
+      },
+      {
        "title": "L’épidémie de grippe a ralenti à Noël, une reprise redoutée à la rentrée dans les hôpitaux",
        "media": "Libération",
        "url": "https://www.liberation.fr/societe/sante/lepidemie-de-grippe-a-ralenti-a-noel-une-reprise-redoutee-a-la-rentree-dans-les-hopitaux-20261230_TLKAEY3EGZBU5CQOWTRXK5O6PU/",
@@ -1470,26 +1489,10 @@ const EDITION={
        "at": 1798639401,
        "site": "ici.fr",
        "acc": 1
-      },
-      {
-       "title": "L'épidémie de grippe marque le pas en France, le Covid recule",
-       "media": "Europe 1",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenNiS1V3TGw5Sm5kNnRNb2lNWFZfWXNlYkN1RHJzV0FmTm5GNG1WcGFVX3NwdjgzR1dhSHA5Z25yRnRKSVRESHJ4UkhnSDB0bzdjWDVnenZMdTlHZGRhZV9LaHRDcUJ5M19yUnYwM1hUSzFGUjRhRzltNDBVRUVmUTJkTmJmeENVdU8xWUhhNFI4ZXdlcUlBaExPS3o?oc=5",
-       "at": 1798646812,
-       "site": "europe1.fr",
-       "acc": 1
-      },
-      {
-       "title": "Grippe, Covid, décompensations, manque de lits : les urgences des deux centres hospitaliers des Deux-Sèvres sont sous tension",
-       "media": "Ouest-France",
-       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQUEtkQjM3VzZlNzdXbmhaeFlHVFNqQ3hGRzBxS0Ixa29jU1JfVXNTZnpRX1BvZEloMU82Qm16dTFBMFVRUzdJaWtiNzhKaGdFM2ZlVm5xMjlvWGhnUjlsY1NtcUIxWVFJQmxaN2dESDdKVG9UM3BfUVA5RGhzZWZBSFplc3FPeVJkTDczV2ZnLUhfSnhCUDUtbFByYTJ3MVUtS3NGWkdBNnBLSkVyU29tWXlVSThuaWs4MjZKcTRsbHlHNjQ5NVpfVEVxSGhFUnE2Z2d6aHllQWVRVmdtRzF1S1E1TGYteVZPTk05cXgyVnMxWnh6UnNlUldHU0ptNEpaTmVKY1ZlUVdVeWlxal9ENXFFQ19rOGg1?oc=5",
-       "at": 1798536852,
-       "site": "ouest-france.fr",
-       "acc": 2
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/1287d2a6a3de009906c7d5dfef0e7fa402d8af961e62db303ed441e5081c79b2.jpg",
-     "credit": "Le Figaro"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Xsw6yMFQSOi5ToYss3r7OsEavYM=/0x0:1280x720/800x0/images/Les-chiffres-de-l-epidemie-de-grippe-en-baisse-en-ville-et-a-l-hopital-2408814.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Piratage du cadastre",
@@ -1581,6 +1584,15 @@ const EDITION={
      "reach": 78,
      "arts": [
       {
+       "title": "Ce qui change au 1er janvier 2027 : prix du gaz et des cigarettes, réduction des taux de remboursement de la Sécu, calcul du DPE, Erasmus+…",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/economie/conso/ce-qui-change-au-1er-janvier-2027-prix-du-gaz-et-des-cigarettes-reduction-des-taux-de-remboursement-de-la-secu-calcul-du-dpe-erasmus-20261230_SZ7IFPELA5A37CEVLMTI7QWKGM/",
+       "at": 1798651483,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Plusieurs nouveautés en France (et en Europe) interviennent à compter de ce vendredi. «Libération» résume pour vous ce qui va évoluer."
+      },
+      {
        "title": "Cumul emploi-retraite : combien vous risquez de perdre avec les nouvelles règles du 1er janvier 2027",
        "media": "Le Point",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzdLa0ViSE44RlVpdlh2YmNBMURCdnVsMHFNd1JqbS16dkhmakYzQWJYaUU2YlR4NjRETmgyeXVWZVRGTWxKRldROUVLbVFKbTIwSG5PTElHcmVVblhNRFRPVFZwMURzcmpHTDhRVHZqT2RvSGJtb1M5SkJoMXJfWXdyT1hBeFBUS2FvMXFnTWlqX2FkZVVLaVZlQW4ya3drTlZwY3FYQnhkQ21oMThEWjFhOA?oc=5",
@@ -1623,16 +1635,6 @@ const EDITION={
        "acc": 2,
        "desc": "La nouvelle année va modifier le quotidien et le portefeuille de nombreux Français. Le Figaro fait un tour d’horizon de ce qui vous attend dès le 1er janvier.",
        "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/24/29915c61d96730cd0d9e1aba179156785db314e42e9f9608d590c953005c4ee3.jpg"
-      },
-      {
-       "title": "Le prix des cigarettes va encore augmenter au 1er janvier pour dépasser souvent les 13,50 euros",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/economie/4272589-20261229-prix-cigarettes-va-encore-augmenter-1er-janvier-depasser-souvent-13-50-euros?at_medium=display&at_campaign=149",
-       "at": 1798553601,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "À partir du 1er janvier, les paquets de cigarettes vont encore augmenter. Les Gauloises augmenteront de 20 à 50 centimes, les Sterling SuperKing coûteront 14,10 euros",
-       "img": "https://img.20mn.fr/PH0YRuUHT6eeMe09uchJdyk/1200x768_la-confederation-des-buralistes-reclame-un-blocage-du-prix-du-tabac-nice-france-13-09-2026-syspeo-sys-a005-credit-syspeo-sipa-2609161645"
       }
      ],
      "img": "https://france3-regions.franceinfo.fr/image/zZlXf2O0zYAqUojRz9fDhJUq-6A/930x620/filters:format(webp)/regions/2026/12/29/6b33c6831927d107406070.jpg",
@@ -1725,6 +1727,26 @@ const EDITION={
      "reach": 49,
      "arts": [
       {
+       "title": "Narcotrafiquant libéré par erreur : le ministère de la Justice juge les faits «incompréhensibles»",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/faits-divers/narcotrafiquant-libere-par-erreur-le-ministere-de-la-justice-juge-les-faits-incomprehensibles-20261230",
+       "at": 1798650401,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Mouez Kattoursi, l’un des plus gros narcotrafiquants français, avait été remis en liberté mi-décembre à la suite d’une erreur de la justice. Il est introuvable depuis le 25 décembre.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/c0778e81bb3325432d5ab7dfb2088ce18b46ae86c514d4d3da9ea4bf66404150.JPG"
+      },
+      {
+       "title": "Des \"faits incompréhensibles\": après la fuite du narcotrafiquant Mouez Kattoursi, Gérald Darmanin veut déterminer les causes de ce \"dysfonctionnement\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/des-faits-incomprehensibles-apres-la-fuite-du-narcotrafiquant-mouez-kattoursi-gerald-darmanin-veut-determiner-les-causes-de-ce-dysfonctionnement_AN-202612300401.html",
+       "at": 1798648617,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Dans un communiqué, le garde des Sceaux a dénoncé la remise en liberté de Mouez Kattoursi à la suite \"d'une erreur au sein de la cour d'appel\". Gérald Darmanin annonce une \"inspection pour déterminer toutes les causes et…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mkcHJuzOwrA0gOWqglU9oMnEVFI=/0x40:768x472/800x0/images/Gerald-Darmanin-lors-de-la-presentation-du-projet-d-Edouard-Philippe-le-18-novembre-2026-a-Paris-2391939.jpg"
+      },
+      {
        "title": "\"C'était inévitable\" : pourquoi des policiers redoutaient la cavale de Mouez Kattoursi après sa remise en liberté surveillée",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/societe/drogue/c-etait-inevitable-pourquoi-ces-policiers-redoutaient-la-cavale-du-narcotrafiquant-mouez-kattoursi_8349506.html#xtor=RSS-3-[lestitres]",
@@ -1733,16 +1755,6 @@ const EDITION={
        "acc": 1,
        "desc": "L'homme, considéré comme l'un des principaux narcotrafiquants français, est introuvable depuis plusieurs jours. Au grand dam de policiers qui redoutaient ce scénario.",
        "img": "https://www.franceinfo.fr/pictures/EjMeGt3Rw7BmtNQoTzvA3j0Pgy0/0x246:4926x3015/432x243/filters:format(jpg)/2022/02/12/phpgONJCN.jpg"
-      },
-      {
-       "title": "Narcotrafiquant libéré par erreur : la mécanique d’un fiasco judiciaire",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/actualite-france/narcotrafiquant-libere-par-erreur-la-mecanique-d-un-fiasco-judiciaire-20261229",
-       "at": 1798571697,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "RÉCIT - Une succession d’erreurs humaines a conduit Mouez Kattoursi dehors, alors qu’il était incarcéré dans l’une des prisons les plus sécurisées de France. Il s’est totalement volatilisé depuis.",
-       "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/7ea6dde25105f50e577885a4805f3f73a43866e443f4d9d0f0dfdfb670375ccb.jpg"
       },
       {
        "title": "Narcotrafiquant libéré à cause d’une faute de calendrier : «C’est du bricolage, on manque d’un outil intégré qui délivre un système d’alerte permanent»",
@@ -1764,16 +1776,6 @@ const EDITION={
        "img": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg"
       },
       {
-       "title": "Libéré de prison en raison d'une erreur, le narcotrafiquant Mouez Kattoursi est introuvable depuis quasiment une semaine",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/video-libere-de-prison-en-raison-d-une-erreur-le-narcotrafiquant-mouez-kattoursi-est-introuvable-depuis-quasiment-une-semaine_VN-202612290287.html",
-       "at": 1798548179,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Le narcotrafiquant Mouez Kattoursi, libéré de prison à la faveur d'une erreur, et assigné à résidence dans l'attente de son procès en appel, s'est volatilisé depuis le 24 décembre. Un mandat d'arrêt a été émis à son encontre.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Y3ENjeQNsezFPZZzjn41PdtYpZY=/0x0:1280x720/800x0/images/Libere-de-prison-en-raison-d-une-erreur-le-narcotrafiquant-Mouez-Kattoursi-est-introuvable-depuis-quasiment-une-semaine-2408335.jpg"
-      },
-      {
        "title": "Introuvable depuis le 24 décembre, cible prioritaire… Qui est Mouez Kattoursi, le narcotrafiquant libéré en raison d’une erreur judiciaire ?",
        "media": "Ouest-France",
        "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPUTB0U3k0TmhFYV95cnlwSEY0cTBySWZ3VW4tUGo2MkVxZjl6WmJIelZPbS1CWllZWHZSWWNzXzlQWG5nNENWbGtxT2dQeGtGSFFwZjJSQWFvRkthM045aF9EVTBIVmlDbFA3QjNKWXBxd1QzQlNQUlpFRmZpZUcweFh0Mjc2a2Uzd1BSOTQ5M0RxQ2lablNUdlBIaWoxdDdNYW9oM0xhV3dqNEVqenpmOHlib2M2U3NMVzUxN2VjMmpCbDB0eUZCOHV6MW8tU2lqeGUwZkNES21Ga3BHZnV2dVg5U0RiX0dGZUw2T2ZJWkFZeWhreWZfWnBvZk0yT0VDT1N4b21meHVkalRBRFp0cHdmbm5IYVh5a0dNMGdQdlQwaWlFZ3B3SlFZUVZpdVZodDZId3BLTXdzdXcxUGdsWk11TmxOU05OOVVQNU16cXY?oc=5",
@@ -1782,8 +1784,8 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/EjMeGt3Rw7BmtNQoTzvA3j0Pgy0/0x246:4926x3015/432x243/filters:format(jpg)/2022/02/12/phpgONJCN.jpg",
-     "credit": "franceinfo"
+     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/c0778e81bb3325432d5ab7dfb2088ce18b46ae86c514d4d3da9ea4bf66404150.JPG",
+     "credit": "Le Figaro"
     },
     {
      "label": "Fusillade à Cannes",
@@ -1873,13 +1875,13 @@ const EDITION={
      "reach": 8,
      "arts": [
       {
-       "title": "Lycées : pourquoi le décret autorisant les directeurs académiques à engager seuls des conseils de discipline suscite des inquiétudes",
+       "title": "Pourquoi le décret autorisant les directeurs académiques à engager seuls des conseils de discipline contre un élève de lycée inquiète",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/societe/article/2026/12/30/lycees-pourquoi-le-decret-autorisant-les-directeurs-academiques-a-engager-seuls-des-conseils-de-discipline-suscite-des-inquietudes_6826616_3224.html",
-       "at": 1798648271,
+       "at": 1798648268,
        "site": "lemonde.fr",
        "acc": 2,
-       "desc": "Les syndicats s’offusquent que le texte, présenté dans le contexte des blocages de lycées et publié au « Journal officiel » mardi, permette de se passer de l’avis des chefs d’établissements du second degré pour lancer une…",
+       "desc": "Les syndicats s’offusquent que le texte, présenté dans le contexte des blocages de lycées et publié au « Journal officiel » mardi, permette de se passer de l’avis des chefs d’établissement du second degré pour lancer une…",
        "img": "https://img.lemde.fr/2026/10/01/643/0/4782/2391/644/322/60/0/cdba301_ftp-1-wru2zmhnaybv-5236652-01-06.jpg"
       },
       {
@@ -2019,6 +2021,35 @@ const EDITION={
      "reach": 31,
      "arts": [
       {
+       "title": "«Fous», «vaches» à lait… Kering et son DG Luca de Meo dans de sales draps après ses propos visant des clients",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/economie/fous-vaches-a-lait-kering-et-son-dg-luca-de-meo-dans-de-sales-draps-apres-ses-critiques-visant-des-clients-20261230_GACAWUWJEJB5FJMPUDFJGJUOZ4/",
+       "at": 1798650414,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "La publication d’un extrait vidéo filmé lors d’une réunion interne au groupe de luxe a fait plonger le titre en Bourse ce mercredi. Le dirigeant a reconnu avoir tenu des propos «déplacés»."
+      },
+      {
+       "title": "\"Nous les choyons\": interrogé après les propos polémiques du patron de Kering, Antoine Arnault assure que LVMH pense à ses clients \"comme on le ferait à des amis, à nos épouses\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/luxe/nous-les-choyons-interroge-apres-les-propos-polemiques-du-patron-de-kering-antoine-arnault-assure-que-lvmh-pense-a-ses-clients-comme-on-le-ferait-a-des-amis-a-nos-epouses_AD-202612300406.html",
+       "at": 1798649837,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Alors que Kering est secoué par les propos de son directeur général, Luca de Meo, sur les clients du luxe, Antoine Arnault, son concurrent, en profite pour vanter son entreprise. Interrogé ce mercredi 30 décembre lors d’une…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/tYzwhB04BhgaNR99UfcaIWYxXmk=/0x96:2048x1248/800x0/images/LVMH-realise-un-debut-d-annee-2021-exceptionnel-1006908.jpg"
+      },
+      {
+       "title": "Le mea culpa de Luca de Meo, DG de Kering, après avoir comparé ses riches clients à des vaches à lait",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/economie/article/le-mea-culpa-de-luca-de-meo-dg-de-kering-apres-avoir-compare-ses-riches-clients-a-des-vaches-a-lait_380756.html",
+       "at": 1798649358,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Début décembre, il avait été filmé lors d’une réunion en train de parler des clients du groupe comme de « fous » traités « comme des vaches ».",
+       "img": "https://focus.huffingtonpost.fr/2026/12/30/228/0/6206/3490/0/0/60/0/3fc1a7f_upload-1-y27fggkmmoq5-afp-20261204-2308258018-v1-highres-thebusinessoffashionpresentsvoices2026day3.jpg"
+      },
+      {
        "title": "La question du jour. Les gros clients qualifiés de « vaches à lait » par le DG de Kering : les prix du luxe vous paraissent-ils abusifs ?",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/economie/commerce/luxe/la-question-du-jour-les-gros-clients-qualifies-de-vaches-a-lait-par-le-dg-de-kering-les-prix-du-luxe-vous-paraissent-ils-abusifs-410e48ea-0458-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -2039,16 +2070,6 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/08c8dee50c55cafef447613ee15c8c722e7e1ee1b304380f1c0bcd9043864aba.JPG"
       },
       {
-       "title": "\"Des vaches à traire\" : le dérapage du patron de Kering sur ses clients",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/economie/video-des-vaches-a-traire-le-derapage-du-patron-de-kering-sur-ses-clients_VN-202612300383.html",
-       "at": 1798645678,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "L'action du groupe de luxe Kering chute après que plusieurs médias ont relayé les propos de Luca de Meo, qui a qualifié les clients les plus aisés de \"gens dingues\" que l'on trait comme des vaches \"jusqu'à l'épuisement\". Il s'est…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/v0dh97j2nYkwXheGMK1mDrkVVXI=/0x106:2048x1258/800x0/images/Des-vaches-a-traire-le-derapage-du-patron-de-Kering-sur-ses-clients-2408793.jpg"
-      },
-      {
        "title": "\"Je suis allé trop loin\" : Luca de Meo, directeur général du groupe de luxe Kering, s'excuse après avoir qualifié ses plus gros clients de \"fous\"",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/culture/mode/je-suis-alle-trop-loin-luca-de-meo-le-directeur-general-du-groupe-de-luxe-kering-presente-ses-excuses-dans-une-video_8350115.html#xtor=RSS-3-[lestitres]",
@@ -2057,30 +2078,10 @@ const EDITION={
        "acc": 1,
        "desc": "Le DG de Kering, arrivé fin 2025 pour relancer les ventes du groupe en difficulté, a réagi quelques heures après la fuite d'une vidéo dans laquelle il tenait des propos qu'il a finalement jugés \"déplacés\" sur ses clients.",
        "img": "https://www.franceinfo.fr/pictures/RLrdbZzBizZL1QRcul_vzKOTXw4/0x0:1024x576/432x243/filters:format(jpg)/2026/12/30/6b35223a10aed923367368.jpg"
-      },
-      {
-       "title": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
-       "at": 1798640554,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
-       "img": "https://img.lemde.fr/2026/05/28/210/0/8192/4096/644/322/60/0/2cb729e_ftp-1-wbm875nu5vpf-2026-05-28t131859z-1662539249-rc2cila2h63p-rtrmadp-3-kering-agm.JPG"
-      },
-      {
-       "title": "« Vaches » à lait, « fous »… Malgré ses propos polémiques, Luca de Meo reste en poste à la tête de Kering",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/arts-stars/culture/4272762-20261230-luxe-vaches-lait-malgre-propos-polemiques-luca-meo-toujours-confiance-famille-pinault?at_medium=display&at_campaign=149",
-       "at": 1798639582,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Une vidéo diffusée cette semaine par un ancien de la maison a mis le feu aux poudres : elle montre l'actuel directeur général du géant du luxe avoir des propos déplacés à l'égard de ses propres clients",
-       "img": "https://img.20mn.fr/ioZMaq9WQzmAaUOv6cBSbik/1200x768_luca-de-meo-lors-de-la-fashion-week-a-paris-le-29-septembre-2026"
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjRjNzc3MGE1MGFlNmQxNzAzYjRlZDYzMTI1NjNlMGM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=634a7cae0f5a1897daba2e09e68fc96c185ce562ee8c042831a456f23cb4a93e",
-     "credit": "Ouest-France"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/tYzwhB04BhgaNR99UfcaIWYxXmk=/0x96:2048x1248/800x0/images/LVMH-realise-un-debut-d-annee-2021-exceptionnel-1006908.jpg",
+     "credit": "BFM"
     },
     {
      "label": "SNCF",
@@ -2258,16 +2259,6 @@ const EDITION={
        "img": "https://www.franceinfo.fr/pictures/iASW7VMkKI-HBVvVO7LbB7_UYlU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/29/6b33b30f41228833494622.jpg"
       },
       {
-       "title": "Une fusillade fait deux blessés, dont un grave, dans le quartier Empalot à Toulouse : la population sous le choc",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/une-fusillade-fait-deux-blesses-dont-un-grave-dans-le-quartier-empalot-a-toulouse-la-population-sous-le-choc_65224322.html",
-       "at": 1798391126,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Plusieurs fois le théâtre de coups de feux cette année, le quartier d'Empalot à Toulouse a une nouvelle fois vu éclater une fusillade ce dimanche 27 décembre 2026 à la mi-journée.",
-       "img": "https://static.actu.fr/uploads/2026/11/img-8456-1024x557.jpg"
-      },
-      {
        "title": "Troisième fusillade en quatre jours autour d'un point de deal dans ce même quartier de Toulouse, une passante blessée par ricochet",
        "media": "France 3 Régions",
        "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/troisieme-fusillade-en-quatre-jours-autour-d-un-point-de-deal-dans-ce-meme-quartier-de-toulouse-une-passante-blessee-par-ricochet-3472160.html",
@@ -2276,6 +2267,15 @@ const EDITION={
        "acc": 1,
        "img": "https://france3-regions.franceinfo.fr/image/8XqxkTWPXUtWQ3LGmOdJ4voNbIU/930x620/filters:format(webp)/regions/2026/12/27/6b314560d544a606086176.jpg",
        "desc": "Nouvelle fusillade à Empalot, la troisième en quatre jours. Ce dimanche 27 décembre 2026, ce midi, deux personnes ont été blessées par des tireurs à scooter près de la place Aline-Viadieu, à Toulouse. Un jeune lié au narcotrafic…"
+      },
+      {
+       "title": "Une fusillade fait deux blessés, dont un grave, dans le quartier Empalot à Toulouse : la population sous le choc",
+       "media": "Actu.fr",
+       "url": "https://actu.fr/occitanie/toulouse_31555/une-fusillade-fait-deux-blesses-dont-un-grave-dans-le-quartier-empalot-a-toulouse-la-population-sous-le-choc_65224322.html",
+       "at": 1798391126,
+       "site": "actu.fr",
+       "acc": 0,
+       "img": "https://static.actu.fr/uploads/2026/11/img-8456-1024x557.jpg"
       }
      ],
      "img": "https://images.ladepeche.fr/api/v1/images/view/6b34e15eb2244292150dbcd4/standard/image.jpg?v=1",
@@ -2430,10 +2430,10 @@ const EDITION={
        "img": "https://static.actu.fr/uploads/2026/12/pxl-20220217-0952341332-1024x557.jpg"
       },
       {
-       "title": "À 2 heures de Toulouse : cette tradition glaciale et conviviale revient pour le Nouvel An 2027",
+       "title": "Nouvel An à Toulouse : 7 idées de dernière minute pour réveillonner avec les enfants",
        "media": "L'Opinion Indépendante",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON0E1czA1enlkaEF2TlFwdU5HWnJYSE54blhnalM4VDByUmRhZFJ3WVFndEVfVm5KbEpSdnBYUEdTZFZCWEFKUE8xdWJrOFJaRUpWWmRPYVFTY1hJYkZLaVp3U0I5VEcxRUdFcnpxaHZxeDhDRVdVOEVfWjFNVC1yTnBoY0s1Y29qX1p3Vy1Dd1FTRHdPbUxDWU1GMWJxRUJhZHfSAacBQVVfeXFMT2xKeW9YVno2dDF2cHdDNWtiQjEza1g1dnRoMzRaRkpnSm5lX09qLVZhQWhSZmpnZHcyWEtzYWdYaklyb3J5Vkh0dEt0Q0pndnJVZnZqQmZEazhHMEkzYU1MSUhaSWJyaTFadGljY2NuRFFCUGFLTHREVURzelpRemJzbUFYeG1xMTRxbDNXT0JBTTNGdHNsMDFUd05lUmFHZWk0MGhMOG8?oc=5",
-       "at": 1798644060,
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN0VYckk0ZVItUkpvZWo2R3ZiX3JSX3doQ2wzZWdya1hiVU9zWDJhTG9Fcmg1VHVyRWt4ZElTdThRS1hyNjdMNVU2anh2SE53aGJrUm9aVjluajIySTZ6eTRWQ0tOT0x1RjY3ZEdsUkZYUTZqYVhTV0hsdlZjZC1aODdNdk1SZl9pT0tQYmRYZ0I5LTJvLVVrU1pqWDhSb0Fza1RiZUJvN3lTRW42SnFTSFY2bnAwc1JSZlFqN2FlTlRyLWRHejQ00gHMAUFVX3lxTE1jdHpocHdvd1FOYzBqN1lvSzVBbzlLbk9WZU9HcTJFMFZVVkV3R3lzb3dTblIzMjNYejlTNEc2ZnR0WFNMaVVRcTlXcExpR0JsVE9pbFNxVW82VFlzUnRYcW96YmozQWVoSUpSbG4wbDFzN2ZNOXlZVVhaOUhYeF9EOVFCUWQ3MVBKNGh0blF0T0Itc2hMMVp1aTlhMFhkbnlkWmRoQkhfNlI0NTB4UEt0ZVpJbFNMMWlDQmVvcTgtbHZFamRzUGcwV1pqRQ?oc=5",
+       "at": 1798647780,
        "site": "lopinion.com",
        "acc": 1
       },
