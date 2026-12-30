@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798648595,
- "maj": 1798665931,
+ "maj": 1798667808,
  "tabs": [
   {
    "name": "International",
@@ -23,7 +23,7 @@ const EDITION={
        "title": "DIRECT. Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798665851,
+       "at": 1798667707,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Moscou a annoncé la tenue de ces nouvelles discussions à la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine qui a duré une quarantaine de minutes.",
@@ -33,11 +33,31 @@ const EDITION={
        "title": "Guerre en Ukraine : la trêve du Nouvel an a commencé",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-la-treve-du-nouvel-an-a-commence-20261230",
-       "at": 1798665584,
+       "at": 1798666909,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Le rare cessez-le-feu doit durer jusqu’au 1er janvier à la même heure, selon des déclarations antérieures des armées russe et ukrainienne.",
        "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/99db148e0b82dac8fb196cae4b2c58d780d635002c1caa05f12aa650dc18a1b1.jpg"
+      },
+      {
+       "title": "DIRECT. Guerre en Ukraine : la trêve du Nouvel An entre Kiev et Moscou a débuté, des victimes recensées côté russe après des frappes ukrainiennes",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/30/direct-guerre-en-ukraine-donald-trump-assure-avoir-fortement-limpression-que-vladimir-poutine-souhaite-la-paix-13725368.php",
+       "at": 1798666898,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Suivez dans ce direct du mercredi 30 décembre les dernières informations liées à la guerre en Ukraine.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3510c2efaf52b33804553e/standard/image.jpg?v=4"
+      },
+      {
+       "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An entre en vigueur ; des morts signalés juste avant dans l’oblast occupé de Louhansk",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html",
+       "at": 1798666014,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Selon les autorités prorusses de l’oblast occupé de Louhansk, des tirs ukrainiens ont fait des morts et des blessés…",
+       "img": "https://img.lemde.fr/2026/12/30/616/0/8251/4125/644/322/60/0/a53e2a5_ftp-1-3rhcsgizjrel-3d2d9f927ad44944996bca0702edee39-1-c665afa80dd24a2a813239e781cd98a9.jpg"
       },
       {
        "title": "« A Noël, les enfants chantent, et vous êtes là, à essayer de ne pas pleurer » : privés d'eau, de lumière et de chauffage, les habitants de Kiev à l'épreuve d'un cinquième hiver de guerre",
@@ -50,34 +70,12 @@ const EDITION={
        "img": "https://media.lesechos.com/api/v1/images/view/6b34e100a87b17c7e701bfa4/640x360/0220189361938-web-tete.jpg"
       },
       {
-       "title": "DIRECT. Guerre en Ukraine : la trêve du Nouvel An entre Kiev et Moscou a débuté, des victimes recensées côté russe après des frappes ukrainiennes",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/direct-guerre-en-ukraine-donald-trump-assure-avoir-fortement-limpression-que-vladimir-poutine-souhaite-la-paix-13725368.php",
-       "at": 1798664814,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Suivez dans ce direct du mercredi 30 décembre les dernières informations liées à la guerre en Ukraine.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3510c2efaf52b33804553e/standard/image.jpg?v=4"
-      },
-      {
-       "title": "L’Italie suspend ses livraisons d’armes à l’Ukraine",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html",
-       "at": 1798657115,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Sous la pression de ses partenaires de coalition et d’une opinion de plus en plus sceptique sur le soutien à Kiev, Giorgia Meloni a accepté de suspendre les livraisons d’armes à l’armée ukrainienne jusqu’à des élections…",
-       "img": "https://img.lemde.fr/2026/02/26/0/0/3120/1560/644/322/60/0/0b4d18a_ftp-1-otrhzf8zg4uz-2026-02-26t152030z-1294514077-rc2rtjayhazw-rtrmadp-3-italy-cyprus.JPG"
-      },
-      {
-       "title": "Guerre en Ukraine : Les bombes continues de tomber à quelques heures de la trêve, 700 prisonniers échangés",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4272801-20261230-guerre-ukraine-bombes-continues-tomber-quelques-heures-treve-700-prisonniers-echanges?at_medium=display&at_campaign=149",
-       "at": 1798656469,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce mercredi, 700 prisonniers ont été échangés entre l’Ukraine et la Russie, alors que les attaques se poursuivent",
-       "img": "https://img.20mn.fr/mcFNnpcgSyG2lnx3hDLNqSk/1200x768_une-femme-embrasse-un-soldat-ukrainien-alors-qu-il-descend-d-un-bus-a-son-retour-de-captivite-russe-lors-d-un-echange-de-prisonniers-entre-la-russie-et-l-ukraine-dans-la-region-de-tchernihiv-en-ukraine-le-mercredi-30-decembre-2026-photo-ap-xel122-26364661344065-2612301929"
+       "title": "🔴 Début de la trêve du Nouvel An après des frappes meurtrières entre l'Ukraine et la Russie",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
+       "at": 1798665113,
+       "site": "france24.com",
+       "acc": 1
       }
      ],
      "img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg",
@@ -100,7 +98,7 @@ const EDITION={
        "title": "Donald Trump veut négocier avec Cuba : qui sont les héritiers de la famille Castro ?",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/donald-trump-veut-negocier-avec-cuba-qui-sont-les-heritiers-de-la-famille-castro_8350472.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798662054,
+       "at": 1798666834,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Donald Trump répète qu'il va éradiquer le communisme à Cuba et qu'il est en discussion avec le régime. Quels sont ses interlocuteurs ? La famille Castro tient-elle toujours les rênes du pouvoir ?",
@@ -1058,6 +1056,16 @@ const EDITION={
      "reach": 55,
      "arts": [
       {
+       "title": "Crans-Montana: où en est l'enquête un an après le drame ?",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/video-crans-montana-ou-en-est-l-enquete-un-an-apres-le-drame_VN-202612300536.html",
+       "at": 1798667561,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Dans la nuit du 31 décembre au 1er janvier, cela fera un an qu’est survenue la tragédie de Crans-Montana, où 41 personnes sont décédées et 115 ont été blessées dans l’incendie du bar Le Constellation. Depuis Jacques Moretti, le…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mb572dDPpaG2CIItFGdzLEbOQ58=/0x0:1280x720/800x0/images/Crans-Montana-ou-en-est-l-enquete-un-an-apres-le-drame-2408896.jpg"
+      },
+      {
        "title": "\"J'ai l'impression qu'on minimise jusqu'au bout mes blessures\" : les victimes oubliées de Crans-Montana",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/j-ai-l-impression-qu-on-minimise-jusqu-au-bout-mes-blessures-les-victimes-oubliees-de-crans-montana_8350454.html#xtor=RSS-3-[lestitres]",
@@ -1105,18 +1113,10 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Dans la station de ski suisse, endeuillée par la mort de 41 personnes, la tragédie de la Saint-Sylvestre reste dans toutes les têtes. Les établissements, moins prisés qu’à leur habitude, veulent avancer, «mais sans jamais…"
-      },
-      {
-       "title": "Incendie de Crans-Montana : un an après, la difficile reconstruction du jeune varois, barman au Constellation",
-       "media": "ICI",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMEszOGxNQVM5ZUVPRkFxdURmOXpDSUpZT3pzWEhrM2JFcUVmZEtnRnBoelJWdlZGLXFoUGh4Zk5VZkNfSGxfWnZRdkN3XzIwZ2hUOUd3cTdMaTR5azg2YnBVYnFSdWlvVlktNmk3LXpOOWFULXNYQXEwckdVWTJLUDUzM2V0cXJkelZ5dy1fTGF0YTZFZ3RZTkM1MUowNTdjd19oV0JTTVZob3dpVnBnTWxIX1h5bUtOYWJXT2FCbjZnMFVZcHdQUnlnUldLR05tYWVRdzFDczFrVUhYUmRkOG5YcGpjT19IdlJGeENDbS1fVWF2V2RlMDBB?oc=5",
-       "at": 1798641458,
-       "site": "ici.fr",
-       "acc": 1
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/8U-yfbaE5vczXjwA_DYVVAWJK4A/0x34:1318x775/432x243/filters:format(jpg)/2026/12/30/6b355c53ae12b298903063.jpg",
-     "credit": "franceinfo"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mb572dDPpaG2CIItFGdzLEbOQ58=/0x0:1280x720/800x0/images/Crans-Montana-ou-en-est-l-enquete-un-an-apres-le-drame-2408896.jpg",
+     "credit": "BFM"
     }
    ]
   },
