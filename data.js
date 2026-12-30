@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798588938,
- "maj": 1798588966,
+ "maj": 1798590894,
  "tabs": [
   {
    "name": "International",
@@ -97,6 +97,16 @@ const EDITION={
      "reach": 24,
      "arts": [
       {
+       "title": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
+       "at": 1798589395,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Au moins quatre fortes explosions ont retenti à Kiev, peu après minuit mercredi. Ces frappes interviennent avant une pause de 48 heures dans les combats entre l'Ukraine et la Russie, la deuxième des trois trêves de Noël et du…",
+       "img": "https://s.france24.com/media/display/70c6bb2c-03e4-11f2-88d1-c96e65c7c051/w:1024/p:16x9/2026-12-28T090044Z-1544699869-RC2VGPARS426-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg"
+      },
+      {
        "title": "Guerre en Ukraine: plusieurs explosions à Kiev après une alerte annonçant une attaque de missiles russes",
        "media": "BFM",
        "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-plusieurs-explosions-a-kiev-apres-une-alerte-annoncant-une-attaque-de-missiles-russes_AN-202612290532.html",
@@ -145,20 +155,10 @@ const EDITION={
        "acc": 2,
        "desc": "REPORTAGE - L’armée ukrainienne tient le front, mais, à coups de bombes, de missiles et de drones, la Russie étend de plus en plus loin les ravages de la guerre. Elle cherche à faire plier la population civile.",
        "img": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/dea418f9533cb7379486e6af9f9800b1f54c4810ca3411b68693cde40e399fd2.jpg"
-      },
-      {
-       "title": "Guerre en Ukraine : frappes mortelles sur Zaporijjia… Le bilan du mardi 29 décembre",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1770-point-conflit-ukrainien-poutine-aujourdhui-20261229",
-       "at": 1798569328,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Donald Trump a confirmé qu’un échange de 1 400 prisonniers russes et ukrainiens aurait lieu. Des frappes russes sur Zaporijjia ont fait trois morts et huit blessés. Retrouvez l’actualité de la guerre en Ukraine du mardi 29…",
-       "img": "https://i.la-croix.com/x/2026/12/29/2623919-des-militaires-ukrainiens-circulant-sur-une-route-.jpg"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7UB8rRTsA_-Ow_fnYX3ivKgIra0=/0x106:2048x1258/800x0/images/Un-immeuble-d-habitations-frappe-par-l-armee-russe-a-Kiev-le-23-decembre-2026-2406282.jpg",
-     "credit": "BFM"
+     "img": "https://s.france24.com/media/display/70c6bb2c-03e4-11f2-88d1-c96e65c7c051/w:1024/p:16x9/2026-12-28T090044Z-1544699869-RC2VGPARS426-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Guerre à Gaza",
