@@ -1,5 +1,6 @@
 """Résumé lisible de la collecte pour préparer une édition : sujets regroupés, les plus repris d'abord.
-Usage : python3 outils/apercu.py I|F|T [nombre de sujets]"""
+Usage : python3 outils/apercu.py I|F|T [nombre de sujets]
+        python3 outils/apercu.py cherche "mot|autre mot"   (chapôs complets, pour vérifier un fait)"""
 import json,os,re,sys,time,unicodedata
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
 C=json.load(open(os.path.join(R,"collecte","articles.json"),encoding="utf-8"))["articles"]
@@ -7,6 +8,11 @@ VIDE=set("avec pour dans plus sans cette leur leurs etre fait faire apres avant 
 def mots(t):
     t=unicodedata.normalize("NFD",t.lower());t="".join(c for c in t if not unicodedata.combining(c))
     return {m[:7] for m in re.findall(r"[a-z0-9]+",t) if len(m)>3 and m not in VIDE}
+if sys.argv[1]=="cherche":
+    for c in sorted(C,key=lambda c:-c["date"]):
+        t=c["titre"]+" "+(c.get("desc") or "")
+        if re.search(sys.argv[2],t,re.I): print(f"- {(time.time()-c['date'])/3600:.0f} h | {c['media']} | {c['titre']} :: {c.get('desc') or ''}\n")
+    sys.exit()
 z=sys.argv[1];n=int(sys.argv[2]) if len(sys.argv)>2 else 45;now=time.time()
 A=sorted((c for c in C if c["zone"] in (z,"" if z!="T" else z) and now-c["date"]<(3 if z=="T" else 1.5)*86400),key=lambda c:-c["date"]);G=[]
 for c in A:
