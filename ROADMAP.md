@@ -15,7 +15,6 @@ Version actuelle : v2.2 (31 décembre 2026).
 ## Météo
 - [ ] Pluie dans l'heure
 - [ ] Qualité de l'air et pollens
-- [ ] Vigilance de Météo-France
 - [ ] Comparaison des modèles, pour juger de la fiabilité
 - [ ] Autres villes
 
@@ -30,7 +29,7 @@ Version actuelle : v2.2 (31 décembre 2026).
 - Réglage « animations réduites » (l'application suit déjà celui de l'iPhone)
 
 ## Déjà fait
-- v2.2 : sujets « À suivre » avec dossier tenu par Claude (fil, angles, à surveiller, sujets voisins), « Depuis ta dernière lecture », sujets déjà lus en bas, « Tu es à jour », rappel des jours précédents
+- v2.2 : sujets « À suivre » avec dossier tenu par Claude (fil, angles, à surveiller, sujets voisins), « Depuis ta dernière lecture », sujets déjà lus en bas, « Tu es à jour », rappel des jours précédents, vigilance Météo-France
 - v2.1 : cartes à ressort (elles montent du bas, on les tire ou on les pince pour fermer), page ou carte entre les news, onglets qui glissent sans boucle, courbes colorées avec échelles, barre des jours toujours visible
 - v2.0 : éditions par Claude trois fois par jour et au bouton, carte animée des pluies, courbes pluie, vent, humidité, lune et soleil, frise des jours, zoom avec rebond et flou de vitesse
 - v1.9 : zoom en plongée dans la photo , blocs plus bas, photos en paysage

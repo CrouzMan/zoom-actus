@@ -1,7 +1,7 @@
 name: Collecte et mise en ligne
 on:
   schedule:
-    - cron: "17 3,9,13,17,21 * * *"
+    - cron: "17 3,5,9,13,15,17,21 * * *"
   workflow_dispatch:
     inputs:
       edition:
@@ -59,6 +59,7 @@ jobs:
           CLAUDE: ${{ steps.claude.outputs.etat }}
         run: |
           for i in $(seq 1 45); do [ -s site/pluie.json ] && break; sleep 2; done; cat pluie.log
+          python3 outils/vigilance.py site || curl -sf -m 20 -o site/vigilance.json https://crouzman.github.io/zoom-actus/vigilance.json || rm -f site/vigilance.json
           # Carte indisponible : on garde celle déjà en ligne
           [ -s site/pluie.json ] || for f in pluie.json pluie.png; do curl -sf -m 20 -o site/$f "https://crouzman.github.io/zoom-actus/$f" || rm -f site/$f; done
           cp -r logos index.html app.js scenes.js data.js sources.js carte.js meteo.js pluie.js manifest.webmanifest *.png site/

@@ -68,13 +68,12 @@ const suivante=()=>{const[h,m]=new Date().toLocaleTimeString('fr-FR',{timeZone:'
 const fin=i=>{const T=tabs[i].themes,n=T.filter(h=>!lu(h)).length;return n?`<span class="ti"><b>Encore ${n} sujet${n>1?'s':''} à lire</b></span><button data-toutlu="${i}">Tout marquer lu</button>`:`<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.800 12.300 2.900 2.900 5.600-6.200"/></svg><span class="ti"><b>Tu es à jour</b><small>Prochaine édition ${suivante()}.</small></span>`};
 const ligne=(h,i)=>`<button class="row${h.fresh?' fresh':''}${lu(h)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}" data-nom="${fr(h.label)}">${themePic(h)}<span class="ti">${fr(h.lead)}${h.suivi||h.du?`<small>${[h.suivi?(h.etoile?ETOILE:'')+'Suivi':'',h.du?'Du neuf':''].filter(Boolean).join(' · ')}</small>`:''}</span><span class="num">${h.r+1}</span>${h.fresh?PASTILLE(h):''}</button>`;
 const lists=()=>{tabs.forEach((t,i)=>{const A=t.themes.filter(h=>!h.calme),B=t.themes.filter(h=>h.calme),l=h=>ligne(h,i);
- $('l'+i).innerHTML=`<div class="blocs">${bloc()}</div>`+(t.themes.length?A.map(l).join('')+`<div class="ajour" data-fin="${i}">${fin(i)}</div>`+(B.length?`<h3 class="deja">Déjà lus, rien de neuf</h3>${B.map(l).join('')}`:''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Édition rédigée le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS});dots()};
+ $('l'+i).innerHTML=`<div class="blocs">${bandeau()+bloc()}</div>`+(t.themes.length?A.map(l).join('')+`<div class="ajour" data-fin="${i}">${fin(i)}</div>`+(B.length?`<h3 class="deja">Déjà lus, rien de neuf</h3>${B.map(l).join('')}`:''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Édition rédigée le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS});dots()};
 // Après une lecture : lignes grisées, compte restant et bloc « À suivre »
-function compteur(){for(const t of tabs)for(const h of t.themes)document.querySelector(`[data-theme-id="${h.t}-${h.r}"]`)?.classList.toggle('seen',!!lu(h));document.querySelectorAll('[data-fin]').forEach(e=>e.innerHTML=fin(+e.dataset.fin));document.querySelectorAll('.blocs').forEach(e=>e.innerHTML=bloc())}
+function compteur(){for(const t of tabs)for(const h of t.themes)document.querySelector(`[data-theme-id="${h.t}-${h.r}"]`)?.classList.toggle('seen',!!lu(h));document.querySelectorAll('[data-fin]').forEach(e=>e.innerHTML=fin(+e.dataset.fin));document.querySelectorAll('.blocs').forEach(e=>e.innerHTML=bandeau()+bloc())}
 // Recalcule tout sans perdre la place dans les listes
 function refait(){const st=[0,1,2].map(i=>$('l'+i).scrollTop);tabs=compose();lists();st.forEach((y,i)=>$('l'+i).scrollTop=y)}
 const retrouve=h=>(mode==='suivi'?suivisL():tabs[h.t].themes).find(x=>x.label===h.label);
-lists();
 
 // Barres d'onglets (actualités et réglages) : même pastille, même glissement
 const TL={
@@ -123,10 +122,22 @@ function fillEss(){
  $('ce').scrollTop=0}
 
 // Météo
+// Vigilance Météo-France : 2 jaune, 3 orange, 4 rouge. Un relevé de plus de 15 heures n'est plus affiché
+let VIG=null;const NIV=['','','jaune','orange','rouge'],alertes=()=>VIG&&Date.now()/1000-VIG.le<54e3?VIG.alertes.filter(a=>a.a>Date.now()/1000):null;
+const quandV=a=>{const J=t=>new Date(t*1000).toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}),n=Date.now()/1000,j=t=>J(t)===J(n)?'':J(t)===J(n+86400)?' demain':' '+new Date(t*1000).toLocaleDateString('fr-FR',{timeZone:'Europe/Paris',weekday:'long'}),h=t=>new Date(t*1000).toLocaleTimeString('fr-FR',{timeZone:'Europe/Paris',hour:'numeric',minute:'2-digit'}).replace(/^0?(\d+):(\d+)$/,(_,x,m)=>x==='0'&&m==='00'?'minuit':x+' h'+(m==='00'?'':' '+m));
+ // minuit appartient à la journée qui se termine
+ if(a.de>n&&h(a.de)==='minuit'&&h(a.a)==='minuit'&&J(a.de)===J(a.a-60))return`${j(a.de).trim()}, toute la journée`;
+ return a.de>n?`${j(a.de)||' aujourd’hui'}, de ${h(a.de)} à ${h(a.a)}${J(a.de)===J(a.a-60)?'':j(a.a-60)||' aujourd’hui'}`.trim():`en cours, jusqu’à${j(a.a-60)} ${h(a.a)}`};
+const vigi=(L,b)=>`<${b?'button data-vig':'a href="https://vigilance.meteofrance.fr/fr/haute-garonne" target="_blank" rel="noopener noreferrer"'} class="vig v${L[0].c}"><svg width="26" height="24" viewBox="0 0 26 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 2.500 21h21zM13 10v5M13 18v.1"/></svg><span class="ti">Vigilance ${NIV[L[0].c]} en Haute-Garonne${L.map(a=>`<small><b>${a.p}</b>${a.c<L[0].c?` (${NIV[a.c]})`:''} : ${quandV(a)}</small>`).join('')}</span></${b?'button':'a'}>`;
+// Sur les onglets d'actualités, seulement l'orange et le rouge
+const bandeau=()=>{const L=(alertes()||[]).filter(a=>a.c>2);return L.length?vigi(L,1):''};
+const etatV=()=>{const L=alertes();return L?.length?vigi(L):`<p class="rasv">${L?`<i></i>Vigilance : rien à signaler en Haute-Garonne`:`<i class="q"></i>Vigilance indisponible, voir <a href="https://vigilance.meteofrance.fr/fr/haute-garonne" target="_blank" rel="noopener noreferrer">Météo-France</a>`}</p>`};
+async function vload(){try{const r=await fetch('vigilance.json?'+Date.now(),{cache:'no-store'});if(r.ok)VIG=await r.json()}catch{}
+ document.querySelectorAll('.blocs').forEach(e=>e.innerHTML=bandeau()+bloc());const e=$('vigi');if(e)e.innerHTML=etatV()}
 const age=()=>W?Date.now()-W.at:1/0;let wbusy=false;
 function wdraw(){
  $('t3').innerHTML=W?`${WX.icon(W.days[0].kind)}${WX.deg(W.cur.temp)}`:WX.icon('part');$('t3').setAttribute('aria-label',W?`Météo à Toulouse : ${WX.TXT[W.days[0].kind]}, ${WX.deg(W.cur.temp)}`:'Météo à Toulouse');pill(TL.news);
- $('l3').innerHTML=(W?WX.home(W):`<div class="vide"><p>${wbusy?'Chargement de la météo…':'La météo est injoignable pour le moment.'}</p>${wbusy?'':'<button class="cta" data-wretry>Réessayer</button>'}</div>`)+BAS;$('carte')?.append(PLUIE.el);ajuste();if(W&&W.days[jour])fillDay(jour)}
+ $('l3').innerHTML=(W?WX.home(W):`<div class="vide"><p>${wbusy?'Chargement de la météo…':'La météo est injoignable pour le moment.'}</p>${wbusy?'':'<button class="cta" data-wretry>Réessayer</button>'}</div>`)+BAS;$('carte')?.append(PLUIE.el);{const e=$('vigi');if(e)e.innerHTML=etatV()}ajuste();if(W&&W.days[jour])fillDay(jour)}
 // La date du jour occupe toute la largeur
 function ajuste(){const e=$('dj');if(!e)return;e.style.fontSize='20px';const w=e.firstChild.getBoundingClientRect().width,L=e.getBoundingClientRect().width;if(w)e.style.fontSize=Math.min(27,Math.floor(200*L/w-.5)/10)+'px'}
 new ResizeObserver(ajuste).observe(stage);document.fonts?.ready.then(ajuste);
@@ -145,7 +156,7 @@ function rendJ(P,i){ // la frise des jours reste en place pendant qu'on y glisse
  stage.addEventListener('pointermove',e=>{if(f&&e.pointerId===id)va(e)});
  for(const t of['pointerup','pointercancel'])stage.addEventListener(t,e=>{if(f&&e.pointerId===id){f.classList.remove('tenu');f=null}})}
 try{const raw=JSON.parse(localStorage.getItem('zoom-meteo'));if(raw&&Date.now()-raw.at<432e5)W=WX.build(raw)}catch{}
-wdraw();wload();
+lists();wdraw();wload();vload();
 
 // Navigation : trois piles de niveaux qui partent du même écran d'accueil. Les niveaux 2 et 3 sont des cartes posées sur la liste.
 const STACK={news:['p1','p2'].map($),wx:['p1','w2'].map($),ess:['p1','e1','p2'].map($),suivi:['p1','e1','p2'].map($)};let mode='news',panels=STACK.news;
@@ -331,6 +342,7 @@ stage.addEventListener('click',e=>{
  else if('maj'in D)actualiser();
  else if(D.es==='wx'){aller(0,{focus});TL.news.set(3)}
  else if(D.courbe){graphe=D.courbe;fillDay(jour)}
+ else if('vig'in D)vaT(TL.news,3);
  else if('suivre'in D){solde();suivre(theme)}
  else if(D.toutlu){const v={...mem.vus};for(const h of tabs[D.toutlu].themes)mem.vus[h.label]=EDITION.at;save();compteur();toast('Tout est marqué comme lu',()=>{mem.vus=v;save();compteur()})}
  else if('wretry'in D)wload(true);
@@ -427,5 +439,5 @@ async function check(force){
   if(!force&&(sessionStorage.getItem('maj')===id||level||g||inSet()))return'ok';
   sessionStorage.setItem('maj',id);location.replace('./?v='+id);return'maj'}catch{return'non'}}
 if(ID!=='__'+'ID__')check();envoie();
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){wload();if(ID!=='__'+'ID__')check()}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){wload();vload();if(ID!=='__'+'ID__')check()}});
 }
