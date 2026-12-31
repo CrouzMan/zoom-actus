@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798695456,
- "maj": 1798711413,
+ "maj": 1798712329,
  "tabs": [
   {
    "name": "International",
@@ -20,6 +20,26 @@ const EDITION={
      "reach": 48,
      "arts": [
       {
+       "title": "Guerre en Ukraine : début de la trêve du Nouvel an entre Moscou et Kiev",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1772-point-conflit-ukrainien-poutine-aujourdhui-20261231",
+       "at": 1798712254,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "La Russie accuse l’Ukraine d’avoir violé la trêve de Nouvel An. Quelques heures avant la trêve, une frappe de Kiev dans la région de Louhansk occupée par la Russie a fait des victimes. Retrouvez l’actualité de la guerre en…",
+       "img": "https://i.la-croix.com/x/2026/12/31/2625263-parking-d-un-lotissement-du-quartier-de-dniprovsky.jpg"
+      },
+      {
+       "title": "Moscou fait la promotion d’une « Russie sans frontières » avec des œuvres pillées pendant l’invasion de l’Ukraine",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/culture/patrimoine/moscou-fait-la-promotion-d-une-russie-sans-frontieres-avec-des-oeuvres-pillees-pendant-l-invasion-de-l-ukraine-20261231",
+       "at": 1798712111,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Jusqu’à leur vol en 2022, le musée d’art régional de Kherson conservait deux tableaux aujourd’hui employés par le régime pour vanter la « culture artistique russe » dans des brochures.",
+       "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/f50451a676fbe5fa426ca550c46c98e3d6fff83cf8afd3a8094c9fc2ed9fe7ac.jpg"
+      },
+      {
        "title": "Guerre en Ukraine : début de la trêve sous médiation américaine",
        "media": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-guerre-en-ukraine-d%C3%A9but-de-la-tr%C3%AAve-sous-m%C3%A9diation-am%C3%A9ricaine",
@@ -28,16 +48,6 @@ const EDITION={
        "acc": 1,
        "desc": "Une trêve de 48 heures négociée sous médiation américaine a débuté à 21h01 GMT entre l'Ukraine et la Russie pour le Nouvel an, après une journée d'échanges de frappes meurtrières.",
        "img": "https://s.france24.com/media/display/feed8d76-04fd-11f2-881d-c96e65c7c051/w:1024/p:16x9/FR-20261231-100115-100445-CS.jpg"
-      },
-      {
-       "title": "Moscou fait la promotion d’une « Russie sans frontières » avec des œuvres pillées pendant l’invasion de l’Ukraine",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/culture/patrimoine/moscou-fait-la-promotion-d-une-russie-sans-frontieres-avec-des-oeuvres-pillees-pendant-l-invasion-de-l-ukraine-20261231",
-       "at": 1798709309,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Jusqu’à leur vol en 2022, le musée d’art régional de Kherson conservait deux tableaux aujourd’hui employés par le régime pour vanter la « culture artistique russe » dans des brochures.",
-       "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/f50451a676fbe5fa426ca550c46c98e3d6fff83cf8afd3a8094c9fc2ed9fe7ac.jpg"
       },
       {
        "title": "DIRECT. Guerre en Ukraine : début de la trêve entre Kiev et Moscou après des frappes meurtrières, Donald Trump dit avoir \"la forte impression que Poutine voudrait mettre fin à la guerre\"",
@@ -58,16 +68,6 @@ const EDITION={
        "acc": 1,
        "desc": "\"Des autorisations d’exportation de produits de défense ont été accordées à des entreprises qui coopèrent avec des partenaires en Amérique du Nord, en Europe, au Moyen-Orient, en Asie et en Afrique\", se félicite l'Ukraine.",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg"
-      },
-      {
-       "title": "Guerre en Ukraine : début de la trêve du Nouvel an entre Moscou et Kiev",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1772-point-conflit-ukrainien-poutine-aujourdhui-20261231",
-       "at": 1798702358,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Une trêve de 48 heures entre la Russie et l’Ukraine est entrée en vigueur pour le Nouvel an. Quelques heures auparavant, une frappe de Kiev dans la région de Lougansk occupée par la Russie a fait des victimes. Retrouvez…",
-       "img": "https://i.la-croix.com/x/2026/12/31/2625263-parking-d-un-lotissement-du-quartier-de-dniprovsky.jpg"
       },
       {
        "title": "Ukraine/Russie : Déluge de feu avant la trêve",
@@ -116,8 +116,8 @@ const EDITION={
        "Trêve du Nouvel An : 350 prisonniers échangés de chaque côté, après des frappes meurtrières"
       ]
      ],
-     "img": "https://s.france24.com/media/display/feed8d76-04fd-11f2-881d-c96e65c7c051/w:1024/p:16x9/FR-20261231-100115-100445-CS.jpg",
-     "credit": "France 24"
+     "img": "https://i.la-croix.com/x/2026/12/31/2625263-parking-d-un-lotissement-du-quartier-de-dniprovsky.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Frappes sur Cuba",
@@ -132,6 +132,16 @@ const EDITION={
      "fresh": 0,
      "reach": 41,
      "arts": [
+      {
+       "title": "Frappes américaines à Cuba : les renseignements américains n’ont pas trouvé la preuve des missiles cubains évoqués par Donald Trump",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-a-cuba-les-renseignements-americains-nont-pas-trouve-la-preuve-des-missiles-cubains-evoques-par-donald-trump-489733ce-04fd-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798711648,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Le président américain, pour justifier ses frappes sur La Havane lundi 28 décembre 2026, évoquait les « missiles menaçants » que le régime cubain produirait. Les renseignements américains n’en ont pas trouvé trace.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGYxYWRhNzBkMDdhODQ1YmE5ZjU5YzgxMzJjNWNlYzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c7f1aabe4e76467f2b35da4f5afca1b229a56ba7601c5cc1ed84486bd9090b3c"
+      },
       {
        "title": "Frappes américaines sur Cuba: un rapport récent de la CIA, dévoilé par CNN, estime que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain",
        "media": "BFM",
@@ -180,16 +190,6 @@ const EDITION={
        "acc": 2,
        "desc": "Washington accuse La Havane d’abriter des bases d’espionnage non loin de la Floride. Si un faisceau d’indices suggère le rôle de Pékin dans l’installation de sites d’écoute, rien ne permet de prouver de façon certaine, à ce…",
        "img": "https://img.lemde.fr/2026/12/29/129/0/4266/2133/644/322/60/0/cca2cad_ftp-1-p6u2bkdjmbxa-afp-e3lh4ud.jpg"
-      },
-      {
-       "title": "À Cuba, une opposition plurielle mais affaiblie",
-       "media": "Mediapart",
-       "url": "https://www.mediapart.fr/journal/international/311226/cuba-une-opposition-plurielle-mais-affaiblie",
-       "at": 1798699366,
-       "site": "mediapart.fr",
-       "acc": 2,
-       "desc": "Pris en étau entre l’escalade guerrière états-unienne et un régime verrouillé, les opposants restés sur l’île défendent des lignes diverses, de la gauche critique au centre-droit. Minés par la prison et l’exil, ils peinent à se…",
-       "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/30/261228-img-cuba-une-opposition-plurielle-mais-affaiblie.jpg"
       }
      ],
      "neuf": [
@@ -228,8 +228,8 @@ const EDITION={
        "Le président cubain assure que son pays ne va pas « s'agenouiller devant l'empire »"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dZlKTtuagCuOplI7sc8Q9_qaOTE=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-un-rapport-recent-de-la-CIA-devoile-par-CNN-estime-que-les-drones-artisanaux-cubains-ne-pouvaient-pas-atteindre-le-territoire-continental-americain-2409093.jpg",
-     "credit": "BFM"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGYxYWRhNzBkMDdhODQ1YmE5ZjU5YzgxMzJjNWNlYzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c7f1aabe4e76467f2b35da4f5afca1b229a56ba7601c5cc1ed84486bd9090b3c",
+     "credit": "Ouest-France"
     },
     {
      "label": "Iran et États-Unis",
@@ -244,6 +244,15 @@ const EDITION={
      "reach": 29,
      "arts": [
       {
+       "title": "Trump envisagerait de nouvelles frappes militaires contre l'Iran, selon les médias américains",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2026/12/31/trump-envisagerait-de-nouvelles-frappes-militaires-contre-liran-selon-les-medias-americain",
+       "at": 1798711404,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "Si les principales opérations militaires contre l'Iran sont suspendues depuis plusieurs mois, plusieurs incidents ont récemment été signalés dans la région, dont une attaque de drones contre un pétrolier à quai dans une…"
+      },
+      {
        "title": "“Plus enclin à passer à l’action”, Trump envisage de nouvelles frappes contre l’Iran",
        "media": "Courrier international",
        "url": "https://www.courrierinternational.com/article/geopolitique-plus-enclin-a-passer-a-l-action-trump-envisage-de-nouvelles-frappes-contre-l-iran_299016",
@@ -252,6 +261,16 @@ const EDITION={
        "acc": 2,
        "desc": "Face à l’impasse des négociations diplomatiques et à la poursuite des attaques iraniennes dans le détroit d’Ormuz, le président américain étudie la possibilité de reprendre les bombardements contre Téhéran. Une perspective qu’il…",
        "img": "https://focus.courrierinternational.com/2026/12/23/0/0/4979/3360/644/0/60/0/2d61be8_ftp-1-ts0ki15woonh-2026-12-23t001226z-1175830896-hp1emcn00kn1j-rtrmadp-3-usa-trump.JPG"
+      },
+      {
+       "title": "Détroit d’Ormuz : l’Iran affirme que 13 navires ont heurté des mines ces deux dernières nuits",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/detroit-d-ormuz-l-iran-affirme-que-13-navires-ont-heurte-des-mines-ces-deux-dernieres-nuits-20261231",
+       "at": 1798707851,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Selon l’armée iranienne, les bâtiments concernés sont entrés dans un secteur interdit à la navigation sans coordination préalable avec ses forces, dans une zone située à l’est du détroit d’Ormuz.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/b89f3cd3a02ad4fded8ada62696cf13239533db4ec779a22976add26184321ed.JPG"
       },
       {
        "title": "Iran : Donald Trump envisagerait de nouvelles frappes militaires, six mois après l'échec des négociations avec Téhéran",
@@ -282,26 +301,6 @@ const EDITION={
        "acc": 2,
        "desc": "Donald Trump envisage une nouvelle salve de frappes sur l’Iran alors que la situation semblait s’être stabilisée ces dernières semaines et avait permis aux cours du pétrole d’être revus à la baisse. Les rebelles houthistes du…",
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWMxYjA2N2UxZDRmZWRjZWQ0ODg2NmIzM2EzNTI0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=320c7dd002cccc256ed71478c9b2d5683775101cf0a5b4f9d9aa71a171af614d"
-      },
-      {
-       "title": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
-       "at": 1798692953,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Le président américain n'exclut pas une nouvelle série de frappes contre l'Iran. Le sujet aurait été évoqué lors d'une réunion entre Donald Trump et ses plus proches conseillers, mercredi, dont le vice-président JD Vance et le…",
-       "img": "https://s.france24.com/media/display/7bf9d946-03e1-11f2-9a2c-b345180e84f4/w:1024/p:16x9/2026-12-29T202533Z-1264052689-RC22HPAQU4S6-RTRMADP-3-CUBA-CRISIS-DONROE-DOCTRINE.jpg"
-      },
-      {
-       "title": "Guerre au Moyen-Orient : Donald Trump envisage une nouvelle salve de frappes contre l’Iran",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149",
-       "at": 1798683175,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Les attaques contre les navires marchands se poursuivent dans le détroit d’Ormuz, dont Téhéran bloque l’accès",
-       "img": "https://img.20mn.fr/Bge1VAktQyKOT_zfqFMrRCk/1200x768_le-president-donald-trump-ecoute-david-star-frere-du-regrette-major-richard-star-prendre-la-parole-lors-de-la-signature-d-un-projet-de-loi-sur-les-anciens-combattants-a-mar-a-lago-le-lundi-28-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flpu518-26362594027182-2612281731"
       }
      ],
      "neuf": [
@@ -352,6 +351,16 @@ const EDITION={
      "reach": 22,
      "arts": [
       {
+       "title": "Le Soudan et l’Ethiopie entraînés dans la spirale de la guerre",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/31/le-soudan-et-l-ethiopie-entraines-dans-la-spirale-de-la-guerre_6826969_3212.html",
+       "at": 1798711602,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Les Forces armées soudanaises ont frappé pour la première fois le pays voisin le 29 décembre, après une offensive des forces paramilitaires ennemies lancée depuis l’Ethiopie. Les attaques, qui se poursuivent depuis lors le long…",
+       "img": "https://img.lemde.fr/2026/12/30/549/0/4000/2000/644/322/60/0/c8ee781_ftp-1-4xtfq7cv0566-afp-e3nk8wg.jpg"
+      },
+      {
        "title": "Est du Soudan: attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9",
@@ -399,14 +408,6 @@ const EDITION={
        "acc": 2,
        "desc": "Des affrontements entre l’armée soudanaise et les Forces de soutien rapide à Gallabat, dans l’est du pays, ont provoqué la fuite de près de 5 000 personnes et alimenté les accusations de Khartoum contre l’Éthiopie. Cette dernière…",
        "img": "https://focus.courrierinternational.com/2026/12/27/0/0/3800/2533/644/0/60/0/2021d35_ftp-1-j2obwpumvirm-afp-e3g46nq.jpg"
-      },
-      {
-       "title": "Soudan : al-Burhan promet de vaincre prochainement les FSR au Kordofan, au Darfour et dans l'est",
-       "media": "Anadolu Ajansı",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2RDSlROWk51WW8zT3BhVjZYVERDcElYdExVcjZvT2d5alRlMk5MVkxESE9PWDVidUtidTRDeFdjZmNPTUNDOHB6SHZLdll0ay14aDRFOVgyZWRLbk43ekFtcmZ3aFppN3JRWnF4VjVMNXdiSnF1RmM4V2tiNkc3aHcxUnNqMzBVZFJsNXZJaEZGQl8wXzN6dHhwcFZNei1WemlySnhreW9ua3MyLVZhLTRhU1libEhUcnZJT19mMl9qb0lqRmNDcXJTY0JwYl9m?oc=5",
-       "at": 1798643539,
-       "site": "aa.com.tr",
-       "acc": 0
       }
      ],
      "neuf": [
@@ -433,8 +434,8 @@ const EDITION={
        "La Ligue arabe condamne à l'unanimité l'« agression » éthiopienne au Soudan"
       ]
      ],
-     "img": "https://s.rfi.fr/media/display/97afc228-94e9-11ee-995c-005056a97e36/w:1024/p:16x9/000_33YJ3GM.jpg",
-     "credit": "RFI"
+     "img": "https://img.lemde.fr/2026/12/30/549/0/4000/2000/644/322/60/0/c8ee781_ftp-1-4xtfq7cv0566-afp-e3nk8wg.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Crans-Montana",
@@ -449,6 +450,15 @@ const EDITION={
      "fresh": 0,
      "reach": 54,
      "arts": [
+      {
+       "title": "En France, «tout est survérifié» : «aucun risque» qu’un drame comme Crans-Montana «arrive dans une discothèque», selon l’Umih",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/societe/en-france-tout-est-surverifie-aucun-risque-quun-drame-comme-crans-montana-arrive-dans-une-discotheque-selon-lumih-20261231_LJQYY5OAUFER5JGX2CYQNC244E/",
+       "at": 1798711648,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Thierry Fontaine, de l’Union des métiers et des industries de l’hôtellerie, a rappelé au micro de France Info ce jeudi 31 décembre l’important niveau de sécurité des boîtes de nuit, regrettant toutefois des normes moins…"
+      },
       {
        "title": "Crans-Montana : une année d’enquête suivie de près par les parties civiles",
        "media": "La Croix",
@@ -497,16 +507,6 @@ const EDITION={
        "acc": 1,
        "desc": "Marquée par le souvenir du drame, la station suisse de Crans-Montana s'apprête à vivre une Saint-Sylvestre particulière. Un an après l'incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés, familles endeuillées…",
        "img": "https://s.france24.com/media/display/55238e8c-04e7-11f2-8197-dda51d11c6f2/w:1024/p:16x9/AP26358562293173.jpg"
-      },
-      {
-       "title": "«J’ai une revanche à prendre sur la vie» : l’inébranlable détermination d’Hugo Hare, footballeur grand brûlé de Crans-Montana",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/actualite-france/j-ai-une-revanche-a-prendre-sur-la-vie-l-inebranlable-determination-d-hugo-hare-footballeur-grand-brule-de-crans-montana-20261231",
-       "at": 1798700400,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "PORTRAIT – Grièvement brûlé dans l’incendie du Constellation, Hugo Hare a vu son rêve de devenir footballeur professionnel brutalement contrarié. Un an après le drame, malgré les longues heures de rééducation et le traumatisme…",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/21/279bb9e8153ee0843fc186bb6652ed1fd1b1753e44d2e3695c8fd124aabf2594.jpg"
       }
      ],
      "neuf": [
@@ -1013,7 +1013,7 @@ const EDITION={
        "at": 1798665623,
        "site": "france24.com",
        "acc": 1,
-       "desc": "Des dizaines de milliers de Mahamid, minorité arabe du Niger, ont fui le pays avant une échéance d'expulsion fixée au 31 décembre par les militaires au pouvoir, qui les réprime violemment en affirmant qu'ils soutiennent les…",
+       "desc": "Des dizaines de milliers de Mahamid, une minorité arabe du Niger, ont fui le pays avant une date butoir d'expulsion fixée au 31 décembre par les militaires au pouvoir. Accusés de soutenir les jihadistes, ils sont victimes d'une…",
        "img": "https://s.france24.com/media/display/192adddc-0496-11f2-ba84-59ec80bf33d0/w:1024/p:16x9/capture-ed304c3b-1.png"
       },
       {
@@ -1342,6 +1342,16 @@ const EDITION={
      "reach": 42,
      "arts": [
       {
+       "title": "IA : Anthropic a résisté à une cyberattaque, affirme son patron Dario Amodei, après le vol de code chez Google",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/secteur/high-tech/ia-anthropic-a-resiste-a-une-cyberattaque-affirme-son-patron-dario-amodei-apres-le-vol-de-code-chez-google-20261231",
+       "at": 1798711487,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Dario Amodei a toutefois reconnu la nécessité de renforcer sa sécurité informatique.",
+       "img": "https://i.f1g.fr/media/cms/1887x1258_crop/2026/12/31/c76d2c28dc6837be966c2c0de64f46e7f3a9c644da5d83ecbe09c15c7b23a174.jpg"
+      },
+      {
        "title": "Anthropic dit avoir déjoué une cyberattaque alors que Google révèle un vol de code d'IA",
        "media": "Euronews",
        "url": "https://fr.euronews.com/2026/12/31/anthropic-dit-avoir-dejoue-une-cyberattaque-alors-que-google-revele-un-vol-de-code-dia",
@@ -1349,16 +1359,6 @@ const EDITION={
        "site": "fr.euronews.com",
        "acc": 1,
        "desc": "Anthropic a appelé les entreprises d'IA à augmenter leurs investissements dans la cybersécurité, même si cela ralentit le développement des modèles."
-      },
-      {
-       "title": "IA : Anthropic a résisté à une cyberattaque, affirme son patron Dario Amodei, après le vol de code chez Google",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/ia-anthropic-a-resiste-a-une-cyberattaque-affirme-son-patron-dario-amodei-apres-le-vol-de-code-chez-google-20261231",
-       "at": 1798676847,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Dario Amodei a toutefois reconnu la nécessité de renforcer sa sécurité informatique.",
-       "img": "https://i.f1g.fr/media/cms/1887x1258_crop/2026/12/31/c76d2c28dc6837be966c2c0de64f46e7f3a9c644da5d83ecbe09c15c7b23a174.jpg"
       },
       {
        "title": "Assemblée nationale, Monoprix, Google… « Avec l’IA, un piratage devient très rapide », alerte Pierre Lorcy, spécialiste en cybersécurité",
@@ -1518,14 +1518,34 @@ const EDITION={
      "reach": 50,
      "arts": [
       {
-       "title": "Tempête Éric. Trafic des trains interrompu le 1er janvier par mesure de sécurité : comment allez-vous vous adapter ? Racontez-nous !",
+       "title": "Tempête Éric : une grande partie du pays en vigilance orange vendredi, toute l’Île-de-France concernée",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231",
+       "at": 1798712148,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Le pays entre dans une séquence de fortes intempéries avec le passage de la tempête Éric vendredi 1er janvier, de 06 h du matin au Nord-Ouest à la mi-journée en Île-de-France et en cours d’après-midi dans l’Est.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/4a8f2bc828433ce79dade51a1cc627c59e17fc1c63b3f1532e823102afc9582b.JPG"
+      },
+      {
+       "title": "Tempête Eric : trajets annulés, retards, galères de correspondances… Votre voyage en train est-il perturbé ? Racontez-nous",
        "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-trafic-des-trains-interrompu-le-1er-janvier-par-mesure-de-securite-comment-allez-vous-vous-adapter-racontez-nous-1a708964-04f3-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798711063,
+       "url": "https://www.ouest-france.fr/economie/transports/sncf/tempete-eric-trajets-annules-retards-galeres-de-correspondances-votre-voyage-en-train-est-il-perturbe-racontez-nous-ccc3d438-0500-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798711899,
        "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "Face au risque de vents violents avec le passage de la tempête Éric, la SNCF a annoncé adapter le trafic des trains. Pas de TER le 1er janvier 2027, des mesures de prévention (limitation de vitesse, interruptions de circulation…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTE4MzJhZDU4ODQ4ZjQ4OGI1NTIyY2JkMDJiODQyOTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8d20f0245f5d70f709354d24e4847ce843aae27837e2e64ca11ca6e61071820c"
+       "desc": "La tempête Eric annoncée pour la fin d’année 2026 entraîne d’importantes modifications des trajets ferroviaires. Vous êtes concerné(e) par des perturbations ? Contactez la rédaction pour témoigner.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMmRlODU0MjM2YjJiMzcxYzU1NmFhYzUwZDlhMDEwYTA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3d2fd2d7d3ba6581ec125703b88cef226a6e75a9cd3ec34afaacea14f8f92607"
+      },
+      {
+       "title": "Tempête Éric: \"Aucun train ne circulera sur le réseau ferré normand sur la journée du 1er janvier\", annonce la SNCF",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/meteo/video-tempete-eric-aucun-train-ne-circulera-sur-le-reseau-ferre-normand-sur-la-journee-du-1er-janvier-annonce-la-sncf_VN-202612310267.html",
+       "at": 1798711814,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "La tempête hivernale Éric va balayer la France dès le 1er janvier. 56 départements passeront leur premier jour de l'année 2027 sous vigilance orange, a indiqué Météo-France à 10h ce jeudi. 52 pour vent et 4 pour pluie-inondation…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Knc2dwbnQA9LmcfClwIeYul0PwQ=/0x0:1280x720/800x0/images/Tempete-Eric-Aucun-train-ne-circulera-sur-le-reseau-ferre-normand-sur-la-journee-du-1er-janvier-annonce-la-SNCF-2409100.jpg"
       },
       {
        "title": "Tempête Éric : 56 départements placés en vigilance orange pour le premier jour de l’année 2027",
@@ -1556,25 +1576,6 @@ const EDITION={
        "acc": 2,
        "desc": "La tempête Éric s’approche des côtes françaises. Météo France a annoncé jeudi 31 janvier une vigilance orange pour 56 départements dès vendredi",
        "img": "https://i.la-croix.com/x/2026/12/31/2625254-passage-de-la-tempete-austen-sur-la-france-en-octo.jpg"
-      },
-      {
-       "title": "Tempête Éric : 56 départements placés en vigilance orange pour le Nouvel An, des rafales jusqu’à 130 km/h attendues",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/tempete-eric-56-departements-places-en-vigilance-orange-pour-le-nouvel-an-des-rafales-jusqua-130-kmh-attendues-13726208.php",
-       "at": 1798709563,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "L'année 2027 commencera sous le signe des intempéries. Météo-France a placé, ce jeudi 31 décembre, cinquante-six départements en vigilance orange pour des risques de vents violents ou de pluie-inondation vendredi.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b361ff29e93b1a531015acc/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Tempête Eric : 56 départements placés en vigilance orange et des trains supprimés en Normandie et en Bretagne vendredi",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
-       "at": 1798709501,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera…"
       }
      ],
      "neuf": [
@@ -1613,8 +1614,8 @@ const EDITION={
        "Tempête Éric : rafales jusqu'à 130 km/h et trains supprimés le 1er janvier"
       ]
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTE4MzJhZDU4ODQ4ZjQ4OGI1NTIyY2JkMDJiODQyOTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8d20f0245f5d70f709354d24e4847ce843aae27837e2e64ca11ca6e61071820c",
-     "credit": "Ouest-France"
+     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/4a8f2bc828433ce79dade51a1cc627c59e17fc1c63b3f1532e823102afc9582b.JPG",
+     "credit": "Le Figaro"
     },
     {
      "label": "Vœux du président",
@@ -2466,6 +2467,16 @@ const EDITION={
      "reach": 34,
      "arts": [
       {
+       "title": "Démission de Sabrina Roubache : dix mois au gouvernement et un départ sur fond de mouvement lycéen",
+       "media": "L'Humanité",
+       "url": "https://www.humanite.fr/politique/apprentissage/demission-de-sabrina-roubache-dix-mois-au-gouvernement-et-un-depart-sur-fond-de-mouvement-lyceen",
+       "at": 1798711646,
+       "site": "humanite.fr",
+       "acc": 2,
+       "desc": "La ministre déléguée chargée de l'Enseignement professionnel a quitté le gouvernement Lecornu le 30 décembre, invoquant le souhait de retrouver la vie civile après dix ans d'engagement politique. Un retrait qui devance un…",
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_E3P66G3.jpg?w=1200"
+      },
+      {
        "title": "Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement",
        "media": "Libération",
        "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/",
@@ -2513,16 +2524,6 @@ const EDITION={
        "acc": 2,
        "desc": "Sabrina Roubache, ministre déléguée à l’enseignement professionnel et à l’apprentissage, a remis sa démission mercredi 30 décembre, acceptée par Emmanuel Macron.",
        "img": "https://i.la-croix.com/x/2026/12/31/2625259-sabrina-roubache-ministre-deleguee-a-l-enseignemen.jpg"
-      },
-      {
-       "title": "Sabrina Roubache, ministre de l’Enseignement professionnel et proche de Macron, démissionne",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne?at_medium=display&at_campaign=149",
-       "at": 1798674556,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Dix mois après son retour au gouvernement, Sabrina Roubache a démissionné ce mercredi. Cette proche d’Emmanuel Macron souhaite retrouver sa vie de cheffe d’entreprise et de mère de famille",
-       "img": "https://img.20mn.fr/rMKJQ7GlTQWn2utUjokWIik/1200x768_mme-sabrina-roubache-ministre-deleguee-chargee-de-l-enseignement-professionnel-de-la-formation-et-de-l-apprentissage-a-visite-le-centre-de-formation-du-cecof-a-amberieu-en-bugey-dans-le-departement-de-l-ain-amberieu-en-bugey-le-30-novembre-2026-alli-limourad-sipa-11309-credit-mourad-allili-sipa-2612011004"
       }
      ],
      "neuf": [
@@ -2532,8 +2533,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://i.f1g.fr/media/cms/3000x2002_crop/2026/12/30/185d6798051202cbc8679590865e83d76ef68c0b3828ff0e0ede597da90433cf.jpg",
-     "credit": "Le Figaro"
+     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_E3P66G3.jpg?w=1200",
+     "credit": "L'Humanité"
     },
     {
      "label": "Kering",

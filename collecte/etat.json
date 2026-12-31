@@ -1,5 +1,5 @@
 {
- "date": 1798711410,
+ "date": 1798712325,
  "flux": [
   {
    "media": "franceinfo",
@@ -26,8 +26,8 @@
    "media": "Le Monde",
    "flux": "https://www.lemonde.fr/rss/une.xml",
    "resultat": "ok",
-   "articles": 15,
-   "photos": 15
+   "articles": 16,
+   "photos": 16
   },
   {
    "media": "Le Monde",
@@ -54,8 +54,8 @@
    "media": "Le Figaro",
    "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
    "resultat": "ok",
-   "articles": 19,
-   "photos": 18
+   "articles": 20,
+   "photos": 20
   },
   {
    "media": "Le Figaro",
@@ -97,7 +97,7 @@
    "flux": "https://www.france24.com/fr/rss",
    "resultat": "ok",
    "articles": 24,
-   "photos": 22
+   "photos": 21
   },
   {
    "media": "Euronews",
@@ -236,7 +236,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/NATION?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 49,
+   "articles": 50,
    "photos": 0
   },
   {
