@@ -80,6 +80,10 @@ const SOURCES=[
 "boursenews.ma"
 ],
 [
+"Business AM",
+"fr.businessam.be"
+],
+[
 "Bénin Web TV",
 "beninwebtv.bj"
 ],
@@ -304,6 +308,10 @@ const SOURCES=[
 "nicematin.com"
 ],
 [
+"Noovo Info",
+"noovo.info"
+],
+[
 "Le nouvel Économiste",
 "lenouveleconomiste.fr"
 ],
@@ -376,6 +384,10 @@ const SOURCES=[
 "rfi.fr"
 ],
 [
+"Rolling Stone",
+"rollingstone.fr"
+],
+[
 "RTBF",
 "rtbf.be"
 ],
@@ -394,6 +406,10 @@ const SOURCES=[
 [
 "La Semaine des Pyrénées",
 "lasemainedespyrenees.fr"
+],
+[
+"Seneweb",
+"seneweb.com"
 ],
 [
 "Le Soir",
