@@ -1,15 +1,24 @@
 {
-"date": 1798740294,
+"date": 1798740462,
 "articles": [
 {
 "titre": "Parcoursup, Assemblée nationale, Beauvau… La semaine noire des services publics, criblés par les cyberattaques",
 "media": "Le Figaro",
 "zone": "",
-"date": 1798740111,
+"date": 1798740386,
 "lien": "https://www.lefigaro.fr/flash-actu/parcoursup-assemblee-nationale-beauvau-la-semaine-noire-des-services-publics-cribles-par-les-cyberattaques-20261231",
 "google": false,
-"desc": "DÉCRYPTAGE - Ces derniers jours ont été marqués par la mise hors service de plusieurs sites gouvernementaux à la suite d’attaques informatiques. Toutes pourraient avoir été menées par un seul et même acteur, selon le parquet de Paris. Cette série témoigne surtout de la faiblesse des moyens de défense de nombreux systèmes publics.",
+"desc": "DÉCRYPTAGE - Ces derniers jours ont été marqués par la mise hors service de plusieurs sites gouvernementaux à la suite d’attaques informatiques. Toutes pourraient avoir été menées par un seul et même acteur. Cette série témoigne surtout de la faiblesse des moyens de défense de nombreux systèmes publics.",
 "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/31/4095edf4ca77d7958c6cd57498554d81bbeb9e9048c14f5cc066564d5daf0f03.jpg"
+},
+{
+"titre": "Hong Kong célèbre 2027 avec le plus grand feu d'artifice de son histoire",
+"media": "Euronews",
+"zone": "I",
+"date": 1798740364,
+"lien": "https://fr.euronews.com/2026/12/31/hong-kong-celebre-2027-avec-le-plus-grand-feu-dartifice-de-son-histoire",
+"google": false,
+"desc": "Ce spectacle spectaculaire a été observé par plus de 400 000 personnes depuis les deux rives de Victoria Harbour."
 },
 {
 "titre": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
@@ -20,6 +29,16 @@
 "google": false,
 "desc": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du budget 2027, a annoncé Matignon, jeudi 31 décembre.",
 "img": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
+},
+{
+"titre": "Marschall Truchot : Tempête demain, 44 millions de Français concernés - 31/12",
+"media": "BFM",
+"zone": "",
+"date": 1798740081,
+"lien": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-tempete-demain-44-millions-de-francais-concernes-31-12_VN-202612310434.html",
+"google": false,
+"desc": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont marqué la journée.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Eljl_eFX1NGUlEk5A5KcTIrNC5E=/0x0:1280x720/800x0/images/Marschall-Truchot-Tempete-demain-44-millions-de-Francais-concernes-31-12-2409246.jpg"
 },
 {
 "titre": "Tempête Éric. Réveillon annulé, dernières places de bus : avec la suspension du trafic des trains, ces voyageurs ont dû s’adapter",
@@ -42,6 +61,52 @@
 "img": "https://i.f1g.fr/media/cms/3000x1999_crop/2026/12/31/1d507255a04900941d7b27160286992e2808b005fa5b9cda02eaa5662ccaef90.jpg"
 },
 {
+"titre": "DIRECT. \"Il sera dans l'action\" : suivez les derniers vœux du Nouvel An d'Emmanuel Macron",
+"media": "franceinfo",
+"zone": "I",
+"date": 1798740060,
+"lien": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bmonde%5D",
+"google": false,
+"desc": "Le chef de l'Etat ne peut pas se représenter en 2027 après deux mandats consécutifs, mais il n'exclut pas de revenir en 2032 ou plus tard.",
+"img": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
+},
+{
+"titre": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+"media": "franceinfo",
+"zone": "I",
+"date": 1798740053,
+"lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
+"google": false,
+"desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
+"img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
+},
+{
+"titre": "DIRECT. Réveillon du Nouvel An: Pékin, Hong Kong et Taïwan fêtent le passage en 2027",
+"media": "BFM",
+"zone": "I",
+"date": 1798740018,
+"lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcE9CY2czbDF0QjBZYmE1aUJrbTNublg1Ul96eTIwQ3AyRkl1WVd0cTRqdlZha05ndW5qVkVBVWd0ZzZYb21XbXNfZmhxcndBOXVCR01ZeTBKTFZnclhZZXpGN0dWVExpVEZJNDktN3lRdmN2RG5aUVNzc1VhaG90RGRucmFQR05nejFSd2xENm8wd1QwT1lxRXdTY3luN01nRTlNY0JwaG91cEZaQ2VMVjEzUDR2NVBYMkNwMFVlcnZDbG8?oc=5",
+"google": true,
+"groupe": [
+[
+"EN IMAGES. Nouvel an : Corée du Sud, Australie… Le monde passe déjà en 2027",
+"Ouest-France"
+],
+[
+"EN DIRECT Nouvel An : Lecornu appelle à la prudence avec la tempête, l'Asie fête déjà 2027...",
+"20 Minutes"
+],
+[
+"EN DIRECT, Nouvel An 2027 : l’Australie, le Japon et la Corée sont déjà passés à la nouvelle année ; suivez les festivités à travers le monde",
+"Le Monde.fr"
+],
+[
+"EN IMAGES. Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
+"franceinfo"
+]
+]
+},
+{
 "titre": "Ils vont voyager dans le passé, et ce n’est pas de la science-fiction : ces passagers partis en 2027 vont arriver… en 2026",
 "media": "Ouest-France",
 "zone": "F",
@@ -50,6 +115,16 @@
 "google": false,
 "desc": "Parmi les milliers de vols partis en cette fin d’année, certains vont remonter le temps. En tout cas, en apparence : partis en 2027, les passagers de 37 vols vont arriver en 2026. Une bizarrerie liée aux fuseaux horaires et à la ligne de changement de date dans l’océan Pacifique.",
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzUwNTRiNzk3NjU0MWViMTEyMmM5NTA5MDVjYTBhODY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=199b5fb8545156f7bde7465d182e63c01e80a3c6ef0b0414d2ab4455d288917b"
+},
+{
+"titre": "Kim Jong-un pose entouré de milliers de soldats",
+"media": "franceinfo",
+"zone": "I",
+"date": 1798740002,
+"lien": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-pose-entoure-de-milliers-de-soldats_8351426.html#xtor=RSS-3-%5Bmonde%5D",
+"google": false,
+"desc": "Le dictateur nord-coréen Kim Jun-un apparaît dans une photo peu ordinaire entouré de milliers de militaires. Un cliché organisé lors de l’ouverture de la station de ski de Samjyon fraîchement construite le 24/12. La Corée du Nord, un des pays les plus fermés au monde cherche à développer le tourisme en attirant surtout des visiteurs chinois. Le régime est soumis à des sanctions internationales pou",
+"img": "https://www.franceinfo.fr/pictures/936oUAe8T61xLn1CtTxvc8abphk/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b365fc5cabf8119692951.png"
 },
 {
 "titre": "DIRECT. Derniers vœux d'Emmanuel Macron : le président de la République s'adressera une dernière fois aux Français à 20 heures pour la nouvelle année",
@@ -168,16 +243,6 @@
 "google": false,
 "desc": "À Paris, tout rassemblement non déclaré sera interdit aux abords de 20 lycées et 15 sites universitaires dès lundi 4 janvier, d’après deux arrêtés publiés jeudi 31 décembre. La préfecture de police invoque des risques de blocages à la rentrée.",
 "img": "https://i.la-croix.com/x/2026/12/31/2625691-la-prefecture-de-police-de-paris-a-interdit-tout-r.jpg"
-},
-{
-"titre": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
-"media": "franceinfo",
-"zone": "I",
-"date": 1798739118,
-"lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
-"google": false,
-"desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
-"img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
 },
 {
 "titre": "Un double carambolage fait une trentaine de blessés dont 10 graves sur l'A64 dans les Pyrénées-Atlantiques",
@@ -405,32 +470,6 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjMxZGUwZGVjZTI5YWVhYWY4ZmJkYTM2ZTY2MzU0MjQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=70406465ee2581f66839995775efec93beb5b876e65d3a9a06c7c0164959ca40"
 },
 {
-"titre": "DIRECT. Réveillon du Nouvel An: Pékin, Hong Kong et Taïwan fêtent le passage en 2027",
-"media": "BFM",
-"zone": "I",
-"date": 1798737783,
-"lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcE9CY2czbDF0QjBZYmE1aUJrbTNublg1Ul96eTIwQ3AyRkl1WVd0cTRqdlZha05ndW5qVkVBVWd0ZzZYb21XbXNfZmhxcndBOXVCR01ZeTBKTFZnclhZZXpGN0dWVExpVEZJNDktN3lRdmN2RG5aUVNzc1VhaG90RGRucmFQR05nejFSd2xENm8wd1QwT1lxRXdTY3luN01nRTlNY0JwaG91cEZaQ2VMVjEzUDR2NVBYMkNwMFVlcnZDbG8?oc=5",
-"google": true,
-"groupe": [
-[
-"EN IMAGES. Nouvel an : Corée du Sud, Australie… Le monde passe déjà en 2027",
-"Ouest-France"
-],
-[
-"EN DIRECT Nouvel An : Lecornu appelle à la prudence avec la tempête, l'Asie fête déjà 2027...",
-"20 Minutes"
-],
-[
-"EN DIRECT, Nouvel An 2027 : l’Australie, le Japon et la Corée sont déjà passés à la nouvelle année ; suivez les festivités à travers le monde",
-"Le Monde.fr"
-],
-[
-"EN IMAGES. Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
-"franceinfo"
-]
-]
-},
-{
 "titre": "Marschall Truchot : Nouvel An, un dispositif sécuritaire renforcé ce soir - 31/12",
 "media": "BFM",
 "zone": "",
@@ -584,16 +623,16 @@
 "Le Monde.fr"
 ],
 [
-"EN DIRECT - Présidentielle 2027 : Emmanuel Macron présente ses derniers vœux aux Français, quatre mois avant de quitter l’Élysée",
-"Le Figaro"
+"DIRECT. Derniers vœux d’Emmanuel Macron : suivez en direct l’allocution du président de la République",
+"Le Parisien"
 ],
 [
 "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
 "franceinfo"
 ],
 [
-"Derniers vœux d'Emmanuel Macron : bilan, présidentielle, 2032... à quoi s'attendre ?",
-"Orange Actualités"
+"Derniers vœux d’Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
+"Reporterre, le média de l'écologie"
 ]
 ]
 },
@@ -775,6 +814,15 @@
 "lien": "https://fr.euronews.com/2026/12/31/le-patron-sud-coreen-qui-a-mondialise-fila-gene-yoon-est-mort-a-seoul",
 "google": false,
 "desc": "Gene Yoon, 81 ans, est mort en Corée. L'entrepreneur qui avait pris le contrôle mondial de Fila avait gardé un lien fort avec Biella, berceau de la marque italienne de vêtements de sport."
+},
+{
+"titre": "L'entrepreneur sud-coréen Gene Yoon, qui a transformé Fila en groupe mondial, est mort à Séoul",
+"media": "Euronews",
+"zone": "I",
+"date": 1798736170,
+"lien": "https://fr.euronews.com/2026/12/31/lentrepreneur-sud-coreen-gene-yoon-qui-a-transforme-fila-en-groupe-mondial-est-mort-a-seou",
+"google": false,
+"desc": "Gene Yoon, l'entrepreneur qui a pris le contrôle de Fila, historique marque italienne de vêtements de sport, est mort en Corée du Sud à 81 ans. De la filiale coréenne à un groupe mondial, il avait gardé un lien avec Biella, ville de fondation de la marque."
 },
 {
 "titre": "Luxe : traiter ses gros clients de «vaches à lait» n’est certes pas sympa, mais c’est honnête",
@@ -2911,16 +2959,16 @@
 "franceinfo"
 ],
 [
-"Parcoursup, impôts, France Titres : pourquoi tous ces sites sont-ils inaccessibles ?",
-"RTL"
+"Cyberattaques : France Titres, impôts, Assemblée nationale, Neoness, Sephora… la liste des sites touchés en France ces derniers jours",
+"Le Parisien"
 ],
 [
 "France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
 "Le Monde.fr"
 ],
 [
-"Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
-"BFM"
+"Cyberattaque : le site France Titres suspendu à la suite d’un vol de données",
+"Le Figaro"
 ]
 ]
 },
@@ -3161,16 +3209,16 @@
 "google": true,
 "groupe": [
 [
-"EN IMAGES. Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
-"franceinfo"
+"DIRECT. Réveillon du Nouvel An: Pékin, Hong Kong et Taïwan fêtent le passage en 2027",
+"BFM"
 ],
 [
 "EN IMAGES. Nouvel an : Corée du Sud, Australie… Le monde passe déjà en 2027",
 "Ouest-France"
 ],
 [
-"DIRECT. Réveillon du Nouvel An: Pékin, Hong Kong et Taïwan fêtent le passage en 2027",
-"BFM"
+"EN DIRECT Nouvel An : Lecornu appelle à la prudence avec la tempête, l'Asie fête déjà 2027...",
+"20 Minutes"
 ],
 [
 "EN DIRECT, Nouvel An 2027 : l’Australie, le Japon et la Corée sont déjà passés à la nouvelle année ; suivez les festivités à travers le monde",
@@ -4414,6 +4462,32 @@
 "img": "https://s.france24.com/media/display/d31956d2-0514-11f2-bc45-59ec80bf33d0/w:1024/p:16x9/photo-de-Matthew-Metro-sur-son-profil-Facebook-31.png"
 },
 {
+"titre": "Budget 2027 : le Conseil constitutionnel valide la résiliation de contrats de rachat d’électricité photovoltaïque par l’Etat",
+"media": "Ouest-France",
+"zone": "",
+"date": 1798721235,
+"lien": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOQmppUGRlcDBpRm9JVXRMeV9JM2FiQ0xVUWpXbWdLd0Rnd09ORG9RNEhfNVpYYi1EYnBZSmZXMElDT0ROd2V0NFJMWTBuWXE1RGdaZTZZaFpJTElaY1ZqZ05KUGw4Ni1Ra09lVW9sclNMY0VNbWI5XzdMeW1rVXdKVFRfYjNqb1BQRnBRZmtjS2JrQkxraFhxRUNIY29DS3VpMlVPcTF4OUQ3Q0ZLZlItcnptN1ZNeEpJamlweDFSY0ZGYnZPemlHMF9MdkI5VzNKZnBDLXpwTWFVZS1XSjRLQkV6TEVUMWJYVVk2YTRXN1g1TXQ5VTIwRGlOWHYyaDRmbW5jZG5seXk3QVZuWWNyMUhBRkVJeWphVEtwRlZYTHhjTGVwMkVzZ3pyZm55eWk3MVFoemRGeTRxbVhsMXZrUHFR?oc=5",
+"google": true,
+"groupe": [
+[
+"Photovoltaïque : le Conseil constitutionnel valide la résiliation anticipée des vieux contrats",
+"Les Echos"
+],
+[
+"« L’État s’attaque aux petits producteurs » : Bercy veut résilier 222 000 contrats d’électricité solaire et signer l’arrêt de mort du photovoltaïque",
+"Reporterre, le média de l'écologie"
+],
+[
+"Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat",
+"franceinfo"
+],
+[
+"[Webinaire] 31 décembre 2026 (16h) - Contrats d’achat d’électricité photovoltaïque « S06-S10 » : décryptage de la décision du Conseil constitutionnel et de la loi de finances pour 2027",
+"Cabinet Gossement AVOCATS"
+]
+]
+},
+{
 "titre": "Un jeune australien devient un héros en sauvant son père gravement blessé",
 "media": "20 Minutes",
 "zone": "I",
@@ -5120,12 +5194,12 @@
 "google": true,
 "groupe": [
 [
-"INFO RADIO FRANCE. Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
+"Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
 "franceinfo"
 ],
 [
-"« Vous en êtes certain ? » : comment Laurent Nuñez s’est avancé un peu vite après le piratage de France Titres (ANTS)",
-"Le Point"
+"Cyberattaques : France Titres, impôts, Assemblée nationale, Neoness, Sephora… la liste des sites touchés en France ces derniers jours",
+"Le Parisien"
 ],
 [
 "France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
@@ -6052,7 +6126,7 @@
 "L'Équipe"
 ],
 [
-"Top 14 - Section Paloise : un des chouchous du Hameau prolonge son contrat de deux saisons",
+"Section Paloise : un des chouchous du Hameau prolonge son contrat de deux saisons",
 "La République des Pyrénées"
 ],
 [
@@ -9259,8 +9333,8 @@
 "Le Point"
 ],
 [
-"OPINION. « Et si la percée de David Lisnard redessinait l’Assemblée nationale ? », par Clara Sabban, fondatrice de Clara Décode",
-"La Tribune"
+"David Lisnard, « divine surprise » du grand patronat",
+"Mediapart"
 ]
 ]
 },
@@ -9942,7 +10016,25 @@
 "zone": "F",
 "date": 1798700843,
 "lien": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNRU9CWnY5cUdoU1ZoSkpaaXM2UUlIVlVBeEZSdTRwRDF5cGIwc1hnaW8xMHRIVjYxZmNmTHFQSGlUdVlZLXJWdzhHMnQzVTdrLWs4ODBYLXZRQ1o0TlR6SmJmcVdDc29jY3RFVFh4MERxQzVUYnVjUkhvUmFQMnExWDl3NU54TzNZX25GbDhEVFVqMmxBalNObzhBSXIwUWV0cldsVGJzOEllY19tcjBDMWJLQjRMMnVscF9aUjlrc0tySDBwbm1rd0swSEhSeG14Q0tmUUlxT04zQ256VmxOMjZXY1FMU1VYOWRzSXk0dVlEcGFNMkU2OGxtT2ZpNVdQVkY2N0dSMXhHR2JlNFp1NkxYb2NabmVXODFPVHctN2M5UWIxOTVrOW9BaG15SVV2TWp5eXI1ZXZvTjNoMDhjbXAxUHZodW9OUUNQWlRBVExiV2dzU3c2Z0Q2eFU2Y0NyaUE?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
+"BFM"
+],
+[
+"« Pour que vive la France, vive 2027 » : les vœux de Marine Le Pen aux allures de clip de campagne",
+"Paris Match"
+],
+[
+"Du changement, « un sursaut »… Le Pen, Philippe, Hollande, ce que souhaitent les personnalités politiques pour 2027",
+"Le Parisien"
+],
+[
+"Présidentielle 2027 : « Fraternité », « union », « tradition », « ambition », « ordre »… Les candidats expriment leurs vœux en vidéo",
+"Ouest-France"
+]
+]
 },
 {
 "titre": "Le temps se dégrade avant l’arrivée de la tempête Eric : découvrez la météo du dernier jour de 2026",
@@ -9973,20 +10065,20 @@
 "google": true,
 "groupe": [
 [
-"Cuba : la méga antenne circulaire chinoise qui a poussé Donald Trump à passer à l’action",
-"Paris Match"
-],
-[
 "Le Pentagone soupçonne la Chine d'espionner les États-Unis depuis Cuba afin \"très certainement de recueillir des renseignements sur les activités militaires\" américaines",
 "BFM"
 ],
 [
-"De l’énergie solaire aux accusations d’espionnage : les menaces de Trump mettent à l’épreuve les relations entre la Chine et Cuba",
-"Zonebourse Suisse"
-],
-[
 "Comment Donald Trump a involontairement fait basculer Cuba vers la mobilité électrique",
 "Caradisiac"
+],
+[
+"Cuba : la méga antenne circulaire chinoise qui a poussé Donald Trump à passer à l’action",
+"Paris Match"
+],
+[
+"De l’énergie solaire aux accusations d’espionnage : les menaces de Trump mettent à l’épreuve les relations entre la Chine et Cuba",
+"Zonebourse Suisse"
 ]
 ]
 },
@@ -11322,7 +11414,7 @@
 "google": true,
 "groupe": [
 [
-"La France toujours championne du pessimisme : l'année 2026 a été mauvaise pour 95% des habitants",
+"La France toujours championne du pessimisme : l’année 2026 a été mauvaise pour 95% des habitants",
 "Le Figaro"
 ],
 [
@@ -12168,8 +12260,8 @@
 "Boursorama"
 ],
 [
-"Trump exclut l’Afrique du Sud et le Rwanda d’un programme commercial en franchise de droits de douane",
-"Zonebourse Suisse"
+"Agoa : Donald Trump officialise l’exclusion de l’Afrique du Sud et du Rwanda",
+"Jeune Afrique"
 ]
 ]
 },
@@ -13059,8 +13151,8 @@
 "Le Figaro"
 ],
 [
-"EN IMAGES. Inondations, forte chute de neige… Une tempête s’abat sur la Californie avant le Nouvel an",
-"Ouest-France"
+"Inondations, chutes de neige, vent... De violentes tempêtes touchent la Californie",
+"BFM"
 ],
 [
 "Le Tournament of Roses Parade de Pasadena, en Californie, annulé pour le jour de l’An",
@@ -15087,8 +15179,8 @@
 "BFM"
 ],
 [
-"Morbihan : le petit Denzel confié à sa tante \"dans le cadre d'un contrat de parrainage\", des droits de visite médiatisés autorisés pour les parents",
-"RTL"
+"« Une situation complètement apaisée » : l’enfant de la communauté des gens du voyage du Morbihan confié à sa tante",
+"Le Télégramme"
 ]
 ]
 },
@@ -16746,6 +16838,32 @@
 "google": false,
 "desc": "Un missile russe a pénétré l’espace aérien finlandais le 23 décembre dernier, en direction d’un dépôt de munitions. Il a été abattu par un chasseur finlandais à 2 mn de l’impact. Sans la réaction mesurée d’Helsinki, l’incident aurait pu provoquer une confrontation directe entre Moscou et l’Otan.",
 "img": "https://i.la-croix.com/x/2026/12/30/2624958-le-premier-ministre-finlandais-petteri-orpo-a-gauc.jpg"
+},
+{
+"titre": "Missile russe en Finlande : comment Helsinki a évité l’escalade entre Moscou et l’Otan ?",
+"media": "La Croix",
+"zone": "I",
+"date": 1798654273,
+"lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX0k5YmNuQ3V5SkppN3BobHFVUUwzQnprWWFfUmF6cmE4X2U1Znk1VVdaTGhVd1pzbkZMTDhBbUtHZzduVENWdC0zTVVWc3IweDhoenNpR2RpMVMwVE5ObmlxZEpjaVhTTHNDTy03UjFUWGUyTmdPLTRPTmVzR2lxR3BNTzNCLUNPa2NJaFZpZVY4T3FPTGI3ZGpobUVCcDBWNDRpTEdha0k0V3VqVEItTUxOVTdlTl94eDNnaW1tbW5vNjl2ekVhRWNNSQ?oc=5",
+"google": true,
+"groupe": [
+[
+"Missile russe en Finlande : pourquoi Vladimir Poutine présente ses « excuses » à Helsinki mais pas à Varsovie",
+"Le Point"
+],
+[
+"Comment la Finlande se prépare à une guerre menée par la Russie en aménageant des milliers d’abris souterrains",
+"Le Nouvel Obs"
+],
+[
+"Drones, missile russe : la Finlande renforce la surveillance de son espace aérien",
+"L'Express"
+],
+[
+"La fabrique du monde - L’Europe face à la multiplication des actes de malveillance de la Russie",
+"RFI"
+]
+]
 },
 {
 "titre": "Route fermée, skieurs invités à reporter leur venue : une station de Haute-Savoie victime de son affluence",
@@ -21732,8 +21850,8 @@
 "BFM"
 ],
 [
-"«Luka est notre fils à tous» : à Strasbourg, une marche de soutien pour le jeune étudiant disparu en Allemagne",
-"Le Figaro"
+"À Strasbourg, une marche pour Luka, étudiant disparu en Allemagne",
+"Orange Actualités"
 ]
 ]
 },
@@ -54907,24 +55025,6 @@
 "zone": "F",
 "date": 1798481401,
 "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcmF0NTlyczFzUUluMzgwbGtaSUx2MTZXYjB1czZtMEROWEJ5cEdMQnltU3RwOUZDVWl2dnhJYmRVWllDZFZ2b1Q2N1BOUnIxRUxvRWlxZEFjZ3pMR001RHdnT3RVZXBFaEZSZ0daZEtBZUFscEFmei1ndUFySG1vVExFRlBvYVR3NlVUeUxtbHR0X2ZMX3BiVWRndlowNml0eTdwSE40S055QmozMWdydTNTLVhSN0tRRVRaNW9aUFhVVWNtU0I0c2p1WExmVlFQQ2tQRXZOdnNqZzZJWUFyelpwUWRldmFKelc1TldEVklmMTdLVUt1RHFsRXZtMzU3TUp0cWxKR2tsTVdpSEt5bDRvaEllcjJHSFUtSV9nRXZNSUJ6VXZMRGY0MGRlTGNhaU11NEUyQ2ZCcGM5bW1jRFlQeFIwTUc2?oc=5",
-"google": true
-},
-{
-"titre": "Hugo, apprenti agricole de 20 ans, convoqué à la gendarmerie deux ans après les manifestations : la CR 47 mobilisée autour du jeune homme",
-"media": "La Dépêche",
-"zone": "",
-"date": 1798481191,
-"lien": "https://www.ladepeche.fr/2026/12/28/hugo-apprenti-agricole-de-20-ans-convoque-a-la-gendarmerie-deux-ans-apres-les-manifestations-la-cr-47-mobilisee-autour-du-jeune-homme-13723059.php",
-"google": false,
-"desc": "La Coordination rurale de Lot-et-Garonne s'est mobilisée lundi 28 décembre devant la gendarmerie de Villeneuve-sur-Lot pour soutenir Hugo, un apprenti agricole de 20 ans convoqué pour entrave à la circulation et...",
-"img": "https://images.ladepeche.fr/api/v1/images/view/6b329cfd0e88bad89a05d12c/standard/image.jpg?v=1"
-},
-{
-"titre": "Hugo, apprenti agricole de 20 ans, convoqué à la gendarmerie deux ans après les manifestations : la CR 47 mobilisée autour du jeune homme",
-"media": "ladepeche.fr",
-"zone": "F",
-"date": 1798481160,
-"lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTUtPZTNTT3E3WHlQdEtuMnpwVDA4bkJEeFBaajRNZEdOLWpCR1NxQXA2VmE2Z0VUOVBDTnVvQk5UV2JIMVlLS1QzWVJIY01DY1JqMW55bGcyUGx5b1hBMkU2dXFZbXlDUUc3bU9uMEVaZzZTR3YzbTFCem15bDc5M192bWpfaFkyT3JMelBORWhIRUQxTjJTdkRiWlNJejAzcndXQ1VUSVZJRmR6YjlMb1pweU9zSDlrQmF5aE5wQklSdnIzUE5iREVpVjVWZnFLaS1uMEtoYWlGbjdwSmx4M3VaaWtqM0dCSzVlLTJCY01mdHA3WXFpVldqZTBKeGxjNEVmX3VjdVJFc1p2Y3dz?oc=5",
 "google": true
 }
 ]

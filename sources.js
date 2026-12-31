@@ -76,6 +76,10 @@ const SOURCES=[
 "boursedirect.fr"
 ],
 [
+"Boursenews.ma",
+"boursenews.ma"
+],
+[
 "Bénin Web TV",
 "beninwebtv.bj"
 ],
@@ -128,6 +132,10 @@ const SOURCES=[
 "economiematin.fr"
 ],
 [
+"El Watan",
+"elwatan.dz"
+],
+[
 "Epoch Times",
 "epochtimes.fr"
 ],
@@ -138,6 +146,10 @@ const SOURCES=[
 [
 "Europe 1",
 "europe1.fr"
+],
+[
+"L'Express",
+"lexpress.fr"
 ],
 [
 "Le Figaro",
@@ -162,6 +174,10 @@ const SOURCES=[
 [
 "Génération NT",
 "generation-nt.com"
+],
+[
+"H24info",
+"h24info.ma"
 ],
 [
 "Le HuffPost",
@@ -308,6 +324,10 @@ const SOURCES=[
 "actu.orange.fr"
 ],
 [
+"L'Orient-Le Jour",
+"lorientlejour.com"
+],
+[
 "Ouest-France",
 "ouest-france.fr"
 ],
@@ -336,6 +356,10 @@ const SOURCES=[
 "putsch.media"
 ],
 [
+"Quartz en Français",
+"fr.qz.com"
+],
+[
 "Le Quotidien du Médecin",
 "lequotidiendumedecin.fr"
 ],
@@ -360,8 +384,16 @@ const SOURCES=[
 "rtl.fr"
 ],
 [
+"La République des Pyrénées",
+"larepubliquedespyrenees.fr"
+],
+[
 "Santé Cool",
 "santecool.net"
+],
+[
+"La Semaine des Pyrénées",
+"lasemainedespyrenees.fr"
 ],
 [
 "Le Soir",
