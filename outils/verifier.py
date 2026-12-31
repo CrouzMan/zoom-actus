@@ -29,6 +29,7 @@ if not 8<=len(TEXTES)<=13: P.append(f"AUDIO : {len(TEXTES)} paragraphes, attendu
 if not 230<=m<=330: P.append(f"AUDIO : {m} mots, attendu 230 à 330 (environ 2 minutes)")
 if any(len(x.split())>55 for x in TEXTES): P.append("AUDIO : un paragraphe dépasse 55 mots")
 if re.search(r"[\d*%€$°<>/()«»\u2013\u2014]",t): P.append("AUDIO : ni chiffre, ni symbole, ni guillemets, ni parenthèses, tout s'écrit en toutes lettres")
+if re.search(r"kilomètres[ -]heure|\b(vingt|trente|quarante|cinquante|soixante) et (un|onze)",t): P.append("AUDIO : écrire « kilomètres à l'heure » et « trente-et-un » (traits d'union)")
 # Dossiers des sujets suivis
 lit=lambda f:json.load(open(os.path.join(R,f),encoding="utf-8"))
 S=lit("suivis.json")["sujets"];DO=lit("outils/dossiers.json")

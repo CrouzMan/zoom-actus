@@ -1,0 +1,89 @@
+# Résumé audio : trop long pour retarder la mise en ligne des textes, il est fabriqué à part puis ajouté au site
+name: Résumé audio
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [outils/edition.py, outils/audio.py, outils/voix.wav, .github/workflows/son.yml]
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: son
+  cancel-in-progress: true
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: son
+        run: echo "id=$(python3 outils/audio.py id)" >> "$GITHUB_OUTPUT"
+      - id: pret
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/son
+          key: audio-${{ steps.son.outputs.id }}
+          lookup-only: true
+      - if: steps.pret.outputs.cache-hit != 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: voix-chatterbox-3
+      - if: steps.pret.outputs.cache-hit != 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lecture
+        if: steps.pret.outputs.cache-hit != 'true'
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts==0.1.7 "setuptools<81" faster-whisper num2words soundfile
+          python outils/audio.py lire ${{ matrix.part }} 4 morceaux
+      - if: steps.pret.outputs.cache-hit != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: morceaux-${{ matrix.part }}
+          path: morceaux
+          retention-days: 1
+  assemblage:
+    needs: voix
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: son
+        run: echo "id=$(python3 outils/audio.py id)" >> "$GITHUB_OUTPUT"
+      - id: pret
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/son
+          key: audio-${{ steps.son.outputs.id }}
+      - if: steps.pret.outputs.cache-hit != 'true'
+        uses: actions/download-artifact@v4
+        with:
+          pattern: morceaux-*
+          path: morceaux
+          merge-multiple: true
+      - name: Réunir les morceaux
+        if: steps.pret.outputs.cache-hit != 'true'
+        run: |
+          pip install -q numpy soundfile
+          python3 outils/audio.py assembler morceaux ~/son
+      - if: steps.pret.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/son
+          key: audio-${{ steps.son.outputs.id }}
+      - name: Mettre le site à jour
+        if: steps.pret.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run actus.yml --ref main

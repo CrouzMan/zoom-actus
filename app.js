@@ -130,12 +130,14 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)envoie()});
 const son=(()=>{
  const X=EDITION.audio,T=X?.textes||[],a=new Audio(),P=window.speechSynthesis,mn=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
  let info=null,on=false,k=0,jeton=0,tire=false;a.preload='none';
- if(X)fetch('audio.json?'+X.id).then(r=>r.ok?r.json():null).then(j=>{if(j?.id===X.id){info=j;a.src='audio.mp3?'+X.id}dessine()}).catch(()=>{});
+ // Le son arrive quelques minutes après les textes : on le cherche au démarrage, puis à chaque ouverture du résumé
+ let vu=0;const cherche=()=>{if(!X||info||Date.now()-vu<2e4)return;vu=Date.now();fetch('audio.json?'+X.id+'-'+vu).then(r=>r.ok?r.json():null).then(j=>{if(j?.id===X.id&&!on&&!info){info=j;k=0;a.src='audio.mp3?'+X.id}dessine()}).catch(()=>{})};cherche();
  const ici=()=>info?Math.max(0,info.debuts.findLastIndex(d=>d<=a.currentTime+.05)):k;
  const ICO=j=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${j?'M6 4h4.500v16H6zM13.500 4H18v16h-4.500z':'M7 3.800v16.400a1 1 0 0 0 1.500.9l13-8.200a1 1 0 0 0 0-1.800l-13-8.200a1 1 0 0 0-1.500.9z'}"/></svg>`;
  function dessine(){const e=$('son');if(!e)return;const b=e.querySelector('[data-son]'),r=e.querySelector('input'),v=info?a.currentTime/info.duree:k/T.length;
   if(b.dataset.j!==String(on)){b.dataset.j=on;b.innerHTML=ICO(on);b.setAttribute('aria-label',on?'Pause':'Écouter le résumé')}
   if(!tire){r.value=v*1000;r.style.setProperty('--p',v*100+'%')}
+  e.querySelector('.nson').hidden=!!info;
   e.querySelector('.tps').textContent=info?mn(Math.max(0,info.duree-a.currentTime)):'2 min';const i=on||v>0?ici():-1;e.querySelectorAll('[data-para]').forEach((x,j)=>x.classList.toggle('dit-la',j===i))}
  function parle(i){if(!P)return toast('La lecture audio n’est pas disponible');const j=++jeton;k=i;on=true;P.cancel();const u=new SpeechSynthesisUtterance(T[i]);u.lang='fr-FR';u.onend=()=>{if(j===jeton&&on)i+1<T.length?parle(i+1):(on=false,k=0,dessine())};P.speak(u);dessine()}
  function joue(){if(!info)return parle(k);on=true;dessine();a.play().then(carte).catch(e=>{on=false;dessine();if(e.name!=='AbortError')toast('Le son n’a pas pu démarrer, réessaie')})}
@@ -147,7 +149,7 @@ const son=(()=>{
  a.addEventListener('timeupdate',dessine);a.addEventListener('pause',()=>{if(on&&!a.seeking){on=false;dessine()}});a.addEventListener('play',()=>{on=true;dessine()});a.addEventListener('ended',()=>{on=false;a.currentTime=0;dessine()});
  stage.addEventListener('input',e=>{if(!e.target.matches('#son input'))return;tire=true;e.target.style.setProperty('--p',e.target.value/10+'%');if(!info)return;$('son').querySelector('.tps').textContent=mn(info.duree*(1-e.target.value/1000))});
  stage.addEventListener('change',e=>{if(!e.target.matches('#son input'))return;tire=false;const v=e.target.value/1000;if(info){a.currentTime=Math.min(info.duree-.1,v*info.duree);dessine()}else{k=Math.min(T.length-1,Math.floor(v*T.length));on?parle(k):dessine()}});
- return{va,bascule:()=>on?pause():joue(),html:()=>{setTimeout(dessine);return T.length?`<div class="son" id="son"><div class="cmd"><button data-son aria-label="Écouter le résumé">${ICO(false)}</button><input type="range" min="0" max="1000" value="0" aria-label="Position dans le résumé audio"><span class="tps"></span></div><details class="av"><summary>Lire le texte</summary>${T.map((t,i)=>`<button data-para="${i}">${fr(t)}</button>`).join('')}</details></div>`:''}}})();
+ return{va,bascule:()=>on?pause():joue(),html:()=>{setTimeout(dessine);cherche();return T.length?`<div class="son" id="son"><div class="cmd"><button data-son aria-label="Écouter le résumé">${ICO(false)}</button><input type="range" min="0" max="1000" value="0" aria-label="Position dans le résumé audio"><span class="tps"></span></div><p class="nson" hidden>La voix d’Hélène est en préparation. En attendant, celle du téléphone lit le texte.</p><details class="av"><summary>Lire le texte</summary>${T.map((t,i)=>`<button data-para="${i}">${fr(t)}</button>`).join('')}<p class="nson">Voix : Hélène, d’après le corpus CML-TTS (licence CC BY 4.0), avec Chatterbox.</p></details></div>`:''}}})();
 // « L'essentiel » : les trois premiers thèmes de chaque onglet, en une phrase
 function fillEss(){
  const G=tabs.map((t,i)=>({t,i,L:[...t.themes].sort((a,b)=>a.rang-b.rang).slice(0,3)})).filter(g=>g.L.length);

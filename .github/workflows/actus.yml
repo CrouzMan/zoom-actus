@@ -29,23 +29,13 @@ jobs:
         run: |
           mkdir site
           (pip install -q omfiles numpy pillow && timeout 90 python3 outils/pluie.py site) > pluie.log 2>&1 &
-      # Résumé audio : fabriqué une fois par édition, en parallèle, puis gardé en réserve
+      # Résumé audio : fabriqué à part par son.yml, qui relance ensuite cette mise en ligne
       - id: son
         run: echo "id=$(python3 outils/audio.py id)" >> "$GITHUB_OUTPUT"
-      - id: pret
-        uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: ~/son
           key: audio-${{ steps.son.outputs.id }}
-      - if: steps.pret.outputs.cache-hit != 'true'
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/supertonic3
-          key: voix-supertonic-3
-      - name: Résumé audio
-        if: steps.pret.outputs.cache-hit != 'true'
-        run: |
-          (pip install -q supertonic==1.3.1 soundfile && timeout 240 python3 outils/audio.py ~/son.tmp && mv ~/son.tmp ~/son; echo fini > audio.fin) > audio.log 2>&1 &
       - run: python3 outils/collecte.py
       - run: python3 outils/construire.py
       - run: python3 outils/enrichir.py
@@ -75,9 +65,8 @@ jobs:
         env:
           CLAUDE: ${{ steps.claude.outputs.etat }}
         run: |
-          if [ -f audio.log ]; then for i in $(seq 1 120); do [ -f audio.fin ] && break; sleep 2; done; tail -3 audio.log; fi
           # Sans fichier audio, l'application lit le texte avec la voix du téléphone
-          cp ~/son/audio.mp3 ~/son/audio.json site/ || echo "Pas de résumé audio"
+          cp ~/son/audio.mp3 ~/son/audio.json site/ || echo "Résumé audio pas encore prêt"
           for i in $(seq 1 45); do [ -s site/pluie.json ] && break; sleep 2; done; cat pluie.log
           python3 outils/vigilance.py site || curl -sf -m 20 -o site/vigilance.json https://crouzman.github.io/zoom-actus/vigilance.json || rm -f site/vigilance.json
           # Carte indisponible : on garde celle déjà en ligne

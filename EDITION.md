@@ -36,11 +36,11 @@ Champs : onglet, nom court, information principale, résumé, points clés, déc
 - Décor : un nom présent dans `scenes.js`.
 
 ## Résumé audio
-`AUDIO`, à la fin de `outils/edition.py` : le texte de « L'essentiel en 2 minutes », lu par une voix de synthèse. GitHub fabrique le son tout seul après la publication.
+`AUDIO`, à la fin de `outils/edition.py` : le texte de « L'essentiel en 2 minutes », lu par une voix de synthèse. GitHub fabrique le son tout seul après la publication (compter une dizaine de minutes).
 - Une liste de 8 à 13 paragraphes, 230 à 330 mots en tout : une salutation avec la date, trois informations International, trois France, deux ou trois Toulouse, une phrase de fin. Une information par paragraphe (55 mots au plus), dans l'ordre d'importance.
 - Écrire **pour l'oreille** : phrases courtes, sujet puis verbe, l'essentiel d'abord, le lieu et le moment dits clairement. Annoncer chaque partie (« En France », « À Toulouse maintenant »). Le ton d'un bon journal radio, naturel, sans jeu de mots.
 - « Bonjour » jusqu'à 17 h, « Bonsoir » ensuite. Ne pas dire l'heure.
-- **Tout en toutes lettres** : aucun chiffre, symbole, guillemet ni parenthèse (« soixante-trois départements », « cent trente kilomètres heure », « pour cent »). Développer les sigles peu connus. Attribuer à l'oral : « selon Le Monde ».
+- **Tout en toutes lettres** : aucun chiffre, symbole, guillemet ni parenthèse (« soixante-trois départements », « cent trente kilomètres à l'heure », « pour cent »). Traits d'union dans les nombres (« trente-et-un »). Développer les sigles peu connus. Attribuer à l'oral : « selon Le Monde ».
 - Mêmes règles de fond que les résumés : rien qui ne soit pas dans l'édition.
 
 ## Sujets suivis
