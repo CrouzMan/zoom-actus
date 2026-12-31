@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798648595,
- "maj": 1798667808,
+ "maj": 1798690265,
  "tabs": [
   {
    "name": "International",
@@ -20,14 +20,54 @@ const EDITION={
      "reach": 49,
      "arts": [
       {
-       "title": "DIRECT. Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
+       "title": "Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798667707,
+       "at": 1798689918,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Moscou a annoncé la tenue de ces nouvelles discussions à la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine qui a duré une quarantaine de minutes.",
        "img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
+      },
+      {
+       "title": "Guerre en Ukraine. Début de la deuxième trêve, frappes dans les deux camps juste avant le cessez-le-feu… Le point sur la nuit",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-deuxieme-treve-frappes-dans-les-deux-camps-juste-avant-le-cessez-le-feu-le-point-sur-la-nuit-37be51c6-0413-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798689723,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Le deuxième cessez-le-feu conclu par ‌Moscou et Kiev ⁠sous l’égide des États-Unis est entré en vigueur mercredi soir, mais les belligérants ont indiqué qu’ils réagiraient « de manière appropriée » en cas de violation de la trêve…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTQyODM2NzViNmZlZmJlZTBkYTNmMGY2NGI3MDU4OWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=56291638df757b71ae2088f4b224ce39bd54ba4f2807b591d6b9d8b4f45e2e7e"
+      },
+      {
+       "title": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+       "at": 1798685204,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "La trêve de 48 heures entre la Russie et l'Ukraine a débuté mercredi à 21 h 01 (GMT). Le ministère russe de la Défense a dit, tôt jeudi, que ce deuxième cessez-le-feu était respecté par ses forces. Dans un message publié à minuit…",
+       "img": "https://s.france24.com/media/display/4c380e8e-0496-11f2-8246-c96e65c7c051/w:1024/p:16x9/2026-12-30T125040Z-2113727354-RC29IPAF5ZQ7-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg"
+      },
+      {
+       "title": "La trêve du Nouvel An entre l'Ukraine et la Russie débute après des \"frappes massives\" ces dernières heures",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/europe/ukraine/la-treve-du-nouvel-an-entre-l-ukraine-et-la-russie-debute-apres-des-frappes-massives-ces-dernieres-heures_AD-202612300543.html",
+       "at": 1798669136,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Ce mercredi 30 décembre débute une trêve de 48heures pour le Nouvel An entre l'Ukraine et la Russie.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/btpNCAQFHnCsvobjkrfc7GnCNjo=/0x106:2048x1258/800x0/images/Ukraine-Guerre-Soldats-Conflits-2397014.jpg"
+      },
+      {
+       "title": "REPLAY. Guerre en Ukraine : la trêve du Nouvel An entre Kiev et Moscou a débuté, des victimes recensées côté russe après des frappes ukrainiennes",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/30/direct-guerre-en-ukraine-donald-trump-assure-avoir-fortement-limpression-que-vladimir-poutine-souhaite-la-paix-13725368.php",
+       "at": 1798667751,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Revivez dans ce replay du mercredi 30 décembre les dernières informations liées à la guerre en Ukraine.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3510c2efaf52b33804553e/standard/image.jpg?v=4"
       },
       {
        "title": "Guerre en Ukraine : la trêve du Nouvel an a commencé",
@@ -38,44 +78,6 @@ const EDITION={
        "acc": 2,
        "desc": "Le rare cessez-le-feu doit durer jusqu’au 1er janvier à la même heure, selon des déclarations antérieures des armées russe et ukrainienne.",
        "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/99db148e0b82dac8fb196cae4b2c58d780d635002c1caa05f12aa650dc18a1b1.jpg"
-      },
-      {
-       "title": "DIRECT. Guerre en Ukraine : la trêve du Nouvel An entre Kiev et Moscou a débuté, des victimes recensées côté russe après des frappes ukrainiennes",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/direct-guerre-en-ukraine-donald-trump-assure-avoir-fortement-limpression-que-vladimir-poutine-souhaite-la-paix-13725368.php",
-       "at": 1798666898,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Suivez dans ce direct du mercredi 30 décembre les dernières informations liées à la guerre en Ukraine.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3510c2efaf52b33804553e/standard/image.jpg?v=4"
-      },
-      {
-       "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An entre en vigueur ; des morts signalés juste avant dans l’oblast occupé de Louhansk",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html",
-       "at": 1798666014,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Selon les autorités prorusses de l’oblast occupé de Louhansk, des tirs ukrainiens ont fait des morts et des blessés…",
-       "img": "https://img.lemde.fr/2026/12/30/616/0/8251/4125/644/322/60/0/a53e2a5_ftp-1-3rhcsgizjrel-3d2d9f927ad44944996bca0702edee39-1-c665afa80dd24a2a813239e781cd98a9.jpg"
-      },
-      {
-       "title": "« A Noël, les enfants chantent, et vous êtes là, à essayer de ne pas pleurer » : privés d'eau, de lumière et de chauffage, les habitants de Kiev à l'épreuve d'un cinquième hiver de guerre",
-       "media": "Les Echos",
-       "url": "https://www.lesechos.fr/monde/europe/a-noel-les-enfants-chantent-et-vous-etes-la-a-essayer-de-ne-pas-pleurer-prives-deau-de-lumiere-et-de-chauffage-les-habitants-de-kiev-a-lepreuve-dun-cinquieme-hiver-de-guerre-2269809",
-       "at": 1798665301,
-       "site": "lesechos.fr",
-       "acc": 2,
-       "desc": "Dans la capitale ukrainienne, les privations s'intensifient alors que l'hiver s'installe. Les frappes russes ont laissé des milliers de foyers sans chauffage ni électricité. Si certains s'adaptent avec des équipements de secours…",
-       "img": "https://media.lesechos.com/api/v1/images/view/6b34e100a87b17c7e701bfa4/640x360/0220189361938-web-tete.jpg"
-      },
-      {
-       "title": "🔴 Début de la trêve du Nouvel An après des frappes meurtrières entre l'Ukraine et la Russie",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
-       "at": 1798665113,
-       "site": "france24.com",
-       "acc": 1
       }
      ],
      "img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg",
@@ -95,68 +97,68 @@ const EDITION={
      "reach": 36,
      "arts": [
       {
-       "title": "Donald Trump veut négocier avec Cuba : qui sont les héritiers de la famille Castro ?",
+       "title": "Cuba : tout comprendre à l’attaque américaine",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/podcasts/article/2026/12/31/cuba-tout-comprendre-a-l-attaque-americaine_6826747_5463015.html",
+       "at": 1798689603,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "En bombardant l’île caribéenne, Donald Trump réaffirme sa volonté d’asseoir l’influence des Etats-Unis sur l’Amérique latine. Dans ce podcast, les journalistes du « Monde » Angeline Montoya et Nicolas Chapuis analysent la…",
+       "img": "https://img.lemde.fr/2026/12/30/0/0/1800/900/644/322/60/0/48b694f_upload-1-yzgpcb0htqyb-cuba.jpg"
+      },
+      {
+       "title": "EN DIRECT - Frappes à Cuba : les États-Unis suggèrent à leurs ressortissants d’envisager de quitter l’île",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230",
+       "at": 1798689381,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "L’attaque américaine de lundi, la première contre Cuba depuis le débarquement raté de la baie des Cochons en 1961, a déclenché un tollé international.",
+       "img": "https://i.f1g.fr/media/cms/3000x2032_crop/2026/12/30/62c333001c1dab25b50a11a1913981875a0f39dc2384fa0eeee19edc4cdabad8.jpg"
+      },
+      {
+       "title": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+       "at": 1798676971,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "\"Beaucoup d'incertitudes persistent pour les personnes qui veulent se rendre à Cuba\", constate Pierrick Leurent, correspondant pour France 24 à Miami. Il constate des signes annonciateurs d'une amélioration de la situation…",
+       "img": "https://s.france24.com/media/display/1173cdca-049a-11f2-8939-59ec80bf33d0/w:1024/p:16x9/NW330905-O-01-20261230-01.jpg"
+      },
+      {
+       "title": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
+       "at": 1798672478,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "L'attaque américaine à Cuba s’est invitée dans la campagne présidentielle française. Le candidat de La France insoumise, Jean-Luc Mélenchon, se retrouve attaqué à droite et au centre pour sa défense du régime cubain et le refus…",
+       "img": "https://s.rfi.fr/media/display/71acb380-04a1-11f2-b3f7-59ec80bf33d0/w:1024/p:16x9/AP26362740592811.jpg"
+      },
+      {
+       "title": "Frappes américaines à Cuba : le président cubain, Miguel Diaz-Canel, assure que son pays n'est pas \"disposé\" à \"s'agenouiller devant l'empire\"",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/donald-trump-veut-negocier-avec-cuba-qui-sont-les-heritiers-de-la-famille-castro_8350472.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798666834,
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
+       "at": 1798671322,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Donald Trump répète qu'il va éradiquer le communisme à Cuba et qu'il est en discussion avec le régime. Quels sont ses interlocuteurs ? La famille Castro tient-elle toujours les rênes du pouvoir ?",
-       "img": "https://www.franceinfo.fr/pictures/aT4dB_y1ggCeor4e0WnLGcoj25I/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/30/6b3566768bc74573661452.jpg"
+       "desc": "Deux jours après les frappes américaines sur des sites militaro-industriels en zone portuaire à La Havane, le président de Cuba a assuré que les drones cubains n'ont représenté une menace \"à aucun moment\".",
+       "img": "https://www.franceinfo.fr/pictures/pxXkZd3bL_e0Kx1bS2rSj_UpA8Q/0x179:4647x2793/432x243/filters:format(jpg)/2026/12/28/6b32d13ff1395737615783.jpg"
       },
       {
-       "title": "Présidentielle, Cuba... L'interview en intégralité de Guillaume Kasbarian, soutien de David Lisnard",
+       "title": "\"Nous ne pensons pas qu'il y ait de menace directe pour le moment\": à Key West, sur la côte floridienne, les touristes et habitants tentent de se rassurer après les frappes américaines sur Cuba",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-cuba-l-interview-en-integralite-de-guillaume-kasbarian-soutien-de-david-lisnard_VN-202612300516.html",
-       "at": 1798661617,
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-nous-ne-pensons-pas-qu-il-y-ait-de-menace-directe-pour-le-moment-a-key-west-sur-la-cote-floridienne-les-touristes-et-habitants-tentent-de-se-rassurer-apres-les-frappes-americaines-sur-cuba_VN-202612300544.html",
+       "at": 1798669882,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Guillaume Kasbarian, ancien ministre du Logement, député Ensemble pour la République et soutien de David Lisnard, était l'invité de 100% Mabrouk ce 30 décembre.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vaCK8vfXfLE6tp6yH19dNl_5mwY=/0x0:1280x720/800x0/images/Presidentielle-Cuba-L-interview-en-integralite-de-Guillaume-Kasbarian-soutien-de-David-Lisnard-2408885.jpg"
-      },
-      {
-       "title": "Pour justifier les frappes à Cuba, Donald Trump et son administration dramatisent à l’excès la réalité",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/video/pour-justifier-les-frappes-a-cuba-donald-trump-et-son-administration-dramatisent-a-l-exces-la-realite_380690.html",
-       "at": 1798657348,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Le président américain a installé le narratif d’un arsenal « sophistiqué » possédé par Cuba, que plusieurs experts contredisent.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/30/0/0/1920/1080/0/0/60/0/4dc5230_upload-1-n1cgysgk8jmp-cap-ecran.png"
-      },
-      {
-       "title": "Attaque américaine sur Cuba : le pape Léon XIV appelle à un « dialogue constructif »... Ce qu’il faut retenir",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261230",
-       "at": 1798657320,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Léon XIV a appelé à un « dialogue constructif ». Donald Trump qualifie d’« extrêmement bonnes » les discussions entre Rubio et Cuba. L’espace aérien cubain rouvre progressivement. Retrouvez l’actualité du mercredi 30 décembre…",
-       "img": "https://i.la-croix.com/x/2026/12/30/2624592-des-manifestations-de-solidarite-avec-cuba-ont-eu-.jpg"
-      },
-      {
-       "title": "Frappes américaines sur Cuba : Donald Trump veut « discuter » avec la Havane, le régime castriste ne veut pas « céder devant l’empire »",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-sur-cuba-donald-trump-veut-discuter-avec-la-havane-le-regime-castriste-ne-veut-pas-ceder-devant-lempire-fc104d68-046d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798652898,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Le président cubain Miguel Díaz-Canel a assuré mercredi que son pays n’allait pas « s’agenouiller devant l’empire » après les frappes américaines de lundi. Donald Trump affirme pourtant que son secrétaire d’État Marco Rubio est…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjg4YjQ1NzY1Y2Y4NzRhYTA3NWY3MDAyNmU1MmNiYmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6515c1738ecd0075bd76f2b11ab3f05e1c38670988fab92c6bb457577402d806"
-      },
-      {
-       "title": "Cuba le prouve : plus Trump est faible, plus il met le monde en péril",
-       "media": "Courrier international",
-       "url": "https://www.courrierinternational.com/article/opinion-cuba-le-prouve-plus-trump-est-faible-plus-il-met-le-monde-en-peril_298930",
-       "at": 1798650672,
-       "site": "courrierinternational.com",
-       "acc": 2,
-       "desc": "Paraître fort : telle est l’obsession d’un président des États-Unis prisonnier de ses peurs, selon ce chroniqueur du “Financial Times”. De plus en plus impotent à Washington, Trump s’est donc lancé dans une nouvelle aventure dans…",
-       "img": "https://focus.courrierinternational.com/2026/12/30/0/0/2400/1600/644/0/60/0/357922c_upload-1-kkjel7o6gzbx-glez-cuba-web.jpg"
+       "desc": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains. Ce mardi 29 décembre, le Conseil…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/j_rDw4ZCI6Dsw8JkSzayP75fIcY=/0x0:1280x720/800x0/images/Nous-ne-pensons-pas-qu-il-y-ait-de-menace-directe-pour-le-moment-a-Key-West-sur-la-cote-floridienne-les-touristes-et-habitants-tentent-de-se-rassurer-apres-les-frappes-americaines-sur-Cuba-2408901.jpg"
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/aT4dB_y1ggCeor4e0WnLGcoj25I/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/30/6b3566768bc74573661452.jpg",
-     "credit": "franceinfo"
+     "img": "https://img.lemde.fr/2026/12/30/0/0/1800/900/644/322/60/0/48b694f_upload-1-yzgpcb0htqyb-cuba.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Iran et États-Unis",
@@ -171,6 +173,16 @@ const EDITION={
      "fresh": 0,
      "reach": 31,
      "arts": [
+      {
+       "title": "Guerre au Moyen-Orient : Trump envisage une nouvelle salve de frappes contre l’Iran",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149",
+       "at": 1798683175,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Donald Trump envisage de nouvelles frappes contre l’Iran, rapporte la presse américaine ce mercredi, alors que les tensions persistent dans le détroit d’Ormuz",
+       "img": "https://img.20mn.fr/Bge1VAktQyKOT_zfqFMrRCk/1200x768_le-president-donald-trump-ecoute-david-star-frere-du-regrette-major-richard-star-prendre-la-parole-lors-de-la-signature-d-un-projet-de-loi-sur-les-anciens-combattants-a-mar-a-lago-le-lundi-28-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flpu518-26362594027182-2612281731"
+      },
       {
        "title": "L'Iran met la Corée du sud en garde après l'expansion de sa mission navale près du détroit d'Ormuz",
        "media": "RFI",
@@ -220,18 +232,10 @@ const EDITION={
        "acc": 2,
        "desc": "Le Parlement sud-coréen a voté le 28 décembre l'expansion des opérations navales de Séoul au voisinage du détroit d'Ormuz. L'Iran dénonce \"une action qui contribue aux actes de guerre américains\".",
        "img": "https://www.humanite.fr/wp-content/uploads/2026/12/Lee-Jae-myung.jpg?w=1200"
-      },
-      {
-       "title": "Iran : Israël accusé par la télévision d’État d’être derrière l’assassinat d’un «scientifique» près de Téhéran",
-       "media": "Le Figaro",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdk1LdUNRQjhSNVZiR25WajhWb3h5V2diX2FCUVZHdVZnYmNNTDJYYVBQMnNhSEJqYTZBQ2owaDNhRTRzNzUyNU9INEJMcTQ4d3lPTXRmS3lVSS1LUEZyV2JnWWwzY2JETTBrbDNkRmtfNTdLa1cxTTV0Rk5vS3BlVEoxSDQwVDRyY0t3NUV1eEo2YkdwbjZwTEJDbXBNZUt5OFBONklOOVBYUlJ0ZGFFNkZXZEFhbFlmUm5lbjZSLTBsSUJmWk95WGltQTZDM0diUnBJRHZEcWZKN1pMeFFhaFE2eFFmQi05?oc=5",
-       "at": 1798633857,
-       "site": "lefigaro.fr",
-       "acc": 2
       }
      ],
-     "img": "https://s.rfi.fr/media/display/bbec89ac-0474-11f2-a731-c96e65c7c051/w:1024/p:16x9/AP25269078109926.jpg",
-     "credit": "RFI"
+     "img": "https://img.20mn.fr/Bge1VAktQyKOT_zfqFMrRCk/1200x768_le-president-donald-trump-ecoute-david-star-frere-du-regrette-major-richard-star-prendre-la-parole-lors-de-la-signature-d-un-projet-de-loi-sur-les-anciens-combattants-a-mar-a-lago-le-lundi-28-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flpu518-26362594027182-2612281731",
+     "credit": "20 Minutes"
     },
     {
      "label": "Immeuble de Leverkusen",
@@ -246,6 +250,15 @@ const EDITION={
      "fresh": 0,
      "reach": 45,
      "arts": [
+      {
+       "title": "Huit morts dans l'effondrement d'un immeuble à Leverkusen, une enquête ouverte",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/31/huit-morts-dans-leffondrement-dun-immeuble-a-leverkusen-une-enquete-ouverte",
+       "at": 1798672499,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "Des secouristes dégagent les décombres d’un immeuble d’habitation effondré où huit personnes ont été tuées à Leverkusen, en Allemagne, le 30 décembre 2026."
+      },
       {
        "title": "Allemagne : après l'effondrement d'un immeuble, un mandat d'arrêt émis contre un résident",
        "media": "France 24",
@@ -277,12 +290,13 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/3000x1950_crop/2026/12/30/faebc2c3c20bf1f7d9ecda2cb812b89ca844f9f7e0dc11c8506a5bd956c01704.JPG"
       },
       {
-       "title": "Le bilan de l'effondrement d'un immeuble en Allemagne passe à huit morts",
+       "title": "Le bilan de l'effondrement d'un immeuble en Allemagne passe à huit morts, un mandat d'arrêt émis contre un résident",
        "media": "BFM",
        "url": "https://www.bfmtv.com/international/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-passe-a-huit-morts_AD-202612300226.html",
        "at": 1798622824,
        "site": "bfmtv.com",
        "acc": 1,
+       "desc": "Le bilan de l'effondrement d'un immeuble à Leverkusen en Allemagne est passé ce mercredi à huit morts. Selon les dernières informations des autorités, quatre personnes ont survécu à l'effondrement,",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GExoDsd_-tqgwDciZRD8CJuSP-w=/0x63:2032x1206/800x0/images/Allemagne-effondrement-d-un-immeuble-2407924.jpg"
       },
       {
@@ -294,15 +308,6 @@ const EDITION={
        "acc": 2,
        "desc": "L’homme de 56 ans est soupçonné d’avoir provoqué une explosion. Mais « la cause exacte de l’effondrement de l’immeuble tout comme les circonstances et les mobiles éventuels restent encore à éclaircir », selon la police.",
        "img": "https://img.lemde.fr/2026/12/28/1128/0/8256/4128/644/322/60/0/1cbd7c7_ftp-1-bcifjmja8cdg-afp-e3hp498.jpg"
-      },
-      {
-       "title": "Allemagne : huit morts dans l’effondrement d’un immeuble près de Cologne",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2026/12/30/allemagne-huit-morts-dans-leffondrement-dun-immeuble-pres-de-cologne",
-       "at": 1798619037,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Après l'effondrement d'un immeuble d'habitation, les équipes de secours ont dégagé des décombres deux autres victimes décédées."
       }
      ],
      "img": "https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg",
@@ -470,6 +475,36 @@ const EDITION={
      "reach": 17,
      "arts": [
       {
+       "title": "Est du Soudan: attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9",
+       "at": 1798688347,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Un caméraman de la chaîne qatarie Al Jazeera a été tué au Soudan, jeudi 31 décembre 2026, dans une attaque de drones sur la ville de Gedaref, dans le sud-est du pays, où Khartoum dénonce des attaques menées par les paramilitaires…",
+       "img": "https://s.rfi.fr/media/display/97afc228-94e9-11ee-995c-005056a97e36/w:1024/p:16x9/000_33YJ3GM.jpg"
+      },
+      {
+       "title": "Frappe de drones au Soudan sur un hôtel dans une ville près de la frontière éthiopienne, un caméraman tué",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/soudan/frappe-de-drones-au-soudan-sur-un-hotel-dans-une-ville-pres-de-la-frontiere-ethiopienne-un-cameraman-tue-ad6f26ae-04b6-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798686631,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Un hôtel de la ville de Gedaref, dans l’est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, laquelle a aussi tué un caméraman de la chaîne Al Jazeera, alors que Khartoum reproche à l’Éthiopie…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTc4NDEzZTY1ZDEyOWVkMTA2YjU3OWQ4MTkwMWYyYzI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=fe9a882584b43ca98158682659fd4d5470801afc3e019241087301df661c2544"
+      },
+      {
+       "title": "Soudan : une attaque de drones frappe Gedaref, un caméraman d'Al Jazeera tué",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
+       "at": 1798680487,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Un hôtel de Gedaref, dans l'est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, jeudi. La chaîne Al Jazeera rapporte qu'un de ses caméramans, Al-Tayeb Hassan, a été tué dans l'attaque.",
+       "img": "https://s.france24.com/media/display/08626748-81c2-11f0-91b2-005056a97e36/w:1024/p:16x9/000-72DU89J.jpg"
+      },
+      {
        "title": "Au Soudan, des archéologues détectives traquent les œuvres pillées",
        "media": "Libération",
        "url": "https://www.liberation.fr/culture/au-soudan-des-archeologues-detectives-traquent-les-oeuvres-pillees-20261230_JUS65C3XPFFZFO3CACMF7DGPEM/",
@@ -477,16 +512,6 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Pillé, saccagé, en partie détruit, le Musée national, gardien de trésors inestimables de l’histoire soudanaise, à Khartoum, est aussi une victime de la guerre civile. Sans moyens, une petite équipe spécialisée part en quête des…"
-      },
-      {
-       "title": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261229-soudan-la-ligue-arabe-condamne-%C3%A0-l-unanimit%C3%A9-l-agression-%C3%A9thiopienne",
-       "at": 1798587062,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Une session extraordinaire de la Ligue arabe s'est tenue ce mardi 29 décembre, sous la présidence de la Tunisie, pour discuter des récentes attaques dans l'est du Soudan, que Khartoum accuse les paramilitaires des Forces de…",
-       "img": "https://s.rfi.fr/media/display/09351166-07f1-11eb-a63f-005056bff430/w:1024/p:16x9/2019-12-31t100557z_79218404_rc2a6e9uxs95_rtrmadp_3_libya-security-arabs_0.jpg"
       },
       {
        "title": "Pourquoi la guerre au Soudan risque-t-elle d’embraser la Corne de l’Afrique ?",
@@ -499,33 +524,15 @@ const EDITION={
        "img": "https://focus.courrierinternational.com/2026/12/27/0/0/3800/2533/644/0/60/0/2021d35_ftp-1-j2obwpumvirm-afp-e3g46nq.jpg"
       },
       {
-       "title": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
-       "at": 1798524560,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Qualifiée d'\"État agresseur\" par Khartoum, l'Éthiopie est accusée de servir de base arrière aux paramilitaires des Forces de soutien rapide (FSR) pour frapper l'armée soudanaise. Le Conseil de sécurité de l'ONU, qui s'est réuni…",
-       "img": "https://s.france24.com/media/display/e94be21e-02dd-11f2-a509-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZE364-v1-MidRes-SudanEthiopiaConflict.jpg"
-      },
-      {
        "title": "Soudan : al-Burhan promet de vaincre prochainement les FSR au Kordofan, au Darfour et dans l'est",
        "media": "Anadolu Ajansı",
        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2RDSlROWk51WW8zT3BhVjZYVERDcElYdExVcjZvT2d5alRlMk5MVkxESE9PWDVidUtidTRDeFdjZmNPTUNDOHB6SHZLdll0ay14aDRFOVgyZWRLbk43ekFtcmZ3aFppN3JRWnF4VjVMNXdiSnF1RmM4V2tiNkc3aHcxUnNqMzBVZFJsNXZJaEZGQl8wXzN6dHhwcFZNei1WemlySnhreW9ua3MyLVZhLTRhU1libEhUcnZJT19mMl9qb0lqRmNDcXJTY0JwYl9m?oc=5",
        "at": 1798643539,
        "site": "aa.com.tr",
        "acc": 0
-      },
-      {
-       "title": "Soudan : le Royaume-Uni dénonce l'offensive des FSR lancée depuis le territoire éthiopien",
-       "media": "africaradio.com",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNalpOTU5tT2JvUW9uUzhxbjRYc09ocFA1MDdESFE5eGxEMTV4cW52SU95OUk0aTM0RFdXYW9xLTlMa19WOGV3ZWZXeFl4WDJSYUFGdzNsclpHTEh0MFBqWFBrVGZkY1ZQeU01dHdZR2pRUERzcFZHcHhNX0FfLXFVUnE1cGJLU0NPUlE4Q09aTFR0UGpWQXdzSmp5MG1VUlVnblhfNEhPdDY0akZmbm9BRHZVLTJvT05NM01SS1I4eHBtSDRmQ2tHNE5tTDg?oc=5",
-       "at": 1798637400,
-       "site": "africaradio.com",
-       "acc": 0
       }
      ],
-     "img": "https://s.rfi.fr/media/display/09351166-07f1-11eb-a63f-005056bff430/w:1024/p:16x9/2019-12-31t100557z_79218404_rc2a6e9uxs95_rtrmadp_3_libya-security-arabs_0.jpg",
+     "img": "https://s.rfi.fr/media/display/97afc228-94e9-11ee-995c-005056a97e36/w:1024/p:16x9/000_33YJ3GM.jpg",
      "credit": "RFI"
     },
     {
@@ -611,6 +618,15 @@ const EDITION={
      "reach": 11,
      "arts": [
       {
+       "title": "La tempête hivernale inonde le nord de la Californie et menace le Nouvel An",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/30/la-tempete-hivernale-inonde-le-nord-de-la-californie-et-menace-le-nouvel-an",
+       "at": 1798668841,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "Une puissante tempête hivernale a inondé des villes du nord de la Californie, bloqué des voitures, endommagé des commerces et entraîné des alertes à de nouvelles inondations et coulées de boue."
+      },
+      {
        "title": "États-Unis : de violentes tempêtes frappent la Californie de plein fouet",
        "media": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-%C3%A9tats-unis-de-violentes-temp%C3%AAtes-frappent-la-californie-de-plein-fouet",
@@ -657,14 +673,6 @@ const EDITION={
        "at": 1798614819,
        "site": "tf1info.fr",
        "acc": 1
-      },
-      {
-       "title": "Les images inhabituelles d’une Californie en pleine tempête et recouverte de neige, en raison du phénomène climatique El Niño",
-       "media": "Le Parisien",
-       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQR2lXbExjLUFYdC1TeHhhYmt1MktsS3hjdG8wTnc3LUxaY3NjRGVJSlVxSlRuQ3NrblpRUFNJTk1uZE93TzBqZEYxcWdRUW5YdEtxMEZJVVBoZ0k5ci0tSzkwR1JNRkl6MWdOQWpIblNjLVdQVnc0X0JicHQwWl9VVHRPbmRFdlJuWWpOQVQtcHQydmlIZnhBN3hzckNKT05rYlRCd2JyZGRrNkNmaGhnOEFlcDFBbW5NOVdPWjRsU1RNbE05bFdjN1Vtc1hxOW15bG01TW4wM3RyNnpnZi1KQWNOYkpaVFBwLUdyOTdOc2ZYMU51Y3hZczd6YjVqSmhHNTR5ZG9xTkwzVzZXNzdKaGFDazkyaDNBd3pPRVlMTmhDdFdtSldGb0ZzRHhMeWxHWTVDb0pTN2lfZXY4?oc=5",
-       "at": 1798588440,
-       "site": "leparisien.fr",
-       "acc": 2
       }
      ],
      "img": "https://s.france24.com/media/display/f6ab961c-045d-11f2-a9ef-59ec80bf33d0/w:1024/p:16x9/San-Francisco-inondations0.png",
@@ -834,6 +842,16 @@ const EDITION={
      "reach": 44,
      "arts": [
       {
+       "title": "IA : Anthropic a résisté à une cyberattaque, affirme son patron Dario Amodei, après le vol de code chez Google",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/secteur/high-tech/ia-anthropic-a-resiste-a-une-cyberattaque-affirme-son-patron-dario-amodei-apres-le-vol-de-code-chez-google-20261231",
+       "at": 1798676847,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Dario Amodei a toutefois reconnu la nécessité de renforcer sa sécurité informatique.",
+       "img": "https://i.f1g.fr/media/cms/1887x1258_crop/2026/12/31/c76d2c28dc6837be966c2c0de64f46e7f3a9c644da5d83ecbe09c15c7b23a174.jpg"
+      },
+      {
        "title": "Assemblée nationale, Monoprix, Google… « Avec l’IA, un piratage devient très rapide », alerte Pierre Lorcy, spécialiste en cybersécurité",
        "media": "L'Humanité",
        "url": "https://www.humanite.fr/social-et-economie/cyberattaque/assemblee-nationale-monoprix-google-avec-lia-un-piratage-devient-tres-rapide-alerte-pierre-lorcy-specialiste-en-cybersecurite",
@@ -881,20 +899,10 @@ const EDITION={
        "acc": 1,
        "desc": "Un pirate informatique a dérobé des secrets de fabrication de modèles d'intelligence artificielle de Google, dont Gemini, a révélé, mardi, le géant américain. Pour mener son attaque, il a exploité \"une vulnérabilité impliquant un…",
        "img": "https://s.france24.com/media/display/ee6a32d8-0426-11f2-b1be-59ec80bf33d0/w:1024/p:16x9/AP26350633032865.jpg"
-      },
-      {
-       "title": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
-       "at": 1798614255,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "L'intrus a accédé à \"des copies de code\" de deux modèles, baptisés Gemini 4 Hydrogen et Gemini 4 Carbon. La maison mère de Google a déclaré l'intrusion dans la catégorie boursière des incidents de cybersécurité \"importants\".",
-       "img": "https://www.franceinfo.fr/pictures/R7bvQ6VP-2TCzcSzdIvpWvXTSfg/0x311:6048x3713/432x243/filters:format(jpg)/2026/12/29/6b3439e26367d926519884.jpg"
       }
      ],
-     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p9-cyberattaque_JEU.jpg?w=1200",
-     "credit": "L'Humanité"
+     "img": "https://i.f1g.fr/media/cms/1887x1258_crop/2026/12/31/c76d2c28dc6837be966c2c0de64f46e7f3a9c644da5d83ecbe09c15c7b23a174.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Corée du Nord",
@@ -1056,6 +1064,26 @@ const EDITION={
      "reach": 55,
      "arts": [
       {
+       "title": "En Suisse, un an après le drame de Crans-Montana, des contrôles sécurité incendie renforcés",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261230-en-suisse-un-an-apr%C3%A8s-le-drame-de-crans-montana-des-contr%C3%B4les-s%C3%A9curit%C3%A9-incendie-renforc%C3%A9s",
+       "at": 1798672883,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Le réveillon est autant attendu que redouté à Crans-Montana, en Suisse. Un an après l'incendie du bar Le Constellation, impossible de ne pas penser aux 41 jeunes qui sont morts et aux 115 autres qui ont été blessés, très…",
+       "img": "https://s.rfi.fr/media/display/09a14b56-048e-11f2-8e6f-c96e65c7c051/w:1024/p:16x9/AP26358562293173.jpg"
+      },
+      {
+       "title": "\"J'ai l'impression qu'on minimise jusqu'au bout mes blessures\" : les victimes oubliées de Crans-Montana",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/j-ai-l-impression-qu-on-minimise-jusqu-au-bout-mes-blessures-les-victimes-oubliees-de-crans-montana_8350454.html#xtor=RSS-3-[lestitres]",
+       "at": 1798669008,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Un an après l’incendie du bar Le Constellation, à Crans-Montana, certaines victimes peinent encore à se reconstruire. Brûlée et toujours marquée physiquement et psychologiquement, Camille s’est vu refuser une aide d’urgence de 65…",
+       "img": "https://www.franceinfo.fr/pictures/8U-yfbaE5vczXjwA_DYVVAWJK4A/0x34:1318x775/432x243/filters:format(jpg)/2026/12/30/6b355c53ae12b298903063.jpg"
+      },
+      {
        "title": "Crans-Montana: où en est l'enquête un an après le drame ?",
        "media": "BFM",
        "url": "https://www.bfmtv.com/police-justice/video-crans-montana-ou-en-est-l-enquete-un-an-apres-le-drame_VN-202612300536.html",
@@ -1064,16 +1092,6 @@ const EDITION={
        "acc": 1,
        "desc": "Dans la nuit du 31 décembre au 1er janvier, cela fera un an qu’est survenue la tragédie de Crans-Montana, où 41 personnes sont décédées et 115 ont été blessées dans l’incendie du bar Le Constellation. Depuis Jacques Moretti, le…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mb572dDPpaG2CIItFGdzLEbOQ58=/0x0:1280x720/800x0/images/Crans-Montana-ou-en-est-l-enquete-un-an-apres-le-drame-2408896.jpg"
-      },
-      {
-       "title": "\"J'ai l'impression qu'on minimise jusqu'au bout mes blessures\" : les victimes oubliées de Crans-Montana",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/j-ai-l-impression-qu-on-minimise-jusqu-au-bout-mes-blessures-les-victimes-oubliees-de-crans-montana_8350454.html#xtor=RSS-3-[lestitres]",
-       "at": 1798659374,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Un an après l’incendie du bar Le Constellation, à Crans-Montana, certaines victimes peinent encore à se reconstruire. Brûlée et toujours marquée physiquement et psychologiquement, Camille s’est vu refuser une aide d’urgence de 65…",
-       "img": "https://www.franceinfo.fr/pictures/8U-yfbaE5vczXjwA_DYVVAWJK4A/0x34:1318x775/432x243/filters:format(jpg)/2026/12/30/6b355c53ae12b298903063.jpg"
       },
       {
        "title": "Incendie de Crans-Montana : un an après, comment les bars de nuit et discothèques de Bretagne se sont mis aux normes ?",
@@ -1104,19 +1122,10 @@ const EDITION={
        "acc": 2,
        "desc": "Incarcéré depuis août pour des violences présumées sur son épouse, Jacques Moretti fait également l'objet d'un mandat d'arrêt dans le cadre de l'enquête sur l'incendie de Crans-Montana. La justice suisse redouterait...",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b33c13b278f3c867d0deb3e/standard/image.jpg?v=1"
-      },
-      {
-       "title": "«Personne ne veut aller sur un lieu de malheur» : un an après l’incendie, la ville de Crans-Montana entre devoir de mémoire et envie de «tourner la page»",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/europe/personne-ne-veut-aller-sur-un-lieu-de-malheur-un-an-apres-lincendie-la-ville-de-crans-montana-entre-devoir-de-memoire-et-envie-de-tourner-la-page-20261230_BP4OEMKKEVGFJISYAJSQ6WPOC4/",
-       "at": 1798606800,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Dans la station de ski suisse, endeuillée par la mort de 41 personnes, la tragédie de la Saint-Sylvestre reste dans toutes les têtes. Les établissements, moins prisés qu’à leur habitude, veulent avancer, «mais sans jamais…"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mb572dDPpaG2CIItFGdzLEbOQ58=/0x0:1280x720/800x0/images/Crans-Montana-ou-en-est-l-enquete-un-an-apres-le-drame-2408896.jpg",
-     "credit": "BFM"
+     "img": "https://s.rfi.fr/media/display/09a14b56-048e-11f2-8e6f-c96e65c7c051/w:1024/p:16x9/AP26358562293173.jpg",
+     "credit": "RFI"
     }
    ]
   },
@@ -1214,6 +1223,15 @@ const EDITION={
      "reach": 51,
      "arts": [
       {
+       "title": "La tempête hivernale inonde le nord de la Californie et menace le Nouvel An",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/30/la-tempete-hivernale-inonde-le-nord-de-la-californie-et-menace-le-nouvel-an",
+       "at": 1798668841,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "Une puissante tempête hivernale a inondé des villes du nord de la Californie, bloqué des voitures, endommagé des commerces et entraîné des alertes à de nouvelles inondations et coulées de boue."
+      },
+      {
        "title": "La tempête Eric est \"à prendre au sérieux\", prévient Predict Services, la filiale \"risques\" de Météo-France",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-est-a-prendre-au-serieux-previent-predict-services-la-filiale-risques-de-meteo-france_8350514.html#xtor=RSS-3-[lestitres]",
@@ -1261,16 +1279,6 @@ const EDITION={
        "acc": 2,
        "desc": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude…",
        "img": "https://img.lemde.fr/2026/12/20/786/0/5264/2632/644/322/60/0/b2ef664_ftp-1-snbfmbov2ssv-2026-12-20t140645z-800051295-rc2obpa12px7-rtrmadp-3-europe-weather-france.JPG"
-      },
-      {
-       "title": "Tempête Eric et rafales jusqu’à 130 km/h sur les côtes : un début 2027 agité en perspective",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/meteo/des-rafales-jusqu-a-130-km-h-attendues-sur-les-cotes-francaises-faut-il-craindre-une-tempete-pour-inaugurer-2027-20261229",
-       "at": 1798647891,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le passage à la nouvelle année risque de s’accompagner de fortes pluies, de vents violents et d’abondantes chutes de neige en montagne.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/2da28283e154a78ff19cb9e3cebd9745722c7699c700c12b3943d524e1793ec4.JPG"
       }
      ],
      "img": "https://www.franceinfo.fr/pictures/E8Z7vrlYP8Yj1b_en0vycBfEedk/0x0:4739x2665/432x243/filters:format(jpg)/2026/12/30/6b356d22c3b57019483165.jpg",
@@ -1366,6 +1374,26 @@ const EDITION={
      "reach": 24,
      "arts": [
       {
+       "title": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
+       "at": 1798672478,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "L'attaque américaine à Cuba s’est invitée dans la campagne présidentielle française. Le candidat de La France insoumise, Jean-Luc Mélenchon, se retrouve attaqué à droite et au centre pour sa défense du régime cubain et le refus…",
+       "img": "https://s.rfi.fr/media/display/71acb380-04a1-11f2-b3f7-59ec80bf33d0/w:1024/p:16x9/AP26362740592811.jpg"
+      },
+      {
+       "title": "REPLAY. Présidentielle 2027 : le Conseil constitutionnel valide l'essentiel du budget de l'Etat pour 2027",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
+       "at": 1798667893,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Revivez dans ce replay les dernières informations de la campagne de la présidentielle 2027 de ce mercredi 30 décembre 2026 sur Ladepeche.fr.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b350ffd6c0a6024900a4940/standard/image.jpg?v=1"
+      },
+      {
        "title": "\"Je ne fixe pas de frontière\": Guillaume Kasbarian, soutien de David Lisnard, précise sa position sur un rapprochement avec Sarah Knafo",
        "media": "BFM",
        "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html",
@@ -1374,16 +1402,6 @@ const EDITION={
        "acc": 1,
        "desc": "Invité sur BFMTV ce mercredi 30 décembre, l'ancien ministre et soutien récent à David Lisnard a répété que le candidat Nouvelle Énergie ne souhaitait pas \"être associé ou travailler avec un groupe européen qui contient en son…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/J1CouK7NgpKWrs2Qg2DnA3eRwf4=/0x0:1920x1080/800x0/images/Guillaume-Kasbarian-sur-le-plateau-de-BFMTV-ce-mercredi-30-decembre-2026-2408881.jpg"
-      },
-      {
-       "title": "DIRECT. Présidentielle 2027 : le Conseil constitutionnel valide l'essentiel du budget de l'Etat pour 2027",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
-       "at": 1798663388,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce mercredi 30 décembre 2026 sur Ladepeche.fr.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b350ffd6c0a6024900a4940/standard/image.jpg?v=1"
       },
       {
        "title": "François Hollande en Marty McFly et dans « La Flamme » : on décrypte ses vidéos de Noël avec une spécialiste",
@@ -1414,20 +1432,10 @@ const EDITION={
        "acc": 1,
        "desc": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature.",
        "img": "https://s.france24.com/media/display/bd0be5d6-0441-11f2-bd7a-dda51d11c6f2/w:1024/p:16x9/FR-20261230-110734-110841-CS.jpg"
-      },
-      {
-       "title": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
-       "at": 1798628400,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une…",
-       "img": "https://img.lemde.fr/2026/12/11/163/0/4724/2362/644/322/60/0/50fb0ef_upload-1-lvejnidb4zvo-mmagnin-lheure-de-verite-david-lisnard-2.jpg"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/J1CouK7NgpKWrs2Qg2DnA3eRwf4=/0x0:1920x1080/800x0/images/Guillaume-Kasbarian-sur-le-plateau-de-BFMTV-ce-mercredi-30-decembre-2026-2408881.jpg",
-     "credit": "BFM"
+     "img": "https://s.rfi.fr/media/display/71acb380-04a1-11f2-b3f7-59ec80bf33d0/w:1024/p:16x9/AP26362740592811.jpg",
+     "credit": "RFI"
     },
     {
      "label": "Virus de l'hiver",
@@ -1735,6 +1743,16 @@ const EDITION={
      "reach": 49,
      "arts": [
       {
+       "title": "\"S'il se prend un nouveau téléphone, c'est là que sera la faille\": David Desclos, ancien détenu devenu comédien, réagit à l'affaire du narcotrafiquant libéré en raison d'une erreur judiciaire",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/video-s-il-se-prend-un-nouveau-telephone-c-est-la-que-sera-la-faille-david-desclos-ancien-detenu-devenu-comedien-reagit-a-l-affaire-du-narcotrafiquant-libere-en-raison-d-une-erreur-judiciaire_VN-202612300542.html",
+       "at": 1798668667,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Le narcotrafiquant Mouez Kattoursi, libéré de prison à la faveur d'une erreur, et assigné à résidence dans l'attente de son procès en appel, s'est volatilisé depuis le 24 décembre. Un mandat d'arrêt a été émis à son encontre.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZUhxsB4FApaHazAFLAchjesQsBo=/0x0:1280x720/800x0/images/S-il-se-prend-un-nouveau-telephone-c-est-la-que-sera-la-faille-David-Desclos-ancien-detenu-devenu-comedien-reagit-a-l-affaire-du-narcotrafiquant-libere-en-raison-d-une-erreur-judiciaire-2408900.jpg"
+      },
+      {
        "title": "Narcotrafiquant libéré par erreur : le ministère de la Justice juge les faits «incompréhensibles»",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/faits-divers/narcotrafiquant-libere-par-erreur-le-ministere-de-la-justice-juge-les-faits-incomprehensibles-20261230",
@@ -1753,16 +1771,6 @@ const EDITION={
        "acc": 1,
        "desc": "Narcotrafiquant présumé, il était détenu dans le quartier de lutte contre la criminalité organisée de la prison de Condé-sur-Sarthe. Il est introuvable depuis le 25 décembre.",
        "img": "https://focus.huffingtonpost.fr/2026/06/11/65/0/5134/2887/0/0/60/0/d34268d_upload-1-t7zrj2npaxjg-afp-20260610-b6kq74v-v1-highres-francepoliticsgovernmentcabinet.jpg"
-      },
-      {
-       "title": "Des \"faits incompréhensibles\": après la fuite du narcotrafiquant Mouez Kattoursi, Gérald Darmanin veut déterminer les causes de ce \"dysfonctionnement\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/des-faits-incomprehensibles-apres-la-fuite-du-narcotrafiquant-mouez-kattoursi-gerald-darmanin-veut-determiner-les-causes-de-ce-dysfonctionnement_AN-202612300401.html",
-       "at": 1798648617,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Dans un communiqué, le garde des Sceaux a dénoncé la remise en liberté de Mouez Kattoursi à la suite \"d'une erreur au sein de la cour d'appel\". Gérald Darmanin annonce une \"inspection pour déterminer toutes les causes et…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mkcHJuzOwrA0gOWqglU9oMnEVFI=/0x40:768x472/800x0/images/Gerald-Darmanin-lors-de-la-presentation-du-projet-d-Edouard-Philippe-le-18-novembre-2026-a-Paris-2391939.jpg"
       },
       {
        "title": "\"C'était inévitable\" : pourquoi des policiers redoutaient la cavale de Mouez Kattoursi après sa remise en liberté surveillée",
@@ -1794,8 +1802,8 @@ const EDITION={
        "img": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg"
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/c0778e81bb3325432d5ab7dfb2088ce18b46ae86c514d4d3da9ea4bf66404150.JPG",
-     "credit": "Le Figaro"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZUhxsB4FApaHazAFLAchjesQsBo=/0x0:1280x720/800x0/images/S-il-se-prend-un-nouveau-telephone-c-est-la-que-sera-la-faille-David-Desclos-ancien-detenu-devenu-comedien-reagit-a-l-affaire-du-narcotrafiquant-libere-en-raison-d-une-erreur-judiciaire-2408900.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Fusillade à Cannes",
