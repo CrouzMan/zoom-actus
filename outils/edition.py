@@ -92,3 +92,16 @@ PHOTO={
 "Stockage de CO2":(r"\bco2|co₂","Comminges"),
 "Carambolage sur l'A64":(r"carambolage.*a64|a64.*carambolage","Autoroute A64 (France)|Lahontan"),
 "Prisons surpeuplées":(r"surpopulation carcérale|91[ .\u00a0\u202f]?606","Prison en France|Maison d'arrêt")}
+# Résumé audio : un paragraphe par information, nombres en toutes lettres
+AUDIO=[
+"Bonsoir. Voici l'essentiel de l'actualité, ce jeudi trente et un décembre.",
+"À l'international d'abord. En Ukraine, un enfant a été tué à Kharkiv par des drones russes, en pleine trêve du Nouvel An. Kiev et Moscou s'accusent de violer ce cessez-le-feu de quarante-huit heures. Il semble toutefois globalement respecté.",
+"L'Iran se dit prêt à une reprise de la guerre. Donald Trump a réuni ses conseillers en Floride pour examiner de nouvelles frappes. Selon la presse américaine, aucune décision n'aurait encore été prise.",
+"À Cuba, l'opposant Manuel Cuesta est sorti de cellule après cinquante-sept heures. Il avait été arrêté à la suite des frappes américaines sur La Havane. Il reste assigné à résidence, et d'autres opposants sont toujours détenus au secret.",
+"En France, la tempête Éric arrive. Soixante-trois départements passent en vigilance orange vendredi. Le vent pourrait atteindre cent trente kilomètres heure entre la Bretagne et le Cotentin, et de nombreux trains sont supprimés.",
+"Sur l'autoroute A soixante-quatre, un double carambolage a fait une trentaine de blessés, dans les Pyrénées-Atlantiques. La gendarmerie met en cause la météo. Le nombre de blessés graves varie selon les médias.",
+"Quatre cyberattaques contre l'État pourraient avoir le même auteur. Elles ont visé l'Assemblée nationale, Parcoursup, le cadastre et le site des titres d'identité. Le parquet de Paris les réunit dans une seule enquête.",
+"À Toulouse maintenant. Les lignes A et B du métro circulent toute la nuit pour le Nouvel An. La préfecture interdit les manifestations non déclarées dans le centre-ville jusqu'à dimanche.",
+"La neige tombe dès mille mètres dans les Pyrénées. La circulation devient difficile, notamment vers l'Andorre, à quelques heures du réveillon.",
+"Enfin, dans le quartier de la Reynerie, une voiture occupée par deux personnes a été visée par des tirs, dans la nuit de mercredi à jeudi. Les deux tireurs se sont enfuis à moto.",
+"C'était l'essentiel de l'actualité. Bonne soirée, et bon réveillon."]

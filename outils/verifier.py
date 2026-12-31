@@ -3,6 +3,7 @@ import json,os,re,sys,time
 O=os.path.dirname(os.path.abspath(__file__));R=os.path.join(O,"..");sys.path.insert(0,O)
 from edition import E,DATE,PHOTO
 from fils import pareil
+from audio import TEXTES,ID
 P=[];scenes=set(re.findall(r"(\w+):",open(os.path.join(R,"scenes.js"),encoding="utf-8").read()))
 if not 0<=time.time()-DATE<5400: P.append("DATE doit être l'heure actuelle (secondes Unix)")
 for o,a,b in(("I",12,15),("F",12,15),("T",6,15)):
@@ -22,6 +23,12 @@ for e in E:
     if nom in PHOTO:
         try: re.compile(PHOTO[nom][0])
         except re.error as z: x(1,f"motif PHOTO invalide : {z}")
+# Résumé audio
+t=" ".join(TEXTES);m=len(t.split())
+if not 8<=len(TEXTES)<=13: P.append(f"AUDIO : {len(TEXTES)} paragraphes, attendu 8 à 13")
+if not 230<=m<=330: P.append(f"AUDIO : {m} mots, attendu 230 à 330 (environ 2 minutes)")
+if any(len(x.split())>55 for x in TEXTES): P.append("AUDIO : un paragraphe dépasse 55 mots")
+if re.search(r"[\d*%€$°<>/()«»\u2013\u2014]",t): P.append("AUDIO : ni chiffre, ni symbole, ni guillemets, ni parenthèses, tout s'écrit en toutes lettres")
 # Dossiers des sujets suivis
 lit=lambda f:json.load(open(os.path.join(R,f),encoding="utf-8"))
 S=lit("suivis.json")["sujets"];DO=lit("outils/dossiers.json")
@@ -49,6 +56,7 @@ for k,d in DO.items():
         except re.error as z: y(1,f"motif invalide : {z}")
 s=open(os.path.join(R,"data.js"),encoding="utf-8").read();D=json.loads(s[s.index("{"):s.rindex("}")+1])
 if D["at"]!=DATE: P.append("data.js n'est pas à jour : relancer outils/construire.py")
+if D.get("audio",{}).get("id")!=ID: P.append("AUDIO modifié : relancer outils/construire.py")
 for h in(h for t in D["tabs"] for h in t["themes"]):
     if not h["arts"]: P.append(f"{h['label']} : aucun article, revoir la requête ou le motif PHOTO")
 for k in S:

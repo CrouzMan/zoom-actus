@@ -1,6 +1,6 @@
 # Feuille de route de Zoom Actus
 
-Version actuelle : v2.3 (31 décembre 2026).
+Version actuelle : v2.4 (31 décembre 2026).
 
 ## Actus
 - [ ] Éditions des jours précédents
@@ -29,6 +29,7 @@ Version actuelle : v2.3 (31 décembre 2026).
 - Réglage « animations réduites » (l'application suit déjà celui de l'iPhone)
 
 ## Déjà fait
+- v2.4 : résumé audio de l’édition, listes courtes, sommaire des dossiers, pluie dans l’heure, réglages avancés repliés, plein écran corrigé
 - v2.3 : dossier refait (chiffres clés, comprendre, qui dit quoi), doublons retirés, résumés plus complets
 - v2.2.2 : en plein écran, les articles s’ouvrent dans le vrai Safari (au choix)
 - v2.2 : sujets « À suivre » avec dossier tenu par Claude (fil, angles, à surveiller, sujets voisins), « Depuis ta dernière lecture », sujets déjà lus en bas, « Tu es à jour », rappel des jours précédents, vigilance Météo-France

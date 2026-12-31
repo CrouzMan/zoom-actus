@@ -67,10 +67,18 @@ async function load(model){
 const arr=(a,c='')=>`<svg class="${c}" width="13" height="13" viewBox="0 0 12 12" style="transform:rotate(${a+180}deg)" aria-hidden="true"><path fill="currentColor" d="m6 0 4 11-4-2.500L2 11z"/></svg>`;
 const CARD=a=>['nord','nord-est','est','sud-est','sud','sud-ouest','ouest','nord-ouest'][Math.round(a/45)%8];
 const credit=W=>`<p class="note">Données <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> (CC BY 4.0), vigilance Météo-France relayée par <a href="https://meteoalarm.org/" target="_blank" rel="noopener noreferrer">MeteoAlarm</a>, modèle : ${MODELS.find(m=>m[0]===W.model)[1]}. Mise à jour à ${new Date(W.at).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}.</p>`;
-function home(W){
+// Pluie dans l'heure : prévision d'Open-Meteo par quart d'heure, chaque valeur couvre les quinze minutes qui précèdent
+async function averses(){const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=43.6045&longitude=1.444&timezone=Europe%2FParis&minutely_15=precipitation,snowfall&forecast_minutely_15=10');if(!r.ok)throw 0;return(await r.json()).minutely_15}
+function dansLHeure(p){
+ if(!p?.time)return'';const ms=t=>Date.parse(t+'Z'),n=ms(now().slice(0,19)),L=p.time.map((t,i)=>({de:ms(t)-9e5,a:ms(t),mm:p.precipitation[i],ne:p.snowfall?.[i]>0})).filter(x=>x.a>n&&x.mm!=null);if(L.length<4)return'';
+ const h=t=>{const d=new Date(t),m=d.getUTCMinutes();return`${d.getUTCHours()} h${m?' '+String(m).padStart(2,'0'):''}`},w=L.findIndex(x=>x.mm>=.1),nom=x=>x.ne?'Neige':'Pluie';
+ if(w<0||L[w].de-n>36e5)return'Pas de pluie prévue dans l’heure';
+ if(w>0)return`${nom(L[w])} prévue vers ${h(L[w].de)}`;
+ const s=L.findIndex(x=>x.mm<.1);return`${nom(L[0])} probable en ce moment, ${s>0?'accalmie vers '+h(L[s].de):'sans accalmie dans les deux heures'}`}
+function home(W,p15){const av=dansLHeure(p15);
  const d=W.days[0],c=W.cur,all=W.days,lo=Math.min(...all.map(x=>x.min)),hi=Math.max(...all.map(x=>x.max)),sp=hi-lo||1;
  const nx=[...d.h,...(all[1]?.h||[])].filter(h=>h.t.slice(0,13)>=now().slice(0,13)).filter((_,i)=>i%2===0).slice(0,6);
- return`<div class="wtop">${icon(c.kind,'xl')}<div><b class="tp">${deg(c.temp)}</b><p>${TXT[c.kind]}</p><p class="lo">Ressenti ${deg(c.app)}</p></div></div><p class="sum">${d.say}</p><div id="vigi"></div>
+ return`<div class="wtop">${icon(c.kind,'xl')}<div><b class="tp">${deg(c.temp)}</b><p>${TXT[c.kind]}</p><p class="lo">Ressenti ${deg(c.app)}</p></div></div>${av?`<p class="averse${av[1]==='a'?' sec':''}">${PIC.pluie}${av}</p>`:''}<p class="sum">${d.say}</p><div id="vigi"></div>
  <h3 id="dj"><span>Aujourd’hui : <em>${['dim.','lun.','mar.','merc.','jeu.','vend.','sam.'][new Date(d.date+'T12:00Z').getUTCDay()]} ${jour(d.date,{day:'numeric',month:'long',year:'numeric'})}</em></span></h3><button class="wcard" data-day="0"><span class="wh">${nx.map((h,i)=>`<span><small>${i?hh(h.t):'Maint.'}</small>${icon(kind(h))}<b>${deg(h.temp)}</b><small class="pr">${h.prob>=10?nb(h.prob)+' %':''}</small></span>`).join('')}</span><span class="wmore"><span>Max ${deg(d.max)}, min ${deg(d.min)}</span><span>Heure par heure ›</span></span></button>
  <h3>Précipitations</h3><div id="carte"></div>
  <h3>Les ${all.length-1} jours à venir</h3><div class="card">${all.slice(1).map(x=>`<button class="wd" data-day="${x.i}"><b>${x.court}</b>${icon(x.kind)}<small class="pr">${x.prob>=15?nb(x.prob)+' %':''}</small><span class="mn">${deg(x.min)}</span><i class="bar"><i style="left:${(x.min-lo)/sp*100}%;right:${(hi-x.max)/sp*100}%"></i></i><span class="mx">${deg(x.max)}</span></button>`).join('')}</div>
@@ -121,4 +129,4 @@ function bas(W,i){
  return`<h3>Heure par heure</h3><div class="card">${(i?d.h:d.left).map(h=>`<div class="wr"><b>${hh(h.t)}</b>${icon(kind(h))}<b class="tt">${deg(h.temp)}</b><small class="pr">${h.mm>=.1?nb(h.mm,1)+' mm':h.prob>=10?nb(h.prob)+' %':''}</small><small class="wn">${arr(h.dir||0)} ${nb(h.wind)} km/h</small></div>`).join('')}</div>
  ${d.own?'':'<p class="note">Le modèle choisi ne va pas aussi loin : cette journée vient du mode automatique.</p>'}${i>7?'<p class="note">Prévision à plus d’une semaine : c’est une tendance.</p>':''}
  ${n?`<button class="next" data-next><span class="nb">${icon(n.kind)}</span><span class="nt"><small>Jour suivant</small><b>${n.long}</b><span>${TXT[n.kind]}, ${deg(n.min)} à ${deg(n.max)}</span></span><span class="ng"><i>‹ Précédent</i><i>Suivant ›</i></span></button>`:''}${credit(W)}`}
-return{MODELS,icon,TXT,build,load,home,haut,bas,frise,deg,ciel,pleine,lune}})();
+return{MODELS,icon,TXT,build,load,home,averses,haut,bas,frise,deg,ciel,pleine,lune}})();
