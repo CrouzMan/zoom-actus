@@ -1,6 +1,95 @@
 {
-"date": 1798695232,
+"date": 1798695470,
 "articles": [
+{
+"titre": "Russie-Ukraine : une trêve négociée par Washington entre en vigueur pour le Nouvel An",
+"media": "Euronews",
+"zone": "I",
+"date": 1798695443,
+"lien": "https://fr.euronews.com/2026/12/31/russie-ukraine-une-treve-negociee-par-washington-entre-en-vigueur-pour-le-nouvel-an",
+"google": false,
+"desc": "La trêve temporaire doit durer jusqu'au 1er janvier et s'applique à tous les types d'armes, sur l'ensemble du territoire ukrainien ainsi que dans les eaux de la mer Noire, selon les autorités militaires."
+},
+{
+"titre": "Guerre en Iran: Donald Trump envisage une nouvelle salve de frappes, selon des médias américains",
+"media": "BFM",
+"zone": "",
+"date": 1798695254,
+"lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump/guerre-en-iran-donald-trump-envisage-une-nouvelle-salve-de-frappes-selon-des-medias-americains_AD-202612310050.html",
+"google": false,
+"desc": "Le président américain envisagerait de frapper à nouveau l'Iran, une semaine après avoir dit qu'il n'avait pas l'intention de reprendre, dans l'immédiat, la guerre contre Téhéran face au nouveau Premier ministre israélien.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cPpmYM7lmPk2nEKY5l3ChmimL10=/0x106:2048x1258/800x0/images/Un-explosion-a-Teheran-en-Iran-le-7-mars-2026-2248501.jpg"
+},
+{
+"titre": "Turquie : au moins 23 morts et plus de 25 blessés dans un accident d'autocar",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798695158,
+"lien": "https://www.lefigaro.fr/international/turquie-au-moins-23-morts-et-plus-de-25-blesses-dans-un-accident-d-autocar-20261231",
+"google": false,
+"desc": "Un autocar s’est renversé dans un fossé sur une autoroute dans le nord-est de la Turquie, à quelques heures de route de la Géorgie, faisant 23 morts et 25 blessés, a déclaré jeudi le ministre de l’Intérieur.",
+"img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/05938791e1a8ab6f3d14cad57980370686a459c208966e9f2b93465a08514b32.jpg"
+},
+{
+"titre": "Derniers vœux aux Français d’Emmanuel Macron : comment réussir sa sortie... sans faire ses adieux ?",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798695069,
+"lien": "https://www.ladepeche.fr/2026/12/31/derniers-voeux-aux-francais-demmanuel-macron-comment-reussir-sa-sortie-sans-faire-ses-adieux-13724201.php",
+"google": false,
+"desc": "Au crépuscule de son second quinquennat, Emmanuel Macron prononce ce soir ses derniers vœux aux Français. Entre la défense de son bilan, les ultimes chantiers de son mandat et la tentation d’un retour à l’Élysée, le...",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b33e1c54cafbb0d97028f30/standard/image.png?v=1"
+},
+{
+"titre": "\"Je pensais que ces gens essayaient de pirater mon cerveau\" : il saccage un kebab, frappe le gérant à la tête avec une barre de fer et plaide l’irresponsabilité pénale",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798695067,
+"lien": "https://www.ladepeche.fr/2026/12/31/je-pensais-que-ces-gens-essayaient-de-pirater-mon-cerveau-il-saccage-un-kebab-frappe-le-gerant-a-la-tete-avec-une-barre-de-fer-et-plaide-13705030.php",
+"google": false,
+"desc": "Face aux magistrats du tribunal de Foix, ce vendredi 18 décembre, le prévenu invoque une \"décompensation psychotique\" pour expliquer pourquoi il a frappé un restaurateur de Saint-Girons à coups de barre de fer. Une...",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b27ba4993b5d5ece70d68f3/standard/image.jpg?v=1"
+},
+{
+"titre": "Réveillon du Nouvel An : l’alerte de la Prévention routière sur l’alcool au volant",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798695066,
+"lien": "https://www.ladepeche.fr/2026/12/31/reveillon-du-nouvel-an-lalerte-de-la-prevention-routiere-sur-lalcool-au-volant-13725410.php",
+"google": false,
+"desc": "Moins de sorties, moins de déplacements et une consommation d’alcool en légère baisse : dans un contexte économique contraint, les Français prévoient un réveillon du Nouvel An plus sage. Mais le baromètre annuel de...",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b35194c2e89e25dad025252/standard/image.jpg?v=1"
+},
+{
+"titre": "Cyberattaques : face à une vague sans précédent qui a touché jusqu'à l'Assemblée nationale, Lecornu veut que la France durcisse sa cyberdéfense",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798695065,
+"lien": "https://www.ladepeche.fr/2026/12/31/cyberattaques-face-a-une-vague-sans-precedent-qui-a-touche-jusqua-lassemblee-nationale-lecornu-veut-que-la-france-durcisse-sa-cyberdefense-13725398.php",
+"google": false,
+"desc": "Après le piratage du cadastre et du site de l’Assemblée nationale, Sébastien Lecornu veut accélérer la sécurisation des systèmes informatiques de l’État. Face à des attaques désormais industrialisées par...",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b351723034e47e88f094b90/standard/image.jpg?v=1"
+},
+{
+"titre": "DECRYPTAGE. Terrorisme et ingérences étrangères : comment la France maintient son niveau d'alerte face aux menaces extérieures",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798695064,
+"lien": "https://www.ladepeche.fr/2026/12/31/decryptage-terrorisme-et-ingerences-etrangeres-comment-la-france-maintient-son-niveau-dalerte-face-aux-menaces-exterieures-13725404.php",
+"google": false,
+"desc": "Le Premier ministre a décidé de maintenir les niveaux d’alerte des plans Vigipirate et de défense et de sécurité nationale pour le premier semestre 2027. La sécurisation des élections, la protection des...",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b3518865ae0d94f0903fc71/standard/image.jpg?v=1"
+},
+{
+"titre": "DECRYPTAGE. Derniers vœux d'Emmanuel Macron : après son ultime discours du 31 décembre aux Français, que va faire le Président de ses derniers mois à l'Élysée ?",
+"media": "La Dépêche",
+"zone": "",
+"date": 1798695062,
+"lien": "https://www.ladepeche.fr/2026/12/31/decryptage-derniers-voeux-demmanuel-macron-apres-son-ultime-discours-du-31-decembre-aux-francais-que-va-faire-le-president-de-ses-derniers-mois-a-13723794.php",
+"google": false,
+"desc": "Emmanuel Macron va s'adresser une dernière fois aux Français pour la nouvelle année avant d'entamer son ultime trimestre de mandat présidentiel avec plusieurs projets ambitieux. Le 18 janvier, il présidera son dernier...",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b3395262337fc6eed0aa69e/standard/image.jpg?v=1"
+},
 {
 "titre": "Incendie du Nouvel an à Crans-Montana : mousse insonorisante, bougies, issue de secours… Tout ce que l’enquête a révélé au fil de l’année",
 "media": "Ouest-France",
@@ -10,6 +99,16 @@
 "google": false,
 "desc": "Il y a un an, le Constellation, bar très prisé de la station suisse de Crans-Montana, était ravagé le soir de la Saint-Sylvestre. Quarante-et-une personnes ont péri dans ce drame et 115 autres ont été blessées. Des investigations d’ampleur sont menées depuis, notamment pour déterminer les causes de l’incendie et les responsabilités. On fait le point sur l’enquête.",
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2Y2MjQwODE2ZDNlMzczZjc5ZmQ5Y2U4ZjM1NWMyY2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=14c118955a7157c5b389a513fce4503f98f610782d2070564c95b495d951f0a0"
+},
+{
+"titre": "Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
+"media": "franceinfo",
+"zone": "I",
+"date": 1798694985,
+"lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D",
+"google": false,
+"desc": "Moscou a annoncé la tenue de ces nouvelles discussions à la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine qui a duré une quarantaine de minutes.",
+"img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
 },
 {
 "titre": "L'ÉDITO ÉCO - Un décret du 28 décembre permet aux impôts de transmettre à l'URSSAF les données des vendeurs actifs sur des plateformes de seconde main",
@@ -40,16 +139,6 @@
 "google": false,
 "desc": "L'année 2027 va débuter par une tempête sur une grande partie de la France avec des rafales jusqu'à 140 km/h sur les côtes, 100 km/h dans les terres. En Bretagne, la commune de Perros-Guirec se prépare à l'arrivée de cette tempête.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-OsXuIMCGsMdYuswS-ezKO1_mJU=/0x0:1280x720/800x0/images/Tempete-Eric-des-rafales-de-vent-jusqu-a-130-km-h-attendues-en-Bretagne-2408938.jpg"
-},
-{
-"titre": "Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
-"media": "franceinfo",
-"zone": "I",
-"date": 1798694810,
-"lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D",
-"google": false,
-"desc": "Moscou a annoncé la tenue de ces nouvelles discussions à la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine qui a duré une quarantaine de minutes.",
-"img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
 },
 {
 "titre": "Tempête Éric: six départements placés en vigilance orange vent et pluie-inondation ce vendredi",
@@ -885,16 +974,16 @@
 "Le Monde.fr"
 ],
 [
-"Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
-"France 24"
+"Guerre en Ukraine. Début de la deuxième trêve, frappes dans les deux camps juste avant le cessez-le-feu… Le point sur la nuit",
+"Ouest-France"
 ],
 [
 "Plus de 50 missiles, 350 drones d'attaque... Après une vaste attaque en Ukraine, Volodymyr Zelensky redoute d'autres offensives russes avant la trêve de Nouvel An",
 "BFM"
 ],
 [
-"Guerre en Ukraine. Début de la deuxième trêve, frappes dans les deux camps juste avant le cessez-le-feu… Le point sur la nuit",
-"Ouest-France"
+"Ukraine: les frappes russes provoquent des coupures de courant / République du Congo: deux opposants libérés / Venezuela: des habitants à la rue six mois après le séisme...",
+"Le français facile avec RFI"
 ]
 ]
 },
@@ -4944,6 +5033,32 @@
 "img": "https://img.lemde.fr/2026/12/23/1845/0/4480/2240/644/322/60/0/057f5e6_upload-1-iiiyq6lphfx1-261218jbalague-lemonde-herve-002.jpg"
 },
 {
+"titre": "Effondrement d’un immeuble en Allemagne : mandat d’arrêt contre le résident suspect",
+"media": "Sud Ouest",
+"zone": "I",
+"date": 1798650007,
+"lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV2JjMWozd3JSNTFPTzktSVROTHdoS01LY05rMmJ5Vl83QmU0UGRNU3FTS1dPRXRaRlVtTjlzRDRiQ0FYaWgyLWs5UEVNZ1pxeDhta3FsVE1GdzJuR0ZrWW1zRVJrWExkN0hKUkVmajIzWjRnR01STlhKdGRSeVJ3M3ZQR3kwaEo3UE5HVWFZZjBqc2RrcWk5aVZob0hyamFWbE1Pamo0eGJLRFhBRUtwUW1GZm5jdXhBNjRKZndhLTNhcXVaVnpyZUo5RQ?oc=5",
+"google": true,
+"groupe": [
+[
+"Le bilan de l'effondrement d'un immeuble en Allemagne passe à huit morts, un mandat d'arrêt émis contre un résident",
+"BFM"
+],
+[
+"Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant",
+"Le Monde.fr"
+],
+[
+"L'effondrement d'un immeuble en Allemagne a fait huit morts",
+"franceinfo"
+],
+[
+"Explosion mortelle d’un immeuble en Allemagne : un suspect identifié",
+"Le Figaro"
+]
+]
+},
+{
 "titre": "Un apéro avec Anna Roy, sage-femme : « Une chose dont je suis fière, c’est d’avoir contribué à faire reconnaître ma profession à sa juste valeur »",
 "media": "Le Monde.fr",
 "zone": "F",
@@ -7494,6 +7609,32 @@
 "img": "https://www.franceinfo.fr/pictures/h9lvb7gOHzSL-MEPwX-jiqG-zpw/0x59:745x478/432x243/filters:format(jpg)/2026/12/30/6b350cb1db8a3038872327.png"
 },
 {
+"titre": "Des iPhone piratés en France : un malware menace vos mots de passe",
+"media": "Cyberattaque.org",
+"zone": "",
+"date": 1798642402,
+"lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQejhZUlBnOGY2NU5DbzQ0cVg4MjRuWTRPdDl2TG52Rzc0dXR1b0FzR29XX2dsbEFNZThUbWNyVXAwRlVpRkZvYUstRFBlQzV5dGpGZkM5Ul9kSzRNTDFNT0ZZbDZiVEwxLTU2T3pjNUs5U0RPVWE1aGhqM29KSUJSXzBXVUJ3Rkh1M3ZucWpUcmFod2xpS3BYWWNVU3ctLVVVNjBpdVNHSjYtUFMxUkdLYUt2NzRIdw?oc=5",
+"google": true,
+"groupe": [
+[
+"Des milliers d’iPhone piratés avec des logos de marques",
+"iPhoneAddict.fr"
+],
+[
+"Sur les iPhone piratés, P7 cherche les portefeuilles de cryptomonnaies",
+"Économie Matin"
+],
+[
+"Les propriétaires d’iPhone pris pour cible : des pirates tentent de voler leurs données bancaires en passant par des sites Internet populaires",
+"La Crème Du Gaming"
+],
+[
+"Des milliers d'iPhone piratés dans plus de 90 pays, dont la France : les mots de passe dans le viseur",
+"FrenchBreaches"
+]
+]
+},
+{
 "titre": "Guerre en Ukraine : après un échange avec Poutine, Trump dit avoir «fortement l’impression» qu’il veut «la paix»",
 "media": "Le Figaro",
 "zone": "",
@@ -8390,12 +8531,12 @@
 "Nice-Matin"
 ],
 [
-"Cyberattaque à l'Assemblée nationale : noms, e-mails et téléphones de visiteurs seraient en vente",
-"Selectra"
+"Cybersécurité. Le site des impôts inaccessible, les services en ligne à l'arrêt",
+"Le Dauphiné Libéré"
 ],
 [
-"« Trop facile » : l’Assemblée nationale piratée en quelques minutes",
-"Mediapart"
+"Cyberattaque à l'Assemblée nationale : noms, e-mails et téléphones de visiteurs seraient en vente",
+"Selectra"
 ]
 ]
 },
@@ -12327,6 +12468,32 @@
 "img": "https://s.france24.com/media/display/c32c6906-043a-11f2-b396-59ec80bf33d0/w:1024/p:16x9/AP26364303778597.jpg"
 },
 {
+"titre": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
+"media": "France 24",
+"zone": "I",
+"date": 1798626784,
+"lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMmNJS2otbUhmZ0RfS1dwcXhQTTR4RFJSalZmYk1QRkxCT0FaYUlsSENDb096MFVGNzVCSldLOHR5cFZnMnRZVGVkX3ZTemEwSjV3Rl8wYTd5dk5WSGZMSHplU3o4Q0pLd1dKa2pLTHlDQjhHQkVkVlVMbTBLUTFFd0xGTmwyejVvdE1UTi16RVNqXzZ6RklyMnlnNHUtbkdJS1g1cmtQd09xWTk4Y1duNVp4R0xaQkFZcEZqUmVFRE5zb3R3NUhLYURWMl81ZXc5WHN5di1DOA?oc=5",
+"google": true,
+"groupe": [
+[
+"Turquie : les systèmes russes de défense aérienne S-400 ont quitté le pays",
+"Le Figaro"
+],
+[
+"Pourquoi l'abandon des systèmes antimissiles russes par la Turquie ouvre la voie aux F-35 américains",
+"Les Echos"
+],
+[
+"Comment la cession par la Turquie de ses systèmes de défense russes S-400 pourrait redéfinir ses relations ave",
+"Boursorama"
+],
+[
+"La Turquie enlève ses systèmes russes de défense pour plaire à Washington",
+"20 Minutes"
+]
+]
+},
+{
 "titre": "Assurance : une nouvelle garantie contre les émeutes entre en vigueur au 1er janvier, certaines compagnies comme la Macif envisagent d'augmenter les cotisations",
 "media": "La Dépêche",
 "zone": "",
@@ -13484,7 +13651,7 @@
 ],
 [
 "En Espagne, le chef de la droite, Alberto Nuñez Feijoo, chargé de former un gouvernement",
-"Franceinfo"
+"franceinfo"
 ],
 [
 "En Espagne, l’entrée de l’extrême droite dans le gouvernement toujours en suspens",
@@ -14770,16 +14937,16 @@
 "google": true,
 "groupe": [
 [
+"Météo du Nouvel An : la tempête Eric traverse le pays",
+"meteo france"
+],
+[
 "Auvergne-Rhône-Alpes : deux départements en vigilance vent violent",
 "Radio SCOOP"
 ],
 [
 "Météo aujourd'hui : la pluie arrive, et ce n'est que le début",
 "La Chaîne Météo"
-],
-[
-"« Évitez les promenades en forêt et sur le littoral » : le Finistère placé en vigilance jaune pour vent violent et orages",
-"Ouest-France"
 ],
 [
 "Risque de crues : plusieurs cours d'eau placés en vigilance dans le Nord et le Pas-de-Calais, des débordements attendus dès ce mercredi",
@@ -27736,20 +27903,20 @@
 "google": true,
 "groupe": [
 [
-"Disparition de Joy Valentin : l'autopsie confirme l'origine accidentelle de la mort, des analyses biologiques toujours en cours",
-"franceinfo"
-],
-[
-"Meurthe-et-Moselle. Mort de Joy Valentin, 15 ans, près de Lunéville : de nombreux messages de soutien sur les réseaux et une cagnotte pour aider la famille",
-"L'Est Républicain"
+"Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort",
+"Le Point"
 ],
 [
 "«Notre fille avait tant de rêves à réaliser» : après la «très probable» découverte du corps de Joy Valentin, l’hommage poignant de sa famille",
 "Le Figaro"
 ],
 [
-"« Repose en paix mon ange » : le corps de Joy retrouvé, mais encore beaucoup de questions en suspens",
-"Le Parisien"
+"\"Ce vide que tu laisses ne pourra jamais être comblé\": le \"dernier hommage\" des parents et de la sœur de Joy Valentin, après la découverte d’un corps en Meurthe-et-Moselle",
+"BFM"
+],
+[
+"Mort de Joy Valentin : l'autopsie confirme son \"origine accidentelle\"",
+"Franceinfo"
 ]
 ]
 },
@@ -45920,14 +46087,6 @@
 "zone": "F",
 "date": 1798437303,
 "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYW5obUQ0ZlIzWUp0bV9yUTItUGg2OFIxaFFya2RlRTZxcldvcnMzNTZQVHFLMDFMU1ctRWhFNzN6dV83c2JSMW1yVWpqUy1WcFNNMWc3NFZyQUFEdlFHb2d1UWN4T05YbEh5NWpFcUc0TTZZQlExeU9NVDBReHNObGxheVdxcmlKWlVmNXZ0LWUwU19ocFVXSnVWbmQ?oc=5",
-"google": true
-},
-{
-"titre": "Avec \"Dune\" et \"Avengers\", c’est jours de fête dans les cinémas toulousains sans oublier \"La Bola negra\" qui remplit les salles par le bouche-à-oreille",
-"media": "ladepeche.fr",
-"zone": "T",
-"date": 1798436100,
-"lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdGh3Njc2eHllV2hrN2tCdzY2NXRRX0NWTmFOYll2dWNaVFc0RGVneVAtWTRJcFBVdzcydGxxOGR0UVRPNnA3aGlwSmlkOHpUeFJEQmlaSDk0dlM1MjZWSGoxQTUyc0ZoaWRkaGIwTTV5RlBmWEU5cWtGdmJDSDJzLTFCQVQtYkxrdDIwZGNsU1NOdVhtWG42cU04cHVXczBnVzFlUHV6eXRYMHV3R1ZHZnVlSUlKMlp3RGFWMkxpVDZuWDZvSG12RzNxbDhzdDE3NnMtSjNldy1Lem00LXJWV240WEs5dlJGenBHRnRBaHBGaENidVA0emtzWHlDTnMxdXVyRTMwU0QtNkJDOVM2TFpIVXhlM29HVl9SNg?oc=5",
 "google": true
 }
 ]

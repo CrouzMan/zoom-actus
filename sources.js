@@ -164,6 +164,10 @@ const SOURCES=[
 "lejdd.fr"
 ],
 [
+"jds.fr",
+"jds.fr"
+],
+[
 "Journal de Brazza",
 "journaldebrazza.com"
 ],
@@ -326,6 +330,14 @@ const SOURCES=[
 [
 "The Times of Israël",
 "fr.timesofisrael.com"
+],
+[
+"TNTV News",
+"tntvnews.pf"
+],
+[
+"Traders Union",
+"tradersunion.com"
 ],
 [
 "TradingView",
