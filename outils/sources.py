@@ -9,7 +9,8 @@ S={}
 for m,_,u in FLUX:
     if m!="Google Actualités": S[re.sub(r"^(www|feeds|services)\.","",urlparse(u).hostname)]=m
 if os.path.exists(p): S.update({s:n for n,s in lire(p,"[","]")})
-for t in lire(os.path.join(R,"data.js"),"{","}")["tabs"]:
+D=lire(os.path.join(R,"data.js"),"{","}")
+for t in D["tabs"]+[dict(themes=[x for d in D.get("dossiers",{}).values() for x in(d,*d["voisins"])])]:
     for h in t["themes"]:
         for a in h["arts"]:
             if re.fullmatch(r"[a-z0-9.-]+",a["site"]): S[a["site"]]=a["media"]

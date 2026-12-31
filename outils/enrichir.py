@@ -11,7 +11,8 @@ P={}
 for c in C:
     if not c.get("google"): P.setdefault(c["media"].lower(),[]).append((mots(c["titre"]),c))
 n=t=0
-for o in E["tabs"]:
+DOS=[x for d in E.get("dossiers",{}).values() for x in(d,*d["voisins"])]
+for o in E["tabs"]+[dict(themes=DOS)]:
     for h in o["themes"]:
         for a in h["arts"]:
             t+=1;a.pop("desc",None);m=mots(a["title"]);best=(0,None)
@@ -24,5 +25,8 @@ for o in E["tabs"]:
                 d=best[1].get("desc","")
                 if len(d)>40 and len(mots(d)-m)>4: a["desc"]=d if len(d)<=230 else d[:230].rsplit(" ",1)[0].rstrip(",;:. ")+"…"
                 if best[1].get("img"): a["img"]=best[1]["img"];n+=1
+for d in E.get("dossiers",{}).values():
+    a=next((a for a in d["arts"] if a.get("img")),None)
+    if a: d.update(img=a["img"],credit=a["media"])
 open(os.path.join(R,"data.js"),"w",encoding="utf-8").write(s[:i]+json.dumps(E,ensure_ascii=False,indent=1).replace("</","<\\/")+";\n")
 print(f"{n} photos pour {t} articles")

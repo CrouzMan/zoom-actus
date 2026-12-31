@@ -14,16 +14,34 @@ document.addEventListener('error',e=>{if(e.target.tagName==='IMG'){const p=e.tar
 const HUES={'Le Monde':'#24384f','Le Figaro':'#1d5fa8','Libération':'#c3122b','franceinfo':'#a87b00','Le Parisien':'#0d7fb8','BFM':'#0b4ea2','RFI':'#b5232c','France 24':'#0a86b8','20 Minutes':'#2465b5','Les Echos':'#a3312f','Ouest-France':'#c42a30','La Dépêche':'#b3282d','Actu.fr':'#c8472d','L\'Humanité':'#a81e2c','TF1 Info':'#26408f','France 3 Régions':'#1c6ec0','La Croix':'#2b6d8f','Mediapart':'#96272d'};
 const hue=n=>HUES[n]||`hsl(${[...n].reduce((x,c)=>(x*31+c.charCodeAt(0))%360,7)} 38% 36%)`;
 // Mémoire locale : onglet, thèmes déjà ouverts et réglages
-let mem={tab:0,seen:[],known:false,look:'dark',tourne:'carte',pince:true,gl:0,vu:0,duree:0,size:1,start:-1,max:0,free:false,follow:[],hide:[],calm:[],lus:[],model:'best_match',off:[]};
+let mem={tab:0,seen:[],known:false,look:'dark',tourne:'carte',pince:true,gl:0,vu:0,duree:0,size:1,start:-1,max:0,free:false,follow:[],hide:[],calm:[],lus:[],model:'best_match',off:[],suivis:[],vus:null};
 try{const m=JSON.parse(localStorage.getItem('zoom-actu')||'{}');if(m.light&&!m.look)m.look='light';delete m.light;Object.assign(mem,m)}catch{}
 const save=()=>{try{localStorage.setItem('zoom-actu',JSON.stringify(mem))}catch{}};
+if(!mem.vus){mem.vus={};for(const k of mem.seen){const m=k.match(/^(.+?)(\d{10})$/);if(m)mem.vus[m[1]]=Math.max(mem.vus[m[1]]||0,+m[2])}}
+// Ce qui était déjà lu en arrivant : l'ordre des listes ne bouge pas pendant la lecture, même au retour d'un article
+let VUS0={...mem.vus};
+try{const s=JSON.parse(sessionStorage.getItem('vus0')||'null');if(s&&s.at===EDITION.at&&performance.getEntriesByType('navigation')[0]?.type==='back_forward')VUS0=s.v;else sessionStorage.setItem('vus0',JSON.stringify({at:EDITION.at,v:VUS0}))}catch{}
 const GEAR=$('gear').innerHTML,VERSION=document.documentElement.dataset.version,CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const norm=s=>' '+s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()+' ',has=(s,L)=>{if(!L.length)return false;const n=norm(s);return L.some(k=>n.includes(norm(k).trimEnd()))};
-// Applique les réglages : sources, articles payants, mots-clés, nombre de thèmes
+// Applique les réglages : sources, articles payants, mots-clés, nombre de thèmes. Les thèmes déjà lus et sans nouveauté passent en bas
+const DOS=EDITION.dossiers||{},suit=n=>mem.suivis.some(x=>x.n===n);
+const garde=L=>L.filter(x=>!mem.off.includes(x.site)&&!(mem.free&&x.acc===2)&&!has(x.title,mem.hide));
+// Un sujet suivi reçoit son dossier : plus d'articles, puis ceux des sujets voisins à la suite
+function dossier(h){
+ const D=suit(h.label)&&DOS[h.label],vu=new Set(),L=[...h.arts,...D?garde(D.arts):[]].filter(a=>!vu.has(a.url)&&!vu.has(a.title)&&vu.add(a.url)&&vu.add(a.title));if(D)L.sort((a,b)=>b.at-a.at);
+ h.nb=L.length;h.dos=D||null;h.autour=D?D.voisins.map(v=>{const A=garde(v.arts).filter(a=>!vu.has(a.url)&&!vu.has(a.title)&&vu.add(a.url)&&vu.add(a.title)),de=L.length;L.push(...A);return{...v,de,a:L.length}}):[];
+ h.articles=L.map((x,i)=>({...x,i,r:h.r,scene:h.scene}));return h}
+const neuves=h=>(h.neuf||[]).filter(x=>x[0]>(VUS0[h.label]||0));
 const compose=()=>EDITION.tabs.map((t,ti)=>{
- const all=t.themes.map(h=>({...h,arts:h.arts.filter(x=>!mem.off.includes(x.site)&&!(mem.free&&x.acc===2)&&!has(x.title,mem.hide))})).filter(h=>h.arts.length&&!has(`${h.label} ${h.lead} ${h.sum}`,mem.hide)).map(h=>({...h,suivi:has(`${h.label} ${h.lead} ${h.sum} ${h.arts.map(x=>x.title).join(' ')}`,mem.follow)}));
- return{name:t.name,cut:t.themes.length-all.length,themes:all.filter((h,i)=>!mem.max||i<mem.max||h.suivi).map((h,r)=>({...h,fresh:h.fresh&&!mem.calm.includes(h.label),t:ti,r,key:h.label+EDITION.at,articles:h.arts.map((x,i)=>({...x,i,r,scene:h.scene}))}))}});
+ const all=t.themes.map(h=>({...h,arts:garde(h.arts)})).filter(h=>h.arts.length&&!has(`${h.label} ${h.lead} ${h.sum}`,mem.hide)).map((h,rang)=>({...h,rang,etoile:suit(h.label),suivi:suit(h.label)||has(`${h.label} ${h.lead} ${h.sum} ${h.arts.map(x=>x.title).join(' ')}`,mem.follow)})),L=[];
+ all.filter((h,i)=>!mem.max||i<mem.max||h.suivi).map(h=>({...h,du:h.label in VUS0&&neuves(h).length>0,calme:h.label in VUS0&&!neuves(h).length})).sort((a,b)=>a.calme-b.calme||a.rang-b.rang).forEach((h,r)=>L.push(dossier({...h,L,fresh:h.fresh&&!mem.calm.includes(h.label),t:ti,r,key:h.label+EDITION.at})));
+ return{name:t.name,cut:t.themes.length-all.length,themes:L}});
 let tabs=compose();
+const lu=h=>h.calme||mem.vus[h.label]>=EDITION.at;
+// Sujets suivis : le thème du jour s'il existe, sinon le dossier tenu par Claude, sinon ce qu'on en savait
+function suivisL(){const L=[];mem.suivis.forEach((s,r)=>{
+ const h=tabs.flatMap(t=>t.themes).find(h=>h.label===s.n),D=DOS[s.n];
+ L.push(h?{...h,L,r}:dossier({label:s.n,lead:D?.titre||s.lead,sum:D?.resume||'Ce sujet n’est plus dans l’édition du jour. Il reviendra ici dès qu’il y aura du nouveau.',pts:[],scene:D?.decor||s.scene,img:D?.img||s.img,credit:D?.credit,arts:[],neuf:[],fil:s.fil||[],hors:true,etoile:true,L,r,t:s.t,key:s.n+EDITION.at}))});return L}
 const FREE='<span class="tag">Gratuit</span>',PAY='<span class="tag pay"><svg width="11" height="13" viewBox="0 0 11 13" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="5.5" width="9" height="6.5" rx="1.5"/><path d="M3 5.5V3.5a2.5 2.5 0 0 1 5 0v2"/></svg>Parfois payant</span>';
 // Vrai pictogramme du média ; l'initiale colorée ne sert que si l'image manque
 const logo=a=>`<span class="logo" style="background:${hue(a.media)}">${fr(a.media.replace(/^(Le|La|Les|L') ?/,'')[0].toUpperCase())}${/^[a-z0-9.-]+$/.test(a.site)?`<img src="logos/${a.site}.png" alt="">`:''}</span>`;
@@ -43,7 +61,19 @@ const BADGE=h=>`<span class="new" role="button" data-calm="${fr(h.label)}" aria-
 $('tabs').innerHTML='<span class="pill" id="pill"></span>'+tabs.map((t,i)=>`<button role="tab" id="t${i}" aria-controls="l${i}" data-tab="${i}">${t.name}<span class="dot" title="Nouveau sujet"></span></button>`).join('')+'<button role="tab" id="t3" aria-controls="l3" data-tab="3" class="wt"></button>';
 const BAS=`<div class="bas"><button data-set>${GEAR}Réglages</button><span>Zoom Actus v${VERSION}</span></div>`;
 const dots=()=>tabs.forEach((t,i)=>$('t'+i).querySelector('.dot').hidden=!t.themes.some(h=>h.fresh));
-const lists=()=>{tabs.forEach((t,i)=>$('l'+i).innerHTML=(t.themes.length?t.themes.map(h=>`<button class="row${h.fresh?' fresh':''}${mem.seen.includes(h.key)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}">${themePic(h)}<span class="ti">${fr(h.lead)}${h.suivi?'<small>Suivi</small>':''}</span><span class="num">${h.r+1}</span>${h.fresh?PASTILLE(h):''}</button>`).join(''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Édition rédigée le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS);dots()};
+const ETOILE='<svg class="et" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.200 1.100 6.100L12 16.900l-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg>';
+const bloc=()=>{const L=suivisL(),n=L.filter(h=>!lu(h)&&!h.hors).length;return L.length?`<button class="mes" data-suivis>${ETOILE}<span class="ti">À suivre<small>${L.length>1?L.length+' sujets':fr(L[0].label)}${n?`, ${n>1?n+' avec du neuf':'du neuf'}`:', rien de neuf'}</small></span>${arrow}</button>`:''};
+// Prochaine édition, à l'heure de Paris
+const suivante=()=>{const[h,m]=new Date().toLocaleTimeString('fr-FR',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'}).split(':').map(Number),x=h+m/60;return x<6.75?'vers 7 h':x<11.75?'vers 11 h 45':x<17.75?'vers 18 h':'demain vers 7 h'};
+const fin=i=>{const T=tabs[i].themes,n=T.filter(h=>!lu(h)).length;return n?`<span class="ti"><b>Encore ${n} sujet${n>1?'s':''} à lire</b></span><button data-toutlu="${i}">Tout marquer lu</button>`:`<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.500"/><path d="m7.800 12.300 2.900 2.900 5.600-6.200"/></svg><span class="ti"><b>Tu es à jour</b><small>Prochaine édition ${suivante()}.</small></span>`};
+const ligne=(h,i)=>`<button class="row${h.fresh?' fresh':''}${lu(h)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}" data-nom="${fr(h.label)}">${themePic(h)}<span class="ti">${fr(h.lead)}${h.suivi||h.du?`<small>${[h.suivi?(h.etoile?ETOILE:'')+'Suivi':'',h.du?'Du neuf':''].filter(Boolean).join(' · ')}</small>`:''}</span><span class="num">${h.r+1}</span>${h.fresh?PASTILLE(h):''}</button>`;
+const lists=()=>{tabs.forEach((t,i)=>{const A=t.themes.filter(h=>!h.calme),B=t.themes.filter(h=>h.calme),l=h=>ligne(h,i);
+ $('l'+i).innerHTML=`<div class="blocs">${bloc()}</div>`+(t.themes.length?A.map(l).join('')+`<div class="ajour" data-fin="${i}">${fin(i)}</div>`+(B.length?`<h3 class="deja">Déjà lus, rien de neuf</h3>${B.map(l).join('')}`:''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Édition rédigée le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS});dots()};
+// Après une lecture : lignes grisées, compte restant et bloc « À suivre »
+function compteur(){for(const t of tabs)for(const h of t.themes)document.querySelector(`[data-theme-id="${h.t}-${h.r}"]`)?.classList.toggle('seen',!!lu(h));document.querySelectorAll('[data-fin]').forEach(e=>e.innerHTML=fin(+e.dataset.fin));document.querySelectorAll('.blocs').forEach(e=>e.innerHTML=bloc())}
+// Recalcule tout sans perdre la place dans les listes
+function refait(){const st=[0,1,2].map(i=>$('l'+i).scrollTop);tabs=compose();lists();st.forEach((y,i)=>$('l'+i).scrollTop=y)}
+const retrouve=h=>(mode==='suivi'?suivisL():tabs[h.t].themes).find(x=>x.label===h.label);
 lists();
 
 // Barres d'onglets (actualités et réglages) : même pastille, même glissement
@@ -62,13 +92,33 @@ stage.addEventListener('scroll',e=>{if(!mem.known&&!level)$('hint').style.opacit
 const TAMPON={};for(const k of['p2','w2']){const c=$(k).cloneNode(true);c.removeAttribute('id');$(k).after(c);TAMPON[k]=c}
 function fillTheme(h){theme=h;rendT($('p2'),h)}
 function rendT(P,h){
- const list=tabs[h.t].themes,nx=list[h.r+1],c=P.querySelector('.sc');
- P.querySelector('.back span').textContent=mode==='ess'?'L’essentiel':tabs[h.t].name;P.className='panel fiche th c'+h.t;P.querySelector('.nav p').textContent=`${h.r+1} sur ${list.length}`;
- c.innerHTML=`<div><div class="top2">${themePic(h,'hero')}<span class="name"><i>${h.r+1}</i><b>${fr(h.label)}</b></span></div>${h.fresh?`<p class="alert">${BADGE(h)}Apparu ces dernières 48 heures</p>`:''}<h2>${fr(h.lead)}</h2><p class="sum">${fr(h.sum)}</p><ul class="pts">${h.pts.map(p=>`<li>${fr(p)}</li>`).join('')}</ul>${h.img&&h.credit?`<p class="credit">${h.illus?'Photo d’illustration':'Photo'} : ${h.lien?`<a href="${fr(h.lien)}" target="_blank" rel="noopener noreferrer">${fr(h.credit)}</a>`:fr(h.credit)}</p>`:''}</div><h3>${h.articles.length>1?h.articles.length+' articles':'Un article'} sur cette info</h3>${h.articles.map((a,i)=>`<button class="art${mem.lus.includes(code(a))?' lu':''}" style="--i:${i+1}" data-art="${i}" role="link">${src(a)}<span class="mid"><strong>${fr(a.title)}</strong>${a.img?`<span class="ph"><img src="${fr(a.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>`:''}</span>${a.desc?`<span class="ds">${fr(a.desc)}</span>`:''}${meta(a)}${EDITION.maj&&a.at>EDITION.at&&!mem.lus.includes(code(a))?'<span class="past" title="Article arrivé depuis la rédaction des résumés"></span>':''}</button>`).join('')}${nx?`<button class="next" data-next>${themePic(nx)}<span class="nt"><small>Thème suivant</small><b>${nx.r+1}. ${fr(nx.label)}</b><span>${fr(nx.lead)}</span></span><span class="ng"><i>‹ Précédent</i><i>Suivant ›</i></span></button>`:''}${BAS}`;
+ const list=h.L,nx=list[h.r+1],c=P.querySelector('.sc'),D=h.dos;
+ P.querySelector('.back span').textContent=mode==='ess'?'L’essentiel':mode==='suivi'?'À suivre':tabs[h.t].name;P.className='panel fiche th c'+h.t;P.querySelector('.nav p').textContent=`${h.r+1} sur ${list.length}`;
+ const b=P.querySelector('[data-suivre]'),on=suit(h.label);b.innerHTML=ETOILE+(on?'Suivi':'Suivre');b.setAttribute('aria-pressed',on);
+ const art=a=>`<button class="art${mem.lus.includes(code(a))?' lu':''}" style="--i:${Math.min(a.i+1,8)}" data-art="${a.i}" role="link">${src(a)}<span class="mid"><strong>${fr(a.title)}</strong>${a.img?`<span class="ph"><img src="${fr(a.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>`:''}</span>${a.desc?`<span class="ds">${fr(a.desc)}</span>`:''}${meta(a)}${EDITION.maj&&a.at>EDITION.at&&!mem.lus.includes(code(a))?'<span class="past" title="Article arrivé depuis la rédaction des résumés"></span>':''}</button>`;
+ const N=neuves(h).filter(x=>x[1]!==h.lead).slice(-3).reverse(),der=(h.neuf||[]).length>1&&h.neuf.at(-1)[0]===EDITION.at&&h.neuf.at(-1)[1]!==h.lead?[h.neuf.at(-1)]:[],Q=h.du?N:h.label in VUS0||h.fresh?[]:der;
+ const jr=t=>new Date(t).toLocaleDateString('fr-FR',{timeZone:'Europe/Paris',weekday:'short',day:'numeric',month:'short'}),fil=D?D.faits.map(([d,x])=>[jr(d+'T12:00Z'),x]):h.fil.slice(-3).map(([t,x])=>[jr(t*1000),x]);
+ c.innerHTML=`<div><div class="top2">${themePic(h,'hero')}<span class="name"><i>${h.r+1}</i><b>${fr(h.label)}</b></span></div>${h.fresh?`<p class="alert">${BADGE(h)}Apparu ces dernières 48 heures</p>`:''}<h2>${fr(h.lead)}</h2>${Q.length?`<div class="quoi"><b>${h.du?'Depuis ta dernière lecture':'Nouveau dans cette édition'}</b>${Q.map(x=>`<p>${fr(x[1])}${Q.length>1?` <small>${quand({hour:'2-digit',minute:'2-digit'},x[0])}</small>`:''}</p>`).join('')}</div>`:''}<p class="sum">${fr(h.sum)}</p><ul class="pts">${h.pts.map(p=>`<li>${fr(p)}</li>`).join('')}</ul>${h.img&&h.credit?`<p class="credit">${h.illus?'Photo d’illustration':'Photo'} : ${h.lien?`<a href="${fr(h.lien)}" target="_blank" rel="noopener noreferrer">${fr(h.credit)}</a>`:fr(h.credit)}</p>`:''}</div>${on&&!D?`<p class="attente">${ETOILE}<span>${cle()?'Claude prépare ton dossier sur ce sujet : le fil des événements, d’autres angles et les sujets voisins. Il arrivera avec la prochaine édition, '+suivante()+'.':'Sujet suivi sur cet iPhone. Pour recevoir aussi un dossier préparé par Claude, ajoute ta clé GitHub dans les réglages, onglet Actus.'}</span></p>`:''}${fil.length?`<h3>${D?'Le fil du sujet':'Les jours précédents'}</h3><ol class="fil">${fil.map(([d,x])=>`<li><small>${d}</small>${fr(x)}</li>`).join('')}</ol>`:''}${D?`<h3>D’autres angles</h3>${D.angles.map(a=>`<div class="angle"><b>${fr(a.nom)}</b><p>${fr(a.texte)}</p><small>${fr(a.source)}</small></div>`).join('')}${D.suite.length?`<h3>À surveiller</h3><ul class="pts">${D.suite.map(x=>`<li>${fr(x)}</li>`).join('')}</ul>`:''}`:''}${h.nb?`<h3>${h.nb>1?h.nb+' articles':'Un article'} sur cette info</h3>`:''}${h.articles.slice(0,h.nb).map(art).join('')}${h.autour.map((v,i)=>`${i?'':'<h3>Autour du sujet</h3>'}<div class="angle"><b>${fr(v.nom)}</b><p>${fr(v.texte)}</p></div>${h.articles.slice(v.de,v.a).map(art).join('')}`).join('')}${nx?`<button class="next" data-next>${themePic(nx)}<span class="nt"><small>${mode==='suivi'?'Sujet suivant':'Thème suivant'}</small><b>${nx.r+1}. ${fr(nx.label)}</b><span>${fr(nx.lead)}</span></span><span class="ng"><i>‹ Précédent</i><i>Suivant ›</i></span></button>`:''}${BAS}`;
  c.scrollTop=0}
+// Liste des sujets suivis, dans la même carte que L'essentiel
+function fillSuivis(){
+ const L=suivisL();$('ce').innerHTML=`<h2>À suivre</h2><p class="lo">${L.length?'Tes sujets, même quand ils quittent la une.':'Aucun sujet suivi. Ouvre une news et touche « Suivre », en haut à droite.'}</p><div class="suivis">${L.map(h=>`<button class="es c${h.t}" data-mien="${h.r}">${themePic(h)}<span class="ti">${fr(h.lead)}<small>${fr(h.label)}${h.hors?'':lu(h)?' · lu':' · du neuf'}${h.dos?' · dossier':''}</small></span></button>`).join('')}</div>`+BAS;$('ce').scrollTop=0}
+// Suivre ou ne plus suivre : gardé sur l'iPhone, et transmis à Claude par GitHub si la clé est là
+let envoiT=0;
+async function envoie(){
+ clearTimeout(envoiT);const k=cle();if(!k||!mem.envoi)return;const L=JSON.stringify(mem.suivis.map(x=>x.n));
+ try{const R=await fetch('https://api.github.com/repos/CrouzMan/zoom-actus/actions/workflows/suivis.yml/dispatches',{method:'POST',keepalive:true,headers:{Authorization:'Bearer '+k,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:{sujets:L}})});if(R.ok&&L===JSON.stringify(mem.suivis.map(x=>x.n))){mem.envoi=false;save()}}catch{}}
+function suivre(h,on=!suit(h.label)){
+ if(on&&mem.suivis.length>=5)return toast('Cinq sujets suivis au maximum : retires-en un d’abord');
+ const y=panels[level].querySelector('.sc').scrollTop,avant=mem.suivis;
+ mem.suivis=on?[...avant,{n:h.label,t:h.t,lead:h.lead,scene:h.scene,img:h.img,fil:h.fil}]:avant.filter(x=>x.n!==h.label);mem.envoi=true;save();clearTimeout(envoiT);envoiT=setTimeout(envoie,3000);
+ refait();const x=retrouve(h);if(x)fillTheme(x);else theme={...h,L:[h],r:0,etoile:false},rendT($('p2'),theme);panels[level].querySelector('.sc').scrollTop=y;if(mode==='suivi')fillSuivis();
+ const b=$('p2').querySelector('[data-suivre] svg');if(on&&!CALM)b.animate([{transform:'scale(.4) rotate(-40deg)'},{transform:'scale(1.35)'},{transform:'none'}],{duration:480,easing:'ease-out'});
+ toast(on?'Sujet suivi : retrouve-le en haut des listes':'Sujet retiré de « À suivre »',on?null:()=>{mem.suivis=avant;mem.envoi=true;save();clearTimeout(envoiT);envoiT=setTimeout(envoie,3000);refait();if(mode==='suivi')fillSuivis();if(at()==='p2'&&theme?.label===h.label)fillTheme(retrouve(h)||theme)})}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)envoie()});
 // « L'essentiel » : les trois premiers thèmes de chaque onglet, en une phrase
 function fillEss(){
- const G=tabs.map((t,i)=>({t,i,L:t.themes.slice(0,3)})).filter(g=>g.L.length);
+ const G=tabs.map((t,i)=>({t,i,L:[...t.themes].sort((a,b)=>a.rang-b.rang).slice(0,3)})).filter(g=>g.L.length);
  $('ce').innerHTML=`<h2>L’essentiel en une minute</h2><p class="lo">Édition du ${EDIT}</p>${G.map(({t,i,L})=>`<section class="c${i}"><h3>${t.name}</h3>${L.map(h=>`<button class="es" data-es="${h.t}-${h.r}">${themePic(h)}<span class="ti">${fr(h.lead)}</span></button>`).join('')}</section>`).join('')}${W?`<section class="c3"><h3>Météo à Toulouse</h3><button class="es" data-es="wx">${WX.icon(W.days[0].kind)}<span class="ti">${WX.TXT[W.days[0].kind]}, de ${WX.deg(W.days[0].min)} à ${WX.deg(W.days[0].max)}. ${W.days[0].say}</span></button></section>`:''}`+BAS;
  $('ce').scrollTop=0}
 
@@ -98,7 +148,7 @@ try{const raw=JSON.parse(localStorage.getItem('zoom-meteo'));if(raw&&Date.now()-
 wdraw();wload();
 
 // Navigation : trois piles de niveaux qui partent du même écran d'accueil. Les niveaux 2 et 3 sont des cartes posées sur la liste.
-const STACK={news:['p1','p2'].map($),wx:['p1','w2'].map($),ess:['p1','e1','p2'].map($)};let mode='news',panels=STACK.news;
+const STACK={news:['p1','p2'].map($),wx:['p1','w2'].map($),ess:['p1','e1','p2'].map($),suivi:['p1','e1','p2'].map($)};let mode='news',panels=STACK.news;
 const FICHES=[$('e1'),$('p2'),$('w2'),TAMPON.p2,TAMPON.w2],opener=[],at=()=>panels[level].id,voile=el=>el.querySelector('.voile'),borne=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const voit=(el,x)=>el.style.visibility=x?'visible':'hidden';
 // Ressort : position au cours du temps, de a vers b, avec la vitesse v du doigt. k = raideur, z = amorti (plus petit = plus de rebond)
@@ -138,12 +188,14 @@ function aller(n,o={}){
 // Au retour, la liste montre la dernière news lue
 function montre(){const e=at()==='p1'&&mode==='news'&&theme?document.querySelector(`[data-theme-id="${theme.t}-${theme.r}"]`):null,c=e?.closest('.sc');if(!e||c.hidden)return;
  const u=e.offsetTop,h=c.clientHeight;if(u<c.scrollTop||u+e.offsetHeight>c.scrollTop+h)c.scrollTop=u-h/2+e.offsetHeight/2}
-function mark(){if(!mem.seen.includes(theme.key))mem.seen=[...mem.seen,theme.key].slice(-150);document.querySelector(`[data-theme-id="${theme.t}-${theme.r}"]`)?.classList.add('seen')}
+function mark(){delete mem.vus[theme.label];mem.vus[theme.label]=EDITION.at;const K=Object.keys(mem.vus);if(K.length>250)delete mem.vus[K[0]];mem.seen=[];compteur();if(mode==='suivi'&&at()==='p2')document.querySelectorAll('[data-mien]').forEach(b=>{const h=suivisL()[b.dataset.mien];if(h&&!h.hors&&lu(h))b.querySelector('small').textContent=`${fr2(h.label)} · lu${h.dos?' · dossier':''}`})}
 function prepare(el){ // remplit le niveau suivant à partir du bloc touché ; 'open' pour un article
  if(!el)return false;const D=el.dataset,P=at(),th=s=>{const[t,r]=s.split('-');fillTheme(tabs[t].themes[r])};
  if(P==='p2'&&D.art)return'open';solde();
  if(P==='p1'&&D.themeId){use('news');th(D.themeId)}
  else if(P==='p1'&&'home'in D){use('ess');fillEss();wload()}
+ else if(P==='p1'&&'suivis'in D){use('suivi');fillSuivis()}
+ else if(P==='e1'&&D.mien)fillTheme(suivisL()[D.mien]);
  else if(P==='p1'&&D.day&&W){use('wx');graphe='temp';fillDay(+D.day);$('w2').querySelector('.sc').scrollTop=0}
  else if(P==='e1'&&D.es&&D.es!=='wx')th(D.es);
  else return false;
@@ -167,7 +219,7 @@ const HAUT={
 const BAS2={carte:t=>`translate3d(0,${((1-t)*2.5).toFixed(3)}%,0) scale(${(1-.09*(1-t)).toFixed(4)})`,page:()=>'none'};
 const style2=()=>HAUT[mem.tourne]?mem.tourne:'carte';
 let N=null;
-const voisin=s=>at()==='p2'?tabs[theme.t].themes[theme.r+s]:at()==='w2'&&W.days[jour+s]?jour+s:undefined;
+const voisin=s=>at()==='p2'?theme.L[theme.r+s]:at()==='w2'&&W.days[jour+s]?jour+s:undefined;
 function debutN(s){
  const P=at(),n=voisin(s),C=panels[level],B=TAMPON[P],m=style2();
  if(N)voit(N.B,false);
@@ -220,7 +272,7 @@ function calm(label){
  mem.calm=[...mem.calm,label].slice(-80);save();
  for(const h of tabs.flatMap(t=>t.themes))if(h.label===label){h.fresh=0;document.querySelector(`[data-theme-id="${h.t}-${h.r}"]`)?.classList.remove('fresh')}
  for(const b of[...document.querySelectorAll('[data-calm]')].filter(b=>b.dataset.calm===fr2(label))){const x=b.closest('.alert')||b;x.animate([{},{transform:'scale(.4)',opacity:0}],{duration:CALM?0:220,easing:'ease-in'}).onfinish=()=>x.remove()}
- dots();toast('Marque « Nouveau » retirée',()=>{mem.calm=mem.calm.filter(x=>x!==label);save();const cur=theme;tabs=compose();const st=[0,1,2].map(i=>$('l'+i).scrollTop);lists();st.forEach((y,i)=>$('l'+i).scrollTop=y);if(cur){theme=null;fillTheme(tabs[cur.t].themes[cur.r])}})}
+ dots();toast('Marque « Nouveau » retirée',()=>{mem.calm=mem.calm.filter(x=>x!==label);save();refait();const x=theme&&retrouve(theme);if(x&&at()==='p2')fillTheme(x)})}
 const fr2=s=>{const t=document.createElement('i');t.innerHTML=fr(s);return t.textContent};
 
 // Gestes : sur le côté = aller au voisin ; vers le bas, en haut du texte ou par la poignée = fermer la carte ; pincer = fermer aussi
@@ -279,6 +331,8 @@ stage.addEventListener('click',e=>{
  else if('maj'in D)actualiser();
  else if(D.es==='wx'){aller(0,{focus});TL.news.set(3)}
  else if(D.courbe){graphe=D.courbe;fillDay(jour)}
+ else if('suivre'in D){solde();suivre(theme)}
+ else if(D.toutlu){const v={...mem.vus};for(const h of tabs[D.toutlu].themes)mem.vus[h.label]=EDITION.at;save();compteur();toast('Tout est marqué comme lu',()=>{mem.vus=v;save();compteur()})}
  else if('wretry'in D)wload(true);
  else if(D.tab)vaT(TL.news,+D.tab);
  else if('back'in D)aller(level-1,{focus});
@@ -295,7 +349,7 @@ addEventListener('keydown',e=>{
 repos();
 
 // Retour d'un article ouvert dans le même onglet : on retrouve le thème
-try{const k=sessionStorage.getItem('retour');sessionStorage.removeItem('retour');const h=k&&performance.getEntriesByType('navigation')[0]?.type==='back_forward'&&tabs.flatMap(t=>t.themes).find(h=>h.key===k);if(h){TL.news.set(h.t);fillTheme(h);aller(1,{sec:true,astuce:0})}}catch{}
+try{const k=sessionStorage.getItem('retour');sessionStorage.removeItem('retour');const h=k&&performance.getEntriesByType('navigation')[0]?.type==='back_forward'&&[...tabs.flatMap(t=>t.themes),...suivisL()].find(h=>h.key===k);if(h){if(h.hors){use('suivi');fillSuivis()}TL.news.set(h.t);fillTheme(h);aller(h.hors?2:1,{sec:true,astuce:0})}}catch{}
 
 // Réglages : Affichage, Actus, Météo, Sources
 let from=null,avant='';
@@ -317,7 +371,7 @@ function openSet(b,t){
  $('set').inert=false;$('set').classList.add('open');panels[level].inert=true;pill(TL.set);$('set').querySelector('[data-close]').focus({preventScroll:true})}
 function closeSet(){
  $('set').classList.remove('open');$('set').inert=true;panels[level].inert=false;
- if(avant!==etat()){const k=theme?.key;tabs=compose();theme=null;lists();if(at()==='e1')fillEss();else if(at()==='p2'){const h=tabs.flatMap(t=>t.themes).find(h=>h.key===k);if(h)fillTheme(h);else aller(0)}}
+ if(avant!==etat()){const v=theme;refait();if(at()==='e1')mode==='suivi'?fillSuivis():fillEss();else if(at()==='p2'){const h=retrouve(v);if(h)fillTheme(h);else aller(0)}}
  (from?.isConnected?from:$('t'+tab)).focus({preventScroll:true})}
 const sys=matchMedia('(prefers-color-scheme:light)');
 function paint(){const l=mem.look==='light'||mem.look==='auto'&&sys.matches;document.documentElement.classList.toggle('light',l);document.querySelector('[name=theme-color]').content=l?'#f2f2f6':'#12131c';stage.style.setProperty('--fz',mem.size);stage.classList.toggle('pince',!!mem.pince);pill(TL.news);pill(TL.set)}
@@ -372,6 +426,6 @@ async function check(force){
  try{const{id}=await(await fetch('version.json?'+Date.now(),{cache:'no-store'})).json();if(!id||id===ID)return'ok';
   if(!force&&(sessionStorage.getItem('maj')===id||level||g||inSet()))return'ok';
   sessionStorage.setItem('maj',id);location.replace('./?v='+id);return'maj'}catch{return'non'}}
-if(ID!=='__'+'ID__')check();
+if(ID!=='__'+'ID__')check();envoie();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){wload();if(ID!=='__'+'ID__')check()}});
 }
