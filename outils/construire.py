@@ -99,7 +99,7 @@ def pioche(nom_,z,motif,requete,deja,maxi):
 DOS={}
 for k,d in DOSSIERS.items():
     av=DAV.get(k,{});vo={v["nom"]:v.get("arts",[]) for v in av.get("voisins",[])}
-    DOS[k]={x:d.get(x) for x in("onglet","titre","resume","decor","maj","faits","angles","suite")}
+    DOS[k]={x:d.get(x) for x in("onglet","titre","resume","decor","maj","chiffres","faits","comprendre","positions","suite")}
     DOS[k]["arts"]=pioche(k,d["onglet"],d["motif"],d["requete"],av.get("arts",[]),14)
     DOS[k]["voisins"]=[dict(nom=v["nom"],texte=v["texte"],arts=pioche(v["nom"],d["onglet"],v["motif"],v["requete"],vo.get(v["nom"],[]),3)) for v in d.get("voisins",[])]
     DOS[k].update({x:av[x] for x in("img","credit") if x in av})

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-version="2.2.2" data-id="__ID__"><head><meta charset="utf-8">
+<html lang="fr" data-version="2.3" data-id="__ID__"><head><meta charset="utf-8">
 <script>try{const m=JSON.parse(localStorage.getItem("zoom-actu"));if(m.look?m.look==="light"||m.look==="auto"&&matchMedia("(prefers-color-scheme:light)").matches:m.light)document.documentElement.classList.add("light")}catch{}</script>
 <title>Zoom Actus</title>
 <meta name="claude:search" content="Application d'actualités pour iPhone, en français, avec de vrais articles de presse. On parcourt des thèmes numérotés par importance (International, France, Local), puis on en touche un pour ouvrir sa carte : résumé et articles. On glisse sur le côté pour passer au suivant et vers le bas pour refermer. Interface sombre et colorée, avec bandeaux illustrés. Proche d'un agrégateur comme Google Actualités.">
@@ -151,6 +151,10 @@ header{padding:calc(env(safe-area-inset-top,0px) + 6px) var(--gut) 0;flex:none}
 .quoi{margin:0 0 10px;padding:9px 12px 10px;border-radius:14px;background:color-mix(in srgb,var(--ac) 16%,var(--up));font-size:16px;line-height:1.25;letter-spacing:-.015em}.quoi b{display:block;color:var(--tx);font-size:13px;letter-spacing:0;margin-bottom:2px}.quoi p+p{margin-top:6px}.quoi small{color:var(--mid);font-size:12px;white-space:nowrap}
 .attente{display:flex;gap:10px;margin-top:14px;padding:11px 13px;border-radius:14px;background:var(--up);color:var(--mid);font-size:14px;line-height:1.3}.attente .et{color:var(--tx);margin-top:1px}
 .fil{list-style:none;margin:0;padding:0 0 0 5px}.fil li{position:relative;padding:0 0 11px 18px;font-size:16px;line-height:1.25;letter-spacing:-.015em;color:var(--soft)}.fil li::before{content:"";position:absolute;left:0;top:4px;width:9px;height:9px;border-radius:50%;background:var(--ac)}.fil li:not(:last-child)::after{content:"";position:absolute;left:3.500px;top:15px;bottom:-3px;width:2px;background:var(--line)}.fil small{display:block;color:var(--tx);font-size:13px;font-weight:600}.fil li:last-child{padding-bottom:0}
+.th .sc>h3{font-size:21px;line-height:1.15;margin:26px 0 11px}
+.chif{display:grid;grid-template-columns:1fr 1fr;gap:8px}.chif>:last-child:nth-child(odd){grid-column:span 2}.chif>div{background:var(--up);border-radius:16px;padding:12px 13px}.chif b{display:block;color:var(--tx);font-size:25px;line-height:1.05;letter-spacing:-.035em}.chif p{color:var(--soft);font-size:15px;line-height:1.25;margin-top:5px}.chif small,.dit small{display:block;color:var(--low);font-size:13px;margin-top:5px}
+.dit{margin:0;background:var(--up);border-radius:16px;padding:0 13px}.dit>div{padding:11px 0}.dit>div+div{border-top:1px solid var(--line)}.dit dt{font-weight:700;color:var(--tx);font-size:16px}.dit dd{margin:2px 0 0;font-size:16px;line-height:1.28;letter-spacing:-.015em;color:var(--soft)}
+.fondu .panel::after,.fondu #set::after{content:"";position:absolute;z-index:3;inset:auto 0 0;height:46px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
 .angle{background:var(--up);border-radius:16px;padding:11px 13px;margin-bottom:8px;font-size:16px;line-height:1.28;letter-spacing:-.015em}.angle p{color:var(--soft);margin-top:3px}.angle small{display:block;color:var(--low);font-size:13px;margin-top:5px}
 /* niveaux suivants */
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}

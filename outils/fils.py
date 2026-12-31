@@ -1,6 +1,6 @@
 """Mémoire des sujets : collecte/fils.json garde, pour chaque thème, son information principale à chaque édition
 et ce qu'elle apportait de neuf. Sert à « Depuis ta dernière lecture » et au fil des jours précédents."""
-import datetime,json,os
+import datetime,json,os,re,unicodedata
 from zoneinfo import ZoneInfo
 P=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","collecte","fils.json");JOURS=30
 def lire():
@@ -18,13 +18,28 @@ def ajoute(F,E,date):
         F[e[1]]=L+[[date,e[2],n]]
     return {k:L for k,L in F.items() if L[-1][0]>date-JOURS*86400}
 def ecrire(F): json.dump(F,open(P,"w",encoding="utf-8"),ensure_ascii=False,indent=0)
+VIDES=set("les des une aux dans par pour sur avec son ses leur leurs que qui est sont ete selon apres avant plus cette ces".split())
+def mots(s):
+    s=unicodedata.normalize("NFD",re.sub(r"(?<=\d)\s(?=\d{3})","",s)).encode("ascii","ignore").decode().lower()
+    M=re.findall(r"[a-z0-9]+",s);return {m[:5] for m in M if len(m)>2 and m not in VIDES and not m.isdigit()},{m for m in M if m.isdigit()}
+def pareil(a,b):
+    """Même information, à une reformulation près. Deux chiffres différents font deux informations."""
+    if a==b: return True
+    (A,x),(B,y)=mots(a),mots(b)
+    if x!=y: return False
+    n=min(len(A),len(B));return n>3 and len(A&B)>=n-(n>5)
+def uniques(L):
+    """Garde la première de deux lignes identiques ou presque."""
+    r=[]
+    for x in L:
+        if not any(pareil(x[1],y[1]) for y in r): r.append(x)
+    return r
 jour=lambda t:datetime.datetime.fromtimestamp(t,ZoneInfo("Europe/Paris")).date()
 def pour(F,nom,date):
     """Ce que l'application reçoit : nouveautés des 5 derniers jours, et une ligne par jour précédent."""
     L=[x for x in F.get(nom,[]) if x[0]<=date];j={}
     for t,lead,_ in L:
         if jour(t)<jour(date): j[jour(t)]=[t,lead]
-    fil=[]
-    for x in j.values():
-        if not fil or fil[-1][1]!=x[1]: fil.append(x)
-    return dict(neuf=[[t,n] for t,_,n in L if n and t>date-5*86400][-6:],fil=fil[-6:])
+    # le titre du jour n'est pas répété dans les jours précédents
+    fil=[x for x in uniques(j.values()) if not pareil(x[1],L[-1][1])]
+    return dict(neuf=uniques([t,n] for t,_,n in L if n and t>date-5*86400)[-6:],fil=fil[-6:])

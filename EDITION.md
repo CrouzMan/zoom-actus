@@ -25,9 +25,11 @@ Ne modifier aucun autre fichier. Ne jamais publier une édition que `verifier.py
 ## Écriture
 Champs : onglet, nom court, information principale, résumé, points clés, décor, requête Google Actualités, nouveau, quoi de neuf (neuf champs).
 - Écrire à partir de ce que disent les titres et les chapôs collectés, avec ses propres mots. **Ne rien ajouter de mémoire** : ni chiffre, ni fonction, ni contexte absent de la collecte. Si les sources divergent, le dire et attribuer.
-- Information principale : une phrase nette, de 25 à 95 caractères, sans point final.
-- Résumé : deux ou trois phrases, de 110 à 360 caractères, avec une à trois expressions importantes entre `**`.
-- Points clés : jusqu'à trois, 125 caractères au plus, chacun apportant autre chose que le résumé. Mieux vaut un point de moins qu'un point creux.
+- Information principale : une phrase nette, de 25 à 95 caractères, sans point final. S'il n'y a rien de neuf sur le sujet, **reprendre mot pour mot** celle de l'édition précédente : une reformulation créerait un doublon dans l'historique.
+- Résumé : deux à quatre phrases courtes, de 140 à 430 caractères, avec une à trois expressions importantes entre `**`. Deux règles demandées par le lecteur :
+  - **Répondre aux questions de base** : qui, quoi, quand, où, comment, pourquoi (et combien si c'est utile). Le titre et le résumé, lus ensemble, doivent y répondre sans rien supposer connu : dater (« mercredi », « depuis février »), situer, présenter chaque personne en deux mots. Quand la presse ne donne pas une réponse importante (cause, bilan), le dire en quelques mots (« la cause n'est pas connue ») plutôt que l'inventer.
+  - **Pyramide inversée** : la première phrase porte l'essentiel, celle qu'il faudrait garder s'il n'en restait qu'une. Viennent ensuite le comment et le pourquoi, puis le contexte, par intérêt décroissant. Jamais de contexte, d'ambiance ou de citation en ouverture.
+- Points clés : jusqu'à trois, 125 caractères au plus, chacun apportant autre chose que le résumé, du plus au moins important. Mieux vaut un point de moins qu'un point creux.
 - Quoi de neuf : ce que cette édition apprend **de plus que la précédente** sur ce sujet, en une phrase de 25 à 140 caractères qui se comprend seule, sans point final et sans répéter l'information principale. Laisser `""` s'il n'y a rien de réellement nouveau : le sujet descend alors dans la liste des lecteurs qui l'ont déjà lu. Une reformulation, un article de plus ou une réaction attendue ne sont pas du neuf. Pour un sujet absent de l'édition précédente, dire l'élément le plus récent.
 - Ton neutre et factuel, au présent. Une personne mise en cause est « soupçonnée » ou « mise en examen », jamais coupable avant un jugement. Pas de nom de victime mineure s'il n'est pas largement publié.
 - Jamais de tiret long : virgules, points ou parenthèses. Guillemets français.
@@ -39,10 +41,12 @@ Champs : onglet, nom court, information principale, résumé, points clés, déc
 Garder ces sujets dans `E` tant qu'ils ont leur place dans l'actualité. Sinon, le dossier suffit : l'application l'affiche même quand le sujet a quitté l'édition.
 
 Champs d'un dossier :
-- `onglet` (I, F ou T), `titre` (où en est le sujet, 25 à 95 caractères), `resume` (110 à 420 caractères, une à trois expressions en gras), `decor`, `maj` (même valeur que `DATE`).
+- `onglet` (I, F ou T), `titre` (où en est le sujet, 25 à 95 caractères), `resume` (110 à 420 caractères, mêmes règles que les résumés de l'édition, une à trois expressions en gras), `decor`, `maj` (même valeur que `DATE`).
+- `chiffres` : 2 à 4 chiffres clés qui donnent l'ampleur du sujet, chacun avec `valeur` (14 caractères, unité comprise : « 44 navires »), `texte` (ce qu'il mesure et quand, 10 à 80 caractères) et `source` (« Les Echos »). Seulement des chiffres lus dans la presse. Liste vide si moins de deux sont solides.
 - `motif` et `requete` : comme pour `PHOTO` et la requête Google, pour réunir jusqu'à 14 articles.
-- `faits` : le fil du sujet, de 1 à 10 étapes `["AAAA-MM-JJ", "texte de 20 à 160 caractères"]`, de la plus ancienne à la plus récente. Conserver les étapes marquantes des versions précédentes, compléter, fusionner les moins utiles. `collecte/fils.json` donne les informations principales des jours passés.
-- `angles` : 2 à 4 points de vue réellement différents (un camp puis l'autre, les habitants, l'économie, le droit, la science, l'étranger, la situation locale), chacun avec `nom` (40 caractères), `texte` (80 à 380) et `source` (« D'après RFI et Le Monde »).
+- `faits` : le fil du sujet, de 1 à 10 étapes `["AAAA-MM-JJ", "texte de 20 à 160 caractères"]`, de la plus ancienne à la plus récente. Chaque étape est un événement différent : jamais deux fois la même information, garder la première. Conserver les étapes marquantes des versions précédentes, compléter, fusionner les moins utiles. `collecte/fils.json` donne les informations principales des jours passés.
+- `comprendre` : 1 à 3 questions que se pose quelqu'un qui découvre le sujet (« Pourquoi maintenant ? », « Pourquoi ce détroit compte-t-il ? », « Qu'est-ce que ça change ? »), chacune avec `question` (60 caractères), `texte` (réponse directe, 60 à 320) et `source`. C'est la partie la plus utile du dossier : causes, enjeux, conséquences concrètes, pas une redite du résumé.
+- `positions` : « Qui dit quoi ». 2 à 4 acteurs qui **s'opposent vraiment**, chacun avec `nom` (40), `texte` (sa position en une phrase, 30 à 170) et `source` (« D'après RFI et Le Monde »). Liste vide si le sujet ne fait pas débat (accident, météo, science) : ne pas inventer un désaccord.
 - `suite` : jusqu'à 3 choses à surveiller (140 caractères), avec les dates annoncées par la presse. Liste vide si rien n'est annoncé. Pas de pronostic.
 - `voisins` : 1 à 3 sujets adjacents qui aident à comprendre (conséquence, précédent, enjeu lié), avec `nom` (40), `texte` (40 à 200), `motif` et `requete`.
 
