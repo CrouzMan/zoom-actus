@@ -1,6 +1,15 @@
 {
-"date": 1798734892,
+"date": 1798735092,
 "articles": [
+{
+"titre": "Pour préserver sa coalition, Giorgia Meloni suspend temporairement ses livraisons d’armes à l’Ukraine",
+"media": "Libération",
+"zone": "",
+"date": 1798734944,
+"lien": "https://www.liberation.fr/international/europe/pour-preserver-sa-coalition-giorgia-meloni-suspend-temporairement-ses-livraisons-darmes-a-lukraine-20261231_AOSHL4NRCJHVFN6EHQXC32FMDA/",
+"google": false,
+"desc": "Afin d’apaiser les tensions que suscite l’aide militaire à Kyiv au sein de la coalition au pouvoir, le gouvernement italien a confirmé cette semaine le gel des envois d’armes à l’Ukraine jusqu’aux élections législatives qui doivent avoir lieu en 2027."
+},
 {
 "titre": "Rallye-raid. « Nous ne sommes pas en mesure d’offrir des garanties de sécurité aux pilotes » : le Dakar 2027 est-il en péril ?",
 "media": "Ouest-France",
@@ -51,6 +60,16 @@
 "img": "https://www.franceinfo.fr/pictures/tY-pXjERmmK40PQnSXUXhiQCUJ8/0x87:4830x2804/432x243/filters:format(jpg)/2026/12/31/6b365f9b7229f539043138.jpg"
 },
 {
+"titre": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
+"media": "Courrier international",
+"zone": "I",
+"date": 1798734613,
+"lien": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062",
+"google": false,
+"desc": "La nouvelle majorité démocrate, élue en novembre, contrôlera la Chambre des représentants et le Sénat des États-Unis à compter du 3 janvier. Elle prépare notamment une résolution pour empêcher le président d’attaquer de nouveau Cuba, et mettre fin à la guerre en Iran.",
+"img": "https://focus.courrierinternational.com/2026/12/17/0/0/3870/2701/644/0/60/0/cf49472_ftp-1-r5yvb18u7oa1-2026-12-17t170334z-1003651785-rc2t9parbbgv-rtrmadp-3-usa-trump-epstein.JPG"
+},
+{
 "titre": "Strasbourg : un homme interpellé après avoir crié «Allah akbar» dans la cathédrale, plusieurs rues de la ville évacuées",
 "media": "Le Figaro",
 "zone": "",
@@ -87,7 +106,8 @@
 "date": 1798734417,
 "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande",
 "google": false,
-"desc": "Sydney, la ville portuaire du sud-est de l'Australie, autoproclamée \"capitale mondiale du Nouvel An\", sera parmi les premières à accueillir 2027."
+"desc": "Sydney, la ville portuaire du sud-est de l'Australie, autoproclamée \"capitale mondiale du Nouvel An\", sera parmi les premières à accueillir 2027.",
+"img": "https://s.france24.com/media/display/4fb19808-0538-11f2-8b15-59ec80bf33d0/w:1024/p:16x9/capture-e8105cb1.jpg"
 },
 {
 "titre": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
@@ -108,6 +128,32 @@
 "google": false,
 "desc": "À l’occasion du centenaire de la mort de Rainer Maria Rilke, un documentaire de Thomas von Steinaecker, Rilke, la poésie dans la peau, diffusé sur arte.tv jusqu’au 26 juin 2027, explore son œuvre littéraire et l’écho qu’elle continue à trouver auprès de nombreux artistes.",
 "img": "https://i.la-croix.com/x/2026/12/31/2625468-rainer-maria-rilke-ecrivain-autrichien-a-disparu-i.jpg"
+},
+{
+"titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+"media": "Le Monde.fr",
+"zone": "",
+"date": 1798734251,
+"lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPa002bVVmaHhJME9hUWprWHdoekF0OHFnTFBIdFpNUXdsSmFUS2JIMDduSlpuSlIxbF9IczNMYnBKOG5MZDhvUXliYUtqNmdNVjdCeGU0azBxM1pEaWtCeHYyVlNWZFJDNFZLal9tMmQ5VTVFUXpUcV8ySlN6bDVpS0VfMWFMbTl6dUhLUVUtT2VONUZCR0F5RVFuNm55WkdxdGhjbzU3cW5VWG5QNF9ES3VycHVheXh6dDJhQzVqUEEta2FyNHpDUGszYUlZd3MwQXVRSFNEdG1yUlFTRTh5bFRPekFMTm5jRDBERzgtMTFtdjEySW9WREo0WjJpOWRnYjlvb2pteFZLTjRaTWZwUXVvR19jamxpbHNpNFBUTDhDNEJWeGJsQjhHTFBBUHZDd3Zn?oc=5",
+"google": true,
+"groupe": [
+[
+"Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux",
+"franceinfo"
+],
+[
+"Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
+"Le Figaro"
+],
+[
+"Particuliers : ce qui change au 1er janvier 2027",
+"economie.gouv.fr"
+],
+[
+"Chaudières, loyers, soins, timbres… Ce qui change au 1er janvier 2027",
+"20 Minutes"
+]
+]
 },
 {
 "titre": "DIRECT. Présidentielle 2027 : \"Les deux extrêmes, RN et FI, veulent bordéliser l'Assemblée et conduire au blocage\", déplore le député du Lot, Aurélien Pradié",
@@ -513,6 +559,32 @@
 "desc": "Al-Tayeb Hassan, 41 ans, a été tué dans la nuit de mercredi à ce jeudi 31 décembre dans une frappe sur son hôtel à Gedaref, où il était venu couvrir les conséquences des attaques des paramilitaires RSF le long de la frontière éthiopienne."
 },
 {
+"titre": "La tempête Éric va devenir une \"bombe météorologique\": 56 départements placés en vigilance orange ce vendredi",
+"media": "BFM",
+"zone": "F",
+"date": 1798732559,
+"lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNU2s1SjNYNUo1M0FONUJ4ZDgzalhRS0dzdW9iU2JtS191OWlKVVU2LXZHbnBGR0NMN05pYllLYmRYQVZfQzlGbWRaY0ZEUUNvTmVBVWpnUDN6OTNSa3hGVkVCVTFOa1JBMDJfQ2o2RHhYRFJEejJyeTlSUFZubjQ0a0cwWXJkcEY1UFRpTnE3UzdpdFpWMm9ZN2F0RHdOdFh0SGlBMlI0ZGNKenIyb1RlVnI2RmY5ZmQ2dC1qNUJXZ1FhSmppSmdwbHUwTGVmcjJ1Mm5aV2syTng3UUx6bWZmT2J0U2ZsZklNaWc?oc=5",
+"google": true,
+"groupe": [
+[
+"La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+"Le Monde.fr"
+],
+[
+"Environnement. Tempête Éric : l’Isère placé en vigilance orange neige-verglas et avalanches, ce vendredi",
+"Le Dauphiné Libéré"
+],
+[
+"Tempête Éric : Sébastien Lecornu appelle à la «plus grande prudence» sur les routes au retour du réveillon",
+"Le Figaro"
+],
+[
+"Prévention. Passage de la tempête Éric en Côte-d'Or : la préfecture met en garde et délivre des consignes de sécurité",
+"Le Bien Public"
+]
+]
+},
+{
 "titre": "Fléchettes : un célèbre joueur vend 6 000 euros son orteil amputé conservé dans de la vodka",
 "media": "franceinfo",
 "zone": "I",
@@ -881,8 +953,8 @@
 "google": true,
 "groupe": [
 [
-"Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg",
-"franceinfo"
+"Strasbourg : un homme interpellé après avoir crié «Allah akbar» dans la cathédrale, plusieurs rues de la ville évacuées",
+"Le Figaro"
 ],
 [
 "Panique à Strasbourg après un cri \"Allah akbar\" dans la cathédrale",
@@ -893,8 +965,8 @@
 "ici.fr"
 ],
 [
-"Un homme non-armé interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg, l’édifice évacué",
-"BFM"
+"Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg",
+"franceinfo"
 ]
 ]
 },
@@ -1061,7 +1133,7 @@
 "google": true,
 "groupe": [
 [
-"Tempête Eric : en Savoie, l’accès aux stations de ski rendu difficile par de fortes chutes de neige",
+"La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
 "Le Monde.fr"
 ],
 [
@@ -1073,8 +1145,8 @@
 "Le Figaro"
 ],
 [
-"Tempête Eric : RER, Transiliens, TER… Quelles conséquences sur les transports ?",
-"20 Minutes"
+"Prévention. Passage de la tempête Éric en Côte-d'Or : la préfecture met en garde et délivre des consignes de sécurité",
+"Le Bien Public"
 ]
 ]
 },
@@ -1198,32 +1270,6 @@
 [
 "Nouvel An 2027 : la Nouvelle-Zélande et l’Australie ouvrent le bal des feux d’artifice",
 "Le Figaro"
-]
-]
-},
-{
-"titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-"media": "Le Monde.fr",
-"zone": "",
-"date": 1798729203,
-"lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPa002bVVmaHhJME9hUWprWHdoekF0OHFnTFBIdFpNUXdsSmFUS2JIMDduSlpuSlIxbF9IczNMYnBKOG5MZDhvUXliYUtqNmdNVjdCeGU0azBxM1pEaWtCeHYyVlNWZFJDNFZLal9tMmQ5VTVFUXpUcV8ySlN6bDVpS0VfMWFMbTl6dUhLUVUtT2VONUZCR0F5RVFuNm55WkdxdGhjbzU3cW5VWG5QNF9ES3VycHVheXh6dDJhQzVqUEEta2FyNHpDUGszYUlZd3MwQXVRSFNEdG1yUlFTRTh5bFRPekFMTm5jRDBERzgtMTFtdjEySW9WREo0WjJpOWRnYjlvb2pteFZLTjRaTWZwUXVvR19jamxpbHNpNFBUTDhDNEJWeGJsQjhHTFBBUHZDd3Zn?oc=5",
-"google": true,
-"groupe": [
-[
-"Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux",
-"franceinfo"
-],
-[
-"Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
-"Le Figaro"
-],
-[
-"Particuliers : ce qui change au 1er janvier 2027",
-"economie.gouv.fr"
-],
-[
-"Chaudières, loyers, soins, timbres… Ce qui change au 1er janvier 2027",
-"20 Minutes"
 ]
 ]
 },
@@ -1638,7 +1684,7 @@
 "google": true,
 "groupe": [
 [
-"Mort d'un homme de 20 ans dans un grave accident de scooter à Valbonne, le conducteur gravement blessé",
+"Mort d'un homme de 20 ans dans un grave accident de la route à Valbonne, le conducteur gravement blessé",
 "France 3 Régions"
 ],
 [
@@ -1674,16 +1720,16 @@
 "google": true,
 "groupe": [
 [
-"Un homme non-armé interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg, l’édifice évacué",
-"BFM"
-],
-[
-"Panique à Strasbourg après un cri \"Allah akbar\" dans la cathédrale",
-"Notre Temps"
+"Strasbourg : un homme interpellé après avoir crié «Allah akbar» dans la cathédrale, plusieurs rues de la ville évacuées",
+"Le Figaro"
 ],
 [
 "Alerte à la bombe autour de la cathédrale : un individu ayant crié « Allah akbar » interpellé, le périmètre évacué",
 "Les Dernières Nouvelles d'Alsace"
+],
+[
+"Panique à Strasbourg après un cri \"Allah akbar\" dans la cathédrale",
+"Orange Actualités"
 ],
 [
 "Strasbourg : la Cathédrale évacuée, le secteur de la place Gutenberg bouclé, un homme interpellé",
@@ -2548,6 +2594,14 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTgyMzM3ZDI1NDAzMTQyMTg1MjY3ZTA3MDU4MDk4YmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=247a1d95c4a18d2e273446fda020d5875a587662ac0f6ded89c9459941b54f3b"
 },
 {
+"titre": "Toute une histoire, un spectacle de théâtre à Toulouse au Théâtre de la Cité",
+"media": "jds.fr",
+"zone": "T",
+"date": 1798723577,
+"lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVJrTVlucTAtMnd4RjNNeXBZd1VTTkhHd1RnajVtRmNQSEpCdmFQUElKOUE2ZkQ2bXhyU0Uxa2NGb1hQSTJncFVvU2Q4eXB6YTgydlN3ajFaeXlhOGtzN2NQRFFuRU81M3RTcG9yWEZOUU1LcVllY3hFbWlhbWkwMXZ6TnVvZUhwZ1pvU3JRQzRwdDhNX3RIbDNCbTBYRWdCbHpITTJzY0hxMFN0LXNzY05QVGxxT1JIajJmVWVoVGpPdzhPSzc3aEotT0g?oc=5",
+"google": true
+},
+{
 "titre": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
 "media": "France 24",
 "zone": "I",
@@ -2750,6 +2804,14 @@
 "google": false,
 "desc": "Xi Jinping a annoncé ce jeudi que la croissance chinoise pour 2026 devrait s'établir autour de 4,6%, un chiffre conforme à la cible que s'était fixée Pékin, mais un rythme moins rapide que les années précédentes. La faible demande des consommateurs locaux pèse sur l'économie chinoise, contrainte de s'appuyer davantage sur les exportations à l'étranger.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qmMqXqjz6cJywrmhp-3ZfGYnthQ=/0x6:2032x1149/800x0/images/Xi-Jinping-2409151.jpg"
+},
+{
+"titre": "« Après Star Academy, on est vite passés à autre chose » : Élodie Frégé et Patxi Garat sortent un duo pour la première fois",
+"media": "Le Parisien",
+"zone": "",
+"date": 1798722600,
+"lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPWHE0cC1KR3VVbmJqN0dhRmlkamVpVGNPb3BtU3U0S3NPU3JqMEpNRHZWRkwtS1FCaHRFcDR2VXltRjVtTUhkQUQ0Z29kYUxIREF4Y3M0LVQzdHVHRjFMU0VpXzZ3RzZ3MEFfMXNjRlU2X055MkVESFF3dW10bDh2Wmw1TGdxejFqRGd4cEV5NjlDT1dHOE4tZVd3NTBmbXU3QWVJZG5lZ3pEcXE2RkU3NkJjSjRtc1U5d0lhaHJnM1JKVmhBdEJneG50Rk52M01VSDA4VVVsZlBPZmp4dEt0bXVFbjc2NnNFbVhDVGY0R0VDLXpSUmZiVnJwdzkydGduX1U3TzlkQ3dVYndrWnI3Q2xSZW1idktFOFdDbkZ5S252WHh4TWlwY0hNdm40ODNXX1E?oc=5",
+"google": true
 },
 {
 "titre": "«Pas de solution de substitution» : la tempête Éric arrive plus tôt que prévu, aucune circulation des trains en Bretagne le 1er janvier 2027",
@@ -3085,6 +3147,32 @@
 "img": "https://www.franceinfo.fr/pictures/s7vNHqjuH1bcc26iKOr4DXVOOwU/0x0:5184x2916/432x243/filters:format(jpg)/2026/12/31/6b364e23cf353136081707.jpg"
 },
 {
+"titre": "L’ancien patron de Lance Armstrong annonce un départ probable de Paul Seixas vers une équipe étrangère",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798721035,
+"lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOFdxMkM2RHUxdGk4N0hpZmlUaGo1QlY3dTJWMGZzRmZXYmswVTRtaktiUVZLSjNiNHBfcDdTSlh2ME8zWHRXZjYxd3pLYUlwWWxUN0NNRW1IVV9ySlZNdWhjakdoSmZpeG1DZlc2NTkxdG5mMTN2R1pVTVJmWTlVYWRCT3EwM3RlV2xuQTVfTnNOOER0Q0JNZFpuclYwZHkyZ2I1N01TN1A4dC03UnBmOGJkR0FJc1MxQ2RCSkNZcXRaVVpKVUxrNGFlb1YwRFRWNWo1cWhWdnhidw?oc=5",
+"google": true,
+"groupe": [
+[
+"\"Les rumeurs sont de plus en plus fortes\": un ancien directeur sportif (très controversé) pense connaître la prochaine équipe de Paul Seixas",
+"RMC Sport"
+],
+[
+"Cyclisme. « Il ne restera pas chez Decathlon » : pour un (sulfureux) ex directeur sportif, l’avenir de Paul Seixas est déjà scellé",
+"Ouest-France"
+],
+[
+"Un ancien directeur sportif annonce la nouvelle équipe de Paul Seixas",
+"Sports.fr"
+],
+[
+"Paul Seixas affiche ses ambitions pour le Tour de France 2027 et dévoile les étapes clés de sa saison",
+"Coeur de Gone"
+]
+]
+},
+{
 "titre": "La banque néerlandaise ASN suspend les nouveaux comptes face à une menace de cybercriminalité",
 "media": "Euronews",
 "zone": "I",
@@ -3124,7 +3212,7 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-taIiL9YUleMw3rEJXucVBRlWW0=/0x106:2048x1258/800x0/images/La-Lune-lors-de-l-eclipse-solaire-partielle-a-Paris-le-12-aout-2026-2409107.jpg"
 },
 {
-"titre": "Éclipse solaire, 17 octobre, \"For sure\"... Les 20 images les plus marquantes de l'année 2026",
+"titre": "Éclipse solaire, 17-Octobre, \"For sure\"... Les 20 images les plus marquantes de l'année 2026",
 "media": "BFM",
 "zone": "I",
 "date": 1798720429,
@@ -3571,12 +3659,12 @@
 "Le Monde.fr"
 ],
 [
-"Romy Sanchez, historienne franco-cubaine : “La génération de mon père ne peut pas soutenir une annexion par les Etats-Unis”",
-"Le Nouvel Obs"
+"Pétrole offshore, hôtels touristiques, métaux rares… Le plan de Trump pour faire main basse sur les ressources de Cuba",
+"Le Point"
 ],
 [
-"Cuba ne va pas « s’agenouiller devant l’empire » américain, lance Diaz",
-"20 Minutes"
+"Après l'attaque américaine, quelle réelle capacité militaire de Cuba ?",
+"Orange Actualités"
 ]
 ]
 },
@@ -3671,10 +3759,6 @@
 "google": true,
 "groupe": [
 [
-"Inde: une avalanche dans la région du Cachemire fait de nombreux morts, des dizaines de personnes portées disparues",
-"RFI"
-],
-[
 "Un village englouti, au moins 65 morts et plusieurs jours de silence… Les images de l'avalanche meurtrière dans l’Himalaya",
 "Paris Match"
 ],
@@ -3685,6 +3769,10 @@
 [
 "« Une immense tragédie » : une avalanche meurtrière ravage le Cachemire, des dizaines de morts et disparus",
 "Le Dauphiné Libéré"
+],
+[
+"Inde-Au moins 65 morts dans une avalanche dans le Cachemire",
+"Boursorama"
 ]
 ]
 },
@@ -3729,8 +3817,8 @@
 "Le Monde.fr"
 ],
 [
-"Parcoursup, impôts, Assemblée nationale, permis de conduire… Les cyberattaques se multiplient sur les sites des services publics",
-"Les Echos"
+"Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
+"BFM"
 ]
 ]
 },
@@ -3808,16 +3896,16 @@
 "google": true,
 "groupe": [
 [
-"Budget 2027 : que contiennent les textes définitifs après leur passage par le Conseil constitutionnel ? Le détail mesure par mesure",
-"Le Monde.fr"
-],
-[
-"Licenciement, rupture conventionnelle : certains salariés vont devoir payer des milliers d'euros d'impôts",
-"Orange Actualités"
-],
-[
-"Ces salariés avaient négocié leur départ, ils devront payer plus d’impôts : le choc de la réforme des indemnités de rupture",
+"Fiscalité des indemnités de rupture de contrat : la taxation pourra être étalée dans le temps",
 "Le Figaro"
+],
+[
+"Rupture conventionnelle, licenciement : votre indemnité de 2026 sera imposée au-delà de 48 060 euros, c'est validé",
+"Capital.fr"
+],
+[
+"Double peine pour les chômeurs, ils seront taxés plus sur leurs indemnités",
+"20 Minutes"
 ],
 [
 "Loi de finances 2027 : le Conseil constitutionnel valide l'essentiel, dont le plafond sur les indemnités de rupture",
@@ -4123,7 +4211,25 @@
 "zone": "F",
 "date": 1798715860,
 "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNmd1T3Jtdzdtb05yVzNKam9BYThKRFhCZ080cDlfUUF4dUxsc0k2QUVyaUt3U1M0ZW1HZy1RTFA2M1dmT1pWVGVkSmJ4Y1FJT1NTaHFIZ29rcmNHUmtIUVlOaGhnWWM3bUhiZDdwODNBNi1pdmlKS2lmZTFlTjg3dUcyaEJUZkYxOW5mY19pcWpSMGRXTFJWWmZnYjdsR005akRST250dlZ1NDVCME1ZQzNYY0g?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Savoie. Tempête Eric : les vacanciers incités à quitter les stations vendredi matin",
+"Le Dauphiné Libéré"
+],
+[
+"Tempête Eric : en Savoie, l’accès aux stations de ski rendu difficile par de fortes chutes de neige",
+"Le Monde.fr"
+],
+[
+"Tempête Eric : rafales, fortes chutes de neige, avalanches... La météo en Haute-Savoie du 1er janvier",
+"Le Messager"
+],
+[
+"Des routes chargées en Savoie",
+"La Vie Nouvelle"
+]
+]
 },
 {
 "titre": "Entre les États-Unis et Cuba, plus de soixante ans d’hostilité",
@@ -4171,32 +4277,6 @@
 "lien": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
 "google": false,
 "desc": "La Direction générale des Finances publiques a annoncé ce jeudi 31 décembre avoir fermé de manière préventive l’ensemble de ses services en ligne. Le portail France Titres est aussi à l’arrêt après «une intrusion», selon Nuñez."
-},
-{
-"titre": "Les 10 moments inoubliables qui ont fait 2026",
-"media": "Eurosport",
-"zone": "",
-"date": 1798715220,
-"lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2c5M3NndlRhWURxc2ZENzdUYWhBRmozaWlxZDlKWnpDUXJXZzBiRFI0ZWJ4NUhPWGswM3RTVFp0LVFyWFBKVlFtYVdlTFFpRTREdmVHdHdTckZMOE85N1oxTGNmME1yMmRMbWFQbjU2Y3RIcW5sVUQ1bW93b29hZXp0ZDd5eGlETTUydmRZQUJaR010aFk5S094aVQ2TG01bWV5Q29rNA?oc=5",
-"google": true,
-"groupe": [
-[
-"«Le dopage n’existe plus», chambrage espagnol, «taux de testostérone de taureau» … Les phrases chocs de l’année sport",
-"Le Figaro"
-],
-[
-"Football, boxe, cyclisme… 5 moments sportifs insolites en 2026",
-"CNews"
-],
-[
-"Léon Marchand, Tadej Pogacar, Gabby Williams, Alysa Liu... la grande rétro du sport 2026 en images",
-"Paris Match"
-],
-[
-"Bilan sportif 2026 : les tricolores se portent vraiment très bien",
-"L'Humanité"
-]
-]
 },
 {
 "titre": "La tempête Éric chamboule les transports pour le Nouvel An, le trafic ferroviaire perturbé",
@@ -5466,6 +5546,32 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ifPZMylREUk925d638L58duDUE0=/0x105:2048x1257/800x0/images/S-400-2316559.jpg"
 },
 {
+"titre": "Guerre en Iran : Trump menace, Téhéran prêt à riposter, le pétrole repart en forte hausse",
+"media": "Les Echos",
+"zone": "",
+"date": 1798711472,
+"lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPelVBNXhuSU85dXRQSXNxWFFDY1ZmNVJzMURyM21ZMHZiYW1hTlAyckxyR1VXcUVIM3ZlVExnOXlaUE9vMUhzX2Ixam5TZmo3NEp0bi1sSjU0NTdzQWVuUWdWZUNsVmMzMHRILWZvWTV2M0UyTk92cl9EN18ySF9tUThtYkczOWJHUnh4bkVFNklBdWFxaHR6VFBablBmNDltMXVYcFZDSGFOR1ZFTHJxVTdWR1VlT0xrRVpwQ0lxZGxlT1hSX0RSd3lKUFd6UGgtZmZ3VTY2UjV6Nk1zNFE?oc=5",
+"google": true,
+"groupe": [
+[
+"Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
+"franceinfo"
+],
+[
+"« Son moral est anéanti » : après Cuba, Donald Trump envisage de frapper à nouveau l’Iran",
+"Le Point"
+],
+[
+"Le Cac 40 recule avant le réveillon, TotalEnergies se détache avec l'envolée des cours du pétrole",
+"Investir Les Echos"
+],
+[
+"Ramat Gan Et Herzliya Ouvrent Leurs Abris Publics Par Précaution Pour Le Week-end",
+"i24NEWS"
+]
+]
+},
+{
 "titre": "Tempête Éric: 56 départements placés en vigilance orange",
 "media": "BFM",
 "zone": "",
@@ -5609,7 +5715,7 @@
 "google": true,
 "groupe": [
 [
-"EN IMAGES. « L’objectif c’est de rentrer à la maison en toute sécurité » : en Maine-et-Loire les gendarmes distribuent des éthylotests",
+"« On a été très bien accueilli par les automobilistes » : des éthylotests distribués à Cholet avant le réveillon du Nouvel An",
 "Ouest-France"
 ],
 [
@@ -5621,8 +5727,8 @@
 "20 Minutes"
 ],
 [
-"« On a été très bien accueilli par les automobilistes » : des éthylotests distribués à Cholet avant le réveillon du Nouvel An",
-"Ouest-France"
+"Réveillon du Nouvel An : alcool et conduite, les précautions à prendre",
+"Radio VINCI Autoroutes"
 ]
 ]
 },
@@ -5906,8 +6012,8 @@
 "Le Dauphiné Libéré"
 ],
 [
-"Côtes-d’Armor : Deux hommes arrêtés après la profanation d’une église et d’un cimetière",
-"20 Minutes"
+"INFO BFMTV. La profanation de l'église de Plérin n'a aucune connotation anti-religieuse, le suspect condamné",
+"BFM"
 ]
 ]
 },
@@ -6242,7 +6348,7 @@
 {
 "titre": "L’ex-préfet Didier Lallement intègre une commission sur les émeutes, une « provocation » pour la gauche",
 "media": "Le HuffPost",
-"zone": "",
+"zone": "F",
 "date": 1798709013,
 "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeFlJc2JULWhQVklOSlV6d0t4ZGxVcTBDdFlNMk5zcVRjVXdRYXdya1NlUzJYZktMN0xodDhWLWNhM3oxY1Fnbl83ckgyQl91TGRsZmd0Uy1JVnpVRmxDZ2kzenAtaFB1bE9McmVUYVo2RDlvM0xjTy1YdE5hdk9iTFNXb2ZtMFFHaGtBSm00c2U1b0hOdEE3UHZSTGpHUnJicEsyMkVzZ0xjaTZfcU1JdmI0eW11YXd4T0VmVTkzM1BvNlB5bkhtQ2Q4c3VaX0hfX0xnQnpyNl9HWFNhR2tEdFQ2MVJyTU1YYk1GUXVMVQ?oc=5",
 "google": true,
@@ -6306,32 +6412,6 @@
 "img": "https://focus.courrierinternational.com/2026/12/15/0/0/3840/2160/644/0/60/0/106605c_upload-1-nfvlau9re7my-pinocchio-2-jpeg.jpg"
 },
 {
-"titre": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
-"media": "Le Monde.fr",
-"zone": "",
-"date": 1798708795,
-"lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLURkQVl3Y3FVUllEVDI4YXloU3FaV3pEVFJLVElUVkFMakFNbEYyLUFLMmZZQlFXaGFYNnBLZ0FNc0h0UXUtZzVpR1ljNDBqczhQekJKVTRoWXhRWWVESXkzZm5ueFBfQ1FqS3RVT0pFVFl5azg2cHRpZWxIYV9rY2J2Snp6QW83aEQxbnVzTWtnWW8wQUk3N3pxaWhnMERfQ0tYaENFUXB6S0pKeVZCd2w5a3RGdldzeUtRVG1Hc1JlSnZRSlVpLTZkQzg4S1ZZa09pbA?oc=5",
-"google": true,
-"groupe": [
-[
-"Au travail \"jusqu'au dernier jour\", budget des Armées, réseaux sociaux... Les thèmes de prédilection des vœux d'Emmanuel Macron",
-"BFM"
-],
-[
-"\"Dix ans après, on se pose toujours la question de la doctrine\" : le macronisme pourra-t-il survivre au départ d'Emmanuel Macron de l'Elysée",
-"franceinfo"
-],
-[
-"«Qui aurait pu prédire ?», réforme des retraites et gilets jaunes : les yeux dans les vœux d’Emmanuel Macron depuis dix ans",
-"Libération"
-],
-[
-"Politique. Sur Le chasseur de Michel Delpech, Emmanuel Macron publie une surprenante vidéo rétrospective de 2026",
-"Le Dauphiné Libéré"
-]
-]
-},
-{
 "titre": "Cyberattaque : Le site de traitement des permis de conduire est suspendu",
 "media": "20 Minutes",
 "zone": "",
@@ -6374,6 +6454,32 @@
 [
 "Site de l’Assemblée nationale, cadastre, Parcoursup… Entre Noël et le Nouvel An, des piratages en série",
 "Le Nouvel Obs"
+]
+]
+},
+{
+"titre": "«Ma reine» : Marion Cotillard, Sandrine Kiberlain et Camille Lellouche réagissent à la danse enflammée de Léa Seydoux sur Michael Jackson dans «En aparté»",
+"media": "TV Magazine",
+"zone": "",
+"date": 1798708681,
+"lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPNEx2b1hZNGY2dGdCSlhMNkVVYlNVMWNMYWE2Q3llMzNtZlMyRkRFbDVQQTBxSi1NMmZ2MjJMekZzRXV2cUhBWlVJeE53Smg1VXZGYXRkdEthdU5qdWNsSHdxZFVtMC1ZV18wZkFIS0I0VHZUQUhCSjhfYnZJaHp3Wm1CczdaSGxMbDdjOHppYVhMZjhrc2UyVE9YbDZWS3lFTVdybmdlZWl4Slp5NGxZelRWYl9PNGpuTWo5VmhSU3dtYXg3Ty1ZdUZCSFdCQ3k4dDdtTUxaWUgySnlGRTlWWWdzWE5MMUNRX0hGSGVqUVRTX0RyZEo1M1ZNV21aYy03QWVDUlpIMlItMEdQMmxhczFfYy1fbzV0ckpWQWdxVThLMHB5dXYwYTNzLWYwZw?oc=5",
+"google": true,
+"groupe": [
+[
+"Personne n’était préparé à cette choré enflammée de Léa Seydoux sur du Michael Jackson",
+"Le HuffPost"
+],
+[
+"Pour le réveillon, apprenez à danser sur Michael Jackson avec Léa Seydoux",
+"Paris Match"
+],
+[
+"Léa Seydoux bluffe tout le monde en dansant comme Michael Jackson sur Canal +, un talent qu’elle travaille depuis son enfance",
+"Le Parisien"
+],
+[
+"Léa Seydoux se prend pour Michael Jackson",
+"20 Minutes"
 ]
 ]
 },
@@ -6924,8 +7030,8 @@
 "TF1 Info"
 ],
 [
-"« Le nombre d’appels explose en cette fin d’année » : 116 117 fermé, 15 débordé… comment agir en cas d’urgence en Sarthe pendant les fêtes ?",
-"Ouest-France"
+"Urgences : Pourquoi une grève nationale du Samu est annoncée à partir du 4 janvier",
+"20 Minutes"
 ]
 ]
 },
@@ -7573,20 +7679,20 @@
 "google": true,
 "groupe": [
 [
+"Détroit d'Ormuz: l'Iran affirme que 13 navires ont heurté des mines navales ces deux dernières nuits",
+"Boursorama"
+],
+[
+"« L'idée est de multiplier les solutions de repli » : dans le détroit d'Ormuz, le jeu du chat et de la souris entre les armateurs et les Gardiens de la révolution iraniens",
+"Les Echos"
+],
+[
 "Pétrole : le baril recule d'un cran avec la forte hausse des stocks américains...",
 "Fortuneo"
 ],
 [
-"Détroit d’Ormuz : des mines navales pour le feu d’artifice du Nouvel An, sept pétroliers en feu",
-"Le Revenu"
-],
-[
-"Le pétrole recule de 3% en raison de la hausse des stocks américains, mais les prix restent en forte hausse su",
-"Boursorama"
-],
-[
-"Le pétrole recule malgré de nouvelles attaques au Moyen-Orient",
-"Zonebourse Suisse"
+"Le pétrole recule, les attaques au Moyen-Orient n'éclipsent pas les perspectives de surplus",
+"Le Figaro"
 ]
 ]
 },
@@ -9047,12 +9153,12 @@
 "Le Monde.fr"
 ],
 [
-"L’ONU dans l’impasse, le monde sans arbitre",
-"La Tribune"
-],
-[
 "António Guterres quitte une ONU fragilisée et en proie aux désordres du monde",
 "Le Nouvel Obs"
+],
+[
+"L’ONU dans l’impasse, le monde sans arbitre",
+"La Tribune"
 ],
 [
 "Secrétariat général de l’ONU: Antonio Guterres, un défenseur affiché de l’Afrique mais qui a peu pesé sur son sort",
@@ -9372,7 +9478,7 @@
 "img": "https://img.20mn.fr/mTjlQwWtQlWKwVzlk4Rx1Ck/1200x768_des-feux-d-artifice-explosent-au-dessus-du-pont-du-port-de-sydney-lors-du-spectacle-de-minuit-de-la-saint-sylvestre-a-sydney-le-vendredi-1er-janvier-2027-bianca-de-marchi-aa-pimage-via-ap-nbb115-26365491949971-australie-sortie-nouvelle-zelande-sortie-papouasie-nouvelle-guinee-sortie-pacifique-sud-sortie-pas-d-archivage-credit-obligatoire-2612311443"
 },
 {
-"titre": "EN DIRECT Nouvel An : Lecornu appelle à la prudence avec la tempête, l'Asie…",
+"titre": "EN DIRECT Nouvel An : Les derniers vœux de Macron, 93.000 policiers et gendarmes mobilisés ce soir...",
 "media": "20 Minutes",
 "zone": "I",
 "date": 1798697367,
@@ -9380,20 +9486,20 @@
 "google": true,
 "groupe": [
 [
-"DIRECT. Réveillon du Nouvel An: Pékin, Hong Kong et Taïwan fêtent le passage en 2027",
+"DIRECT. Réveillon du Nouvel An: Séoul et Tokyo fêtent le passage en 2027",
 "BFM"
 ],
 [
-"EN DIRECT, Nouvel An 2027 : la nouvelle année est déjà arrivée en Australie, au Japon et en Corée, suivez les festivités à travers le monde",
+"EN DIRECT - Nouvel An : de l'archipel des Kiribati à Sydney en passant par Paris, entrez en 2027 en notre compagnie",
+"TF1 Info"
+],
+[
+"EN DIRECT, Nouvel An 2027 : la nouvelle année est déjà arrivée en Australie et à Wallis-et-Futuna, suivez les festivités à travers le monde",
 "Le Monde.fr"
 ],
 [
 "Nouvel An 2027 : la Nouvelle-Zélande et l’Australie ouvrent le bal des feux d’artifice",
 "Le Figaro"
-],
-[
-"EN DIRECT - Nouvel An : de l'archipel des Kiribati à Sydney en passant par Paris, entrez en 2027 en notre compagnie",
-"TF1 Info"
 ]
 ]
 },
@@ -9492,20 +9598,20 @@
 "google": true,
 "groupe": [
 [
-"De l'Ukraine à Cuba, Trump à l'épreuve du réel",
-"Les Echos"
-],
-[
-"Les 20 moments les plus surréalistes de la politique américaine en 2026",
-"Rolling Stone"
-],
-[
 "Trump en 2026 : du Venezuela à Cuba, la fuite en avant vers le néant",
 "Les Jours"
 ],
 [
 "Voilà pourquoi le bilan de l’année géopolitique de Trump n’est pas aussi négatif que le voient les Européens",
 "Atlantico"
+],
+[
+"Les 20 moments les plus surréalistes de la politique américaine en 2026",
+"Rolling Stone"
+],
+[
+"Le retour de l'empire américain sur myCANAL : résumé de l'épisode",
+"Programme TV Ouest-France"
 ]
 ]
 },
@@ -10045,12 +10151,12 @@
 "franceinfo"
 ],
 [
-"Turquie : un accident d’autocar fait au moins 23 morts",
-"CNews"
+"« Un bilan humain très lourd » : un autocar de tourisme chute dans un ravin, 23 morts et 25 blessés",
+"Le Dauphiné Libéré"
 ],
 [
-"Turquie : 23 morts et 25 blessés après la chute d'un autocar de tourisme dans un ravin",
-"TF1 Info"
+"Turquie : un accident d’autocar fait au moins 23 morts",
+"CNews"
 ]
 ]
 },
@@ -10725,6 +10831,32 @@
 "google": false,
 "desc": "Du Massif central aux Pyrénées, des initiatives culturelles se multiplient pour rendre compte du quotidien des bergers et des bergères.",
 "img": "https://img.lemde.fr/2026/12/16/391/0/3500/1750/644/322/60/0/400190c_upload-1-s2qkrdfmssrt-anima-choregraphies-pastoralesa-sebastiennormand019.jpg"
+},
+{
+"titre": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
+"media": "Le Monde.fr",
+"zone": "F",
+"date": 1798693218,
+"lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLURkQVl3Y3FVUllEVDI4YXloU3FaV3pEVFJLVElUVkFMakFNbEYyLUFLMmZZQlFXaGFYNnBLZ0FNc0h0UXUtZzVpR1ljNDBqczhQekJKVTRoWXhRWWVESXkzZm5ueFBfQ1FqS3RVT0pFVFl5azg2cHRpZWxIYV9rY2J2Snp6QW83aEQxbnVzTWtnWW8wQUk3N3pxaWhnMERfQ0tYaENFUXB6S0pKeVZCd2w5a3RGdldzeUtRVG1Hc1JlSnZRSlVpLTZkQzg4S1ZZa09pbA?oc=5",
+"google": true,
+"groupe": [
+[
+"Les derniers vœux d’Emmanuel Macron : un bilan contesté et un héritage compliqué",
+"Courrier international"
+],
+[
+"Pour ses derniers voeux, Macron se présente lesté de toutes ses promesses non tenues",
+"Le HuffPost"
+],
+[
+"Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique",
+"Le Figaro"
+],
+[
+"Avec Macron, regarder l’industrie tomber",
+"Mediapart"
+]
+]
 },
 {
 "titre": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
@@ -12017,6 +12149,32 @@
 "img": "https://www.franceinfo.fr/pictures/W8IoiCFt9UZsSrQ50Ft44dDikcs/0x191:3750x2300/432x243/filters:format(jpg)/2026/12/30/6b3588d27ca33776212266.jpg"
 },
 {
+"titre": "Les 10 moments inoubliables qui ont fait 2026",
+"media": "Eurosport",
+"zone": "",
+"date": 1798671000,
+"lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2c5M3NndlRhWURxc2ZENzdUYWhBRmozaWlxZDlKWnpDUXJXZzBiRFI0ZWJ4NUhPWGswM3RTVFp0LVFyWFBKVlFtYVdlTFFpRTREdmVHdHdTckZMOE85N1oxTGNmME1yMmRMbWFQbjU2Y3RIcW5sVUQ1bW93b29hZXp0ZDd5eGlETTUydmRZQUJaR010aFk5S094aVQ2TG01bWV5Q29rNA?oc=5",
+"google": true,
+"groupe": [
+[
+"Football, boxe, cyclisme… 5 moments sportifs insolites en 2026",
+"CNews"
+],
+[
+"«Le dopage n’existe plus», chambrage espagnol, «taux de testostérone de taureau» … Les phrases chocs de l’année sport",
+"Le Figaro"
+],
+[
+"Léon Marchand, Tadej Pogacar, Gabby Williams, Alysa Liu... la grande rétro du sport 2026 en images",
+"Paris Match"
+],
+[
+"Bilan sportif 2026 : les tricolores se portent vraiment très bien",
+"L'Humanité"
+]
+]
+},
+{
 "titre": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
 "media": "Le Monde",
 "zone": "",
@@ -12858,6 +13016,32 @@
 "google": false,
 "desc": "Après le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de cyberattaques d'une ampleur et d'une intensité sans précédent. Comment y faire face ? On vous dit tout dans Les clés de l'info.",
 "img": "https://s.france24.com/media/display/6f58d3dc-0502-11f2-8114-59ec80bf33d0/w:1024/p:16x9/capture-c53e4b33.jpg"
+},
+{
+"titre": "Guerre en Ukraine : la Russie annonce un nouveau cycle de pourparlers entre Moscou et Kiev en janvier, sous l’égide de Washington",
+"media": "Ouest-France",
+"zone": "I",
+"date": 1798663894,
+"lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWks2MFBDeVJITVBfMGhjZGR5dnRIYW4xd3hUcHVpcGR6QWp3Wm1FSWs3RXM3MklrT2Zab1JJUVZPbXg2Q09MYVliT2JSaHdIeE1IVERoQ3NjUnZuMkd2ZmNudUs4SE40Vk5HRXd5TjFDejNrOWNmSVRwWk1LVzZQLWtlVWNRMHBqdFZSWmJwZHgyZEdNUUdreXR1Wi1QRGNqeEhTTF92M1R3T1l3VURZWlpfQU5TZ3R5RTRaM2hBZE5hWnR3T3g2NTd0Ui1ZNENmMHV2VVV3Z0JqZGZHM0JmOGFnR2NwbUVyT09FUjNVMUtwdnNwMWpKbVNUT3VzeVh6VzNZeUZiNXZHOG9hREVyQw?oc=5",
+"google": true,
+"groupe": [
+[
+"EN DIRECT, guerre en Ukraine : Kiev et Moscou ont procédé à un échange de 350 prisonniers ; un nouvel échange de 500 prisonniers est prévu le 7 janvier, selon Kiev",
+"Le Monde.fr"
+],
+[
+"La Russie et l’Ukraine s’accusent de violer la trêve du Nouvel An alors que 700 prisonniers de guerre sont échangés",
+"Zonebourse Suisse"
+],
+[
+"La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+"Orange Actualités"
+],
+[
+"Guerre en Ukraine. Moscou et Kiev procèdent à un nouvel échange de 700 prisonniers avant le Nouvel An",
+"Le Dauphiné Libéré"
+]
+]
 },
 {
 "titre": "Narcotrafic à Valence : un père de famille tué dans une rafale de balles destinées à \"intimider la population\"",
@@ -14036,6 +14220,32 @@
 "lien": "https://www.liberation.fr/economie/budget-2027-le-conseil-constitutionnel-valide-lessentiel-du-budget-de-letat-dont-la-contestee-fiscalisation-des-indemnites-de-licenciement-20261230_ODBMNAHS4JGLRKWY3FZMZMMGB4/",
 "google": false,
 "desc": "L’institution, qui avait été saisie de sept recours sur le PLF, notamment sur la rétroactivité de la fiscalisation des indemnités de rupture de contrats de travail, a validé ces mesures dans sa décision rendue ce mercredi 30 décembre."
+},
+{
+"titre": "Le hacker de l'assemblée nationale s'en prend à Jacques Bompard et la Ligue du Sud",
+"media": "Cyberattaque.org",
+"zone": "F",
+"date": 1798657716,
+"lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWdiNWQ4WXRZZldLWVQwdGpXNmhfTnRTSEJqWXRpZ1RHWVhQbVJJVWFkRzBRbzlrZHlQbzN2VzI1OUVHOWZ2cXVQOThOYmlpVjRLSUxwSXh4YjNyQlF5cXUxTHltTC1sdjhMTHpPZW9pb0dfbXRuVmlNUVZQaGV4SlhqdHpESDM4cEhuOS1qcjY2dG5NY054eW8wME4tenU3UG4xZWREV05zSmJLaXd4cUJMVWpwczMtZzU1Y09xQQ?oc=5",
+"google": true,
+"groupe": [
+[
+"Le hacker qui revendique les cyberattaques contre l'Assemblée nationale affirme avoir agi \"pour l'argent\" et \"pour le fun\"",
+"franceinfo"
+],
+[
+"Malgré la vague de cyberattaques, la ministre du Numérique assure que « l’État n’est pas dépassé »",
+"Le HuffPost"
+],
+[
+"« Trop facile » : l’Assemblée nationale piratée en quelques minutes",
+"Mediapart"
+],
+[
+"\"Nous avons beaucoup numérisé sans faire évoluer la sécurité au même rythme\": pourquoi les cyberattaques accompagnées de fuites de données se sont multipliées en France",
+"BFM"
+]
+]
 },
 {
 "titre": "Faux avis sur Google Maps : ils viennent de loin admirer une cascade et découvrent un filet d'eau",
@@ -16544,12 +16754,12 @@
 "Le Monde.fr"
 ],
 [
-"L'effondrement d'un immeuble en Allemagne a fait huit morts",
-"franceinfo"
+"Allemagne : après l'effondrement d'un immeuble, un mandat d'arrêt émis contre un résident",
+"France 24"
 ],
 [
-"Explosion mortelle d’un immeuble en Allemagne : un suspect identifié",
-"Le Figaro"
+"Effondrement d'un immeuble en Allemagne : un suspect identifié alors que le bilan s'alourdit à huit morts",
+"TF1 Info"
 ]
 ]
 },
@@ -19983,32 +20193,6 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OPdjHYjJUTuYnPhHie63H_2-GU8=/0x0:1280x720/800x0/images/Etats-Unis-le-nouveau-bebe-hippopotame-pygmee-du-zoo-de-Metro-Richmond-a-fait-sa-premiere-apparition-publique-2408758.jpg"
 },
 {
-"titre": "DIRECT. Guerre en Ukraine : Moscou va déployer 4 000 soldats supplémentaires dans son exclave de Kaliningrad, selon un général de l’Otan",
-"media": "Ouest-France",
-"zone": "I",
-"date": 1798640650,
-"lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWks2MFBDeVJITVBfMGhjZGR5dnRIYW4xd3hUcHVpcGR6QWp3Wm1FSWs3RXM3MklrT2Zab1JJUVZPbXg2Q09MYVliT2JSaHdIeE1IVERoQ3NjUnZuMkd2ZmNudUs4SE40Vk5HRXd5TjFDejNrOWNmSVRwWk1LVzZQLWtlVWNRMHBqdFZSWmJwZHgyZEdNUUdreXR1Wi1QRGNqeEhTTF92M1R3T1l3VURZWlpfQU5TZ3R5RTRaM2hBZE5hWnR3T3g2NTd0Ui1ZNENmMHV2VVV3Z0JqZGZHM0JmOGFnR2NwbUVyT09FUjNVMUtwdnNwMWpKbVNUT3VzeVh6VzNZeUZiNXZHOG9hREVyQw?oc=5",
-"google": true,
-"groupe": [
-[
-"Pourquoi la Russie lorgne la Lettonie, l’Estonie et la Lituanie : « Dans le narratif russe, quand vous lui avez appartenu une fois, vous devez encore lui appartenir »",
-"Le Monde.fr"
-],
-[
-"Kaliningrad : Moscou va renforcer ses troupes de près de 4 000 soldats, selon l’Otan",
-"Le Figaro"
-],
-[
-"Tensions OTAN - Russie : Moscou déploie 4 000 soldats supplémentaires dans son enclave de Kaliningrad",
-"L'Indépendant"
-],
-[
-"Guerre en Ukraine : Moscou souhaite envoyer jusqu’à 4 000 soldats supplémentaires dans l’exclave russe de Kaliningrad",
-"Le Parisien"
-]
-]
-},
-{
 "titre": "La tempête Éric va toucher la France, des rafales de vent jusqu'à 130km/h localement attendues",
 "media": "BFM",
 "zone": "",
@@ -23071,19 +23255,19 @@
 "google": true,
 "groupe": [
 [
+"Assassinat de Joseph Menconi : un entrepreneur ajaccien suspecté, les investigations se poursuivent",
+"France 3 Régions"
+],
+[
+"Un suspect interpellé après l’assassinat de José Menconi, figure du banditisme et « Roi de l’évasion », à Cannes, en plein centre-ville",
+"Le Monde.fr"
+],
+[
 "Visage découvert, fuite à bord d'un Uber, relation ancienne avec la victime : l'enquête sur l'assassinat de Joseph Menconi se penche sur le profil du suspect",
 "Corse Matin"
 ],
 [
-"Assassinat de Joseph Menconi : à Saint-Tropez, il laisse le souvenir d’un homme « très sympathique », « qui ne se cachait pas particulièrement »",
-"Nice-Matin"
-],
-[
-"Qui était Joseph Menconi, visage du grand banditisme corse assassiné à Cannes ?",
-"franceinfo"
-],
-[
-"Neuf tirs, fuite en Uber, JIRS saisie… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes",
+"Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse",
 "Le Figaro"
 ]
 ]
@@ -27766,10 +27950,28 @@
 {
 "titre": "Nouvelle fusillade à Toulouse : deux suspects déboulent sur une moto électrique et ouvrent le feu près d'un point de deal historique",
 "media": "ladepeche.fr",
-"zone": "T",
+"zone": "F",
 "date": 1798615320,
 "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVklSWnpQcHhOOXQzdUdTNjFMeGNNSDJEMTh2SjA4U0ZSTjhkZndwVEpxZHQ1QXpDdDRxaFJFWGY4dkFfZ2hoM1d3Wkt1bzVnVEJaWnJhanBwRmhoeDZZd3VZTWYtcmswblZYTHBhQldZakplc1NTRzhMQy1mbl9DeVVLak9YMktrV3JBZUk1YkU5Q3VtVXhlcFVMTEt6YVpHRTRqbTN0MkdMTjQ2SjRnaTBFeERTcDlTbG5mX0lpeVJKZmhlQmkxRlhuaFZUam5NUXZGVVF4SjFVN2swRjhnOGNpeG1GRkRxSWZ1cnd1UEpYMDYzV3NnTHlpOHU5Z040ZzlLaEo0TkQzUQ?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Narcotrafic : 7 morts, 55 tentatives, fusillades en série… Retour sur une année 2026 record à Toulouse",
+"Actu.fr"
+],
+[
+"Les occupants d'une voiture visés par de nombreux tirs à Toulouse : les auteurs de la fusillade s'enfuient à moto électrique",
+"ladepeche.fr"
+],
+[
+"Fusillade à Toulouse : deux individus débarquent à moto électrique et ouvrent le feu près d’une station de métro",
+"Midi Libre"
+],
+[
+"Toulouse secouée par une fusillade pour le contrôle d’un point de deal à 40 000 euros par jour",
+"Frontières"
+]
+]
 },
 {
 "titre": "\"On sent qu'il n’y a plus d'espoir\" : le frère de Christophe Gleizes témoigne et lance un appel à l\"aide au PSG",
@@ -37147,6 +37349,14 @@
 "google": false,
 "desc": "DJ Mesk lance Meskal Records au 6 rue Cujas à Toulouse, une boutique de vinyles mêlant hip-hop, jazz, soul, funk et trésors afro-caribéens.",
 "img": "https://static.actu.fr/uploads/2026/12/meskal-records-toulouse-1024x557.jpg"
+},
+{
+"titre": "\"La concrétisation d'un parcours de plus de 40 ans\" : DJ Mesk ouvre une nouvelle boutique de vinyles à Toulouse",
+"media": "Actu.fr",
+"zone": "T",
+"date": 1798561840,
+"lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbDliVXBsb3JrTHluTmVJVDA1eVEtN0JtZlA2R1Nlcy00dFhQNldNOUxIaEZYZ2FkQlhtLTdHSUZua0RfVGozTGlkaUJ3dF91d0VmWkdobnZEQ2ZhSmNBT2ZjRVZSQXEteURyRHZWc3o1c0RfTjF2SjhIcmRMakNoSFlZeWtLRTZuUFEyQmZDUGtrTElVN2VtendyWVN2M29KTlh4QXhqdFZfbk8xbHZNLUM1RzZHNk10T3UxdElBMGtmVzlKWXI1N0xvRVA2aFpORXFpZEI4cWFMbHZYc3N0V1NLOC1FdnhPdjhkTldtQkIzaWpU?oc=5",
+"google": true
 },
 {
 "titre": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA",
@@ -51419,14 +51629,6 @@
 "img": "https://i.la-croix.com/x/2026/11/12/2586994-alain-remond-chroniqueur-pour-la-croix.jpg"
 },
 {
-"titre": "Toute une histoire, un spectacle de théâtre à Toulouse au Théâtre de la Cité",
-"media": "jds.fr",
-"zone": "T",
-"date": 1798513085,
-"lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVJrTVlucTAtMnd4RjNNeXBZd1VTTkhHd1RnajVtRmNQSEpCdmFQUElKOUE2ZkQ2bXhyU0Uxa2NGb1hQSTJncFVvU2Q4eXB6YTgydlN3ajFaeXlhOGtzN2NQRFFuRU81M3RTcG9yWEZOUU1LcVllY3hFbWlhbWkwMXZ6TnVvZUhwZ1pvU3JRQzRwdDhNX3RIbDNCbTBYRWdCbHpITTJzY0hxMFN0LXNzY05QVGxxT1JIajJmVWVoVGpPdzhPSzc3aEotT0g?oc=5",
-"google": true
-},
-{
 "titre": "Israël: à Jaffa, l'inquiétude des citoyens arabes face à une vague d'agressions racistes",
 "media": "RFI",
 "zone": "I",
@@ -54201,112 +54403,6 @@
 "date": 1798475940,
 "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNU0pLMnk0Z2k1VHhZQWxoeWp0MHNyeS1mWUFNQlpETXJZQ3BNd0JfWFdJQ1YyUzBZNTJlR3hoNy1WM0cyU2xJTDBhaVVtblh1Mzg2cnVUazE3V2g2bGxFcnk2eHQ4aW1vNXVTRERkbkpldHNSdWVjdXNPX0NVejE2dUg0c2FrdVZ5ZWRmN0s4eFAzMGFzSjU1TUVpTVBsUXNQc2s2ekx5OTgtQ0lyVVdBdWE3Ul9aZFd3Q0xzVWtWMWh0VTUxS0g0WkVLNlN6Y2xxNlJhMTRHQUlpM3AxSDlQclh2OENrQTNUaFdJV1Q4QVRFYWlubi1DVzNyWkJlcXhyZXJJX2pXYVhWeEZiLVJ3R0FBcVRfc2pLd0E?oc=5",
 "google": true
-},
-{
-"titre": "«Silence on joue !» : jeu vidéo et théâtre, l’improbable alliance",
-"media": "Libération",
-"zone": "",
-"date": 1798475871,
-"lien": "https://www.liberation.fr/culture/scenes/silence-on-joue-jeu-video-et-theatre-limprobable-alliance-20261228_V5JWWY6GOBHDRHICWVTICQ2YTM/",
-"google": false,
-"desc": "Lors d’une table ronde organisée dans le cadre de la tournée de la vingtième saison du podcast jeux vidéo de «Libération», nous explorons ce qui se produit lorsque le jeu vidéo est convié sur scène."
-},
-{
-"titre": "Côtes-d'Armor : Tréguier, le village touristique récompensé par l'ONU",
-"media": "franceinfo",
-"zone": "F",
-"date": 1798475813,
-"lien": "https://www.franceinfo.fr/decouverte/treguier-le-village-touristique-recompense-par-l-onu_8347268.html#xtor=RSS-3-%5Bfrance%5D",
-"google": false,
-"desc": "Avec ses ruelles pavées, ses maisons à colombages et son patrimoine médiéval, Tréguier a séduit l’ONU Tourisme, qui distingue les villages les plus remarquables du monde. Une reconnaissance internationale dont la petite cité bretonne espère tirer profit, sans perdre son âme.",
-"img": "https://www.franceinfo.fr/pictures/ywTlz_ukbLlKT5eiYORZnNcAiaM/0x39:1254x744/432x243/filters:format(jpg)/2026/12/28/6b327e8f9b73c089135980.jpg"
-},
-{
-"titre": "Moscou menace la Pologne et la Roumanie de frappes contre leurs futurs radars",
-"media": "Euronews",
-"zone": "I",
-"date": 1798475778,
-"lien": "https://fr.euronews.com/2026/12/28/moscou-menace-la-pologne-et-la-roumanie-de-frappes-contre-leurs-futurs-radars",
-"google": false,
-"desc": "Le renseignement russe menace la Pologne et la Roumanie, avertissant que leurs territoires pourraient être visés en cas d'\"agression armée directe de l'OTAN contre la Russie\". Cette mise en garde intervient alors que Berlin négocie le déploiement de radars de nouvelle génération dans les deux pays."
-},
-{
-"titre": "Moscou menace la Pologne et la Roumanie de frappes contre leurs futurs radars",
-"media": "Euronews.com",
-"zone": "I",
-"date": 1798475778,
-"lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDM0MXJmSDR0QWU1WXFtZkd6SmVLLTNXT3l3TVQ4VWp2ZEpEdkRJRFExOVlGVDVyRjFtUFZNcVg5bVQ1OTZaQTVyTXpsbjRicjg5Ukg3cnprNnpIZEM2cEp2QWJJSXJ3UW9GenFoVWJHT05nSkJVNnl3T2poUVcyLW1Hb29ycVd1ckxkakVYZUFSalJsLWRzVVBsNHpXdllDYVZxUWRSd0FoWmFCYS1DS0t3?oc=5",
-"google": true,
-"groupe": [
-[
-"Renseignements russes : La Pologne et la Roumanie se sont impliquées dans des opérations militaires et doivent en mesurer les conséquences",
-"وكالة سبأ"
-],
-[
-"Russie, Allemagne et OTAN, la bataille politique des radars",
-"Politique Matin"
-],
-[
-"Les services de renseignement russes accusent l'Allemagne de transformer la Pologne et la Roumanie en « boucliers humains ».",
-"Vietnam.vn"
-],
-[
-"Radars allemands en Pologne et en Roumanie, Moscou menace",
-"Armees.com"
-]
-]
-},
-{
-"titre": "Anglet : la 9e édition du Bain de midi du 1er janvier annulée",
-"media": "Sud Ouest",
-"zone": "F",
-"date": 1798475766,
-"lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcnoxVmFCRHFIM1hPc1BoMjVwcXZGTjB1ZU1USFJvbGRsc1dRLVZzaTE0M1pUX3pzVTB6U2IycDkxZ2djanFnR2pQeGczZlF3dGxOckJWNm5zT2N0QWM5ZnlVaWtPeWVRT0swTUZoR1Q3aTFtZkc3NnZMcTVQSzFrUTJMc1dsZGJrLU5PcXNVMmFkc3p4MEdSQ09jZDR0NEhPY1FHVGx5VzRfY2lPcjhzVE80dElueUtlSEVrdnJRU3k5UQ?oc=5",
-"google": true,
-"groupe": [
-[
-"La Rochelle : le Bal du Nouvel An reporté au samedi 2 ou au dimanche 3 janvier à cause de la météo",
-"Sud Ouest"
-],
-[
-"« La sécurité prime » : en raison de vents forts, les traversées pour Sein, Molène et Ouessant annulées les 31 décembre et 1er janvier",
-"Ouest-France"
-],
-[
-"Coup de vent annoncé pour le Nouvel An: ces villes qui annulent le bain de mer du 1er janvier par mesure de sécurité",
-"BFM"
-],
-[
-"« C’est moins risqué » : à Saint-Valery-en-Caux, le bain du nouvel an est reporté d’une journée",
-"Paris Normandie"
-]
-]
-},
-{
-"titre": "Avec l'élection de son nouveau président, la Serbie confirme la vague « mouvement étudiant » de novembre",
-"media": "L'Humanité",
-"zone": "I",
-"date": 1798475741,
-"lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNTJZOHFGMEMzTUdnaXJFaVdzYzJUWkVLNGhJaGRud1VQbnJPMV85eTZPYTFicGJQSmxqaDJhS2tUTHlnblkyQmY2aFVVRVpaMXRLeVlmenJZUHB4RUlNSVRscVlxQzhvSzJwSG5QOHlnSkpWM0ZQMmpHUUVYTkVqazhyNlh3SFJCX1Jhb0VTNksxQkg2Q1FXMm9HUTZJVVlLYkhNSi1peHotcFpSc1BIX2w1TURMempkMHZnTHZQSVFwWG1paVM5RUFpTm5odXpMMVEwS2VJdTFBTUZjNHM1b2J6S3MxNnc?oc=5",
-"google": true,
-"groupe": [
-[
-"Académicien, chrétien pratiquant, proeuropéen mais prudent avec Moscou… Qui est Radomir Saicic, le nouveau président serbe ?",
-"Le Point"
-],
-[
-"Serbie: ce que l'on sait de Radomir Saicic, le professeur de chimie vainqueur de la présidentielle",
-"tv5monde"
-],
-[
-"En Serbie, le nouveau président, Radomir Saicic, brouille les clivages",
-"Courrier international"
-],
-[
-"Serbie : victoire écrasante de Radomir Saicic dès le premier tour de la présidentielle",
-"Les Echos"
-]
-]
 }
 ]
 }

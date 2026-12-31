@@ -1,5 +1,9 @@
 const SOURCES=[
 [
+"20 Minuten",
+"20min.ch"
+],
+[
 "20 Minutes",
 "20minutes.fr"
 ],
@@ -46,6 +50,14 @@ const SOURCES=[
 [
 "arabcanadanews.ca",
 "arabcanadanews.ca"
+],
+[
+"Atlasinfo",
+"atlasinfo.fr"
+],
+[
+"L'Automobile Magazine",
+"automobile-magazine.fr"
 ],
 [
 "Autonews",
@@ -224,6 +236,10 @@ const SOURCES=[
 "lille.maville.com"
 ],
 [
+"maville.com",
+"vannes.maville.com"
+],
+[
 "Mediapart",
 "mediapart.fr"
 ],
@@ -258,6 +274,14 @@ const SOURCES=[
 [
 "Mosaique FM",
 "mosaiquefm.net"
+],
+[
+"MyPetition.org",
+"mypetition.org"
+],
+[
+"Météo Pyrénées",
+"meteopyrenees.fr"
 ],
 [
 "Nice-Matin",
@@ -358,6 +382,10 @@ const SOURCES=[
 [
 "TF1 Info",
 "tf1info.fr"
+],
+[
+"TF1+",
+"tf1.fr"
 ],
 [
 "The Times of Israël",
