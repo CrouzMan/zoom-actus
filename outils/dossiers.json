@@ -1,1 +1,86 @@
-{}
+{
+ "Guerre en Ukraine": {
+  "onglet": "I",
+  "titre": "Une trêve de 48 heures, déjà contestée, et des négociations espérées en janvier",
+  "resume": "Depuis mercredi soir, Kiev et Moscou observent en principe une **trêve de 48 heures** pour le Nouvel An, la deuxième des trois négociées par les États-Unis pour les fêtes. La Russie accuse déjà l'Ukraine de violations. Le Kremlin envisage un nouveau cycle de **négociations en janvier** à Abou Dhabi.",
+  "decor": "paix",
+  "maj": 1798713381,
+  "motif": "ukrain|kiev|kyiv|zelensky",
+  "requete": "guerre Ukraine trêve OR prisonniers OR \"Abou Dhabi\"",
+  "faits": [
+   [
+    "2026-12-23",
+    "Un missile de croisière russe entre dans l'espace aérien de la Finlande, membre de l'Otan, qui l'abat"
+   ],
+   [
+    "2026-12-28",
+    "Vladimir Poutine reconnaît une « défaillance technique » et présente ses excuses à la Finlande"
+   ],
+   [
+    "2026-12-29",
+    "L'Italie prolonge son soutien à Kiev, mais suspend ses livraisons d'armes jusqu'aux législatives de 2027"
+   ],
+   [
+    "2026-12-30",
+    "La Russie tire plus de 50 missiles et 350 drones. À Kryvy Rig, des mineurs sont bloqués sous terre"
+   ],
+   [
+    "2026-12-30",
+    "Une frappe ukrainienne fait au moins dix morts et 27 blessés dans la région russe de Koursk"
+   ],
+   [
+    "2026-12-30",
+    "Chaque camp libère 350 prisonniers, puis la trêve de 48 heures débute dans la soirée"
+   ],
+   [
+    "2026-12-31",
+    "Moscou accuse Kiev de « 420 violations » de la trêve, avec des drones et de l'artillerie"
+   ],
+   [
+    "2026-12-31",
+    "La Russie annonce un nouvel échange de 350 prisonniers de chaque camp"
+   ]
+  ],
+  "angles": [
+   {
+    "nom": "Kiev veut une trêve durable",
+    "texte": "Pour les autorités ukrainiennes, une pause de 48 heures ne suffit pas. Elles réclament un cessez-le-feu durable et vérifiable, seul préalable à leurs yeux à de vrais pourparlers. Volodymyr Zelensky accuse Moscou d'empêcher une « véritable désescalade » par ses frappes sur les sites énergétiques.",
+    "source": "D'après RFI et Le Monde"
+   },
+   {
+    "nom": "Moscou parle de négociations",
+    "texte": "Le Kremlin évoque de nouvelles discussions sous médiation américaine en janvier, après un appel d'une quarantaine de minutes entre Vladimir Poutine et Donald Trump. Il accuse en même temps Kiev de ne pas respecter la trêve.",
+    "source": "D'après franceinfo et France 24"
+   },
+   {
+    "nom": "Washington se dit confiant",
+    "texte": "Donald Trump affirme avoir « la forte impression » que le président russe veut voir la paix s'instaurer. Les États-Unis ont négocié trois trêves pour les fêtes, ainsi que l'accord de novembre sur les échanges de prisonniers.",
+    "source": "D'après BFM, Le Monde et France 24"
+   },
+   {
+    "nom": "Les habitants dans le froid",
+    "texte": "À Kiev, des milliers de foyers sont sans chauffage ni électricité pour ce cinquième hiver de guerre. À Kharkiv, l'eau et les transports sont aussi perturbés. En 2026, 20 175 civils ukrainiens ont été tués ou blessés, 63 % de plus qu'en 2025.",
+    "source": "D'après Les Echos, France 24 et BFM"
+   }
+  ],
+  "suite": [
+   "Vendredi soir : fin prévue de la trêve de 48 heures",
+   "Vers le 7 janvier : échange de 500 prisonniers par camp annoncé par Kiev, et troisième trêve pour le Noël orthodoxe",
+   "En janvier : nouvelles négociations envisagées à Abou Dhabi, selon le Kremlin"
+  ],
+  "voisins": [
+   {
+    "nom": "Le missile russe en Finlande",
+    "texte": "L'incursion d'un missile russe, abattu le 23 décembre, a fait craindre une confrontation directe entre Moscou et l'Otan. Helsinki achète un système de radar antidrones.",
+    "motif": "finland",
+    "requete": "Finlande missile russe Poutine excuses"
+   },
+   {
+    "nom": "La fin du gaz liquéfié russe",
+    "texte": "L'Union européenne interdit les importations de gaz naturel liquéfié russe à partir du 1er janvier. Moscou perd son principal débouché, et l'Europe surveille ses factures.",
+    "motif": "\\bgnl\\b|gaz.*russe",
+    "requete": "GNL russe embargo européen 1er janvier"
+   }
+  ]
+ }
+}
