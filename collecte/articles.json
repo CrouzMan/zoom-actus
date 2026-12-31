@@ -1,6 +1,16 @@
 {
-"date": 1798734840,
+"date": 1798734892,
 "articles": [
+{
+"titre": "Rallye-raid. « Nous ne sommes pas en mesure d’offrir des garanties de sécurité aux pilotes » : le Dakar 2027 est-il en péril ?",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798734857,
+"lien": "https://www.ouest-france.fr/sport/auto/dakar/rallye-raid-nous-ne-sommes-pas-en-mesure-doffrir-des-garanties-de-securite-aux-pilotes-le-dakar-2027-est-il-en-peril-f445e1b6-0516-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Alors que le Dakar 2027 a été délocalisé au Portugal, en Espagne et au Maroc pour éviter les menaces de sécurité qui pèsent en Arabie saoudite, celle-ci est remise en question pour la fin du parcours qui entre à Smara en plein congrès du mouvement indépendantiste du Front Polisario.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyM2JhZjg3MjAxOGNlNWI0YzcxOTFiNDllMGNlYzVjZWY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ec5333d936cc3296364f89e8df1d5f82678bc99c6120cb591e5ee39f2e410f6c"
+},
 {
 "titre": "Tempête Eric : des rafales allant jusqu’à 110 km/h attendues à Saumur, la Ville ferme les parcs en prévention de chutes de branches",
 "media": "Ouest-France",
@@ -1055,16 +1065,16 @@
 "Le Monde.fr"
 ],
 [
-"Tempête Eric : RER, Transiliens, TER… Quelles conséquences sur les transports ?",
-"20 Minutes"
-],
-[
-"Tempête Éric : 63 départements en vigilance orange vendredi",
-"La Croix"
+"Environnement. Tempête Éric : l’Isère placé en vigilance orange neige-verglas et avalanches, ce vendredi",
+"Le Dauphiné Libéré"
 ],
 [
 "Tempête Éric : Sébastien Lecornu appelle à la «plus grande prudence» sur les routes au retour du réveillon",
 "Le Figaro"
+],
+[
+"Tempête Eric : RER, Transiliens, TER… Quelles conséquences sur les transports ?",
+"20 Minutes"
 ]
 ]
 },
@@ -2845,12 +2855,12 @@
 "Diasporas"
 ],
 [
-"Quelle attestation envoyer à la Caf si votre titre de séjour expire ?",
-"Mediaterranee"
+"Attestation de sécurité sociale réclamée par la préfecture : que fournir pour renouveler son titre de séjour",
+"Hassan KOHEN"
 ],
 [
-"Prestations familiales : changer de motif de titre de séjour ne signifie pas toujours perdre ses droits",
-"Social Mag"
+"Allocations familiales pour étranger : contester un refus lié au titre de séjour de l’autre parent",
+"Hassan KOHEN"
 ]
 ]
 },
@@ -9613,16 +9623,16 @@
 "Le Monde.fr"
 ],
 [
-"DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
-"BFM"
-],
-[
 "Les derniers vœux d’Emmanuel Macron : un bilan contesté et un héritage compliqué",
 "Courrier international"
 ],
 [
-"Emission spéciale - Vœux d'Emmanuel Macron jeudi 31 décembre 2026 sur Franceinfo : résumé et diffusions",
-"Programme TV Ouest-France"
+"Pour ses derniers voeux, Macron se présente lesté de toutes ses promesses non tenues",
+"Le HuffPost"
+],
+[
+"Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique",
+"Le Figaro"
 ]
 ]
 },
@@ -11634,20 +11644,20 @@
 "google": true,
 "groupe": [
 [
-"Argentine: les chaleurs extrêmes de la semaine de Noël ont fait des dizaines des morts au nord-ouest du pays",
-"RFI"
-],
-[
 "La vague de chaleur en Argentine a tué 37 personnes la semaine de Noël",
 "rts.ch"
 ],
 [
-"Argentine : au moins 37 morts la semaine de Noël à cause de chaleurs extrêmes",
-"Le Figaro"
+"Argentine: les chaleurs extrêmes de la semaine de Noël ont fait des dizaines des morts au nord-ouest du pays",
+"Yahoo Actualités"
 ],
 [
-"Argentine : au moins 37 morts la semaine de Noël en lien avec des chaleurs extrêmes dans le nord-ouest",
-"Europe 1"
+"Jusqu’à 55 °C : au moins 37 morts en raison d’une vague de chaleur extrême en Argentine",
+"7sur7.be"
+],
+[
+"Argentine : au moins 37 morts la semaine de Noël à cause de chaleurs extrêmes",
+"Le Figaro"
 ]
 ]
 },
