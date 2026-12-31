@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798735030,
- "maj": 1798739906,
+ "maj": 1798740298,
  "tabs": [
   {
    "name": "International",
@@ -1426,6 +1426,16 @@ const EDITION={
      "reach": 56,
      "arts": [
       {
+       "title": "Tempête Éric. Réveillon annulé, dernières places de bus : avec la suspension du trafic des trains, ces voyageurs ont dû s’adapter",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-reveillon-annule-dernieres-places-de-bus-avec-la-suspension-du-trafic-des-trains-ces-voyageurs-ont-du-sadapter-d0f49cdc-052c-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798740063,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Ce vendredi 1er janvier 2027, 63 départements seront placés en vigilance orange. En Sarthe, des vents pouvant aller jusqu’à 110 km/h sont annoncés. Dans ce contexte, aucun train ne circulera sur le réseau TER des Pays de la Loire…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzY5YzAxZWYwZmM0YTU5YjYxMzQwNTRhYmRkOWFkYmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b9d6eff50046a7be74a42aaeb0956859ba5670a4833ae08b8fe7ed4610a54f6c"
+      },
+      {
        "title": "Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
@@ -1454,16 +1464,6 @@ const EDITION={
        "acc": 2,
        "desc": "Suivez dans ce direct les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDépêche.fr.",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b3688f7a571d126cc024a72/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Tempête Éric : vents, précipitations… À quoi faut-il s’attendre dans votre région ?",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-vents-precipitations-a-quoi-faut-il-sattendre-dans-votre-region-1f978f30-0531-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798736361,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "La tempête Éric touchera la France ce vendredi 1er janvier. Elle devrait charrier des vents dépassant les 130 km/h sur les côtes du Grand Ouest. Dans les terres, les rafales les plus puissantes dépasseront fréquemment les 100…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjE4YWVjMDg0NGRjMWRkNGE4OWI5YzY5MDJjNDI3ZDQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=39b5ada84eddd362b720f47f3291dc4d683997a944d2eda520acad83f09677ea"
       },
       {
        "title": "Tempête Éric : 63 départements en vigilance orange vendredi",
@@ -1522,8 +1522,8 @@ const EDITION={
        "Tempête Éric : rafales jusqu'à 130 km/h et trains supprimés le 1er janvier"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/b93f92a11f2248f56251930eeb6dfe8c761ffb551cbecf359e9b58231f933eb9.JPG",
-     "credit": "Le Figaro"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzY5YzAxZWYwZmM0YTU5YjYxMzQwNTRhYmRkOWFkYmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b9d6eff50046a7be74a42aaeb0956859ba5670a4833ae08b8fe7ed4610a54f6c",
+     "credit": "Ouest-France"
     },
     {
      "label": "Piratage de l'Assemblée",
@@ -1538,6 +1538,26 @@ const EDITION={
      "fresh": 0,
      "reach": 45,
      "arts": [
+      {
+       "title": "Parcoursup, Assemblée nationale, Beauvau… La semaine noire des services publics, criblés par les cyberattaques",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/flash-actu/parcoursup-assemblee-nationale-beauvau-la-semaine-noire-des-services-publics-cribles-par-les-cyberattaques-20261231",
+       "at": 1798740111,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "DÉCRYPTAGE - Ces derniers jours ont été marqués par la mise hors service de plusieurs sites gouvernementaux à la suite d’attaques informatiques. Toutes pourraient avoir été menées par un seul et même acteur, selon le parquet de…",
+       "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/31/4095edf4ca77d7958c6cd57498554d81bbeb9e9048c14f5cc066564d5daf0f03.jpg"
+      },
+      {
+       "title": "Le site de traitement des permis de conduire et des papiers d’identité suspendu par prévention après une suspicion de cyberattaque",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/cyberattaque/le-site-de-traitement-des-permis-de-conduire-suspendu-par-prevention-apres-une-suspicion-de-cyberattaque-5c1893c0-04f3-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798739914,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Les demandes de permis de conduire, de cartes d’identité et de passeports ne sont plus possibles sur le site France titres depuis mercredi 30 décembre au soir, à la suite de la suspension du système. Une cyberattaque est…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjRiOWY2MTI3NWI4NjEzZTY0ZmMyN2RjOGFiNjc3Mjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7bed74cc539c3d912d3f703ab91809c6a670fb5bf76e6b4eb4289995400684e0"
+      },
       {
        "title": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
        "media": "Le Monde",
@@ -1568,16 +1588,6 @@ const EDITION={
        "desc": "Un pirate informatique, qui revendique sa quatrième attaque contre des institutions françaises en une semaine, affirme avoir dérobé 70 000 scans de cartes d’identité et de passeports ce jeudi. Des vérifications sont en cours…"
       },
       {
-       "title": "Parcoursup, Assemblée nationale, Beauvau… La semaine noire des services publics, criblés par les cyberattaques",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/flash-actu/parcoursup-assemblee-nationale-beauvau-la-semaine-noire-des-services-publics-cribles-par-les-cyberattaques-20261231",
-       "at": 1798736400,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "DÉCRYPTAGE - Ces derniers jours ont été marqués par la mise hors service de plusieurs sites gouvernementaux, à la suite de suspicions d’attaque ou d’intrusions avérées. Ces attaques témoignent de la faiblesse des moyens de…",
-       "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/31/4095edf4ca77d7958c6cd57498554d81bbeb9e9048c14f5cc066564d5daf0f03.jpg"
-      },
-      {
        "title": "Cadastre, Assemblée nationale, Parcoursup, permis de conduire : pourquoi les hackers semblent multiplier les cyberattaques en France durant les vacances de Noël ?",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/31/cadastre-assemblee-nationale-parcoursup-permis-de-conduire-pourquoi-les-hackers-semblent-multiplier-les-cyberattaques-en-france-durant-les-vacances-de-13726533.php",
@@ -1586,16 +1596,6 @@ const EDITION={
        "acc": 2,
        "desc": "En quelques jours, le cadastre, l'Assemblée nationale, Parcoursup et France Titres ont été touchés ou visés par des attaques. Plusieurs entreprises sont aussi concernées. Les incidents recensés ont plus que doublé en...",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b367ac41c3ea5bd33037f5a/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Parcoursup visé par une cyberattaque, le pirate du site de l’Assemblée nationale revendique un vol de données",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/parcoursup-vise-par-une-cyberattaque-le-pirate-du-site-de-l-assemblee-nationale-revendique-un-vol-de-donnees_381318.html",
-       "at": 1798732932,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "France Titres, qui gère notamment les cartes d’identité et les permis de conduire a aussi été la cible d’un vol de données, alors que les cyberattaques se multiplient en France.",
-       "img": "https://focus.huffingtonpost.fr/2026/06/03/45/0/1024/576/0/0/60/0/ac56df4_upload-1-ke92l81w3k2d-afp-20260311-hl-jmbarrere-3091648-v1-midres-parcoursupeducationfrance.jpg"
       }
      ],
      "neuf": [
@@ -1626,8 +1626,8 @@ const EDITION={
        "Piratage de l'Assemblée nationale : une enquête ouverte, Lecornu annonce des coupures"
       ]
      ],
-     "img": "https://img.lemde.fr/2023/05/31/297/0/5472/2736/644/322/60/0/e08daaf_1685535640242-000-1pj90d.jpg",
-     "credit": "Le Monde"
+     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/31/4095edf4ca77d7958c6cd57498554d81bbeb9e9048c14f5cc066564d5daf0f03.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Vœux du président",
@@ -1642,24 +1642,24 @@ const EDITION={
      "reach": 56,
      "arts": [
       {
-       "title": "DIRECT. Derniers vœux d'Emmanuel Macron : le président de la République s'adressera une dernière fois aux Français à 20 heures pour la nouvelle année",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/direct-derniers-voeux-demmanuel-macron-le-president-de-la-republique-sadressera-une-derniere-fois-aux-francais-a-20-heures-pour-la-nouvelle-annee-13725363.php",
-       "at": 1798739100,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Emmanuel Macron s'adressera aux Français, ce jeudi 31 décembre à 20 heures, pour prononcer ses derniers vœux depuis l'Élysée. Une prise de parole qui aura une saveur particulière pour le président, à quelques mois de...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b351fb16c5bc8382804c940/standard/image.jpg?v=1"
-      },
-      {
        "title": "EN DIRECT - Présidentielle 2027 : Emmanuel Macron présente ses derniers vœux aux Français, quatre mois avant de quitter l’Élysée",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231",
-       "at": 1798738862,
+       "at": 1798740062,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Le chef de l’État, qui a travaillé sur son allocution au fort de Brégançon, où il a passé Noël, va rejoindre l’Élysée pour ce traditionnel rendez-vous télévisé du 31 décembre à 20 heures.",
        "img": "https://i.f1g.fr/media/cms/3000x1999_crop/2026/12/31/1d507255a04900941d7b27160286992e2808b005fa5b9cda02eaa5662ccaef90.jpg"
+      },
+      {
+       "title": "DIRECT. Derniers vœux d'Emmanuel Macron : le président de la République s'adressera une dernière fois aux Français à 20 heures pour la nouvelle année",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/31/direct-derniers-voeux-demmanuel-macron-le-president-de-la-republique-sadressera-une-derniere-fois-aux-francais-a-20-heures-pour-la-nouvelle-annee-13725363.php",
+       "at": 1798740000,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Emmanuel Macron s'adressera aux Français, ce jeudi 31 décembre à 20 heures, pour prononcer ses derniers vœux depuis l'Élysée. Une prise de parole qui aura une saveur particulière pour le président, à quelques mois de...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b351fb16c5bc8382804c940/standard/image.jpg?v=1"
       },
       {
        "title": "Marschall Truchot : Derniers vœux de Macron, l'heure du bilan - 31/12",
@@ -1717,8 +1717,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b351fb16c5bc8382804c940/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://i.f1g.fr/media/cms/3000x1999_crop/2026/12/31/1d507255a04900941d7b27160286992e2808b005fa5b9cda02eaa5662ccaef90.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Budget 2027",
@@ -1733,6 +1733,16 @@ const EDITION={
      "fresh": 0,
      "reach": 64,
      "arts": [
+      {
+       "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+       "at": 1798740082,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du…",
+       "img": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
+      },
       {
        "title": "Budget 2027 : l’État n’aidera plus directement les Régions à former plus d’infirmiers et d’infirmières",
        "media": "Ouest-France",
@@ -1782,16 +1792,6 @@ const EDITION={
        "acc": 1,
        "desc": "Dans le budget 2027, une mesure prévoit de baisser le plafond d’exonération des indemnités de licenciement déjà taxables, et de rendre imposables les indemnités perçues dans le cadre d’un plan social",
        "img": "https://img.20mn.fr/SzwGd0ViQ6mx36sD_fNW2Sk/1200x768_illustration-07-mai-2026-baviere-munich-des-billets-et-des-pieces-en-euros-sont-poses-sur-une-table-devant-un-clavier-d-ordinateur-l-estimation-fiscale-fournit-des-previsions-des-recettes-fiscales-attendues-en-allemagne-photo-malin-wunderlich-dpa-urn-newsml-dpa-com-20090101-260507-99-357673-malin-wunderlich-dpa-sipa-2605071531"
-      },
-      {
-       "title": "Le Pass Sport victime du budget 2027 ? Amélie Oudéa-Castéra, l’ex-ministre des Sports, remonte au créneau",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/sport/article/le-pass-sport-victime-du-budget-2027-amelie-oudea-castera-l-ex-ministre-des-sports-remonte-au-creneau_381218.html",
-       "at": 1798712346,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Plusieurs dizaines de milliers d’euros ont été retirés du budget du ministère des Sports. Officiellement, les crédits sont transférés aux Caf. Mais le doute est bien présent.",
-       "img": "https://focus.huffingtonpost.fr/2024/05/18/237/0/4553/2561/0/0/60/0/e9e7892_1716062092950-gettyimages-1436372571.jpg"
       }
      ],
      "neuf": [
@@ -1809,8 +1809,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjU2NDA2YTM1ZjQ3YTA1NDBlNjE0OThjYzg0ZjQ1YzQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f16bb50a0a7d8389dcb4ed53596225d360e5cf154c50a0f03b1800e402f628ac",
-     "credit": "Ouest-France"
+     "img": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "1er janvier 2027",
