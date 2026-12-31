@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798648595,
- "maj": 1798690265,
+ "maj": 1798695236,
  "tabs": [
   {
    "name": "International",
@@ -23,11 +23,31 @@ const EDITION={
        "title": "Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798689918,
+       "at": 1798694810,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Moscou a annoncé la tenue de ces nouvelles discussions à la suite d'un entretien téléphonique entre Donald Trump et Vladimir Poutine qui a duré une quarantaine de minutes.",
        "img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg"
+      },
+      {
+       "title": "L'ÉDITO INTERNATIONAL - Guerre en Ukraine: 20.175 civils ukrainiens ont été tués ou blessés en 2026, un chiffre en progression de 63% par rapport à 2025",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/asie/russie/video-l-edito-international-guerre-en-ukraine-20-175-civils-ukrainiens-ont-ete-tues-ou-blesses-en-2026-un-chiffre-en-progression-de-63-par-rapport-a-2025_VN-202612310046.html",
+       "at": 1798694728,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "De nouvelles négociations sous médiation américaine sur le conflit en Ukraine pourraient avoir lieu dès janvier à Abou Dhabi, a indiqué mercredi le conseiller diplomatique du Kremlin, Iouri Ouchakov, après un échange téléphonique…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bgq4fUe5-Rnvdejbee6f0seIxgA=/0x0:1280x720/800x0/images/L-EDITO-INTERNATIONAL-Guerre-en-Ukraine-20-175-civils-ukrainiens-ont-ete-tues-ou-blesses-en-2026-un-chiffre-en-progression-de-63-par-rapport-a-2025-2408936.jpg"
+      },
+      {
+       "title": "Cuba, Ukraine et Californie : les informations de la nuit",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-cuba-ukraine-et-californie-les-informations-de-la-nuit_298984",
+       "at": 1798692313,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+       "img": "https://focus.courrierinternational.com/2026/12/31/0/0/4500/3001/644/0/60/0/ed01a87_ftp-1-nxggxfl4f2w7-2311528342.jpg"
       },
       {
        "title": "Guerre en Ukraine. Début de la deuxième trêve, frappes dans les deux camps juste avant le cessez-le-feu… Le point sur la nuit",
@@ -50,16 +70,6 @@ const EDITION={
        "img": "https://s.france24.com/media/display/4c380e8e-0496-11f2-8246-c96e65c7c051/w:1024/p:16x9/2026-12-30T125040Z-2113727354-RC29IPAF5ZQ7-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg"
       },
       {
-       "title": "La trêve du Nouvel An entre l'Ukraine et la Russie débute après des \"frappes massives\" ces dernières heures",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/ukraine/la-treve-du-nouvel-an-entre-l-ukraine-et-la-russie-debute-apres-des-frappes-massives-ces-dernieres-heures_AD-202612300543.html",
-       "at": 1798669136,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Ce mercredi 30 décembre débute une trêve de 48heures pour le Nouvel An entre l'Ukraine et la Russie.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/btpNCAQFHnCsvobjkrfc7GnCNjo=/0x106:2048x1258/800x0/images/Ukraine-Guerre-Soldats-Conflits-2397014.jpg"
-      },
-      {
        "title": "REPLAY. Guerre en Ukraine : la trêve du Nouvel An entre Kiev et Moscou a débuté, des victimes recensées côté russe après des frappes ukrainiennes",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/30/direct-guerre-en-ukraine-donald-trump-assure-avoir-fortement-limpression-que-vladimir-poutine-souhaite-la-paix-13725368.php",
@@ -68,16 +78,6 @@ const EDITION={
        "acc": 2,
        "desc": "Revivez dans ce replay du mercredi 30 décembre les dernières informations liées à la guerre en Ukraine.",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b3510c2efaf52b33804553e/standard/image.jpg?v=4"
-      },
-      {
-       "title": "Guerre en Ukraine : la trêve du Nouvel an a commencé",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-la-treve-du-nouvel-an-a-commence-20261230",
-       "at": 1798666909,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le rare cessez-le-feu doit durer jusqu’au 1er janvier à la même heure, selon des déclarations antérieures des armées russe et ukrainienne.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/99db148e0b82dac8fb196cae4b2c58d780d635002c1caa05f12aa650dc18a1b1.jpg"
       }
      ],
      "img": "https://www.franceinfo.fr/pictures/CUKdAwmpBYtU8ouIryukueFySXY/0x0:3200x1800/432x243/filters:format(jpg)/2026/04/29/69f25c1aca3e6189980106.jpg",
@@ -97,24 +97,44 @@ const EDITION={
      "reach": 36,
      "arts": [
       {
-       "title": "Cuba : tout comprendre à l’attaque américaine",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/podcasts/article/2026/12/31/cuba-tout-comprendre-a-l-attaque-americaine_6826747_5463015.html",
-       "at": 1798689603,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "En bombardant l’île caribéenne, Donald Trump réaffirme sa volonté d’asseoir l’influence des Etats-Unis sur l’Amérique latine. Dans ce podcast, les journalistes du « Monde » Angeline Montoya et Nicolas Chapuis analysent la…",
-       "img": "https://img.lemde.fr/2026/12/30/0/0/1800/900/644/322/60/0/48b694f_upload-1-yzgpcb0htqyb-cuba.jpg"
+       "title": "Blocus, frappes américaines... Le secteur touristique en crise à Cuba",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-blocus-frappes-americaines-le-secteur-touristique-en-crise-a-cuba_VN-202612310043.html",
+       "at": 1798694548,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Après plusieurs jours fermé, le ciel aérien a rouvert à Cuba. Malgré tout, les touristes ne devraient pas être de retour. Ils ont déserté l’île depuis plusieurs années avec des conséquences catastrophiques pour l'économie.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_r5yzb1_zOt87qHO-4XthTYmDNg=/0x0:1280x720/800x0/images/Blocus-frappes-americaines-Le-secteur-touristique-en-crise-a-Cuba-2408934.jpg"
       },
       {
-       "title": "EN DIRECT - Frappes à Cuba : les États-Unis suggèrent à leurs ressortissants d’envisager de quitter l’île",
+       "title": "Frappes à Cuba : les États-Unis suggèrent à leurs ressortissants d’envisager de quitter l’île",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230",
-       "at": 1798689381,
+       "at": 1798693836,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "L’attaque américaine de lundi, la première contre Cuba depuis le débarquement raté de la baie des Cochons en 1961, a déclenché un tollé international.",
        "img": "https://i.f1g.fr/media/cms/3000x2032_crop/2026/12/30/62c333001c1dab25b50a11a1913981875a0f39dc2384fa0eeee19edc4cdabad8.jpg"
+      },
+      {
+       "title": "Cuba, Ukraine et Californie : les informations de la nuit",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-cuba-ukraine-et-californie-les-informations-de-la-nuit_298984",
+       "at": 1798692313,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+       "img": "https://focus.courrierinternational.com/2026/12/31/0/0/4500/3001/644/0/60/0/ed01a87_ftp-1-nxggxfl4f2w7-2311528342.jpg"
+      },
+      {
+       "title": "« L’attaque américaine contre Cuba est une parfaite illustration de l’effondrement de l’ordre international et de l’hypocrisie de ses acteurs »",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html",
+       "at": 1798691421,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Au lendemain des bombardements de La Havane, la crise s’est déplacée à l’ONU, où la Russie, la Chine et les Etats-Unis se sont livrés à un festival de duplicité. C’était la force contre le droit et c’est la force qui l’a emporté…",
+       "img": "https://img.lemde.fr/2026/12/31/85/0/4500/2250/644/322/60/0/98d2179_ftp-1-06n1tscqnvcx-2311528293.jpg"
       },
       {
        "title": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
@@ -135,30 +155,10 @@ const EDITION={
        "acc": 1,
        "desc": "L'attaque américaine à Cuba s’est invitée dans la campagne présidentielle française. Le candidat de La France insoumise, Jean-Luc Mélenchon, se retrouve attaqué à droite et au centre pour sa défense du régime cubain et le refus…",
        "img": "https://s.rfi.fr/media/display/71acb380-04a1-11f2-b3f7-59ec80bf33d0/w:1024/p:16x9/AP26362740592811.jpg"
-      },
-      {
-       "title": "Frappes américaines à Cuba : le président cubain, Miguel Diaz-Canel, assure que son pays n'est pas \"disposé\" à \"s'agenouiller devant l'empire\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
-       "at": 1798671322,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Deux jours après les frappes américaines sur des sites militaro-industriels en zone portuaire à La Havane, le président de Cuba a assuré que les drones cubains n'ont représenté une menace \"à aucun moment\".",
-       "img": "https://www.franceinfo.fr/pictures/pxXkZd3bL_e0Kx1bS2rSj_UpA8Q/0x179:4647x2793/432x243/filters:format(jpg)/2026/12/28/6b32d13ff1395737615783.jpg"
-      },
-      {
-       "title": "\"Nous ne pensons pas qu'il y ait de menace directe pour le moment\": à Key West, sur la côte floridienne, les touristes et habitants tentent de se rassurer après les frappes américaines sur Cuba",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-nous-ne-pensons-pas-qu-il-y-ait-de-menace-directe-pour-le-moment-a-key-west-sur-la-cote-floridienne-les-touristes-et-habitants-tentent-de-se-rassurer-apres-les-frappes-americaines-sur-cuba_VN-202612300544.html",
-       "at": 1798669882,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Après plusieurs jours de montée de tension entre les États-Unis et Cuba, Donald Trump s'est félicité lundi 28 décembre d'avoir mené \"des attaques de précision\" et atteint les objectifs américains. Ce mardi 29 décembre, le Conseil…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/j_rDw4ZCI6Dsw8JkSzayP75fIcY=/0x0:1280x720/800x0/images/Nous-ne-pensons-pas-qu-il-y-ait-de-menace-directe-pour-le-moment-a-Key-West-sur-la-cote-floridienne-les-touristes-et-habitants-tentent-de-se-rassurer-apres-les-frappes-americaines-sur-Cuba-2408901.jpg"
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/30/0/0/1800/900/644/322/60/0/48b694f_upload-1-yzgpcb0htqyb-cuba.jpg",
-     "credit": "Le Monde"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_r5yzb1_zOt87qHO-4XthTYmDNg=/0x0:1280x720/800x0/images/Blocus-frappes-americaines-Le-secteur-touristique-en-crise-a-Cuba-2408934.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Iran et États-Unis",
@@ -173,6 +173,16 @@ const EDITION={
      "fresh": 0,
      "reach": 31,
      "arts": [
+      {
+       "title": "Guerre au Moyen-Orient : Donald Trump prêt à reprendre les frappes sur Téhéran, les Houthistes visent Riyad… Les dernières infos",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-pret-a-reprendre-les-frappes-sur-teheran-les-houthistes-visent-riyad-les-dernieres-infos-9fcdf1d6-0413-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798693336,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Donald Trump envisage une nouvelle salve de frappes sur l’Iran alors que la situation semblait s’être stabilisée ces dernières semaines et avait permis aux cours du pétrole d’être revus à la baisse. Les rebelles houthistes du…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWMxYjA2N2UxZDRmZWRjZWQ0ODg2NmIzM2EzNTI0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=320c7dd002cccc256ed71478c9b2d5683775101cf0a5b4f9d9aa71a171af614d"
+      },
       {
        "title": "Guerre au Moyen-Orient : Trump envisage une nouvelle salve de frappes contre l’Iran",
        "media": "20 Minutes",
@@ -192,16 +202,6 @@ const EDITION={
        "acc": 1,
        "desc": "Après le vote mardi 29 décembre au parlement sud-coréen pour étendre un peu plus le champ d'action d'une de ses missions navales près des eaux du détroit d'Ormuz, l'Iran a mis Séoul en garde, et l'a accusé de faire le jeu du «…",
        "img": "https://s.rfi.fr/media/display/bbec89ac-0474-11f2-a731-c96e65c7c051/w:1024/p:16x9/AP25269078109926.jpg"
-      },
-      {
-       "title": "Iran : la télévision d’État accuse Israël d’avoir assassiné un scientifique, dans une explosion de voiture près de Téhéran",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/iran-la-television-detat-accuse-israel-davoir-assassine-un-scientifique-dans-une-explosion-de-voiture-pres-de-teheran-ba30f8c2-0457-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798648577,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Ce mercredi 30 décembre, la télévision d’État iranienne a accusé Israël d’être à l’origine il y a dix jours, de l’assassinat, près de Téhéran, d’une personne présentée comme un scientifique lié à la force paramilitaire du…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyM2JjOTZkOTE4YmVjMTkyNDViYjA1ODhlY2U1YzE0NTc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=87a9f692f38ad30cdf1756cce2199448a16bff9d536ebc348e0a17ba987422de"
       },
       {
        "title": "Thaïlande : des touristes iraniens bloqués à Phuket au cœur d’une passe d’armes entre Washington et Téhéran",
@@ -234,8 +234,8 @@ const EDITION={
        "img": "https://www.humanite.fr/wp-content/uploads/2026/12/Lee-Jae-myung.jpg?w=1200"
       }
      ],
-     "img": "https://img.20mn.fr/Bge1VAktQyKOT_zfqFMrRCk/1200x768_le-president-donald-trump-ecoute-david-star-frere-du-regrette-major-richard-star-prendre-la-parole-lors-de-la-signature-d-un-projet-de-loi-sur-les-anciens-combattants-a-mar-a-lago-le-lundi-28-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flpu518-26362594027182-2612281731",
-     "credit": "20 Minutes"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWMxYjA2N2UxZDRmZWRjZWQ0ODg2NmIzM2EzNTI0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=320c7dd002cccc256ed71478c9b2d5683775101cf0a5b4f9d9aa71a171af614d",
+     "credit": "Ouest-France"
     },
     {
      "label": "Immeuble de Leverkusen",
@@ -495,7 +495,7 @@ const EDITION={
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTc4NDEzZTY1ZDEyOWVkMTA2YjU3OWQ4MTkwMWYyYzI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=fe9a882584b43ca98158682659fd4d5470801afc3e019241087301df661c2544"
       },
       {
-       "title": "Soudan : une attaque de drones frappe Gedaref, un caméraman d'Al Jazeera tué",
+       "title": "Soudan : une attaque de drones vise Gedaref, un caméraman d'Al Jazeera tué",
        "media": "France 24",
        "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
        "at": 1798680487,
@@ -1064,6 +1064,55 @@ const EDITION={
      "reach": 55,
      "arts": [
       {
+       "title": "Incendie du Nouvel an à Crans-Montana : mousse insonorisante, bougies, issue de secours… Tout ce que l’enquête a révélé au fil de l’année",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/faits-divers/incendie/incendie-du-nouvel-an-a-crans-montana-mousse-insonorisante-bougies-issue-de-secours-tout-ce-que-lenquete-a-revele-au-fil-de-lannee-0212c16a-fd29-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798695012,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Il y a un an, le Constellation, bar très prisé de la station suisse de Crans-Montana, était ravagé le soir de la Saint-Sylvestre. Quarante-et-une personnes ont péri dans ce drame et 115 autres ont été blessées. Des investigations…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2Y2MjQwODE2ZDNlMzczZjc5ZmQ5Y2U4ZjM1NWMyY2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=14c118955a7157c5b389a513fce4503f98f610782d2070564c95b495d951f0a0"
+      },
+      {
+       "title": "\"Maintenant, j'aime beaucoup plus la vie qu'avant\": Bachar, 18 ans, rescapé de l'incendie de Crans-Montana, témoigne un an après les faits",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/video-maintenant-j-aime-beaucoup-plus-la-vie-qu-avant-bachar-18-ans-rescape-de-l-incendie-de-crans-montana-temoigne-un-an-apres-les-faits_VN-202612310037.html",
+       "at": 1798694122,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Un triste anniversaire. 41 personnes ont péri et 115 ont été blessées dans l'incendie du bar Le Constellation à Crans-Montana lors du réveillon de la Saint-Sylvestre 2025. Un an après la catastrophe, les familles des victimes et…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/B4fW53dYU5JYEB5sOHi9B0kVz8M=/0x0:1280x720/800x0/images/Maintenant-j-aime-beaucoup-plus-la-vie-qu-avant-Bachar-18-ans-rescape-de-l-incendie-de-Crans-Montana-temoigne-un-an-apres-les-faits-2408929.jpg"
+      },
+      {
+       "title": "Où en est l’enquête après l’incendie du bar Le Constellation à Crans-Montana au Nouvel An ?",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/article/ou-en-est-l-enquete-apres-l-incendie-du-bar-le-constellation-a-crans-montana-au-nouvel-an_380493.html",
+       "at": 1798693807,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Il y a un an, le réveillon de la Saint-Sylvestre emportait 41 vies dans ce bar de la station de ski suisse. Les investigations devraient encore durer longtemps.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/30/521/0/5000/2812/0/0/60/0/2de9bbd_upload-1-1lmsqaosy9pc-afp-20261228-e3hw968-v1-highres-switzerlandfranceitalyfire.jpg"
+      },
+      {
+       "title": "Mélanie Van de Velde, grande brûlée, raconte sa vie après l’incendie de Crans-Montana : «J’avais peur d’effrayer ma fille avec mes cicatrices»",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/societe/un-an-apres-lincendie-de-crans-montana-melanie-van-de-velde-grande-brulee-raconte-sa-nouvelle-vie-javais-peur-deffrayer-ma-fille-avec-mes-cicatrices-20261231_MY5X4CV5HVDENC6QAXQWN7YC2Y/",
+       "at": 1798693201,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "La Française de 33 ans, qui habite toujours dans la station suisse, vit au rythme des rendez-vous médicaux, le visage enfoui en permanence dans un masque compressif. Epaulée par sa famille, elle poursuit son «marathon» de soins."
+      },
+      {
+       "title": "Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre »",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html",
+       "at": 1798691407,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "La commune du Valais, meurtrie par l’incendie qui a fait 41 morts et plus d’une centaine de blessés au bar Le Constellation, affronte une chute de son activité hôtelière. Les acteurs locaux cherchent le ton juste pour…",
+       "img": "https://img.lemde.fr/2026/12/29/446/0/5000/2500/644/322/60/0/6527f8e_ftp-1-oaeokulrjoti-afp-e3kh8nq.jpg"
+      },
+      {
        "title": "En Suisse, un an après le drame de Crans-Montana, des contrôles sécurité incendie renforcés",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261230-en-suisse-un-an-apr%C3%A8s-le-drame-de-crans-montana-des-contr%C3%B4les-s%C3%A9curit%C3%A9-incendie-renforc%C3%A9s",
@@ -1072,60 +1121,10 @@ const EDITION={
        "acc": 1,
        "desc": "Le réveillon est autant attendu que redouté à Crans-Montana, en Suisse. Un an après l'incendie du bar Le Constellation, impossible de ne pas penser aux 41 jeunes qui sont morts et aux 115 autres qui ont été blessés, très…",
        "img": "https://s.rfi.fr/media/display/09a14b56-048e-11f2-8e6f-c96e65c7c051/w:1024/p:16x9/AP26358562293173.jpg"
-      },
-      {
-       "title": "\"J'ai l'impression qu'on minimise jusqu'au bout mes blessures\" : les victimes oubliées de Crans-Montana",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/j-ai-l-impression-qu-on-minimise-jusqu-au-bout-mes-blessures-les-victimes-oubliees-de-crans-montana_8350454.html#xtor=RSS-3-[lestitres]",
-       "at": 1798669008,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Un an après l’incendie du bar Le Constellation, à Crans-Montana, certaines victimes peinent encore à se reconstruire. Brûlée et toujours marquée physiquement et psychologiquement, Camille s’est vu refuser une aide d’urgence de 65…",
-       "img": "https://www.franceinfo.fr/pictures/8U-yfbaE5vczXjwA_DYVVAWJK4A/0x34:1318x775/432x243/filters:format(jpg)/2026/12/30/6b355c53ae12b298903063.jpg"
-      },
-      {
-       "title": "Crans-Montana: où en est l'enquête un an après le drame ?",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/video-crans-montana-ou-en-est-l-enquete-un-an-apres-le-drame_VN-202612300536.html",
-       "at": 1798667561,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Dans la nuit du 31 décembre au 1er janvier, cela fera un an qu’est survenue la tragédie de Crans-Montana, où 41 personnes sont décédées et 115 ont été blessées dans l’incendie du bar Le Constellation. Depuis Jacques Moretti, le…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mb572dDPpaG2CIItFGdzLEbOQ58=/0x0:1280x720/800x0/images/Crans-Montana-ou-en-est-l-enquete-un-an-apres-le-drame-2408896.jpg"
-      },
-      {
-       "title": "Incendie de Crans-Montana : un an après, comment les bars de nuit et discothèques de Bretagne se sont mis aux normes ?",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/bretagne/incendie-de-crans-montana-un-an-apres-comment-les-bars-de-nuit-et-discotheques-de-bretagne-se-sont-mis-aux-normes-ca9f846e-03b0-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798647277,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Une vague de contrôles avait déferlé dans les établissements de nuit en Bretagne après l’incendie du Constellation, dans la nuit du 1er janvier 2026, à Crans-Montana (Suisse). Certains ont dû fermer temporairement et réaliser des…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODQwNTExZmVmNWNmNzI0ZTczY2FhZmQwZmU2NWExOWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cb8dbbf014362cc28f57f8e81c1511d0be936735d2aa823edace91d137dd31ce"
-      },
-      {
-       "title": "Incendie de Crans-Montana : ce que le drame a changé en France pour les établissements de nuit",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/societe/incendie-de-crans-montana-ce-que-le-drame-a-change-en-france-pour-les-etablissements-de-nuit-20261230",
-       "at": 1798626947,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "L’incendie du bar Le Constellation à Crans-Montana, en Suisse, avait fait 41 morts dans la nuit du Nouvel An 2026. Un drame qui a conduit à renforcer le contrôle des normes de sécurité imposées aux établissements festifs en…",
-       "img": "https://i.la-croix.com/x/2026/12/30/2621232-des-portraits-de-victimes-accroches-sur-la-devantu.jpg"
-      },
-      {
-       "title": "Incendie de Crans-Montana : contre le risque d'une fuite de Jacques Moretti, la justice suisse a émis un mandat d'arrêt en cas de libération",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/incendie-de-crans-montana-contre-le-risque-dune-fuite-de-jacques-moretti-la-justice-suisse-a-emis-un-mandat-darret-en-cas-de-liberation-13723917.php",
-       "at": 1798612263,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Incarcéré depuis août pour des violences présumées sur son épouse, Jacques Moretti fait également l'objet d'un mandat d'arrêt dans le cadre de l'enquête sur l'incendie de Crans-Montana. La justice suisse redouterait...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b33c13b278f3c867d0deb3e/standard/image.jpg?v=1"
       }
      ],
-     "img": "https://s.rfi.fr/media/display/09a14b56-048e-11f2-8e6f-c96e65c7c051/w:1024/p:16x9/AP26358562293173.jpg",
-     "credit": "RFI"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2Y2MjQwODE2ZDNlMzczZjc5ZmQ5Y2U4ZjM1NWMyY2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=14c118955a7157c5b389a513fce4503f98f610782d2070564c95b495d951f0a0",
+     "credit": "Ouest-France"
     }
    ]
   },
@@ -1223,6 +1222,26 @@ const EDITION={
      "reach": 51,
      "arts": [
       {
+       "title": "Tempête Éric: des rafales de vent jusqu'à 130 km/h attendues en Bretagne",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-tempete-eric-des-rafales-de-vent-jusqu-a-130-km-h-attendues-en-bretagne_VN-202612310048.html",
+       "at": 1798694895,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "L'année 2027 va débuter par une tempête sur une grande partie de la France avec des rafales jusqu'à 140 km/h sur les côtes, 100 km/h dans les terres. En Bretagne, la commune de Perros-Guirec se prépare à l'arrivée de cette…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-OsXuIMCGsMdYuswS-ezKO1_mJU=/0x0:1280x720/800x0/images/Tempete-Eric-des-rafales-de-vent-jusqu-a-130-km-h-attendues-en-Bretagne-2408938.jpg"
+      },
+      {
+       "title": "Le dessin de Chaunu : la tempête Éric s’invite au réveillon du Nouvel an",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-la-tempete-eric-sinvite-au-reveillon-du-nouvel-an-454e7620-0479-11f2-8422-496fc1cbbb0a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798692306,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Le dessinateur et caricaturiste Chaunu croque au quotidien l’actualité française et internationale pour Ouest-France. Aujourd’hui, la tempête Éric qui va toucher la France la nuit du réveillon du Nouvel an, avec des pluies et des…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZmIwMTI5ODFhMjcxMGYyMWQ5MjM5ODRhMzk3OTIzZmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c596da3bfba788a1633e071bb6c386e1ebec6d343e1a9b06e44723a7019c1f00"
+      },
+      {
        "title": "La tempête hivernale inonde le nord de la Californie et menace le Nouvel An",
        "media": "Euronews",
        "url": "https://fr.euronews.com/video/2026/12/30/la-tempete-hivernale-inonde-le-nord-de-la-californie-et-menace-le-nouvel-an",
@@ -1251,38 +1270,18 @@ const EDITION={
        "desc": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera…"
       },
       {
-       "title": "Jusqu'à 80cm attendus: les Alpes du Sud s'apprêtent à vivre un Nouvel An sous un \"épisode neigeux significatif\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/bfm-dici/jusqu-a-80cm-attendus-les-alpes-du-sud-s-appretent-a-vivre-un-nouvel-an-sous-un-episode-neigeux-significatif_AN-202612300466.html",
-       "at": 1798655020,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Les Alpes du Sud s’apprêtent à vivre un épisode neigeux d’ampleur. Jusqu’à 80cm de neige sont attendus dans certains secteurs entre le vendredi 1er et le samedi 2 janvier, avec des conditions de circulation qui s’annoncent…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/K5FCb7feqAFvKWbntIB8Ao2iJ88=/0x62:1200x737/800x0/images/La-neige-est-attendue-en-masse-dans-les-Hautes-Alpes-2408780.jpg"
-      },
-      {
-       "title": "Rafales de vent jusqu’à 95 km/h : Des squares, parcs et jardins fermés à Nantes en raison des conditions météo",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/rafales-de-vent-jusqua-95-km-h-des-squares-parcs-et-jardins-fermes-a-nantes-en-raison-des-conditions-meteo-6ad16c22-0474-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798652565,
-       "site": "ouest-france.fr",
+       "title": "Tempête Eric et rafales jusqu’à 130 km/h sur les côtes : un début 2027 agité en perspective, des trains supprimés",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/meteo/des-rafales-jusqu-a-130-km-h-attendues-sur-les-cotes-francaises-faut-il-craindre-une-tempete-pour-inaugurer-2027-20261229",
+       "at": 1798654376,
+       "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "Les squares, parcs et jardins de Nantes seront exceptionnellement fermés vendredi 1er janvier, en raison des conditions météo. Ça devrait souffler fort.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTU1NGNjMjM0ZTYyYzc1YWEyNTNiNTQ0NTVhNGJkMDI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=daf3ea407c77240dff83aca919e68a118fd127cc2bcb7f60621d42075e32f8a2"
-      },
-      {
-       "title": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
-       "at": 1798649048,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude…",
-       "img": "https://img.lemde.fr/2026/12/20/786/0/5264/2632/644/322/60/0/b2ef664_ftp-1-snbfmbov2ssv-2026-12-20t140645z-800051295-rc2obpa12px7-rtrmadp-3-europe-weather-france.JPG"
+       "desc": "Le passage à la nouvelle année risque de s’accompagner de fortes pluies, de vents violents et d’abondantes chutes de neige en montagne.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/29/2da28283e154a78ff19cb9e3cebd9745722c7699c700c12b3943d524e1793ec4.JPG"
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/E8Z7vrlYP8Yj1b_en0vycBfEedk/0x0:4739x2665/432x243/filters:format(jpg)/2026/12/30/6b356d22c3b57019483165.jpg",
-     "credit": "franceinfo"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-OsXuIMCGsMdYuswS-ezKO1_mJU=/0x0:1280x720/800x0/images/Tempete-Eric-des-rafales-de-vent-jusqu-a-130-km-h-attendues-en-Bretagne-2408938.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Cancer du pancréas",
@@ -1374,6 +1373,15 @@ const EDITION={
      "reach": 24,
      "arts": [
       {
+       "title": "L'IA, les hausses de taux et l'élection présidentielle française façonnent les marchés en 2027",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2026/12/31/lia-les-hausses-de-taux-et-lelection-presidentielle-francaise-faconnent-les-marches-en-202",
+       "at": 1798694327,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "L'IA devrait rester la force dominante des marchés et de l'économie en 2027, entre espoirs de croissance et craintes pour l'emploi, la cybersécurité et les valorisations technologiques. Hausses de taux, tensions géopolitiques et…"
+      },
+      {
        "title": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
@@ -1422,16 +1430,6 @@ const EDITION={
        "acc": 2,
        "desc": "C’est rarement une bonne idée pour un homme âgé de vouloir faire le jeune homme. Au mieux, ça donne un vieux beau et c’est de toute manière pathétique. On peut se demander quelle mouche hallucinogène a piqué les petits génies de…",
        "img": "https://www.humanite.fr/wp-content/uploads/2024/02/Vignette_2024_bilet_maurice_ebf473.png?w=1200"
-      },
-      {
-       "title": "Présidentielle 2027 : les candidats à la recherche des 500 parrainages",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-pr%C3%A9sidentielle-2027-les-candidats-%C3%A0-la-recherche-des-500-parrainages",
-       "at": 1798630655,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature.",
-       "img": "https://s.france24.com/media/display/bd0be5d6-0441-11f2-bd7a-dda51d11c6f2/w:1024/p:16x9/FR-20261230-110734-110841-CS.jpg"
       }
      ],
      "img": "https://s.rfi.fr/media/display/71acb380-04a1-11f2-b3f7-59ec80bf33d0/w:1024/p:16x9/AP26362740592811.jpg",
@@ -1598,6 +1596,16 @@ const EDITION={
      "reach": 78,
      "arts": [
       {
+       "title": "Malus écologique, ZFE, 500 euros pour une borne à domicile... Tout ce qui change pour les automobilistes au 1er janvier 2027",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/auto/malus-ecologique-zfe-500-euros-pour-une-borne-a-domicile-tout-ce-qui-change-pour-les-automobilistes-au-1er-janvier-2027_AV-202612310025.html",
+       "at": 1798692917,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Malus CO2 et au poids durci, sursis d'un an pour la ZFE dans le Grand Paris et paiement par carte bancaire sur les bornes rapides: on fait le point sur les nouveautés qui attendent les automobilistes dès le début de l'année.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/s87PBRjtZYvgwnil2xKEM8k2YYw=/0x106:2048x1258/800x0/images/Des-bouchons-sur-l-A13-1847735.jpg"
+      },
+      {
        "title": "Ce qui change au 1er janvier 2027 : prix du gaz et des cigarettes, réduction des taux de remboursement de la Sécu, calcul du DPE, Erasmus+…",
        "media": "Libération",
        "url": "https://www.liberation.fr/economie/conso/ce-qui-change-au-1er-janvier-2027-prix-du-gaz-et-des-cigarettes-reduction-des-taux-de-remboursement-de-la-secu-calcul-du-dpe-erasmus-20261230_SZ7IFPELA5A37CEVLMTI7QWKGM/",
@@ -1639,20 +1647,10 @@ const EDITION={
        "acc": 1,
        "desc": "Les tarifs de plusieurs marques de cigarettes vont augmenter au 1er janvier 2027. En parallèle, l'UE réduit la quantité de tabac qu'une personne peut transporter d'un pays à un autre passant de 800 à 200 cigarettes par personne…",
        "img": "https://france3-regions.franceinfo.fr/image/zZlXf2O0zYAqUojRz9fDhJUq-6A/930x620/filters:format(webp)/regions/2026/12/29/6b33c6831927d107406070.jpg"
-      },
-      {
-       "title": "Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/retraites-gaz-dpe-navigo-malus-ecologique-ce-qui-change-pour-votre-budget-en-janvier-2027-20261229",
-       "at": 1798560250,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "La nouvelle année va modifier le quotidien et le portefeuille de nombreux Français. Le Figaro fait un tour d’horizon de ce qui vous attend dès le 1er janvier.",
-       "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/24/29915c61d96730cd0d9e1aba179156785db314e42e9f9608d590c953005c4ee3.jpg"
       }
      ],
-     "img": "https://france3-regions.franceinfo.fr/image/zZlXf2O0zYAqUojRz9fDhJUq-6A/930x620/filters:format(webp)/regions/2026/12/29/6b33c6831927d107406070.jpg",
-     "credit": "France 3 Régions"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/s87PBRjtZYvgwnil2xKEM8k2YYw=/0x106:2048x1258/800x0/images/Des-bouchons-sur-l-A13-1847735.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Gaël Perdriau",
@@ -1893,14 +1891,14 @@ const EDITION={
      "reach": 8,
      "arts": [
       {
-       "title": "Pourquoi le décret autorisant les directeurs académiques à engager seuls des conseils de discipline contre un élève de lycée inquiète",
+       "title": "« Bismillah, c’est les ténèbres », « Du balai les fachos »… A Montreuil, la deuxième vie des pancartes du mouvement lycéen",
        "media": "Le Monde",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/30/lycees-pourquoi-le-decret-autorisant-les-directeurs-academiques-a-engager-seuls-des-conseils-de-discipline-suscite-des-inquietudes_6826616_3224.html",
-       "at": 1798648268,
+       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/31/bismillah-c-est-les-tenebres-du-balai-les-fachos-a-montreuil-la-deuxieme-vie-des-pancartes-du-mouvement-lyceen_6826854_4500055.html",
+       "at": 1798693303,
        "site": "lemonde.fr",
        "acc": 2,
-       "desc": "Les syndicats s’offusquent que le texte, présenté dans le contexte des blocages de lycées et publié au « Journal officiel » mardi, permette de se passer de l’avis des chefs d’établissement du second degré pour lancer une…",
-       "img": "https://img.lemde.fr/2026/10/01/643/0/4782/2391/644/322/60/0/cdba301_ftp-1-wru2zmhnaybv-5236652-01-06.jpg"
+       "desc": "Inscrits sur des bouts de carton, les slogans des mobilisations de l’automne et leur imagerie rejoignent les collections du Musée de l’histoire vivante, situé à Montreuil, au côté de milliers d’archives de la mémoire militante…",
+       "img": "https://img.lemde.fr/2026/12/24/747/63/1056/528/644/322/60/0/0bb64ca_ftp-1-osr2sk7v1aw5-457225-3570439.jpg"
       },
       {
        "title": "Répression du mouvement lycéen : les académies autorisées à sanctionner les élèves sans l’aval des proviseurs",
@@ -1952,7 +1950,7 @@ const EDITION={
        "desc": "Un décret paru ce mardi 29 décembre permet aux représentants du ministère de l’Education nationale de lancer cette procédure en cas d’«atteintes aux biens ou aux personnes». Les syndicats dénoncent une «escalade répressive»."
       }
      ],
-     "img": "https://img.lemde.fr/2026/10/01/643/0/4782/2391/644/322/60/0/cdba301_ftp-1-wru2zmhnaybv-5236652-01-06.jpg",
+     "img": "https://img.lemde.fr/2026/12/24/747/63/1056/528/644/322/60/0/0bb64ca_ftp-1-osr2sk7v1aw5-457225-3570439.jpg",
      "credit": "Le Monde"
     },
     {
