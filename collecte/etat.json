@@ -1,5 +1,5 @@
 {
- "date": 1798745675,
+ "date": 1798754044,
  "flux": [
   {
    "media": "franceinfo",
@@ -12,8 +12,8 @@
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/titres.rss",
    "resultat": "ok",
-   "articles": 32,
-   "photos": 32
+   "articles": 31,
+   "photos": 31
   },
   {
    "media": "franceinfo",
@@ -54,8 +54,8 @@
    "media": "Le Figaro",
    "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
    "resultat": "ok",
-   "articles": 18,
-   "photos": 16
+   "articles": 20,
+   "photos": 18
   },
   {
    "media": "Le Figaro",
@@ -75,8 +75,8 @@
    "media": "20 Minutes",
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "resultat": "ok",
-   "articles": 26,
-   "photos": 26
+   "articles": 27,
+   "photos": 27
   },
   {
    "media": "BFM",
@@ -222,21 +222,21 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 33,
+   "articles": 34,
    "photos": 0
   },
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 70,
+   "articles": 66,
    "photos": 0
   },
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/NATION?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 62,
+   "articles": 59,
    "photos": 0
   },
   {

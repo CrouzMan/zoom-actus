@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798742933,
- "maj": 1798745678,
+ "maj": 1798754047,
  "tabs": [
   {
    "name": "International",
@@ -20,24 +20,34 @@ const EDITION={
      "reach": 44,
      "arts": [
       {
-       "title": "DIRECT. Guerre en Ukraine : Kiev et Moscou s'accusent mutuellement d'avoir violé la trêve du Nouvel An, un enfant tué à Kharkiv après deux frappes de drones russes",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/direct-guerre-en-ukraine-debut-de-la-treve-entre-kiev-et-moscou-apres-des-frappes-meurtrieres-donald-trump-dit-avoir-la-forte-impression-que-poutine-13726098.php",
-       "at": 1798745623,
-       "site": "ladepeche.fr",
+       "title": "Ukraine : trois civils tués et onze blessés malgré la trêve, selon Kiev",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/ukraine-trois-civils-tues-et-onze-blesses-malgre-la-treve-selon-kiev-20261231",
+       "at": 1798748597,
+       "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "Retrouvez dans notre direct l'actualité de la guerre en Ukraine de ce jeudi 31 décembre 2026 sur Ladepeche.fr",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b35fa970cd72f30bb0059ac/standard/image.jpg?v=1"
+       "desc": "L'état-major ukrainien accuse l'armée russe d'avoir violé le cessez-le-feu entré en vigueur mercredi, avec au moins 3142 attaques de drones et 750 bombardements d'artillerie. Il affirme en revanche que Moscou n'a lancé ni…",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/8c3725b0fe6ac6d53a77ec77199fd6014bbcaa680b798ddff6c85a28589c9e82.JPG"
       },
       {
-       "title": "Guerre en Ukraine : accusations de Moscou ; frappes russes mortelles pendant la trêve",
+       "title": "Guerre en Ukraine : frappes russes pendant la trêve… Le bilan du jeudi 31 décembre",
        "media": "La Croix",
        "url": "https://www.la-croix.com/international/ukraine-russie-jour-1772-point-conflit-ukrainien-poutine-aujourdhui-20261231",
-       "at": 1798745248,
+       "at": 1798746389,
        "site": "la-croix.com",
        "acc": 2,
-       "desc": "La Russie accuse l’Ukraine d’avoir violé la trêve de Nouvel An. Des drones russes ont frappé à deux reprises la ville de Kharkiv. Retrouvez l’actualité de la guerre en Ukraine de ce jeudi 31 décembre.",
+       "desc": "La Russie accuse l’Ukraine d’avoir violé la trêve de Nouvel An. Des drones russes ont frappé à deux reprises la ville de Kharkiv, faisant au moins trois morts. Retrouvez l’actualité de la guerre en Ukraine de ce jeudi 31 décembre.",
        "img": "https://i.la-croix.com/x/2026/12/31/2625263-parking-d-un-lotissement-du-quartier-de-dniprovsky.jpg"
+      },
+      {
+       "title": "REPLAY. Guerre en Ukraine : Kiev et Moscou s'accusent mutuellement d'avoir violé la trêve du Nouvel An, un enfant tué à Kharkiv après deux frappes de drones russes",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/31/direct-guerre-en-ukraine-debut-de-la-treve-entre-kiev-et-moscou-apres-des-frappes-meurtrieres-donald-trump-dit-avoir-la-forte-impression-que-poutine-13726098.php",
+       "at": 1798745669,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Revivez dans notre replay l'actualité de la guerre en Ukraine de ce jeudi 31 décembre 2026 sur Ladepeche.fr",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b35fa970cd72f30bb0059ac/standard/image.jpg?v=1"
       },
       {
        "title": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
@@ -67,15 +77,6 @@ const EDITION={
        "site": "fr.euronews.com",
        "acc": 1,
        "desc": "L'échange de prisonniers de guerre a été l'un des rares domaines de coopération entre les pays depuis l'invasion à grande échelle de l'Ukraine par la Russie en 2022."
-      },
-      {
-       "title": "Budget, Ukraine, élections… La Lituanie hérite d’une présidence décisive pour l’avenir de l’Europe",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/europe/budget-ukraine-elections-la-lituanie-herite-dune-presidence-decisive-pour-lavenir-de-leurope-20261231_4I2HMXP6QFBEDNZQQ7RATYFXHQ/",
-       "at": 1798735624,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "A partir de ce vendredi 1er janvier, le pays balte assure la présidence tournante du Conseil de l’UE. Un semestre qui s’annonce délicat, entre dossiers sensibles et échéances électorales."
       }
      ],
      "neuf": [
@@ -114,8 +115,8 @@ const EDITION={
        "Trêve du Nouvel An : 350 prisonniers échangés de chaque côté, après des frappes meurtrières"
       ]
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b35fa970cd72f30bb0059ac/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/8c3725b0fe6ac6d53a77ec77199fd6014bbcaa680b798ddff6c85a28589c9e82.JPG",
+     "credit": "Le Figaro"
     },
     {
      "label": "Iran et États-Unis",
@@ -242,6 +243,56 @@ const EDITION={
      "reach": 44,
      "arts": [
       {
+       "title": "Trump : patienter pour mieux frapper Cuba ? - 31/12",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-trump-patienter-pour-mieux-frapper-cuba-31-12_VN-202612310500.html",
+       "at": 1798752591,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg"
+      },
+      {
+       "title": "\"On se sent menacé, personne ne dort plus\" : un 31 décembre aux côtés des Cubains inquiets",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/on-se-sent-menace-personne-ne-dort-plus-un-31-decembre-aux-cotes-des-cubains-inquiets_8351819.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798752386,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Une équipe de France Télévisons est arrivée à Cuba ce jeudi 31 décembre, à la veille du 68e anniversaire de la révolution. L’île est toujours sous pression américaine.",
+       "img": "https://www.franceinfo.fr/pictures/g__bVh9-ozVKp-ylIAcF8cV02R0/0x94:1140x735/432x243/filters:format(jpg)/2026/12/31/6b36b26272e6e537515797.png"
+      },
+      {
+       "title": "Attaque contre Cuba : Un « dialogue respectueux » est possible avec les Etats-Unis, dit le président Diaz-Canel",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4272974-20261231-attaque-contre-cuba-dialogue-respectueux-possible-etats-unis-dit-president-diaz-canel?at_medium=display&at_campaign=149",
+       "at": 1798751732,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Quatre jours après les frappes américaines sur Cuba, le président Miguel Diaz-Canel s’est dit ouvert, ce jeudi, à un « dialogue respectueux » avec les Etats-Unis",
+       "img": "https://img.20mn.fr/BoP8QD6mQU6iM3fGfJyOVyk/1200x768_credit-obligatoire-photo-du-bureau-du-president-de-cuba-upi-shutterstock-17606448b-le-president-cubain-miguel-diaz-canel-2-l-brandit-le-drapeau-cubain-a-la-havane-lors-d-un-rassemblement-visant-a-condamner-les-frappes-militaires-americaines-sur-l-ile-des-caraibes-a-la-havane-a-cuba-le-lundi-28-decembre-2026-a-la-suite-d-une-frappe-militaire-americaine-visant-une-installation-militaire-du-port-de-la-ville-cuba-a-annonce-le-meme-jour-qu-elle-rompait-ses-relations-diplomatiques-avec-les-etats-unis-a-la-suite-de-cette-frappe-qui-selon-les-autorites-cubaines-a-blesse-une-personne-frappe-americaine-contre-une-installation-militaire-du-port-de-la-havane-a-cuba-le-28-decembre-2026-shutterstock-editorial-us-strike-on-military-facility-17606448b-2612290134"
+      },
+      {
+       "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
+       "at": 1798751532,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
+       "img": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg"
+      },
+      {
+       "title": "Arrêté après l’attaque américaine à Cuba, Manuel Cuesta, figure de l’opposition, a été libéré",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/article/arrete-apres-l-attaque-americaine-a-cuba-manuel-cuesta-figure-de-l-opposition-a-ete-libere_381549.html",
+       "at": 1798746174,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg"
+      },
+      {
        "title": "PORTRAIT. Frappes américaines sur Cuba : qui est Marco Rubio, fils d’immigrés cubains devenu patron de la diplomatie américaine et homme clé de Donald Trump face à La Havane ?",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/31/portrait-frappes-americaines-sur-cuba-qui-est-marco-rubio-fils-dimmigres-cubains-devenu-patron-de-la-diplomatie-americaine-et-homme-cle-de-donald-13726495.php",
@@ -250,55 +301,6 @@ const EDITION={
        "acc": 2,
        "desc": "Fils d’un barman et d’une femme de ménage originaires de Cuba, Marco Rubio, patron de la diplomatie américaine, a fait de son opposition au régime communiste l’un des marqueurs de sa carrière politique. Ancien rival...",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b366a52527bd97a2903c160/standard/image.jpg?v=1"
-      },
-      {
-       "title": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/lopposition-cubaine-grande-absente-du-dialogue-entre-washington-et-la-havane-20261231_AGXQEWPQQNEOVEDSHFCNYXUAVI/",
-       "at": 1798737535,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Après l’attaque aérienne du lundi 28 décembre, le régime communiste a arrêté plusieurs contestataires sur l’île et les maintient au secret. Qu’ils résistent aux persécutions à Cuba ou qu’ils militent depuis l’exil, ils ne sont…"
-      },
-      {
-       "title": "Cuba: dans l’ombre du président Miguel Diaz-Canel, comment la famille Castro continue de peser sur le pouvoir",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-dans-l-ombre-du-pr%C3%A9sident-miguel-diaz-canel-comment-la-famille-castro-continue-de-peser-sur-le-pouvoir",
-       "at": 1798737376,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Si Miguel Díaz-Canel préside Cuba depuis 2018, son prédécesseur, Raul Castro, frère de Fidel Castro, continue en réalité de prendre les décisions stratégiques sur le plan diplomatique, politique et économique. C'est même avec la…",
-       "img": "https://s.rfi.fr/media/display/8d8e5f4a-0537-11f2-9733-59ec80bf33d0/w:1024/p:16x9/AP26140641854121.jpg"
-      },
-      {
-       "title": "Vietnam: un homme arrêté pour avoir diffusé des vidéos soutenant les frappes américaines sur Cuba",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-cuba_VN-202612310391.html",
-       "at": 1798735408,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Visionnée plus de 4 millions de fois, cette série de vidéos publiées par Nguyen Van Tan sur Facebook a rapidement fait réagir les autorités vietnamiennes. Dedans, il explique que les frappes américaines \"ne constituent pas…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/j4EhLEbMsZbNp0PxmYj19KOmerM=/0x0:1280x720/800x0/images/Vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-Cuba-2409213.jpg"
-      },
-      {
-       "title": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
-       "media": "Courrier international",
-       "url": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062",
-       "at": 1798734613,
-       "site": "courrierinternational.com",
-       "acc": 2,
-       "desc": "La nouvelle majorité démocrate, élue en novembre, contrôlera la Chambre des représentants et le Sénat des États-Unis à compter du 3 janvier. Elle prépare notamment une résolution pour empêcher le président d’attaquer de nouveau…",
-       "img": "https://focus.courrierinternational.com/2026/12/17/0/0/3870/2701/644/0/60/0/cf49472_ftp-1-r5yvb18u7oa1-2026-12-17t170334z-1003651785-rc2t9parbbgv-rtrmadp-3-usa-trump-epstein.JPG"
-      },
-      {
-       "title": "\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/une-fois-le-premier-coup-parti-on-ne-sait-pas-comment-ca-peut-tourner-a-cuba-la-crainte-de-nouvelles-frappes-americaines_8351417.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798733312,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Donald Trump s'apprête-t-il à lancer de nouvelles frappes sur Cuba ? Les États-Unis suggèrent à leurs ressortissants de quitter l'île. A la veille du 68e anniversaire de la révolution cubaine, le président cubain martèle qu'il ne…",
-       "img": "https://www.franceinfo.fr/pictures/YCMtDxEHWG5ssMcf1vi3UGcgCjM/0x94:1206x773/432x243/filters:format(jpg)/2026/12/31/6b365ebd412a2709711366.png"
       }
      ],
      "neuf": [
@@ -337,8 +339,8 @@ const EDITION={
        "Le président cubain assure que son pays ne va pas « s'agenouiller devant l'empire »"
       ]
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b366a52527bd97a2903c160/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Avalanche au Cachemire",
@@ -1430,6 +1432,36 @@ const EDITION={
      "reach": 56,
      "arts": [
       {
+       "title": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798753601,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
+       "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
+      },
+      {
+       "title": "REPLAY. Tempête Eric : 63 départements placés en vigilance orange pour le 1er janvier, suivez l'évolution de la situation",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/31/direct-tempete-eric-63-departements-places-en-vigilance-orange-pour-le-1er-janvier-suivez-levolution-de-la-situation-13726657.php",
+       "at": 1798751575,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Revivez dans ce replay les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDépêche.fr.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3688f7a571d126cc024a72/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Tempête Éric: Sébastien Lecornu appelle à \"la plus grande prudence\" et à \"limiter les déplacements dans les départements concernés\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/politique/gouvernement/tempete-eric-sebastien-lecornu-appelle-a-la-plus-grande-prudence-et-a-limiter-les-deplacements-dans-les-departements-concernes_AN-202612310483.html",
+       "at": 1798749395,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Sur son compte X, le Premier ministre a assuré ce jeudi que \"le gouvernement suit attentivement l’évolution de la situation\" liée au passage à travers la France de la tempête Éric à partir de ce vendredi 1er janvier.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/0P0S8qlACJ9f2fJR6JidMFb8NP0=/0x40:768x472/800x0/images/Le-Premier-ministre-Sebastien-Lecornu-a-la-sortie-de-l-Elysee-a-Paris-le-10-septembre-2026-2348543.jpg"
+      },
+      {
        "title": "Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
@@ -1438,36 +1470,6 @@ const EDITION={
        "acc": 2,
        "desc": "Dans plusieurs régions, la SNCF a choisi d’interrompre totalement la circulation des trains ce vendredi, tandis que d’importantes perturbations sont attendues sur le reste du réseau ferroviaire. Le ministre des Transports appelle…",
        "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/b93f92a11f2248f56251930eeb6dfe8c761ffb551cbecf359e9b58231f933eb9.JPG"
-      },
-      {
-       "title": "DIRECT. Tempête Eric : 63 départements placés en vigilance orange pour le 1er janvier, suivez l'évolution de la situation",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/direct-tempete-eric-63-departements-places-en-vigilance-orange-pour-le-1er-janvier-suivez-levolution-de-la-situation-13726657.php",
-       "at": 1798742362,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Suivez dans ce direct les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDépêche.fr.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3688f7a571d126cc024a72/standard/image.jpg?v=1"
-      },
-      {
-       "title": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798742337,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
-       "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
-      },
-      {
-       "title": "Marschall Truchot : Tempête demain, 44 millions de Français concernés - 31/12",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-tempete-demain-44-millions-de-francais-concernes-31-12_VN-202612310434.html",
-       "at": 1798740081,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Eljl_eFX1NGUlEk5A5KcTIrNC5E=/0x0:1280x720/800x0/images/Marschall-Truchot-Tempete-demain-44-millions-de-Francais-concernes-31-12-2409246.jpg"
       },
       {
        "title": "Tempête Éric. Réveillon annulé, dernières places de bus : avec la suspension du trafic des trains, ces voyageurs ont dû s’adapter",
@@ -1526,8 +1528,8 @@ const EDITION={
        "Tempête Éric : rafales jusqu'à 130 km/h et trains supprimés le 1er janvier"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/b93f92a11f2248f56251930eeb6dfe8c761ffb551cbecf359e9b58231f933eb9.JPG",
-     "credit": "Le Figaro"
+     "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Carambolage sur l'A64",
@@ -1542,14 +1544,14 @@ const EDITION={
      "reach": 8,
      "arts": [
       {
-       "title": "Un double carambolage fait une trentaine de blessés dont 10 graves sur l'A64 dans les Pyrénées-Atlantiques",
+       "title": "Sur l'A64, un double carambolage entre Bayonne et Orthez fait une trentaine de blessés",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/accident/un-double-carambolage-fait-une-trentaine-de-blesses-dont-10-graves-sur-l-a64-dans-les-pyrenees-atlantiques_8351747.html#xtor=RSS-3-[lestitres]",
-       "at": 1798738881,
+       "url": "https://www.franceinfo.fr/faits-divers/accident/sur-l-a64-un-double-carambolage-entre-bayonne-et-orthez-fait-une-trentaine-de-blesses_8351810.html#xtor=RSS-3-%5Bfrance%5D",
+       "at": 1798745518,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Selon la gendarmerie, la météo a provoqué l'accident. Une partie de la circulation est totalement fermée entre Bayonne et Toulouse, après ce double carambolage survenu jeudi à hauteur de Lahontan (Pyrénées-Atlantiques).",
-       "img": "https://www.franceinfo.fr/pictures/VkXOVSVI9mKI_mmd3_bMnAJ3voA/0x339:4300x2758/432x243/filters:format(jpg)/2026/12/31/6b3692df64323059804706.jpg"
+       "desc": "Un double carambolage a eu lieu dans la soirée du jeudi 31 décembre sur l’autoroute A64, entre Toulouse et Bayonne dans les deux sens de circulation. Selon la gendarmerie, l’accident qui a fait une trentaine de blessés, dont dix…",
+       "img": "https://www.franceinfo.fr/pictures/dIqAA92K2XuRmHanuTDmo7rj5nQ/0x98:1316x839/432x243/filters:format(jpg)/2026/12/31/6b36ad62239bf916412834.png"
       },
       {
        "title": "Énorme carambolage dans les Pyrénées-Atlantiques : 10 blessés graves, fermeture de l'autoroute, grêle intense... ce qu'il faut savoir de ces accidents",
@@ -1558,8 +1560,8 @@ const EDITION={
        "at": 1798741680,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Un double carambolage a eu lieu jeudi 31 décembre sur l'autoroute A64 à Lahontan, dans les Pyrénées-Atlantiques, causant une trentaine de blessés, dont 10 graves. Les mauvaises conditions météorologiques, notamment la...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b369d1bc6d10225f103b568/standard/image.jpg?v=1"
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b369d1bc6d10225f103b568/standard/image.jpg?v=1",
+       "desc": "Un double carambolage a eu lieu jeudi 31 décembre sur l'autoroute A64 à Lahontan, dans les Pyrénées-Atlantiques, causant une trentaine de blessés, dont 10 graves. Les mauvaises conditions météorologiques, notamment la..."
       },
       {
        "title": "Accident spectaculaire sur l'autoroute A64, 29 blessés dont deux graves : circulation totalement coupée vers Toulouse après un carambolage impliquant douze véhicules avant le réveillon",
@@ -1605,7 +1607,7 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/VkXOVSVI9mKI_mmd3_bMnAJ3voA/0x339:4300x2758/432x243/filters:format(jpg)/2026/12/31/6b3692df64323059804706.jpg",
+     "img": "https://www.franceinfo.fr/pictures/dIqAA92K2XuRmHanuTDmo7rj5nQ/0x98:1316x839/432x243/filters:format(jpg)/2026/12/31/6b36ad62239bf916412834.png",
      "credit": "franceinfo"
     },
     {
@@ -1729,63 +1731,63 @@ const EDITION={
      "reach": 56,
      "arts": [
       {
-       "title": "EN DIRECT - «Nous n’avons pas tout réussi, j’en prends ma part», reconnaît Emmanuel Macron lors de ses derniers vœux aux Français",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231",
-       "at": 1798745582,
-       "site": "lefigaro.fr",
+       "title": "Les derniers vœux d’Emmanuel Macron: l’illusion d’un bilan",
+       "media": "Mediapart",
+       "url": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan",
+       "at": 1798753921,
+       "site": "mediapart.fr",
        "acc": 2,
-       "desc": "Le chef de l’État, qui a travaillé sur son allocution au fort de Brégançon, où il a passé Noël, a rejoint l’Élysée pour ce traditionnel rendez-vous télévisé du 31 décembre.",
-       "img": "https://i.f1g.fr/media/cms/2365x1331_crop/2026/12/31/024b04eca2d1f3bde9156e7c96e747f38140aca6a891698af05523fbce7c6d77.jpg"
+       "desc": "Révolte profonde de la jeunesse, perte de boussole diplomatique, fiasco économique et montée de l’extrême droite: les ultimes vœux du président de la République ont dénié le vrai bilan de son double mandat.",
+       "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-voeux-macron.jpg"
       },
       {
-       "title": "DIRECT. Derniers vœux d'Emmanuel Macron : \"Le temps passera. L'Histoire jugera\", déclare le président de la République lors de son allocution aux Français",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/direct-derniers-voeux-demmanuel-macron-le-president-de-la-republique-sadressera-une-derniere-fois-aux-francais-a-20-heures-pour-la-nouvelle-annee-13725363.php",
-       "at": 1798745559,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Emmanuel Macron s'adressera aux Français, ce jeudi 31 décembre à 20 heures, pour prononcer ses derniers vœux depuis l'Élysée. Une prise de parole qui aura une saveur particulière pour le président, à quelques mois de...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b36ac7efd3cf2429604eff3/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Vœux d’Emmanuel Macron : retour sur la décennie, adieux aux Français… Ce qu’il faut retenir du discours du président de la République",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/politique/emmanuel-macron/vux-demmanuel-macron-retour-sur-la-decennie-adieux-aux-francais-ce-quil-faut-retenir-du-discours-du-president-de-la-republique-513732e0-053e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798745527,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Emmanuel Macron a pris la parole pour les traditionnels vœux du président de la République ce jeudi 31 décembre. Alors qu’il ne lui reste plus que quelques mois à la tête du pays, le chef de l’État est revenu sur ses dix ans…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGZkMzEzMDg3OTFhODYyOTQ1NTg0MDVlZTE5NWNmZjI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a9ecd9f52233091869f73f2d2d5e0a868204e486bc6b815d8d12cb21238de72d"
-      },
-      {
-       "title": "DIRECT. \"En dix ans, nous avons changé de monde\", déclare Emmanuel Macron pour ses derniers vœux du Nouvel An",
+       "title": "REPLAY. \"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798745354,
+       "at": 1798753601,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Après avoir rappelé les différentes crises traversées par ses gouvernements, le chef de l'Etat a déclaré : \"Nous avons tenu ensemble, vous avez tenu.\"",
        "img": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
       },
       {
-       "title": "Derniers vœux: Emmanuel Macron concède ne “pas avoir tout réussi” et “en prend sa part”",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/video-derniers-v-ux-emmanuel-macron-concede-ne-pas-avoir-tout-reussi-et-en-prend-sa-part_VN-202612310465.html",
-       "at": 1798745220,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l’année 2027. L’occasion de défendre son bilan mais aussi de se projeter dans le…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Pmz88EXEz6F3e8nNfn1VK3GXclg=/0x0:1280x720/800x0/images/Derniers-voeux-Emmanuel-Macron-concede-ne-pas-avoir-tout-reussi-et-en-prend-sa-part-2409274.jpg"
+       "title": "EN DIRECT - «Le temps passera, l’Histoire jugera», estime Emmanuel Macron lors de ses derniers vœux aux Français",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231",
+       "at": 1798752483,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Le chef de l’État a appelé à «l’esprit de résistance» et au «goût de l’avenir», à quatre mois de l’élection présidentielle.",
+       "img": "https://i.f1g.fr/media/cms/2365x1331_crop/2026/12/31/024b04eca2d1f3bde9156e7c96e747f38140aca6a891698af05523fbce7c6d77.jpg"
       },
       {
-       "title": "Emmanuel Macron admet pour ses ultimes vœux aux Français n’avoir «pas tout réussi» en dix ans, «l’histoire jugera»",
+       "title": "Dix ans en 10 minutes : pour ses derniers vœux, Emmanuel Macron fait son bilan et une leçon",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/politique/video/dix-ans-en-10-minutes-pour-ses-derniers-v-ux-emmanuel-macron-fait-son-bilan-et-une-lecon_381482.html",
+       "at": 1798749979,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Après une décennie à l’Élysée, le président de la République a présenté ses derniers vœux aux Français.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/31/52/0/1024/576/0/0/60/0/f71fd07_upload-1-5lbhlule0l26-afp-20261231-hl-rdoucelin-3431001-v1-midres-francepresidentmacronsnewyearsaddre.jpg"
+      },
+      {
+       "title": "VIDÉO | Vœux d’Emmanuel Macron : les principaux extraits de son allocution",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/politique/video/2026/12/31/video-v-ux-d-emmanuel-macron-les-principaux-extraits-de-son-allocution_6827017_823448.html",
+       "at": 1798749939,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Lors de son allocution, le chef de l’Etat a notamment évoqué les grandes crises que la France a traversées depuis son arrivée au pouvoir.",
+       "img": "https://img.lemde.fr/2026/12/31/680/0/8160/4080/644/322/60/0/031b90d_ftp-1-q3i99v3t52s9-afp-e3qx6t6.jpg"
+      },
+      {
+       "title": "Pour ses ultimes vœux, Macron voit une France «plus forte», mais admet n’avoir «pas tout réussi»",
        "media": "Libération",
        "url": "https://www.liberation.fr/politique/elections/en-dix-ans-nous-avons-change-de-monde-souligne-emmanuel-macron-pour-ses-ultimes-voeux-de-president-20261231_5BWUNDSFQNABHFH6ZSHCYXBYUQ/",
-       "at": 1798743872,
+       "at": 1798749022,
        "site": "liberation.fr",
        "acc": 2,
-       "desc": "Le chef de l’Etat a formulé ce jeudi à 20 heures ses vœux aux Français pour l’année 2027, ses dixièmes et derniers à l’issue de ses deux mandats à l’Elysée, à moins de cinq mois de l’élection présidentielle."
+       "desc": "Entre souvenirs et perspectives, le chef de l’Etat s’est prévalu de plusieurs réformes, a mis en garde contre le racisme et s’est déclaré attaché par un «lien indéfectible» aux Français."
       }
      ],
      "neuf": [
@@ -1803,8 +1805,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://i.f1g.fr/media/cms/2365x1331_crop/2026/12/31/024b04eca2d1f3bde9156e7c96e747f38140aca6a891698af05523fbce7c6d77.jpg",
-     "credit": "Le Figaro"
+     "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-voeux-macron.jpg",
+     "credit": "Mediapart"
     },
     {
      "label": "Budget 2027",
@@ -1945,6 +1947,16 @@ const EDITION={
        "img": "https://i.la-croix.com/x/2026/12/31/2620393-le-calcul-du-diagnostic-de-performance-energetique.jpg"
       },
       {
+       "title": "Chaudières, loyers, soins, timbres… Ce qui change au 1er janvier 2027",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027?at_medium=display&at_campaign=149",
+       "at": 1798752568,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés",
+       "img": "https://img.20mn.fr/hyfnZbH8SmKhGvT87vcTPyk/1200x768_illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-des-radiateurs-dans-un-appartement-les-autorites-vous-encouragent-a-regler-le-thermostat-a-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-les-radiateurs-dans-un-appartement-les-autorites-encouragent-a-regler-le-thermostat-sur-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-scheiber-scheiber006-credit-fred-scheiber-sipa-2212141458"
+      },
+      {
        "title": "À partir du 1er janvier, attention aux places de stationnement près des passages piétons : vous garer dessus pourrait vous coûter 135 euros d'amende",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/31/a-partir-du-1er-janvier-attention-aux-places-de-stationnement-pres-des-passages-pietons-vous-garer-dessus-pourrait-vous-couter-135-euros-damende-13726123.php",
@@ -1961,18 +1973,8 @@ const EDITION={
        "at": 1798743158,
        "site": "humanite.fr",
        "acc": 2,
-       "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200"
-      },
-      {
-       "title": "Chaudières, loyers, soins, timbres… Ce qui change au 1er janvier 2027",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027?at_medium=display&at_campaign=149",
-       "at": 1798741625,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés",
-       "img": "https://img.20mn.fr/hyfnZbH8SmKhGvT87vcTPyk/1200x768_illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-des-radiateurs-dans-un-appartement-les-autorites-vous-encouragent-a-regler-le-thermostat-a-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-les-radiateurs-dans-un-appartement-les-autorites-encouragent-a-regler-le-thermostat-sur-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-scheiber-scheiber006-credit-fred-scheiber-sipa-2212141458"
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200",
+       "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…"
       }
      ],
      "neuf": [
@@ -2557,6 +2559,26 @@ const EDITION={
      "reach": 8,
      "arts": [
       {
+       "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/ile-de-france/paris-75000/la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-09342cca-055a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798752291,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Afin d’éviter les débordements et blocages lors de la reprise des cours début janvier, la préfecture de police de Paris a décidé d’interdire « tout rassemblement non déclaré à proximité » de 20 lycées et 15 sites universitaires.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWY5MDIxMTkxNzIyZDhhNWEwZDQ2NTYwZDkzMzg4YjU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6c377b84ccbb5a97ea67687cb406e9a33813791c5b1924f149b6644aa80a24a6"
+      },
+      {
+       "title": "\"On va être là pour te retrouver\": des enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, figure du mouvement lycéen",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/on-va-etre-la-pour-te-retrouver-des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-nathanael-combary-figure-du-mouvement-lyceen_AD-202612310485.html",
+       "at": 1798750227,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Nathanaël Combary, l'une des figures du mouvement lycéen, a indiqué avoir porté plainte à plusieurs reprises après des actes d'intimidation et des menaces de mort à connotation raciste et homophobe. Le parquet de Paris a annoncé…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/O0zqIl7plSP7qhgiDlxEl3fCzkY=/0x107:2048x1259/800x0/images/Nathanael-Combary-2359457.jpg"
+      },
+      {
        "title": "Paris : la préfecture de police annonce l’interdiction des rassemblements près de lycées et sites universitaires dès lundi",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-annonce-l-interdiction-des-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-20261231",
@@ -2594,26 +2616,6 @@ const EDITION={
        "acc": 2,
        "desc": "À Paris, tout rassemblement non déclaré sera interdit aux abords de 20 lycées et 15 sites universitaires dès lundi 4 janvier, d’après deux arrêtés publiés jeudi 31 décembre. La préfecture de police invoque des risques de blocages…",
        "img": "https://i.la-croix.com/x/2026/12/31/2625691-la-prefecture-de-police-de-paris-a-interdit-tout-r.jpg"
-      },
-      {
-       "title": "Trois enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, visage de la mobilisation lycéenne",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/trois-enquetes-ouvertes-apres-des-menaces-de-mort-contre-nathanael-combary-visage-de-la-mobilisation-lyceenne_381417.html",
-       "at": 1798738821,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Depuis qu’il est devenu l’un des leaders de la contestation des lycéens, cet automne, le jeune homme a déposé cinq plaintes. « Je ne céderai pas aux menaces », affirme-t-il.",
-       "img": "https://focus.huffingtonpost.fr/2026/10/04/231/0/8192/4608/0/0/60/0/c7f03e0_upload-1-nskhkfqy6qqi-afp-20261002-d22m77e-v1-highres-francepoliticseducationstudents.jpg"
-      },
-      {
-       "title": "Visage du mouvement lycéen, Nathanaël Combary porte plainte après avoir reçu des menaces de mort, plusieurs enquêtes ouvertes",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/education/ecole/visage-du-mouvement-lyceen-nathanael-combary-porte-plainte-apres-avoir-recu-des-menaces-de-mort-plusieurs-enquetes-ouvertes-2255c448-0519-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798735345,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Trois enquêtes sont ouvertes par le parquet de Paris après des menaces de mort proférées contre Nathanaël Combary. Exposé médiatiquement depuis le mouvement de contestation lycéen, l’ancien président de Renouveau lycéen avait…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOGUzMThkOWFlN2I2ZmQyODUyNGY4YWU0NWY4OTk0NGM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ff216c4d9031f3a4590fc19501a20908a73bfe2d759f45f3d22d5acc2b49d641"
       }
      ],
      "neuf": [
@@ -2644,8 +2646,8 @@ const EDITION={
        "Conseils de discipline : le décret sur les lycées inquiète les syndicats"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/063cf14e54cfaf73e5a684f4e053b2723df13785a71ae8eeb7e0e99915ce76d4.jpg",
-     "credit": "Le Figaro"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWY5MDIxMTkxNzIyZDhhNWEwZDQ2NTYwZDkzMzg4YjU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6c377b84ccbb5a97ea67687cb406e9a33813791c5b1924f149b6644aa80a24a6",
+     "credit": "Ouest-France"
     },
     {
      "label": "Prisons surpeuplées",
@@ -2654,17 +2656,27 @@ const EDITION={
      "pts": [],
      "scene": "justice",
      "fresh": 0,
-     "reach": 1,
+     "reach": 2,
      "arts": [
       {
        "title": "La France atteint un nouveau record de surpopulation carcérale avec 91 606 détenus au 1er décembre",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html#xtor=RSS-3-[lestitres]",
-       "at": 1798737419,
+       "at": 1798748369,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "La densité carcérale s'élève à 144,3% dans la France entière, rapporte France Inter.",
        "img": "https://www.franceinfo.fr/pictures/V761sTG8WUQ_qaukkbaT48Cl1R8/0x0:5385x3029/432x243/filters:format(jpg)/2026/12/31/6b36881e101c1919960337.jpg"
+      },
+      {
+       "title": "Avec 91 606 détenus, les prisons françaises atteignent un nouveau record de surpopulation",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/prison/avec-91-606-detenus-les-prisons-francaises-atteignent-un-nouveau-record-de-surpopulation-95d0cf4e-0555-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798748167,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "La surpopulation carcérale explose en France, laquelle vient d’atteindre un nouveau triste record en la matière avec un taux qui dépasse les 144 %.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTE2OTdjNjQ3NDg1OTMwMWZiZWFmYTA1MTExMDExNzE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=230f6649adfc73adca344e18e32e94d12be2db247ae6557b407a7ad48f6dfd04"
       }
      ],
      "neuf": [
@@ -2732,8 +2744,8 @@ const EDITION={
        "at": 1798694507,
        "site": "humanite.fr",
        "acc": 2,
-       "desc": "Réunie exceptionnellement ce 30 décembre, la Haute Autorité de Santé a décidé de rembourser ce médicament, qui pourrait prolonger la vie de malades atteints de cancer du pancréas. La ministre de la Santé, Stéphanie Rist, a…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/REA4131621_pr.jpg?w=800"
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/REA4131621_pr.jpg?w=800",
+       "desc": "Réunie exceptionnellement ce 30 décembre, la Haute Autorité de Santé a décidé de rembourser ce médicament, qui pourrait prolonger la vie de malades atteints de cancer du pancréas. La ministre de la Santé, Stéphanie Rist, a…"
       },
       {
        "title": "Cancer du pancréas : quel est ce médicament qui devrait prolonger la survie des milliers de malades français ?",
@@ -3075,6 +3087,16 @@ const EDITION={
      "reach": 12,
      "arts": [
       {
+       "title": "Valence: Thierry, père de famille, tué au hasard par un commando recruté pour \"intimider la population\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/valence-thierry-pere-de-famille-tue-au-hasard-par-un-commando-recrute-pour-intimider-la-population_AN-202612310499.html",
+       "at": 1798753283,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Un homme a été tué par balle dimanche 27 décembre, dans le quartier sensible de Fontbarlettes, à Valence, dans la Drôme. Selon le parquet, cette fusillade avait pour seul but d'\"intimider la population notablement ciblée par le…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ih6x6srvIl9pVPkFpe-dtb8tP14=/0x192:2048x1344/800x0/images/Un-officier-de-police-a-Ajaccio-en-Corse-le-25-juin-2026-2334676.jpg"
+      },
+      {
        "title": "\"Ils devaient impressionner (...) la population locale par cette ouverture de feu\" : un père de famille tué par une balle perdue à Valence",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/faits-divers/ils-devaient-impressionner-la-population-locale-par-cette-ouverture-de-feu-un-pere-de-famille-tue-par-une-balle-perdue-a-valence_8351396.html#xtor=RSS-3-%5Bfrance%5D",
@@ -3122,16 +3144,6 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Trois hommes âgés de 18 à 21 ans vont être présentés à un juge d’instruction ce mercredi 30 décembre en vue de leur mise en examen, notamment pour meurtre en bande organisée. Le parquet a requis leur placement en détention…"
-      },
-      {
-       "title": "Homme tué par balles à Valence : les tirs visaient à « intimider la population » sur fond de narcotrafic, selon le procureur",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/faits-divers/homme-tue-par-balles-a-valence-les-tirs-visaient-a-intimider-la-population-sur-fond-de-narcotrafic-selon-le-procureur-8d1f8c9a-0470-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798653286,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Trois hommes ont été interpellés, suspectés d’être les auteurs de tirs qui ont tué un père de famille à Valence, dimanche 27 décembre. D’après le procureur, la fusillade visait à « intimider la population » de ce quartier connu…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTRkM2E5YjMyNTI1MGEzNjZiY2JlNmUyYmYyMDYwYjg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bfe577869f5f9623991eaab4d34aea7008b2fd53c7e06afcde95d9db1bdd16c2"
       }
      ],
      "neuf": [
@@ -3149,8 +3161,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/mzW0G7ZhqhJeC6MRTNcIG6LO-2w/0x84:1158x735/432x243/filters:format(jpg)/2026/12/31/6b365ceef28e3497080469.png",
-     "credit": "franceinfo"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ih6x6srvIl9pVPkFpe-dtb8tP14=/0x192:2048x1344/800x0/images/Un-officier-de-police-a-Ajaccio-en-Corse-le-25-juin-2026-2334676.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Cambriolages à L'Union",
@@ -3624,6 +3636,16 @@ const EDITION={
    ],
    "arts": [
     {
+     "title": "Guerre en Iran : l’émir du Qatar et Trump ont échangé sur les efforts à mener pour éviter une extension du conflit régional",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/guerre-en-iran-l-emir-du-qatar-et-trump-ont-echange-sur-les-efforts-a-mener-pour-eviter-une-extension-du-conflit-regional-20261231",
+     "at": 1798753125,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "Les principaux responsables de la sécurité du président américain Donald Trump se sont réunis mercredi pour discuter des prochaines étapes d’un conflit qui a embrasé la région, dont une éventuelle reprise de l’action militaire.",
+     "img": "https://i.f1g.fr/media/cms/2051x1388_crop/2026/12/31/526ab3742e7d51f3bc831fce89491ea7a8ebaab1e7f012b61fbec9438d50cc1a.jpg"
+    },
+    {
      "title": "« L'idée est de multiplier les solutions de repli » : dans le détroit d'Ormuz, le jeu du chat et de la souris entre les armateurs et les Gardiens de la révolution iraniens",
      "media": "Les Echos",
      "url": "https://www.lesechos.fr/monde/enjeux-internationaux/lidee-est-de-multiplier-les-solutions-de-repli-dans-le-detroit-dormuz-le-jeu-du-chat-et-de-la-souris-entre-les-armateurs-et-les-gardiens-de-la-revolution-iraniens-2269979",
@@ -3733,16 +3755,6 @@ const EDITION={
      "at": 1798717945,
      "site": "boursenews.ma",
      "acc": 0
-    },
-    {
-     "title": "Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias",
-     "media": "France 24",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias",
-     "at": 1798717617,
-     "site": "france24.com",
-     "acc": 1,
-     "img": "https://s.france24.com/media/display/ca7555e2-050c-11f2-9b00-dda51d11c6f2/w:1024/p:16x9/FR-20261231-120314-120623-CS.jpg",
-     "desc": "Le chef de la diplomatie iranienne, Abbas Araghchi, a affirmé jeudi que son pays était « prêt » à une reprise de la guerre avec les États-Unis, alors que Donald Trump envisagerait de nouvelles frappes contre l'Iran, selon…"
     }
    ],
    "voisins": [
@@ -3821,6 +3833,16 @@ const EDITION={
      "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
      "arts": [
       {
+       "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-un-reveillon-dans-le-flou-a-miami_VN-202612310492.html",
+       "at": 1798750971,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg"
+      },
+      {
        "title": "PORTRAIT. Frappes américaines sur Cuba : qui est Marco Rubio, fils d’immigrés cubains devenu patron de la diplomatie américaine et homme clé de Donald Trump face à La Havane ?",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/31/portrait-frappes-americaines-sur-cuba-qui-est-marco-rubio-fils-dimmigres-cubains-devenu-patron-de-la-diplomatie-americaine-et-homme-cle-de-donald-13726495.php",
@@ -3839,22 +3861,12 @@ const EDITION={
        "acc": 1,
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/j4EhLEbMsZbNp0PxmYj19KOmerM=/0x0:1280x720/800x0/images/Vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-Cuba-2409213.jpg",
        "desc": "Visionnée plus de 4 millions de fois, cette série de vidéos publiées par Nguyen Van Tan sur Facebook a rapidement fait réagir les autorités vietnamiennes. Dedans, il explique que les frappes américaines \"ne constituent pas…"
-      },
-      {
-       "title": "Cuba: bloqués à l’étranger après les frappes américaines, la joie des Cubains de retour à La Havane",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-apr%C3%A8s-des-nuits-d-angoisse-dans-les-a%C3%A9roports-des-cubains-ont-pu-atterrir-%C3%A0-la-havane",
-       "at": 1798735232,
-       "site": "rfi.fr",
-       "acc": 1,
-       "img": "https://s.rfi.fr/media/display/b476cc14-052d-11f2-b3e5-b345180e84f4/w:1024/p:16x9/AP26363820976029.jpg",
-       "desc": "Deux jours après les frappes américaines, qui ont visé une infrastructure militaire de La Havane, les premiers avions venus du Panama et de la Colombie ont atterri sur le tarmac de l’aéroport international José Martí ce mercredi…"
       }
      ]
     }
    ],
-   "img": "https://media.lesechos.com/api/v1/images/view/6b3672a015ee6d9786010d50/640x360/0220228739812-web-tete.jpg",
-   "credit": "Les Echos"
+   "img": "https://i.f1g.fr/media/cms/2051x1388_crop/2026/12/31/526ab3742e7d51f3bc831fce89491ea7a8ebaab1e7f012b61fbec9438d50cc1a.jpg",
+   "credit": "Le Figaro"
   },
   "Frappes sur Cuba": {
    "onglet": "I",
@@ -3963,6 +3975,66 @@ const EDITION={
    ],
    "arts": [
     {
+     "title": "Trump : patienter pour mieux frapper Cuba ? - 31/12",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-trump-patienter-pour-mieux-frapper-cuba-31-12_VN-202612310500.html",
+     "at": 1798752591,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg"
+    },
+    {
+     "title": "\"On se sent menacé, personne ne dort plus\" : un 31 décembre aux côtés des Cubains inquiets",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/on-se-sent-menace-personne-ne-dort-plus-un-31-decembre-aux-cotes-des-cubains-inquiets_8351819.html#xtor=RSS-3-%5Bmonde%5D",
+     "at": 1798752386,
+     "site": "franceinfo.fr",
+     "acc": 1,
+     "desc": "Une équipe de France Télévisons est arrivée à Cuba ce jeudi 31 décembre, à la veille du 68e anniversaire de la révolution. L’île est toujours sous pression américaine.",
+     "img": "https://www.franceinfo.fr/pictures/g__bVh9-ozVKp-ylIAcF8cV02R0/0x94:1140x735/432x243/filters:format(jpg)/2026/12/31/6b36b26272e6e537515797.png"
+    },
+    {
+     "title": "Attaque contre Cuba : Un « dialogue respectueux » est possible avec les Etats-Unis, dit le président Diaz-Canel",
+     "media": "20 Minutes",
+     "url": "https://www.20minutes.fr/monde/etats-unis/4272974-20261231-attaque-contre-cuba-dialogue-respectueux-possible-etats-unis-dit-president-diaz-canel?at_medium=display&at_campaign=149",
+     "at": 1798751732,
+     "site": "20minutes.fr",
+     "acc": 1,
+     "desc": "Quatre jours après les frappes américaines sur Cuba, le président Miguel Diaz-Canel s’est dit ouvert, ce jeudi, à un « dialogue respectueux » avec les Etats-Unis",
+     "img": "https://img.20mn.fr/BoP8QD6mQU6iM3fGfJyOVyk/1200x768_credit-obligatoire-photo-du-bureau-du-president-de-cuba-upi-shutterstock-17606448b-le-president-cubain-miguel-diaz-canel-2-l-brandit-le-drapeau-cubain-a-la-havane-lors-d-un-rassemblement-visant-a-condamner-les-frappes-militaires-americaines-sur-l-ile-des-caraibes-a-la-havane-a-cuba-le-lundi-28-decembre-2026-a-la-suite-d-une-frappe-militaire-americaine-visant-une-installation-militaire-du-port-de-la-ville-cuba-a-annonce-le-meme-jour-qu-elle-rompait-ses-relations-diplomatiques-avec-les-etats-unis-a-la-suite-de-cette-frappe-qui-selon-les-autorites-cubaines-a-blesse-une-personne-frappe-americaine-contre-une-installation-militaire-du-port-de-la-havane-a-cuba-le-28-decembre-2026-shutterstock-editorial-us-strike-on-military-facility-17606448b-2612290134"
+    },
+    {
+     "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
+     "media": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
+     "at": 1798751532,
+     "site": "france24.com",
+     "acc": 1,
+     "desc": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
+     "img": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg"
+    },
+    {
+     "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-un-reveillon-dans-le-flou-a-miami_VN-202612310492.html",
+     "at": 1798750971,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg"
+    },
+    {
+     "title": "Arrêté après l’attaque américaine à Cuba, Manuel Cuesta, figure de l’opposition, a été libéré",
+     "media": "Le HuffPost",
+     "url": "https://www.huffingtonpost.fr/international/article/arrete-apres-l-attaque-americaine-a-cuba-manuel-cuesta-figure-de-l-opposition-a-ete-libere_381549.html",
+     "at": 1798746174,
+     "site": "huffingtonpost.fr",
+     "acc": 1,
+     "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés.",
+     "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg"
+    },
+    {
      "title": "PORTRAIT. Frappes américaines sur Cuba : qui est Marco Rubio, fils d’immigrés cubains devenu patron de la diplomatie américaine et homme clé de Donald Trump face à La Havane ?",
      "media": "La Dépêche",
      "url": "https://www.ladepeche.fr/2026/12/31/portrait-frappes-americaines-sur-cuba-qui-est-marco-rubio-fils-dimmigres-cubains-devenu-patron-de-la-diplomatie-americaine-et-homme-cle-de-donald-13726495.php",
@@ -3992,16 +4064,6 @@ const EDITION={
      "desc": "Si Miguel Díaz-Canel préside Cuba depuis 2018, son prédécesseur, Raul Castro, frère de Fidel Castro, continue en réalité de prendre les décisions stratégiques sur le plan diplomatique, politique et économique. C'est même avec la…"
     },
     {
-     "title": "Vietnam: un homme arrêté pour avoir diffusé des vidéos soutenant les frappes américaines sur Cuba",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-cuba_VN-202612310391.html",
-     "at": 1798735408,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/j4EhLEbMsZbNp0PxmYj19KOmerM=/0x0:1280x720/800x0/images/Vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-Cuba-2409213.jpg",
-     "desc": "Visionnée plus de 4 millions de fois, cette série de vidéos publiées par Nguyen Van Tan sur Facebook a rapidement fait réagir les autorités vietnamiennes. Dedans, il explique que les frappes américaines \"ne constituent pas…"
-    },
-    {
      "title": "Cuba : Manuel Cuesta, figure de l’opposition sur l’île, a été libéré deux jours après son arrestation",
      "media": "Yahoo Actualités",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5td3h6Uy1mTVltSUhQaWRyLU5xeHFyVUFMOVhVRGlmU3NxN3hWUkVHQVFoUDVWZzZxZHlSOXpjWmpwVW9aZVBoN09MMy1hX1FINnBOdUkzU3dMTGZxYkg4X2JpZmtuWkMzMkphWF9XV2dwT2xUNmhj?oc=5",
@@ -4018,16 +4080,6 @@ const EDITION={
      "acc": 1,
      "img": "https://s.rfi.fr/media/display/b476cc14-052d-11f2-b3e5-b345180e84f4/w:1024/p:16x9/AP26363820976029.jpg",
      "desc": "Deux jours après les frappes américaines, qui ont visé une infrastructure militaire de La Havane, les premiers avions venus du Panama et de la Colombie ont atterri sur le tarmac de l’aéroport international José Martí ce mercredi…"
-    },
-    {
-     "title": "Frappes sur Cuba: \"Le droit international doit être respecté\", affirme Catherine Vautrin, ministre des Armées",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/politique/video-frappes-sur-cuba-le-droit-international-doit-etre-respecte-affirme-catherine-vautrin-ministre-des-armees_VN-202612310390.html",
-     "at": 1798735059,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/B6aEd0yLhvhpFiGbSviV_8OifiA=/0x0:1280x720/800x0/images/Frappes-sur-Cuba-Le-droit-international-doit-etre-respecte-affirme-Catherine-Vautrin-ministre-des-Armees-2409211.jpg",
-     "desc": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi de se projeter dans le…"
     },
     {
      "title": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
@@ -4050,47 +4102,11 @@ const EDITION={
      "desc": "Donald Trump s'apprête-t-il à lancer de nouvelles frappes sur Cuba ? Les États-Unis suggèrent à leurs ressortissants de quitter l'île. A la veille du 68e anniversaire de la révolution cubaine, le président cubain martèle qu'il ne…"
     },
     {
-     "title": "DIRECT. Frappes américaines à Cuba : le dissident Manuel Cuesta a été libéré",
-     "media": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-%5Bmonde%5D",
-     "at": 1798732588,
-     "site": "franceinfo.fr",
-     "acc": 1,
-     "img": "https://www.franceinfo.fr/pictures/SC1-Up0xzS88ZtaNm1a7a3J9z8g/0x466:4478x2985/432x243/filters:format(jpg)/2026/12/31/6b36039d20e5a239758982.jpg",
-     "desc": "Le président du Conseil pour la transition démocratique à Cuba a passé \"57 heures détenu dans une cellule\"."
-    },
-    {
      "title": "Frappes à Cuba: les États-Unis envoient une alerte de sécurité aux ambassades, dont celle du Canada",
      "media": "Noovo Info",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObnlzZnlsajlobjNoaG9nNXdCZUVnVlR4cmp1V1JBVWF1S0JrSlItWUVwVWN1clNVQ0RMaEk1dF94SVU4X3pkZkxhOUtMMzN1SWw3SUswVHBQQjNqZkxFaGd3N3gyTDVYaUktWl85N084bGRJejhNN3hBU3o3MVAxTTdQcUNhbDU5TGRhUDVrMU8yZGFYejc0Y0hLd3RCd1pKcWVrZk9jZDQ1azFZRHVtWkxYa1R0YW9rdWxCeU5UOVh3UnNGZVB1aEtiRDdhR3I2a082VkNFNC1qNUJZVldWOGttQ1dxVWNVaTVMRlFTNEltRHYzcjlv?oc=5",
      "at": 1798731884,
      "site": "noovo.info",
-     "acc": 0
-    },
-    {
-     "title": "« Le seul qui agit, c’est Trump » : pourquoi cet expatrié cubain voit d’un bon œil l’attaque américaine contre son pays",
-     "media": "Ouest-France",
-     "url": "https://www.ouest-france.fr/monde/cuba/le-seul-qui-agit-cest-trump-pourquoi-cet-expatrie-cubain-voit-dun-bon-il-lattaque-americaine-contre-son-pays-1daaca02-0455-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "at": 1798731063,
-     "site": "ouest-france.fr",
-     "acc": 2,
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTgzYTIwOWFhNGMyNGI1ZTVkMDZhNmIxMTI5ZjJkN2U?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=975fbb8773ebe55f750f432bc23ecbf9ca6c4ad543095cdf87c6f580bd0fae45",
-     "desc": "Si la communauté internationale condamne largement les frappes américaines menées le 28 décembre 2026 sur La Havane, des Cubains y voient le signe d’un nouvel avenir. C’est le cas de Juan (*), expatrié et désormais lié au Bocage…"
-    },
-    {
-     "title": "Après l'attaque américaine, quelle réelle capacité militaire de Cuba ?",
-     "media": "France 24",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaE91TF91QWdUSkdMbTRTSHZsbHVhWXo4Y1hPTEU1bTVVT0RMMDZVQVN0QVpsVnFmZVU3U0lSZGZUUGRLV0FISmVZQWxnb2R3QnBoYkI1SmtvWm5Qd0tlMDB2UDdFY2hSZFFMRHh5WWtNdVR5aDdUb3R2bXE2QWs1NTFKYllmODFoZl94M3N2LVBZU2J2OWZlNW9sUUVyMk1TaHNjOVpHQlZnWEdxc2xSN3drX0hoa3hDbFUwSzk2RkY3cThzdGdfWS04eTdER0Z5YUNVWG1RTQ?oc=5",
-     "at": 1798731014,
-     "site": "france24.com",
-     "acc": 1
-    },
-    {
-     "title": "REPORTAGE. « Ce qui peut arriver m’est désormais égal » : à Cuba, un réveillon entre pénuries et menace de nouvelles frappes américaines",
-     "media": "maville.com",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQVl8yTUVlc2puaGZWQzlwQVlQLUc2cldtZzdSMV8wSjBVX0pOSEhmRWVwQ2l0bGdRbWFYVkZwUm5DdnlpZ1MxUkI0eFhSTXpjdnBfUTk5ZzFjLTQzY3Z5RThfdHZXSWlQOUpRSjV0dFhLbFdHZWtZUXpzNWx3UndPODJ6Vm9LdjkzbXBQbDBlcDdXM3dNSnFTaGFVZ3huMEZPYTZvT2NxR1hrMl90ZUFuZFU2XzFWUWZFbVZSUGNiUUJHNEpqSlc4NmR3Nm8zekV1Y0R6QWp5ZUdtSk1VY2l2WDJKaG13aXQ1RXFMWFB6bmxDZ0pySV9GdmcySURwb3RkZkxRQ3BZcnRtRHhBUGc0RWVObTNCNkttTG5oWQ?oc=5",
-     "at": 1798730820,
-     "site": "vannes.maville.com",
      "acc": 0
     }
    ],
@@ -4099,6 +4115,16 @@ const EDITION={
      "nom": "L'opposition cubaine",
      "texte": "Affaiblis par la prison et l'exil, les opposants défendent des lignes diverses et ne sont associés à aucune négociation, selon Mediapart et Libération.",
      "arts": [
+      {
+       "title": "Arrêté après l’attaque américaine à Cuba, Manuel Cuesta, figure de l’opposition, a été libéré",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/article/arrete-apres-l-attaque-americaine-a-cuba-manuel-cuesta-figure-de-l-opposition-a-ete-libere_381549.html",
+       "at": 1798746174,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg"
+      },
       {
        "title": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
        "media": "Libération",
@@ -4115,16 +4141,6 @@ const EDITION={
        "at": 1798735320,
        "site": "20minutes.fr",
        "acc": 1
-      },
-      {
-       "title": "Frappes américaines sur Cuba: arrêté après l'attaque menée par les États-Unis, l'opposant au régime cubain Manuel Cuesta a été libéré",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-latine/frappes-americaines-sur-cuba-arrete-apres-l-attaque-menee-par-les-etats-unis-l-opposant-au-regime-cubain-manuel-cuesta-a-ete-libere_AD-202612310380.html",
-       "at": 1798733717,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/E9FIcSAllpcMOVdKdylhdfRTfcA=/0x103:2048x1255/800x0/images/Le-chef-de-l-opposition-cubaine-Manuel-Cuesta-Morua-pose-pour-une-photo-lors-d-un-entretien-avec-l-AFP-a-La-Havane-le-26-septembre-2023-2408499.jpg",
-       "desc": "Selon le Conseil pour la transition démocratique à Cuba (CTDC). Manuel Cuesta a été libéré mercredi \"après avoir passé 57 heures détenu dans une cellule\" de commissariat. Sa libération a été assortie d'une mesure d'assignation à…"
       }
      ]
     },
@@ -4132,6 +4148,16 @@ const EDITION={
      "nom": "Les Cubains de Miami",
      "texte": "Une partie de la diaspora salue les frappes, mais les nouvelles générations privilégient une solution négociée, selon Le Monde.",
      "arts": [
+      {
+       "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-un-reveillon-dans-le-flou-a-miami_VN-202612310492.html",
+       "at": 1798750971,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg"
+      },
       {
        "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
        "media": "Le Monde",
@@ -4151,16 +4177,6 @@ const EDITION={
        "acc": 2,
        "img": "https://i.la-croix.com/x/2026/12/30/2624777-une-femme-agite-un-drapeau-cubain-a-paris-lors-d-u.jpg",
        "desc": "Après l’attaque américaine sur une infrastructure militaire dans le port de La Havane le 28 décembre, la diaspora cubaine en France oscille entre volonté d’en finir avec un régime « dictatorial » et scepticisme quant à…"
-      },
-      {
-       "title": "Frappes américaines sur Cuba : pourquoi Marco Rubio et la diaspora cubaine rêvent de libérer l’île du régime communiste",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-sur-cuba-pourquoi-marco-rubio-et-la-diaspora-cubaine-revent-de-liberer-lile-du-regime-communiste-1c0b97b0-0439-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798652363,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZDk0MjM1MTNlNTJkOWIyNjAwOGIzYWI4ODY1ZTBlNWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6bf0d02305ebe4c7cc1c9b8ebc06f359f0e92db05616d5e180996eb698164676",
-       "desc": "Le chef de la diplomatie américaine négocie depuis plusieurs mois avec des dirigeants cubains tout en faisant monter la pression sur l’île que les États-Unis ont frappée lundi. Avec une obsession : « libérer Cuba » du pouvoir…"
       }
      ]
     },
@@ -4196,8 +4212,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://images.ladepeche.fr/api/v1/images/view/6b366a52527bd97a2903c160/standard/image.jpg?v=1",
-   "credit": "La Dépêche"
+   "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg",
+   "credit": "BFM"
   }
  },
  "audio": {
