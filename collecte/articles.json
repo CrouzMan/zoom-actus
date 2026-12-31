@@ -1,27 +1,73 @@
 {
-"date": 1798754044,
+"date": 1798759545,
 "articles": [
 {
-"titre": "Les derniers vœux d’Emmanuel Macron: l’illusion d’un bilan",
-"media": "Mediapart",
-"zone": "",
-"date": 1798753921,
-"lien": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan",
+"titre": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+"media": "franceinfo",
+"zone": "I",
+"date": 1798759205,
+"lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
 "google": false,
-"desc": "Révolte profonde de la jeunesse, perte de boussole diplomatique, fiasco économique et montée de l’extrême droite: les ultimes vœux du président de la République ont dénié le vrai bilan de son double mandat.",
-"img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-voeux-macron.jpg"
+"desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
+"img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
+},
+{
+"titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Ukrainiens à rester unis et à œuvrer pour protéger leur mémoire à l’occasion du Nouvel An",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798758597,
+"lien": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQc2xNb29yRE1MYzMwNHc1SklhSklTMjBIQkRGQVp4SXpvMGNDc2dzNzdfcURQQ0lhbHBVWjB3YW1hdlFBcWVOVGFMa2YwVGtFdXozYWFBa1AtY2c4eGRlZEVKN3laUHNyZGZtdE5KOWcwS1V2WkNkMEYyeE1RdjhVYzkxbjhMcGFjbGdyMGFiWS1RUXdLSjNzemRMT01CaFJkNlpHR1BvcFlXM1RnS1FIc1c0UkRXQ1l3U21tTWd6VHg2Zm4wdEZELUFzc0RPWnhySGpGM3hFc3ZfaUtkaU05OEFaX1BXOEk5TldiYlZ5Sm5iODVVdjNIOTdNcW40bHRjNFBwcnpmZXRqd29pdU5TZzdraEtpRHV3TVFmR3A2MkR6aHNxVVZWYy1HcDlGOHpVWEJEYjFUVk1VRTZZTk1Ba2ZwX180a1NWbkl1U3JuVFV1aTBLLThDYk1LdG5KSjV2X1BGQnJwMkE0OXJkSzB4WkFMdw?oc=5",
+"google": true,
+"groupe": [
+[
+"Volodymyr Zelensky affirme que l'Ukraine est une \"lionne blessée\" qui \"se bat et l'emportera\" contre la \"poule russe\"",
+"BFM"
+],
+[
+"«Même blessée, l’Ukraine reste une lionne» : le message de résistance de Zelensky dans ses vœux du Nouvel An",
+"Le Figaro"
+],
+[
+"Le président ukrainien révèle ce qu'il fera après la fin des combats.",
+"Vietnam.vn"
+],
+[
+"Volodimir Zelenski, message du Nouvel An aux Ukrainiens : « Le Nouvel An ukrainien signifie avant tout des personnes »",
+"Informat.ro"
+]
+]
+},
+{
+"titre": "Il est minuit ! BFMTV vous souhaite une bonne année 2027",
+"media": "BFM",
+"zone": "",
+"date": 1798758202,
+"lien": "https://www.bfmtv.com/societe/video-il-est-minuit-bfmtv-vous-souhaite-une-bonne-annee-2027_VN-202612310522.html",
+"google": false,
+"desc": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UpPPhpsypubQG6j6UvbFokRU7OQ=/0x0:1280x720/800x0/images/Il-est-minuit-BFMTV-vous-souhaite-une-bonne-annee-2027-2409308.jpg"
+},
+{
+"titre": "Donald Trump choisit Lee Zeldin, chef de l’Agence de protection de l’environnement, comme ambassadeur à l’ONU par intérim",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798758151,
+"lien": "https://www.ouest-france.fr/monde/etats-unis/donald-trump-choisit-lee-zeldin-chef-de-lagence-de-protection-de-lenvironnement-comme-ambassadeur-a-lonu-par-interim-ca1411ac-0565-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Le président américain a annoncé que Lee Zeldin, auparavant à la tête de l’Agence de protection de l’environnement (EPA), allait assurer l’intérim en tant qu’ambassadeur des États-Unis auprès de l’ONU, en remplacement de Mike Waltz.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZmIwNjg0YTk0ZjI1ODJhYzQ0NzhjODJkMDY5NjIyMDc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=27875293fcf2fb7125390bef7d406d0490f83189d1e51dad20440b5c2f69ace6"
 },
 {
 "titre": "EN DIRECT, Nouvel An 2027 | Emmanuel Macron reconnaît, lors de ses derniers vœux aux Français, qu’il n’a « pas tout réussi » en dix ans, et estime que « l’histoire jugera » son bilan",
 "media": "Le Monde.fr",
 "zone": "F",
-"date": 1798753682,
+"date": 1798758008,
 "lien": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPenAzTXRuQ2hXdjAtOTlPRzVlOUlneXdlN0dadm40dEhtUDdNX0c4Qm94NGZNZUxxbldZTnc1N2hFMktLaUF2d3I3RTU0WDdjaDBBT0lqdGVtc3NCX0pHRjhOY3VjZnR2aWxHY3VObFU4QUxmXzk4SDZIOV9WMXA1X3M5QmpxUGdia2NpNFRlbFNqUHdzR3pPMVJKbVZMaXFzbTVQX2JJUmJXY2hvUkhXRUxtZHhwM2VuVllfOFpuZVd2R3VvRWRmVDBEM0Y2TGVwcjVrQ0R0TXVfdHdtN3JfdDhveWlJbXVGZmswRmRIXzYzT0ZMb3RGMWhWZVZTRDhTRUwyaHljeHYzXzY1SWZnX0U5YTROWXhoZEZPNHkyZDN6Mll0WG03czZLQ3RnUElJQVZGcGQwbGNSaEpYYUlXV3lYQnBhdTVMRHdiRndkWklnTWd5cU8tRE1SRFRvR1FpTDYtZTd3?oc=5",
 "google": true,
 "groupe": [
 [
-"Vœux aux Français : Emmanuel Macron mise sur la nostalgie et fait le pari de \"l'époque Macron\"",
-"L'Express"
+"«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron",
+"Le Figaro"
 ],
 [
 "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
@@ -38,24 +84,244 @@
 ]
 },
 {
+"titre": "Tempête Éric, la \"bombe météo\" va balayer la France - 31/12",
+"media": "BFM",
+"zone": "",
+"date": 1798758001,
+"lien": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-tempete-eric-la-bombe-meteo-va-balayer-la-france-31-12_VN-202612310523.html",
+"google": false,
+"desc": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6jAgx6aN0a0VZnZzp3AuJKjnGBw=/0x0:1280x720/800x0/images/Tempete-Eric-la-bombe-meteo-va-balayer-la-France-31-12-2409309.jpg"
+},
+{
+"titre": "«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798757720,
+"lien": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231",
+"google": false,
+"desc": "Pour sa dernière allocution du Nouvel An, le chef de l’État a dressé un bilan de ses dix années passées au pouvoir. Pas de quoi attendrir ses opposants qui ont fait feu de tout bois.",
+"img": "https://i.f1g.fr/media/cms/1770x995_crop/2026/12/31/e67c1efe3f6bf3f8d1c487fddf41e2fba1b04eec380dd3e997090a5c56cf975e.jpg"
+},
+{
+"titre": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
+"media": "Le Monde",
+"zone": "I",
+"date": 1798757696,
+"lien": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
+"google": false,
+"desc": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs ».",
+"img": "https://img.lemde.fr/2026/12/08/655/0/6000/3000/644/322/60/0/d9d22fd_ftp-1-76dmnfwhrezo-2026-12-08t191728z-181867074-rc2k3pateoha-rtrmadp-3-congo-security.JPG"
+},
+{
+"titre": "\"C'est ma première fois à Paris, je suis arrivée à 19h\" : Parisiens et touristes sont venus nombreux pour assister au feu d'artifice du réveillon",
+"media": "BFM",
+"zone": "",
+"date": 1798757643,
+"lien": "https://www.bfmtv.com/societe/video-c-est-ma-premiere-fois-a-paris-je-suis-arrivee-a-19h-parisiens-et-touristes-sont-venus-nombreux-pour-assister-au-feu-d-artifice-du-reveillon_VN-202612310520.html",
+"google": false,
+"desc": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/seCUB-mCw6hwIZmvHZYqxiENeO4=/0x0:1280x720/800x0/images/C-est-ma-premiere-fois-a-Paris-je-suis-arrivee-a-19h-Parisiens-et-touristes-sont-venus-nombreux-pour-assister-au-feu-d-artifice-du-reveillon-2409307.jpg"
+},
+{
+"titre": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique",
+"media": "Le HuffPost",
+"zone": "",
+"date": 1798757411,
+"lien": "https://www.huffingtonpost.fr/international/article/donald-trump-confie-la-representation-des-etats-unis-a-l-onu-a-l-homme-qui-pilote-sa-politique-climatosceptique_381614.html",
+"google": false,
+"desc": "Lee Zeldin, à la tête de l’Agence américaine de protection de l’environnement, va cumuler ses fonctions avec celles d’ambassadeur par intérim.",
+"img": "https://focus.huffingtonpost.fr/2026/12/31/94/304/546/307/0/0/60/0/46c4b75_upload-1-j3wpeuhdy9h9-afp-20261010-d2tw8br-v1-midres-uspoliticstrump.jpg"
+},
+{
+"titre": "En Guyane, Sébastien Lecornu réveillonne avec les forces armées",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798757325,
+"lien": "https://www.lefigaro.fr/politique/en-guyane-sebastien-lecornu-reveillonne-avec-les-forces-armees-20261231",
+"google": false,
+"desc": "À l’occasion de cette visite éclair, le premier ministre a détaillé plusieurs engagements du gouvernement en faveur du territoire marqué par la pauvreté, le chômage et la criminalité.",
+"img": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/31/93ee3927c2b4d11f2922d37e2cf0348258840cefd5c52d6690ab1ea7589c2c7a.jpg"
+},
+{
+"titre": "Nice : un homme hospitalisé en réanimation après une interpellation par la police municipale",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798757311,
+"lien": "https://www.lefigaro.fr/nice/nice-un-homme-hospitalise-en-reanimation-apres-une-interpellation-par-la-police-municipale-20261231",
+"google": false,
+"desc": "Soupçonné d’avoir dérobé un téléphone portable, le jeune homme de 25 ans a été victime d’un arrêt cardiaque alors qu’il était maîtrisé au sol par des policiers municipaux. Le parquet de Nice a ouvert une enquête.",
+"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/3f127920292f50d2afbe9c79b82f8418648fa19caa73c0ca8693ecb2f589bf1f.jpg"
+},
+{
+"titre": "Volodymyr Zelensky affirme que l'Ukraine est une \"lionne blessée\" qui \"se bat et l'emportera\" contre la \"poule russe\"",
+"media": "BFM",
+"zone": "",
+"date": 1798756946,
+"lien": "https://www.bfmtv.com/international/europe/ukraine/volodymyr-zelensky-affirme-que-l-ukraine-est-une-lionne-blessee-qui-se-bat-et-l-emportera-contre-la-poule-russe_AD-202612310516.html",
+"google": false,
+"desc": "Ce jeudi, dans son discours pour le Nouvel An, Le président ukrainien a appelé ses compatriotes à \"croire en nos propres forces et faire preuve de fermeté\". \"C’est la garantie que l’Ukraine l’emportera\", a-t-il estimé.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg"
+},
+{
+"titre": "Tempête Éric: plusieurs communes de Gironde prennent des mesures face aux conditions météorologiques",
+"media": "BFM",
+"zone": "",
+"date": 1798756917,
+"lien": "https://www.bfmtv.com/meteo/video-tempete-eric-plusieurs-communes-de-gironde-prennent-des-mesures-face-aux-conditions-meteorologiques_VN-202612310517.html",
+"google": false,
+"desc": "La tempête Éric, décrite par Météo-France comme une “bombe météorologique”, va s’abattre ce vendredi sur une partie importante du pays, en particulier la moitié nord et la façade Atlantique.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/xgZqO9MBWmoZzBD3cvde_hMgQz0=/0x0:1280x720/800x0/images/Tempete-Eric-plusieurs-communes-de-Gironde-prennent-des-mesures-face-aux-conditions-meteorologiques-2409305.jpg"
+},
+{
+"titre": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
+"media": "RFI",
+"zone": "I",
+"date": 1798755894,
+"lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
+"google": false,
+"desc": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une publication sur son compte X, il estime que les « différends » avec les États-Unis pourraient être abordés dans ce cadre.",
+"img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg"
+},
+{
+"titre": "«Le temps passera, l’Histoire jugera» : revivez les derniers vœux d’Emmanuel Macron aux Français",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798755747,
+"lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231",
+"google": false,
+"desc": "Le chef de l’État a appelé à «l’esprit de résistance» et au «goût de l’avenir», à quatre mois de l’élection présidentielle.",
+"img": "https://i.f1g.fr/media/cms/2365x1331_crop/2026/12/31/024b04eca2d1f3bde9156e7c96e747f38140aca6a891698af05523fbce7c6d77.jpg"
+},
+{
+"titre": "Sébastien Lecornu en Guyane pour le réveillon - 31/12",
+"media": "BFM",
+"zone": "",
+"date": 1798755501,
+"lien": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-sebastien-lecornu-en-guyane-pour-le-reveillon-31-12_VN-202612310514.html",
+"google": false,
+"desc": "Chaque soir, Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_WffDJKw34uGI6uR-Xw_VR-fw_o=/0x0:1280x720/800x0/images/Sebastien-Lecornu-en-Guyane-pour-le-reveillon-31-12-2409302.jpg"
+},
+{
+"titre": "Dix ans au pouvoir : Macron défend son bilan - 31/12",
+"media": "BFM",
+"zone": "",
+"date": 1798755392,
+"lien": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-dix-ans-au-pouvoir-macron-defend-son-bilan-31-12_VN-202612310515.html",
+"google": false,
+"desc": "Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6ZDdEHqqrSCz9VCvdEEkdYFKePY=/0x0:1280x720/800x0/images/Dix-ans-au-pouvoir-Macron-defend-son-bilan-31-12-2409303.jpg"
+},
+{
+"titre": "Tempête Éric : début de l'épisode prévu à partir de 6h du matin ce vendredi 1er janvier",
+"media": "BFM",
+"zone": "",
+"date": 1798755356,
+"lien": "https://www.bfmtv.com/meteo/video-tempete-eric-debut-de-l-episode-prevu-a-partir-de-6h-du-matin-ce-vendredi-1er-janvier_VN-202612310513.html",
+"google": false,
+"desc": "La tempête Éric, décrite par Météo-France comme une “bombe météorologique”, va s’abattre ce vendredi sur une partie importante du pays, en particulier la moitié nord et la façade Atlantique.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dNdWS-uAQoyH1uZXkEfpsDo3J2E=/0x0:1280x720/800x0/images/Tempete-Eric-debut-de-l-episode-prevu-a-partir-de-6h-du-matin-ce-vendredi-1er-janvier-2409301.jpg"
+},
+{
+"titre": "Les prisons françaises battent un nouveau record de surpopulation carcérale avec 91.606 détenus au 1er décembre",
+"media": "BFM",
+"zone": "",
+"date": 1798754714,
+"lien": "https://www.bfmtv.com/societe/les-prisons-francaises-battent-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_AD-202612310506.html",
+"google": false,
+"desc": "Au 1er décembre, les prisons françaises ont battu un nouveau record de surpopulation carcérale avec 91.606 détenus pour 63.481 places.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9e50mC2Y0ULOlQJ-FXO2FA7K8lY=/0x0:1920x1080/800x0/images/Photo-d-illustration-d-une-prison-en-France-2345568.jpg"
+},
+{
+"titre": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+"media": "France 24",
+"zone": "I",
+"date": 1798754703,
+"lien": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+"google": false,
+"desc": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.",
+"img": "https://s.france24.com/media/display/8136a7d0-0563-11f2-a8f6-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3PY2ZQ-v1-HighRes-UkraineRussiaConflictWarPow.jpg"
+},
+{
 "titre": "REPLAY. \"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron",
 "media": "franceinfo",
 "zone": "I",
-"date": 1798753601,
+"date": 1798754690,
 "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bmonde%5D",
 "google": false,
 "desc": "Après avoir rappelé les différentes crises traversées par ses gouvernements, le chef de l'Etat a déclaré : \"Nous avons tenu ensemble, vous avez tenu.\"",
 "img": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
 },
 {
-"titre": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+"titre": "Arrivée d’un premier contingent ivoirien en Haïti pour rejoindre la force contre les gangs",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798754621,
+"lien": "https://www.ouest-france.fr/monde/haiti/arrivee-dun-premier-contingent-ivoirien-en-haiti-pour-rejoindre-la-force-contre-les-gangs-70720aa2-0563-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Plus de 300 militaires ivoiriens sont arrivés dans la capitale haïtienne pour tenter, au sein d’une force onusienne, de rétablir la sécurité dans le nord de l’île.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTJiMDJjZjE5YWY3MmI4YjZhNTY5OTkyODNiZDlmMDA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=28f25ff0bbf35c165a602fd11059229b7d34e04a646836091301ef43f9c27583"
+},
+{
+"titre": "\"On va essayer de partir pas trop tard pour passer à travers cette tempête\": les habitants de Saint-Malo s'adaptent face à la tempête Éric",
+"media": "BFM",
+"zone": "",
+"date": 1798754494,
+"lien": "https://www.bfmtv.com/meteo/video-on-va-essayer-de-partir-pas-trop-tard-pour-passer-a-travers-cette-tempete-les-habitants-de-saint-malo-s-adaptent-face-a-la-tempete-eric_VN-202612310508.html",
+"google": false,
+"desc": "La tempête Éric, décrite par Météo-France comme une \"bombe météorologique\", va s'abattre ce vendredi sur une partie importante du pays, en particulier la moitié nord et la façade Atlantique.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7O02BuNN1RJitruk2H2x1oWNJYI=/0x0:1280x720/800x0/images/On-va-essayer-de-partir-pas-trop-tard-pour-passer-a-travers-cette-tempete-les-habitants-de-Saint-Malo-s-adaptent-face-a-la-tempete-Eric-2409298.jpg"
+},
+{
+"titre": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
 "media": "franceinfo",
-"zone": "I",
-"date": 1798753601,
-"lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
+"zone": "F",
+"date": 1798754491,
+"lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
 "google": false,
 "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
 "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
+},
+{
+"titre": "Après le vote du budget, le Premier ministre Sébastien Lecornu en déplacement en Guyane pour le réveillon",
+"media": "BFM",
+"zone": "",
+"date": 1798754304,
+"lien": "https://www.bfmtv.com/politique/video-apres-le-vote-du-budget-le-premier-ministre-sebastien-lecornu-en-deplacement-en-guyane-pour-le-reveillon_VN-202612310504.html",
+"google": false,
+"desc": "Le Premier ministre Sébastien Lecornu est ce jeudi 31 décembre en Guyane, département frontalier du Brésil, enclavé et confronté à une forte insécurité, où il passera le réveillon du Nouvel an auprès des militaires et gendarmes qui luttent contre l'orpaillage illégal et d'autres agents mobilisés ce soir-là.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CY2cAC6AugW03bEd0ZuuFMawLm8=/0x0:1280x720/800x0/images/Apres-le-vote-du-budget-le-Premier-ministre-Sebastien-Lecornu-en-deplacement-en-Guyane-pour-le-reveillon-2409297.jpg"
+},
+{
+"titre": "Prisons : Avec 91.606 détenus, la France bat un énième record carcéral",
+"media": "20 Minutes",
+"zone": "",
+"date": 1798754130,
+"lien": "https://www.20minutes.fr/societe/4272981-20261231-prisons-91-606-detenus-france-bat-enieme-record-carceral?at_medium=display&at_campaign=149",
+"google": false,
+"desc": "Avec 91.606 détenus pour 63.481 places au 1er décembre, les prisons françaises battent un nouveau record de surpopulation carcérale. Près de 9.500 prisonniers dorment sur des matelas au sol",
+"img": "https://img.20mn.fr/uLmXPjnLTrSylNrClcZkZyk/1200x768_greve-des-surveillants-penitentiaires-devant-la-maison-d-arret-de-douai-le-16-octobre-2026-greuezfrancois-14070523-credit-francois-greuez-sipa-2610161612"
+},
+{
+"titre": "Les derniers vœux d’Emmanuel Macron: l’illusion d’un bilan",
+"media": "Mediapart",
+"zone": "",
+"date": 1798753921,
+"lien": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan",
+"google": false,
+"desc": "Révolte profonde de la jeunesse, perte de boussole diplomatique, fiasco économique et montée de l’extrême droite: les ultimes vœux du président de la République ont dénié le vrai bilan de son double mandat.",
+"img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-voeux-macron.jpg"
+},
+{
+"titre": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+"media": "France 24",
+"zone": "I",
+"date": 1798753597,
+"lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
+"google": false,
+"desc": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en RD Congo sans oublier les Jeux Olympiques de la jeunesse à Dakar, les premiers sur le continent africain.",
+"img": "https://s.france24.com/media/display/2ecf5cea-0562-11f2-a8bc-c96e65c7c051/w:1024/p:16x9/capture-1e80242f-1.png"
 },
 {
 "titre": "Valence: Thierry, père de famille, tué au hasard par un commando recruté pour \"intimider la population\"",
@@ -122,16 +388,6 @@
 "franceinfo"
 ]
 ]
-},
-{
-"titre": "EN DIRECT - «Le temps passera, l’Histoire jugera», estime Emmanuel Macron lors de ses derniers vœux aux Français",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798752483,
-"lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231",
-"google": false,
-"desc": "Le chef de l’État a appelé à «l’esprit de résistance» et au «goût de l’avenir», à quatre mois de l’élection présidentielle.",
-"img": "https://i.f1g.fr/media/cms/2365x1331_crop/2026/12/31/024b04eca2d1f3bde9156e7c96e747f38140aca6a891698af05523fbce7c6d77.jpg"
 },
 {
 "titre": "Dernier vœux d'Emmanuel Macron : \"Nous n'avons pas tout réussi en 10 ans\", ce qu'il faut retenir de l'allocution du président de la République",
@@ -233,6 +489,32 @@
 "desc": "Feux d’artifice géants, cérémonies traditionnelles, bain du réveillon… Le passage à l’année 2027 a été célébré aux quatre coins du monde au rythme de festivités hautes en couleur."
 },
 {
+"titre": "Sydney, Tokyo, Dubaï : les images des festivités du Nouvel An dans le monde",
+"media": "Le Figaro",
+"zone": "I",
+"date": 1798751696,
+"lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnQxZ0FHSmdaTE5mY1JtZHNwTk9DOHBVS3hWOHZpcXk0cTJadEt1eUFJWExiN0lxdV8zcmgwM1lJOFpKclVHT0JJZHRVTHR5aVhMVl90RTZfdWFBaW9UZHV4ZURtVnJCTnRHSm1TcG93V1RxYW9mZjJGdzhGWXBtaEk1eTg5bFRlTThQR2pCd01xbEhtaUMzUThEVlozcFNXVndjQW1ERUdUeDh1ZHRUWVNnXzN4aVpYZnc?oc=5",
+"google": true,
+"groupe": [
+[
+"EN IMAGES. Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
+"franceinfo"
+],
+[
+"EN DIRECT, Nouvel An 2027 : l’Australie, le Japon et la Corée sont déjà passés à la nouvelle année ; suivez les festivités à travers le monde",
+"Le Monde.fr"
+],
+[
+"Le monde accueille 2027 entre espoir et incertitudes",
+"Courrier international"
+],
+[
+"Derniers développements : le monde accueille 2027",
+"Boursorama"
+]
+]
+},
+{
 "titre": "REPLAY. Tempête Eric : 63 départements placés en vigilance orange pour le 1er janvier, suivez l'évolution de la situation",
 "media": "La Dépêche",
 "zone": "",
@@ -283,7 +565,7 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg"
 },
 {
-"titre": "EN DIRECT - Tempête Eric : 63 départements en vigilance orange, la vitesse abaissée sur les routes des Hauts-de-France",
+"titre": "EN DIRECT - Tempête Eric : 63 départements en orange demain, le trafic aérien perturbé dans plusieurs aéroports",
 "media": "TF1 Info",
 "zone": "F",
 "date": 1798750950,
@@ -299,12 +581,12 @@
 "La Chaîne Météo"
 ],
 [
-"«Pas de solution de substitution» : la tempête Éric arrive plus tôt que prévu, aucune circulation des trains en Bretagne le 1er janvier 2027",
-"Ouest-France"
+"Tempête Eric en Bretagne : découvrez à quelle vitesse le vent souffle chez vous en direct",
+"Le Télégramme"
 ],
 [
-"Tempête Éric: Sébastien Lecornu appelle à \"la plus grande prudence\" et à \"limiter les déplacements dans les départements concernés\"",
-"BFM"
+"Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier",
+"franceinfo"
 ]
 ]
 },
@@ -339,10 +621,18 @@
 "Le Parisien"
 ],
 [
-"NBA : trois contres à la suite, l’incroyable séquence défensive de Wembanyama",
-"Le Figaro"
+"Victor Wembanyama souhaite la bonne année aux Hornets : 31 points, 14 rebonds et 4 contres !",
+"TrashTalk"
 ]
 ]
+},
+{
+"titre": "30/30 de Mcfla X Colin à Toulouse 2027 | billetterie",
+"media": "jds.fr",
+"zone": "T",
+"date": 1798750640,
+"lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNam53cTJ3ZUF0eTBNajQxVGlVbnFPeXpITGktb2xYZmxkYzBiZjZzeWlTMEV1MjFqWWR4NlFIdmNmRUNWUEVaQldQT3E3a0dpSDMzQXF5Zm4yVDF2ZkRWNGtmaE1aQnBNLUw5SjB0WlRrUHd3VFYwdE9qMEVoSUhHWmVVUWJkdzZhY1lVeXdSLUN6UmNpVlQ1bDcwWjdSNmhZZk9jNUZn?oc=5",
+"google": true
 },
 {
 "titre": "Des pirates s'attaquent aux iPhone sous iOS 27 : comment savoir si le vôtre est visé",
@@ -401,6 +691,16 @@
 "img": "https://img.lemde.fr/2026/12/31/680/0/8160/4080/644/322/60/0/031b90d_ftp-1-q3i99v3t52s9-afp-e3qx6t6.jpg"
 },
 {
+"titre": "Des moteurs chinois dans des drones russes, le nouveau casse-tête de la défense aérienne de l'Ukraine",
+"media": "RFI",
+"zone": "I",
+"date": 1798749762,
+"lien": "https://www.rfi.fr/fr/europe/20261231-des-moteurs-chinois-dans-des-drones-russes-le-nouveau-casse-t%C3%AAte-de-la-d%C3%A9fense-a%C3%A9rienne-de-l-ukraine",
+"google": false,
+"desc": "Si la trêve est d'actualité en Ukraine, le pays a été et continuera d'être marqué par les frappes russes. Notamment avec une nouvelle génération de drones utilisés massivement, un véritable casse-tête pour les défenses de Kiev. Le Geran 5, inspiré du modèle iranien Shahed, utilisant un moteur chinois, atteint des vitesses rendant toute interception particulièrement difficile.",
+"img": "https://s.rfi.fr/media/display/d1b6f8f4-0545-11f2-872d-dda51d11c6f2/w:1024/p:16x9/AP26356680933240-1.jpg"
+},
+{
 "titre": "Pour ses derniers vœux aux Français, Emmanuel Macron en fait trois pour la France",
 "media": "Le HuffPost",
 "zone": "",
@@ -451,13 +751,23 @@
 "img": "https://www.franceinfo.fr/pictures/ZqFUU8TD43c5QbKXj5UdVZb6Xe4/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/31/6b36b5a6e5338076280642.jpg"
 },
 {
+"titre": "France: le Conseil constitutionnel valide l'élargissement de l'indemnisation des victimes des essais nucléaires",
+"media": "RFI",
+"zone": "I",
+"date": 1798749071,
+"lien": "https://www.rfi.fr/fr/france/20261231-france-le-conseil-constitutionnel-valide-l-%C3%A9largissement-de-l-indemnisation-des-victimes-des-essais-nucl%C3%A9aires",
+"google": false,
+"desc": "En France, le Conseil constitutionnel a validé la loi élargissant l'indemnisation des victimes d'essais nucléaires. Les Sages ont validé mercredi 30 décembre un texte majeur, contesté par le gouvernement, évitant aux victimes d'avoir à prouver que leurs maladies sont provoquées par les essais nucléaires : un texte très attendu en Algérie et en Polynésie française, où la France a mené des essais nu",
+"img": "https://s.rfi.fr/media/display/6db40a08-14df-11ea-a053-005056bf7c53/w:1024/p:16x9/1d4064a55daa48796718a71120264bbf94990e2b.jpg"
+},
+{
 "titre": "Pour ses ultimes vœux, Macron voit une France «plus forte», mais admet n’avoir «pas tout réussi»",
 "media": "Libération",
 "zone": "",
 "date": 1798749022,
 "lien": "https://www.liberation.fr/politique/elections/en-dix-ans-nous-avons-change-de-monde-souligne-emmanuel-macron-pour-ses-ultimes-voeux-de-president-20261231_5BWUNDSFQNABHFH6ZSHCYXBYUQ/",
 "google": false,
-"desc": "Entre souvenirs et perspectives, le chef de l’Etat s’est prévalu de plusieurs réformes, a mis en garde contre le racisme et s’est déclaré attaché par un «lien indéfectible» aux Français."
+"desc": "Entre souvenirs et perspectives, le chef de l’Etat s’est prévalu de plusieurs réformes, a mis en garde contre le racisme et a déclaré sa «fidélité» aux Français."
 },
 {
 "titre": "Ukraine : trois civils tués et onze blessés malgré la trêve, selon Kiev",
@@ -538,6 +848,32 @@
 "google": false,
 "desc": "Le président a reconnu qu’il n’avait « pas tout réussi », évoquant la réforme des retraites, le redressement des comptes publics et l’indépendance de la France. « Le temps passera, l’histoire jugera » son bilan, a-t-il déclaré.",
 "img": "https://img.lemde.fr/2026/12/31/688/0/8256/4128/644/322/60/0/2256d71_ftp-1-nnrtsxylftoo-afp-e3qw3r8.jpg"
+},
+{
+"titre": "Super Loto du Nouvel An : les résultats du jeudi 31 décembre 2026",
+"media": "RTL",
+"zone": "",
+"date": 1798747614,
+"lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYlh4UlNVcnUwdHAzMTdTTE9pWHRMV1F0a0ZZTDgzY0RuUFdBSklNODVrMkhwQVFrbEtHV1RybURodVllMUVoTWxBSU01V1lwUE5oSEQ4YXJOZ3VHTFBkZ2kxbEd3amdHSEw1eDFyY3VSc01mTTBFWE1wLTFGcEVnNHBSUjYxeklUSmUwV3RsOHd1WXg0YnV0eDZWeXk3MmZxa1VPVXVVT0tSZ0loZ3gwXzRlZw?oc=5",
+"google": true,
+"groupe": [
+[
+"Loto : résultat du tirage du jeudi 31 décembre 2026, voici les bons numéros [EN LIGNE]",
+"Linternaute.com"
+],
+[
+"Avec près de 15 millions d'euros remportés, le plus gros gain Loto de 2026 a été validé dans le Nord",
+"ici.fr"
+],
+[
+"Loto : voici les régions qui ont compté le plus de nouveaux millionnaires en 2026",
+"Orange Actualités"
+],
+[
+"Super Loto : 13 millions d'euros à gagner ce jeudi 31 décembre, tentez votre chance avant 2027",
+"BFM"
+]
+]
 },
 {
 "titre": "REPLAY. Présidentielle 2027 : \"Les deux extrêmes, RN et FI, veulent bordéliser l'Assemblée et conduire au blocage\", déplore le député du Lot, Aurélien Pradié",
@@ -626,32 +962,6 @@
 "lien": "https://fr.euronews.com/video/2026/12/31/hong-kong-accueille-2027-avec-son-plus-grand-feu-dartifice-du-nouvel-an-sur-victoria-harbo",
 "google": false,
 "desc": "Hong Kong a accueilli 2027 avec plus de 50 000 feux d'artifice au-dessus de Victoria Harbour, que les organisateurs décrivent comme le plus grand spectacle de la nuit du Nouvel An de la ville."
-},
-{
-"titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Ukrainiens à rester unis et à œuvrer pour protéger leur mémoire à l’occasion du Nouvel An",
-"media": "Le Monde.fr",
-"zone": "I",
-"date": 1798747206,
-"lien": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQc2xNb29yRE1MYzMwNHc1SklhSklTMjBIQkRGQVp4SXpvMGNDc2dzNzdfcURQQ0lhbHBVWjB3YW1hdlFBcWVOVGFMa2YwVGtFdXozYWFBa1AtY2c4eGRlZEVKN3laUHNyZGZtdE5KOWcwS1V2WkNkMEYyeE1RdjhVYzkxbjhMcGFjbGdyMGFiWS1RUXdLSjNzemRMT01CaFJkNlpHR1BvcFlXM1RnS1FIc1c0UkRXQ1l3U21tTWd6VHg2Zm4wdEZELUFzc0RPWnhySGpGM3hFc3ZfaUtkaU05OEFaX1BXOEk5TldiYlZ5Sm5iODVVdjNIOTdNcW40bHRjNFBwcnpmZXRqd29pdU5TZzdraEtpRHV3TVFmR3A2MkR6aHNxVVZWYy1HcDlGOHpVWEJEYjFUVk1VRTZZTk1Ba2ZwX180a1NWbkl1U3JuVFV1aTBLLThDYk1LdG5KSjV2X1BGQnJwMkE0OXJkSzB4WkFMdw?oc=5",
-"google": true,
-"groupe": [
-[
-"Volodimir Zelenski, message du Nouvel An aux Ukrainiens : « Le Nouvel An ukrainien signifie avant tout des personnes »",
-"Informat.ro"
-],
-[
-"Le président ukrainien expose les facteurs clés pour mettre fin à la guerre avec la Russie.",
-"Vietnam.vn"
-],
-[
-"Ukraine : Zelensky révèle ce qu’il veut faire en priorité après la fin de la guerre",
-"La Nouvelle Tribune"
-],
-[
-"Guerre en Ukraine : Volodymyr Zelensky veut simplement aller à la mer en famille",
-"upday News"
-]
-]
 },
 {
 "titre": "« Dix ans, c’est une époque » : pour ses derniers vœux aux Français, Emmanuel Macron repeint son bilan en rose",
@@ -1242,11 +1552,11 @@
 "google": true,
 "groupe": [
 [
-"Un double carambolage fait une trentaine de blessés dont 10 graves sur l'A64 dans les Pyrénées-Atlantiques",
-"franceinfo"
+"30 blessés dont trois graves dans un double carambolage sur l'A64 dans les Pyrénées-Atlantiques",
+"ici.fr"
 ],
 [
-"Accident sur l’A64 : une vingtaine de véhicules impliqués et plusieurs blessés graves, l’autoroute est coupée entre Béarn et Landes",
+"Accident sur l’A64 : une vingtaine de véhicules impliqués, une trentaine de blessés, l’autoroute est coupée entre Béarn et Landes",
 "Sud Ouest"
 ],
 [
@@ -1254,8 +1564,8 @@
 "La République des Pyrénées"
 ],
 [
-"VIDÉO. Accident spectaculaire sur l'autoroute A64, 30 victimes : circulation totalement coupée vers Toulouse après deux carambolages impliquant douze véhicules avant le réveillon",
-"France 3 Régions"
+"Pyrénées-Atlantiques : un carambolage fait 18 blessés dont quatre en urgence absolue",
+"TF1 Info"
 ]
 ]
 },
@@ -1308,13 +1618,13 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDRjMzNlNjI5YWM5NDA2MTAyMjY1NjAyNDdmOTIxNTk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=12f8bd8b47b7934f93cfd6f27a5286aeb2161d5cac793a524455f38ef0f10892"
 },
 {
-"titre": "DIRECT - «Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
+"titre": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
 "media": "RFI",
 "zone": "I",
 "date": 1798741357,
 "lien": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
 "google": false,
-"desc": "Le président de la République Emmanuel Macron a adressé ce jeudi 31 décembre, à 20h, ses derniers vœux aux Français en tant que chef de l'État. Pendant une dizaine de minutes il a évoqué l'avenir de la France, tout en revenant sur ses dix années à la tête de la France. Suivez notre direct et réécoutez notre édition spéciale.",
+"desc": "Le président de la République Emmanuel Macron a adressé ce jeudi 31 décembre, à 20h, ses derniers vœux aux Français en tant que chef de l'État. Pendant une dizaine de minutes il a évoqué l'avenir de la France, tout en revenant sur ses dix années à la tête de la France. Revivez notre direct et réécoutez notre édition spéciale.",
 "img": "https://s.rfi.fr/media/display/e03908de-0551-11f2-93a4-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3QW3R6-v1-HighRes-FrancePoliticsGovernmentParliamentMedia-1.jpg"
 },
 {
@@ -1336,20 +1646,20 @@
 "google": true,
 "groupe": [
 [
-"Une motivation plus \"financière\" que \"politique ou idéologique\" : sur RTL, Sébastien Latombe, cofondateur de FrenchBreaches, révèle l'objectif du hacker derrière les cyberattaques d'instituts français",
-"RTL"
-],
-[
 "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
 "Le Monde.fr"
 ],
 [
-"« Une ampleur et une intensité sans précédent » : 2026 s'achève par une vague de cyberattaques sur les services publics français",
-"Paris Match"
+"Une motivation plus \"financière\" que \"politique ou idéologique\" : sur RTL, Sébastien Latombe, cofondateur de FrenchBreaches, révèle l'objectif du hacker derrière les cyberattaques d'instituts français",
+"RTL"
 ],
 [
 "Un \"même acteur malveillant\" se trouve derrière les cyberattaques au préjudice de Parcoursup, l'Assemblée, l'ANTS et du cadastre",
 "franceinfo"
+],
+[
+"Malgré la vague de cyberattaques, la ministre du Numérique assure que « l’État n’est pas dépassé »",
+"Le HuffPost"
 ]
 ]
 },
@@ -1374,6 +1684,32 @@
 "img": "https://focus.huffingtonpost.fr/2026/12/31/63/0/1200/675/0/0/60/0/300059e_upload-1-x28c5ktk3qxe-afp-20261231-e3qh2cr-v1-midres-filesfrancegovernmentitcyberattack.jpg"
 },
 {
+"titre": "Des millions de données personnelles volées après la cyberattaque de France Titres",
+"media": "Le HuffPost",
+"zone": "F",
+"date": 1798740786,
+"lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE15R0Iyd2ItS09nR2tTeXd6cmY1bGM1cFc0N0VUNnlLdGhUOEFMa0NoZk4zb055eUFCX21ocC1jLTZpSzZJZzBweEkxS2ZIUzdqNDlLNjFCSWszVXNXWmVoZUpLLVJaeGwyQ2RnVXdNcGhxZ21DTHYyVmpRTks0dS16czY4RXIxbWtHYkhnMTRfdnVpcEFtcFZZWDNjbHBNdFZCRTFPV2J6RnE3Sk9sRktQcmFzYVlQX3ZXTENvMUVsVVY3QU9XOWFGMERVYWxuV0xjaDhR?oc=5",
+"google": true,
+"groupe": [
+[
+"France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+"Le Monde.fr"
+],
+[
+"Sites suspendus, données volées : les services publics sous une vague de cyberattaques",
+"Orange Actualités"
+],
+[
+"Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
+"BFM"
+],
+[
+"Le fisc ferme le site des impôts jusqu'au 4 janvier par crainte d'une cyberattaque",
+"Selectra"
+]
+]
+},
+{
 "titre": "«Révolte du café» : en Russie, cette nouvelle tendance des internautes qui feignent de filmer leur gobelet pour dénoncer le délabrement urbain",
 "media": "Le Figaro",
 "zone": "I",
@@ -1384,28 +1720,6 @@
 "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/31/25ebcf881bcfd6318155c655508543f4b2290be3fe0b50ebc24e1b34f8efe34b.jpg"
 },
 {
-"titre": "«Révolte du café» : en Russie, cette nouvelle tendance des internautes qui feignent de filmer leur gobelet pour dénoncer le délabrement urbain",
-"media": "Le Figaro",
-"zone": "I",
-"date": 1798740756,
-"lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeE1uZW1CSnh6ODR6c3ppemZBdGJTUDJHanVFYXNTQ2xpYmxwdk95a01CQWt2MUZJLXg1VHhkYmYwYXFpWXotZjlQQ3NMN25McUg0Q1dxdkdVRC10QlpzZWwwci1YWEF3ZmRzZEVzWXA0NDZYOFkyLUQzUDUxeFgzUFlpQkVrbHJYOGJSN1JydjFBd0tGM2l6UFlIZElmQ25aamdhU1ZPcDhhR2Y0SFFTVFExRTJaRk9ub2RfWmNKdXZzQ00xWkJzVGNqOFdGaE1wRE5fU01zdE9VWEE3SXMyVG5KQ2xwczhFa3VkaUp1WHRpTVkxdmpJdU9NbHphbldMMlpLTTFqZlVSLTl0MmhlcHFn?oc=5",
-"google": true,
-"groupe": [
-[
-"Russie : déguster un café devant des immeubles en ruine devient une arme contre le Kremlin",
-"Orange Actualités"
-],
-[
-"Russie : la \"révolte du café\" dénonce la précarité",
-"Yahoo Actualités"
-],
-[
-"Russie: la 'révolte du café', une nouvelle forme de contestation du Kremlin sur les réseaux sociaux",
-"tv5monde"
-]
-]
-},
-{
 "titre": "Cyberattaques : après plusieurs fuites, les sites du ministère de l’Intérieur normalement ouverts au public seront fermés pendant trois jours",
 "media": "Libération",
 "zone": "",
@@ -1413,16 +1727,6 @@
 "lien": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
 "google": false,
 "desc": "Un pirate informatique, qui revendique sa quatrième attaque contre des institutions françaises en une semaine, affirme avoir dérobé 70 000 scans de cartes d’identité et de passeports ce jeudi. Des vérifications sont en cours, selon Laurent Nuñez."
-},
-{
-"titre": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
-"media": "franceinfo",
-"zone": "F",
-"date": 1798740558,
-"lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
-"google": false,
-"desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
-"img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
 },
 {
 "titre": "Guerre en Ukraine : La trêve « globalement respectée », les Ukrainiens redoutent les frappes",
@@ -2144,16 +2448,16 @@
 "Le Monde.fr"
 ],
 [
-"Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement",
-"franceinfo"
+"« On ne peut pas changer les règles a posteriori » : la colère des Français qui vont payer plus d’impôts sur leurs indemnités de licenciement",
+"Le Parisien"
 ],
 [
 "Double peine pour les chômeurs, ils seront taxés plus sur leurs indemnités",
 "20 Minutes"
 ],
 [
-"« A deux doigts de passer mon 31 décembre sur un rond-point » : la colère des Français qui vont payer plus d’impôts sur leurs indemnités de licenciement",
-"Le Parisien"
+"Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement",
+"franceinfo"
 ]
 ]
 },
@@ -2430,8 +2734,8 @@
 "Le Monde.fr"
 ],
 [
-"« Il ne savait pas nager… » : les confidences de l’agent de Diógenes, décédé en tentant de sauver son bébé après un accident de bateau",
-"Ouest-France"
+"« Un acte de désespoir et d'amour » : le footballeur brésilien Diógenes est mort en tentant de sauver son bébé",
+"Yahoo Life France"
 ],
 [
 "Santos : l’enterrement de Diógenes aura lieu vendredi",
@@ -2479,6 +2783,32 @@
 "img": "https://media.lesechos.com/api/v1/images/view/6b3672a015ee6d9786010d50/640x360/0220228739812-web-tete.jpg"
 },
 {
+"titre": "« On ne peut pas imaginer la douleur de ses parents » : le pilote Sébastien Loeb appelle à se mobiliser pour retrouver le jeune Luka Gaugein",
+"media": "Le Parisien",
+"zone": "F",
+"date": 1798735657,
+"lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQaW5CYkJ4RnJadkZXd3NwSUU4NllNcl8wbURpMTgyMy1UcFZMMVFzbmd4eTJNOWMwNXM2dHkwbGVEdV9IVnU0X3JNc1ZoRk12RFRYaWxBbWNoSlllYlFQWE5rbV9TblBWeS1Ncl81eFhsT0VlX3A5ZGY1Skl1TXdnalV1b2JMX2xxYUNFcGwyeW04SDlESTNqZXk4RXNfbzNGNzk2SzBaTG1qWDkxa3paaWhZS0lZZzZNamJzTXRSUkdJSVNJcFZzNS1JZGtRWmZmQ1VrMnFMdDJadGFKdnMwNHhnZ3l2dDhIT2xyQjZjR1VwNG4tWFNmbko2QmpacXEwVE93akZMWkJMbjBuYWlHX1lvN2FHTWgtLVYxUVhINmwyTVJMRkptb0FMc0puUmEyaDFNc3JjUGdnVWs?oc=5",
+"google": true,
+"groupe": [
+[
+"Disparition de Luka, 21 ans : un témoin clé retrouvé et interrogé… La police allemande dévoile de nouveaux éléments d’enquête",
+"Midi Libre"
+],
+[
+"\"S'il nous voit, qu'il nous appelle\": le message du père de Luka à son fils disparu depuis le 12 décembre",
+"BFM"
+],
+[
+"À Strasbourg, une marche pour Luka, étudiant disparu en Allemagne",
+"Orange Actualités"
+],
+[
+"Disparition de Luka, 21 ans, en Allemagne : “Son choix sera respecté dans tous les cas”, le poignant appel de son père",
+"La Montagne"
+]
+]
+},
+{
 "titre": "Marschall Truchot : La ministre des Armées en direct sur BFMTV - 31/12",
 "media": "BFM",
 "zone": "",
@@ -2487,6 +2817,32 @@
 "google": false,
 "desc": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont marqué la journée.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/h6mNzMuZL0xQzUG3hK13ve75K50=/0x0:1280x720/800x0/images/Marschall-Truchot-La-ministre-des-Armees-en-direct-sur-BFMTV-31-12-2409217.jpg"
+},
+{
+"titre": "Le Japon estime que 80 drones de combat collaboratif peuvent remplacer 30 avions de chasse",
+"media": "Zone Militaire",
+"zone": "I",
+"date": 1798735651,
+"lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa0dKOVBOUDBtbDdvQktNekEtUTdjX2FSbEpIbVBXclg4aHB4S2Q3S201YTNSWk9FcFlBNEF4UHlqUWxScGJkcHlabV9uSk5kVU9vSVVWUWRVNXp1UWNKOGVHcUZ3RWw2T25FcDJMaHdTNXpybGNUNzRMeEVkUHpsdGl3VkxrekVXRnVyUktXa2NuanVJcUgxbVd3ajh4d0ZhNlJ0VHh1RVZ0dkZqc1JPYVZUSEI3dzlvS2dJWkxzenVvUFdF?oc=5",
+"google": true,
+"groupe": [
+[
+"Comment le Japon bâtit un \"archipel de missiles\" pour renforcer sa dissuasion militaire à proximité de la Chine, la Russie et la Corée du Nord",
+"BFM"
+],
+[
+"Japon : un budget militaire en hausse de près de 50 % pour le prochain exercice",
+"Réalités Magazine"
+],
+[
+"Le Japon prévoit 80 drones ailiers plutôt que 30 chasseurs supplémentaires d’ici 2031",
+"Meta-Defense"
+],
+[
+"Kim Jong Un : « Le Japon est la menace la plus sérieuse pour la sécurité régionale. »",
+"Agenzia Nova"
+]
+]
 },
 {
 "titre": "Budget, Ukraine, élections… La Lituanie hérite d’une présidence décisive pour l’avenir de l’Europe",
@@ -2516,6 +2872,32 @@
 "google": false,
 "desc": "La préfecture de la Sarthe met en place plusieurs mesures de sécurité pour le passage de la tempête Éric, vendredi 1er janvier 2027. Vitesse réduite sur les routes, interdiction de se promener en forêt… Le point.",
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTc0MDU0ZjMwYzU2MWExNWEyODNhY2Q0MTFjZTliOTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ac4141cc45eb622335ac9d5469a1f63f28e09e545f747a9ad5f81484d73e2292"
+},
+{
+"titre": "Assassinat de « José » Menconi à Cannes : blessé par balle alors qu’il se trouvait à ses côtés, Johann Carta est sorti de l’hôpital, le mystère demeure",
+"media": "Nice-Matin",
+"zone": "F",
+"date": 1798735505,
+"lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbGZGTWN0X0wtOGoxQ0lCX3drZm9ERTllMndGdmE0blBEdmhveVU1VlBrZXBGeHZ1UnItMG5YZFZXSnIyM3p2YTdiUnhxUzNXNXB5RGtRZDhMNUJla2hDZzdnU3RVeDFLbW16Y2lrMnRITy1sd2p6MmlFNkNSaWdsQnlfcDZSNnJ1YTRQczFGdFBnRXZZNExmTGdvM3prY2RhdHVrd1F6dU5qUTJBeUZNSkVNVjZ3SWUyclNzWU5uSHN3VjhJc0JjVnluZ1RkcmlLVVpWb1dZN1BEQ3lzY0d6a1p5d0FUZlIxRTZEZE9taHpWUnBhZ1VhdUM3ZFhDNl9tNnNkZTAxbmMwa2JVOUliRHExWEU2b0hsZ1ZN?oc=5",
+"google": true,
+"groupe": [
+[
+"Assassinat de Joseph Menconi : un entrepreneur ajaccien suspecté, les investigations se poursuivent",
+"France 3 Régions"
+],
+[
+"Un suspect interpellé après l’assassinat de José Menconi, figure du banditisme et « Roi de l’évasion », à Cannes, en plein centre-ville",
+"Le Monde.fr"
+],
+[
+"Neuf tirs, fuite en Uber, JIRS saisie… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes",
+"Le Figaro"
+],
+[
+"Visage découvert, fuite à bord d'un Uber, relation ancienne avec la victime : l'enquête sur l'assassinat de Joseph Menconi se penche sur le profil du suspect",
+"Corse Matin"
+]
+]
 },
 {
 "titre": "Vietnam: un homme arrêté pour avoir diffusé des vidéos soutenant les frappes américaines sur Cuba",
@@ -2604,6 +2986,28 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TD1dDgver0RPTUgVKYmVuUsvBhM=/0x0:1280x720/800x0/images/Marschall-Truchot-Derniers-voeux-de-Macron-l-heure-du-bilan-31-12-2409216.jpg"
 },
 {
+"titre": "«Révolte du café» : en Russie, cette nouvelle tendance des internautes qui feignent de filmer leur gobelet pour dénoncer le délabrement urbain",
+"media": "Le Figaro",
+"zone": "I",
+"date": 1798735281,
+"lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeE1uZW1CSnh6ODR6c3ppemZBdGJTUDJHanVFYXNTQ2xpYmxwdk95a01CQWt2MUZJLXg1VHhkYmYwYXFpWXotZjlQQ3NMN25McUg0Q1dxdkdVRC10QlpzZWwwci1YWEF3ZmRzZEVzWXA0NDZYOFkyLUQzUDUxeFgzUFlpQkVrbHJYOGJSN1JydjFBd0tGM2l6UFlIZElmQ25aamdhU1ZPcDhhR2Y0SFFTVFExRTJaRk9ub2RfWmNKdXZzQ00xWkJzVGNqOFdGaE1wRE5fU01zdE9VWEE3SXMyVG5KQ2xwczhFa3VkaUp1WHRpTVkxdmpJdU9NbHphbldMMlpLTTFqZlVSLTl0MmhlcHFn?oc=5",
+"google": true,
+"groupe": [
+[
+"Russie : déguster un café devant des immeubles en ruine devient une arme contre le Kremlin",
+"Orange Actualités"
+],
+[
+"Russie : la \"révolte du café\" dénonce la précarité",
+"Yahoo Actualités"
+],
+[
+"Russie: la 'révolte du café', une nouvelle forme de contestation du Kremlin sur les réseaux sociaux",
+"tv5monde"
+]
+]
+},
+{
 "titre": "L’émotion gagne la Hongrie après le meurtre « incompréhensible » d’une fille rom de 9 ans",
 "media": "Le HuffPost",
 "zone": "",
@@ -2657,6 +3061,14 @@
 "zone": "T",
 "date": 1798735064,
 "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRlVzcjMtY3VpSzM1czF2R2NPVWpuNXRULXNiUnlXZnV1NEE1WXc3Tld2QkZwYTdBQ0dBYnVBMXJRZ0Rzc0haYlR6Qm5hNl9aV2JPTmV0dmYteFVXa1p0TWRiWlNpTWZYaGRuZGpLUkZ6YzUyQjAwQ2JjVVEyZ3JGdDZxbXdRMmk3SThFZ0pCcF9Id1BXT3cxRzBZVDg5R28?oc=5",
+"google": true
+},
+{
+"titre": "Yazid Assoumani à Toulouse 2027 | Devenir Quelqu’un : billetterie",
+"media": "jds.fr",
+"zone": "T",
+"date": 1798735064,
+"lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcVJRNkZPcUZFdmd1QjhXbE96XzNITFYxTzZvY1VHaS1kUXhWbWYzbi1nQkZncW5BcG5MeVduaGZYczBORnJjYVdwUEhtRTBvNUhQRWpEQ25JRm0zMTZNSFdCUmtaUEJVMHlwM244VGJSNkdMZDZOTGczUTNTRmxub0NBX0tjX1VTVno3ZmdIUVdhQ3c?oc=5",
 "google": true
 },
 {
@@ -2816,6 +3228,32 @@
 [
 "Appel à témoignages : Avez-vous changé votre rapport à l’alcool ? Prévoyez-vous de réduire votre consommation en 2027 ? Racontez-nous",
 "Ouest-France"
+]
+]
+},
+{
+"titre": "Pistes de ski « saccagées » à Issarbe : le domaine pris pour « un circuit automobile »",
+"media": "La République des Pyrénées",
+"zone": "F",
+"date": 1798734595,
+"lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPU3BEdHlLMUhiUXRWUGpzY1JXM01qazF0SUh4T21nX2ZPenBycUtIa1pmODI2Y3Bhbk81emlSR3JUb0IwWXhwSHJoX2JaTndaSEVCU3czcmFPckFZanE3elduVlY4WTJrRG01aXExNkt4a0szMElkMXI0cTR2NW5MaktTWHlxdTVlbzRLbjNrYldnQnhzdnZoRmdjUUZrZ2tsOFhSSkQzUmRfZFY4dUIzRHhqOFQ2ZlRQZDlDV0labDEtLVpPd2ZrLThZcG4wX21zdGIzcHZFajQzLUxQVkR6dy1zYzV5QXpx?oc=5",
+"google": true,
+"groupe": [
+[
+"Béarn. « On nous a cassé la moitié du domaine » : un 4x4 a défoncé les pistes de la petite station de ski de fond d’Issarbe, dans les Pyrénées",
+"Sud Ouest"
+],
+[
+"\"Il s'est cru sur un circuit auto\" : un 4x4 dégrade les pistes de cette petite station de ski nordique communale et gâche les vacances",
+"France 3 Régions"
+],
+[
+"Les pistes de la petite station d'Issarbe en Béarn saccagées par le passage d'un 4X4",
+"ici.fr"
+],
+[
+"« Des ornières de 30 centimètres » : encore une piste de ski nordique ravagée par des rodéos en 4x4",
+"Le Progrès"
 ]
 ]
 },
@@ -3081,8 +3519,8 @@
 "Le Monde.fr"
 ],
 [
-"\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
-"franceinfo"
+"Contrairement à ce qu’affirme Donald Trump, les renseignements américains estiment que les drones de Cuba ne menacent pas le territoire américain",
+"Le Figaro"
 ]
 ]
 },
@@ -3785,6 +4223,32 @@
 "google": false,
 "desc": "En ce 31 décembre, jour de l’ultime discours de fin d’année d’Emmanuel Macron, les médias étrangers dressent des bilans sur ses dix années à la présidence. Succession de crises, verticalité et concentration du pouvoir… La responsabilité du dirigeant français dans l’état actuel du pays, extrêmement compliqué à gouverner, est soulignée par la presse espagnole.",
 "img": "https://focus.courrierinternational.com/2025/01/02/0/0/4724/3149/644/0/60/0/c29568f_1735825069513-080-hl-fpetry-2618817.jpg"
+},
+{
+"titre": "« La fin du mythe » de toute puissance : la Californie rattrapée par un El Niño « sans précédent »",
+"media": "Reporterre, le média de l'écologie",
+"zone": "I",
+"date": 1798731240,
+"lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnRMZnB1bUFDMXZicV9JMTNpUml6aVI5clNjZUxFWG9PMndzR1F4M0JsUHZHa0hfclVxTm1zbTVyRFl1SXAyYXZEQjR0OHlLeVhBZXpGTnBYckFfeWFDZU1fZ3FqRnRLWWZCZERyLUpLUnotRWZjZHNyMk1qNGtucWhrUmJ5aE1IdDhubjFrZGtyUl8wRFo4NnA0VnFsc3JBVUlfVmtjdmFYWEZmNnYw?oc=5",
+"google": true,
+"groupe": [
+[
+"États-Unis : des pluies torrentielles inondent les routes et l’aéroport de San Francisco",
+"Le Figaro"
+],
+[
+"Inondations, chutes de neige, vent... De violentes tempêtes touchent la Californie",
+"BFM"
+],
+[
+"La Californie s'attend à essuyer de violentes tempêtes, un incendie ravage 485 ha à Hawaii",
+"Outre-mer La 1ère"
+],
+[
+"La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
+"Le Monde.fr"
+]
+]
 },
 {
 "titre": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
@@ -4497,20 +4961,46 @@
 "google": true,
 "groupe": [
 [
-"Le monde tourne la page 2026, année marquée par la guerre, les ravages climatiques et les craintes liées à l'IA",
-"Orange Actualités"
-],
-[
 "Éclipse solaire, 17 octobre, \"For sure\"... Les 20 images les plus marquantes de l'année 2026",
 "BFM"
 ],
 [
-"Les 12 graphiques qu’il ne fallait pas rater en 2026",
-"Alternatives économiques"
+"Le monde tourne la page 2026, année marquée par la guerre, les ravages climatiques et les craintes liées à l'IA",
+"Orange Actualités"
 ],
 [
 "Trump, canicule, Coupe du monde et guerre en Iran : retour sur les temps forts de 2026",
 "France 24"
+],
+[
+"Les 12 graphiques qu’il ne fallait pas rater en 2026",
+"Alternatives économiques"
+]
+]
+},
+{
+"titre": "100 événements à ne pas manquer : calendrier complet, dates et diffusion TV du calendrier sportif de 2027",
+"media": "L'Équipe",
+"zone": "",
+"date": 1798727996,
+"lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQl83SS1iOFNhak5ob1MtSGcxTnpRNHYyeG1mQXNtR1cwOG9PTjdfY2NQeXVQTXp3by1aa2o4bVU1eExYN3hHQ2d3Mmh4d3F1b0ZNVmczbTZKdzYwTFRIUkdCcF9URjROT3paX3dOVU9VRmNtRlNJV2FuVS13c2ZneVQ0R2dmNUMySXJud3VxQTd3V21PUTRtTDh4c2g4eGhGNUMzYU9tTldHWlRXeFhkS0VYel9ZYkJMTmk3cC10T0lNT3RTQ21PcEpyVUhQZjBZeGpWS1JuQXhVU0pMVl9MVjV1LWUtUDRzVFhYaQ?oc=5",
+"google": true,
+"groupe": [
+[
+"Pogacar, Sinner, Wembanyama : nos 5 grandes questions pour 2027",
+"Eurosport"
+],
+[
+"Coupe du monde de rugby, Tour de France, Mondial de basket… le calendrier des événements sportifs à ne pas manquer en 2027",
+"RMC Sport"
+],
+[
+"Coupes du monde de rugby et de basket, Mondiaux de natation, Tour de France… Les événements sportifs à ne pas manquer en 2027",
+"Le Figaro"
+],
+[
+"Ces sportives et sportifs français les plus attendus en 2027",
+"RFI"
 ]
 ]
 },
@@ -4553,20 +5043,20 @@
 "google": true,
 "groupe": [
 [
-"Trump signe une loi bloquant la vente de voitures chinoises jusqu’en 2042",
-"20 Minutes"
+"«Ce serait une menace existentielle pour notre industrie automobile» : les Etats-Unis interdisent les voitures chinoises jusqu’en 2042, Pékin fulmine",
+"L'Usine Nouvelle"
 ],
 [
 "Washington interdit la vente de voitures chinoises jusqu’en 2042, Pékin exprime son «vif mécontentement»",
 "Le Figaro"
 ],
 [
-"« L’époque où l’on bradait l'industrie américaine est révolue » : la Chine exclue du marché automobile le plus lucratif au monde",
-"Challenges"
+"Trump pourrait fermer le marché américain aux motos chinoises jusqu'en 2042",
+"Caradisiac"
 ],
 [
-"Trump ferme le marché américain aux voitures chinoises pour quinze ans",
-"Boursorama"
+"Donald Trump prend une décision radicale pour protéger l'industrie automobile américaine",
+"La Libre.be"
 ]
 ]
 },
@@ -4769,16 +5259,16 @@
 "franceinfo"
 ],
 [
-"En Provence-Alpes-Côte d'Azur, l’épidémie de grippe ne faiblit pas, beaucoup de cas de Covid-19",
-"La Provence"
-],
-[
-"« On cache la misère sous le tapis, et le tapis, c'est nous, les urgences », Dr Vincent Bounes, directeur du Samu de Haute-Garonne",
-"Le Quotidien du Médecin"
+"Grippe, Covid-19, bronchiolite : quelle est la situation en France avant le Nouvel An ?",
+"TF1 Info"
 ],
 [
 "« Le nombre d’appels explose en cette fin d’année » : 116 117 fermé, 15 débordé… comment agir en cas d’urgence en Sarthe pendant les fêtes ?",
 "Ouest-France"
+],
+[
+"En Provence-Alpes-Côte d'Azur, l’épidémie de grippe ne faiblit pas, beaucoup de cas de Covid-19",
+"La Provence"
 ]
 ]
 },
@@ -4805,16 +5295,16 @@
 "Le Monde.fr"
 ],
 [
+"Un homme non-armé interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg, l’édifice évacué",
+"BFM"
+],
+[
 "Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg",
 "franceinfo"
 ],
 [
-"Panique à Strasbourg après un cri \"Allah akbar\" dans la cathédrale",
-"Orange Actualités"
-],
-[
-"Un homme non-armé interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg, l’édifice évacué",
-"BFM"
+"Strasbourg : un homme interpellé après avoir crié «Allah akbar» dans la cathédrale, plusieurs rues de la ville évacuées",
+"Le Figaro"
 ]
 ]
 },
@@ -4973,16 +5463,16 @@
 "Le Monde.fr"
 ],
 [
-"Au moins 28 morts et soixante disparus après une avalanche au Cachemire",
-"20 Minutes"
-],
-[
 "Des voitures et des rues ensevelies sous 4,5 mètres de neige : les vidéos des chutes de neige historiques en Inde",
 "Tameteo.com"
 ],
 [
-"Cachemire indien : au moins 28 morts et 60 disparus dans une avalanche (autorités)",
-"La Provence"
+"Au moins 28 morts et soixante disparus après une avalanche au Cachemire",
+"20 Minutes"
+],
+[
+"Avalanche au Cachemire indien : au moins 28 morts et 60 disparus",
+"TF1 Info"
 ]
 ]
 },
@@ -5007,8 +5497,8 @@
 "lecourriercauchois.fr"
 ],
 [
-"\"Très rapidement, on se dit que ce n'est pas quelque chose d'habituel\", une mini-tornade frappe Bretteville-du-Grand-Caux",
-"France 3 Régions"
+"Seine-Maritime. Toitures arrachées à Bretteville-du-Grand-Caux : la tempête Éric avant l’heure",
+"InfoNormandie"
 ]
 ]
 },
@@ -5075,6 +5565,32 @@
 [
 "\"On ne va pas produire à perte !\" : pionnier du solaire dans les Deux-Sèvres, cet agriculteur craint pour l’avenir de ses panneaux photovoltaïques",
 "lanouvellerepublique.fr"
+]
+]
+},
+{
+"titre": "VIDÉO - Strasbourg : deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église",
+"media": "ici.fr",
+"zone": "",
+"date": 1798726490,
+"lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOd2FQVHVNb2lSS3dJSVNDS3lwU1VhRmVZMDUtZjVFNldVMmVLaXNpVUEwWWhxcTRnTFp5cWtXc2cwZUdDRzBQSURGM0x4TjBqYlJ6dmpZcVhoZURET0oxU1g4Y1lXOFc0b1IwY0VfOXFwUWpXRTJfZE93Y2ZFYTFqQ1oxVXJYbzlwamhxZ1dobVYzalpIMDhyZmFweC15SG1wYUtSWG5yS2ZGY2lZWmoteXQwVTQ5ZjV1V0FZaXk2UVpRWlY2Q2lzSDJqNnYyZFc4Q0QtUy1QOEpvbEVtV3ZBelNpSVFsdw?oc=5",
+"google": true,
+"groupe": [
+[
+"A Strasbourg, un homme interpellé après avoir crié « Allahou akbar ! » dans la cathédrale ; aucun objet dangereux découvert",
+"Le Monde.fr"
+],
+[
+"Un homme non-armé interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg, l’édifice évacué",
+"BFM"
+],
+[
+"Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg",
+"franceinfo"
+],
+[
+"Strasbourg : un homme interpellé après avoir crié «Allah akbar» dans la cathédrale, plusieurs rues de la ville évacuées",
+"Le Figaro"
 ]
 ]
 },
@@ -5258,16 +5774,16 @@
 "Sud Ouest"
 ],
 [
+"Emilia, gagnante de Prodiges 2026, avait déjà tenté sa chance dans le concours : \"J'étais trop jeune\" - Télé-Loisirs",
+"Télé-Loisirs"
+],
+[
 "Élise, la jeune danseuse vannetaise en finale à l’émission de télévision Prodiges, a ému le jury mais n’a pas gagné",
 "Ouest-France"
 ],
 [
 "2026 se termine de la meilleure des façons pour Faustine Bollaert : à 47 ans, elle signe un record grandement applaudi",
 "Purepeople"
-],
-[
-"Emilia, gagnante de Prodiges 2026, avait déjà tenté sa chance dans le concours : \"J'étais trop jeune\" - Télé-Loisirs",
-"Télé-Loisirs"
 ]
 ]
 },
@@ -5422,8 +5938,8 @@
 "tv5monde"
 ],
 [
-"Ces nouveaux chiffres révèlent un problème pour l'armée de Poutine",
-"Watson"
+"104 morts, 16 admis : le vrai bilan des Camerounais de l'armée russe",
+"Camer.be"
 ],
 [
 "L’armée russe recrute moins de soldats malgré la hausse de 31 % de la prime régionale moyenne",
@@ -5533,8 +6049,8 @@
 "Investir Les Echos"
 ],
 [
-"Bourses mondiales : une année 2026 dans le vert, mais à plusieurs vitesses",
-"Boursorama"
+"Bourses mondiales : des gains en 2026, mais à géométrie variable",
+"Orange Actualités"
 ],
 [
 "La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale...",
@@ -5742,16 +6258,16 @@
 "franceinfo"
 ],
 [
-"Ukraine : trois civils tués et onze blessés malgré la trêve, selon Kiev",
-"Le Figaro"
-],
-[
 "Trêve du nouvel an déjà bafouée, enfant tué à Kharkiv, échange de prisonniers… L’actu de la guerre en Ukraine ce jeudi 31 décembre",
 "Libération"
 ],
 [
-"Guerre en Ukraine : trois personnes tuées lors de violations par Moscou de la trêve de Nouvel An, selon l’armée de Kiev",
-"Le Parisien"
+"Guerre en Ukraine : La trêve « globalement respectée », les Ukrainiens redoutent les frappes",
+"20 Minutes"
+],
+[
+"EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
+"Le Monde.fr"
 ]
 ]
 },
@@ -6140,10 +6656,6 @@
 "google": true,
 "groupe": [
 [
-"Deux nouvelles maladies rares seront recherchées lors des dépistages à la naissance en France à partir de septembre 2027",
-"Le Monde.fr"
-],
-[
 "Dépistage néonatal: la France rattrape doucement son retard",
 "Le Figaro Santé"
 ],
@@ -6154,6 +6666,10 @@
 [
 "Des pathologies métaboliques rares : deux maladies seront dépistées chez les bébés dès la naissance à partir de 2027",
 "RTL"
+],
+[
+"Dépistage à la naissance : deux nouvelles maladies rares recherchées à partir de septembre 2027",
+"Sud Ouest"
 ]
 ]
 },
@@ -6184,20 +6700,20 @@
 "google": true,
 "groupe": [
 [
+"En Guyane, Sébastien Lecornu réveillonne avec les forces armées",
+"Le Figaro"
+],
+[
+"Camopi, Maripasoula... Quel est le programme du réveillon de Sébastien Lecornu avec les militaires en Guyane ?",
+"CNews"
+],
+[
+"Écoles, routes, sécurité : les promesses de Lecornu pour la Guyane, avant son déplacement sur le territoire",
+"franceguyane.fr"
+],
+[
 "« Bon réveillon les gars ! » : Sébastien Lecornu auprès des légionnaires qui luttent contre l’orpaillage illégal dans la jungle en Guyane",
 "Le Parisien"
-],
-[
-"En Guyane pour le réveillon, Sébastien Lecornu veut réaffirmer les engagements de l'État",
-"Outre-mer La 1ère"
-],
-[
-"Lecornu réveillonne en Guyane avec les forces armées",
-"Orange Actualités"
-],
-[
-"Sébastien Lecornu en Guyane pour le Nouvel an : pourquoi le Premier ministre va-t-il célébrer son Réveillon avec les militaires",
-"Midi Libre"
 ]
 ]
 },
@@ -7118,8 +7634,8 @@
 "Le Monde.fr"
 ],
 [
-"\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
-"franceinfo"
+"Des Cubains vivants en Martinique sous le choc après l'attaque des États-Unis à Cuba",
+"Outre-mer La 1ère"
 ]
 ]
 },
@@ -7519,20 +8035,20 @@
 "google": true,
 "groupe": [
 [
+"Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
+"Le Parisien"
+],
+[
+"Paris : la préfecture de police annonce l’interdiction des rassemblements près de lycées et sites universitaires dès lundi",
+"Le Figaro"
+],
+[
 "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi",
-"Ouest-France"
+"maville.com"
 ],
 [
 "Augmentation des mobilisations: 73 000 manifestants en France ce samedi",
 "L'essentiel"
-],
-[
-"Paris : les rassemblements non déclarés interdits près de lycées et d'universités la semaine de la rentrée",
-"TF1 Info"
-],
-[
-"Rassemblements interdits à Paris : 20 lycées sont concernés dès la rentrée",
-"Stéphane Larue News"
 ]
 ]
 },
@@ -7667,20 +8183,20 @@
 "google": true,
 "groupe": [
 [
-"Guerre en Ukraine : comment 2026 a déjoué les pronostics et quelles sont les perspectives d’avenir ?",
-"BBC"
+"Guerre en Ukraine : l’armée russe a gagné moins de 70 km² de territoire en 2026",
+"Le Figaro"
 ],
 [
 "Guerre en Ukraine : un tournant dans le conflit ? En 2026, Kiev réalise sa plus grande reprise de territoires face à l’armée russe en quatre ans",
 "Midi Libre"
 ],
 [
-"Pourquoi la Russie s’acharne-t-elle autant contre les civils ukrainiens? “Poutine n’a pas d’autre choix”",
-"7sur7.be"
+"Guerre en Ukraine : comment 2026 a déjoué les pronostics et quelles sont les perspectives d’avenir ?",
+"BBC"
 ],
 [
-"Guerre en Ukraine : une victime toutes les dix minutes, 50 000 Russes touchés… le terrifiant bilan des « Oiseaux de Magyar » en 2026",
-"Le Parisien"
+"Guerre en Ukraine : Kyiv assure avoir regagné la plus grande superficie de territoire occupé par la Russie depuis quatre ans alors que la guerre va entrer dans sa 5e année",
+"L'Indépendant"
 ]
 ]
 },
@@ -7873,20 +8389,20 @@
 "google": true,
 "groupe": [
 [
-"Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français",
-"franceinfo"
+"Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
+"Le Monde.fr"
 ],
 [
-"France: le Conseil constitutionnel valide l'élargissement de l'indemnisation des victimes des essais nucléaires",
-"RFI"
+"Le Conseil constitutionnel valide une meilleure indemnisation des victimes d'essais nucléaires",
+"Reporterre, le média de l'écologie"
 ],
 [
 "Irradiés des essais nucléaires : après la validation de la loi, le député finistérien Didier Le Gac demande au gouvernement « de ne pas se dérober",
 "Le Télégramme"
 ],
 [
-"Le Conseil constitutionnel valide une meilleure indemnisation des victimes d'essais nucléaires",
-"Reporterre, le média de l'écologie"
+"La validation par le Conseil constitutionnel de l'élargissement de l'indemnisation des victimes des essais nucléaires français est \"une bonne nouvelle\", salue un député",
+"franceinfo"
 ]
 ]
 },
@@ -7909,6 +8425,32 @@
 "google": false,
 "desc": "Nick Park, réalisateur maître du stop motion, est adoubé à 68 ans pour sa carrière et ses œuvres caritatives.",
 "img": "https://www.franceinfo.fr/pictures/-VnCK374jmKEUWYOemQXx6iz10s/0x114:3000x1802/432x243/filters:format(jpg)/2026/12/31/6b36333cd1cca476191286.jpg"
+},
+{
+"titre": "Guerre en Iran : ce que l'on sait d'une possible reprise des frappes américaines alors que Téhéran se dit prêt à faire face",
+"media": "CNews",
+"zone": "I",
+"date": 1798714939,
+"lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTE0eFdwa3ZMZzkxTWs3TVRrekhuX2c1aDZhVHhOVWEwbnREYXdUV1ZQMmFoNkhZNW04TzVyaG0teTg1ZkZBVDYyY3ZPQ3p5ZERKWHotOTB6UWxkOGotcnlzQ0M5RTBWaUxLMUJZVEtlWkhWdXpRWjZVYWppWENFLWJLNTRxNmNxbFlNTWxzV3FpbHlaOU9RaTJfQm4xWm1saFMyNW9aRVFKSEFBMW03TklIWXVMSElxU1pJNQ?oc=5",
+"google": true,
+"groupe": [
+[
+"« Son moral est anéanti » : après Cuba, Donald Trump envisage de frapper à nouveau l’Iran",
+"Le Point"
+],
+[
+"Guerre en Iran : l’émir du Qatar et Trump ont échangé sur les efforts à mener pour éviter une extension du conflit régional",
+"Le Figaro"
+],
+[
+"Le Cac 40 recule avant le réveillon, TotalEnergies se détache avec l'envolée des cours du pétrole",
+"Investir Les Echos"
+],
+[
+"Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
+"franceinfo"
+]
+]
 },
 {
 "titre": "Un obus coincé dans le rectum : la folle histoire qui a mis le CHU de Toulouse sens dessus dessous",
@@ -8096,7 +8638,7 @@
 ]
 },
 {
-"titre": "DIRECT. Jean-Luc Mélenchon “en avait marre avant même” le début des voeux d’Emmanuel Macron",
+"titre": "Jean-Luc Mélenchon “en avait marre avant même” le début des voeux d’Emmanuel Macron",
 "media": "BFM",
 "zone": "",
 "date": 1798714731,
@@ -8724,6 +9266,32 @@
 "lien": "https://www.liberation.fr/politique/elections/je-suis-revoltee-marie-claude-char-veuve-de-rene-sindigne-de-lusage-du-poete-par-le-depute-rn-julien-odoul-20261231_6ZFJMUCHJRD7NIG5RET47556IU/",
 "google": false,
 "desc": "La dernière compagne du célèbre écrivain, résistant et proche des communistes, envisage de poursuivre l’élu d’extrême droite, qui cite l’auteur des «Feuillets d’Hypnos» sur une carte de vœux."
+},
+{
+"titre": "Turquie : Ankara réclame à Washington la levée des sanctions après l’abandon des systèmes S-400 russes",
+"media": "Le Figaro",
+"zone": "I",
+"date": 1798712954,
+"lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWDUzejBBV29mN05vR2tMUHlXUnNKN0RtSGlRYWNjbmg0dXdsNXJ3TjhMdzRvOUJvZjMwS2J0R3NCOHdwTERrQ3lyT043Y0FHSTB3UmVPN0tEX3N5V3k5WURyZmhYYnkwU2N5Sl8yRUM3eWxTazY0X3BYN2I1TzZ5SGtEcmQyN3JBWnJCb2kyNUkzdnhaMWNFQXB5dmRsSlcyWUhCMEt3YjJmUEFuTjc1UFE1b01WOGE0dVlsMTg1c0pRTDFUZnJTM1BHRzRqMnd3TXpHMlA2Zmo5cmxwTGZfQQ?oc=5",
+"google": true,
+"groupe": [
+[
+"Après dix ans de tensions avec les Etats-Unis, la Turquie se sépare de ses batteries antiaériennes russes S-400",
+"Le Monde.fr"
+],
+[
+"Abandon du S-400 russe contre programme F-35 : après son geste envers Washington, la Turquie appelle les Etats",
+"Boursorama"
+],
+[
+"La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35",
+"RFI"
+],
+[
+"La Turquie retire ses S-400 russes, un pas vers le retour au programme F-35",
+"Euronews.com"
+]
+]
 },
 {
 "titre": "Augmentation des cyberattaques au Royaume-Uni: les entreprises mises face à leurs responsabilités",
@@ -10043,6 +10611,32 @@
 "google": true
 },
 {
+"titre": "Les dossiers de Luis Campos font peur à l’Europe, bonne nouvelle pour Lamine Yamal",
+"media": "Foot Mercato",
+"zone": "",
+"date": 1798709400,
+"lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2ZFdElXaDZrU2tKcDZNYjV4Vm02WkQ2c1UwNnhRUml3ZFZNV2dyT001MVk3Vkg0RkViaXpCRHQza1JnckxQWmNnLWhEdmZPSklBOWQzSEd5UjhNd0taaWRDVDl2UHA5N2VRbUFjczZQU3lnb3JEVjVXcWtqbFB4T1h1eVdrQTBfbnY4MW1SVGhQQUVIS3JEeHdWMVgzbnExQzFEWVY2d3RVRHpKV0pMai1wUEFJM2w5bTIyeEFsQV9MMlg5WGV4bQ?oc=5",
+"google": true,
+"groupe": [
+[
+"Mercato: le PSG veut recruter un joueur offensif, où en est le dossier Yildiz ?",
+"RMC Sport"
+],
+[
+"Formé au Bayern, première grosse blessure, fan de Del Piero… 5 choses à savoir sur Kenan Yildiz, l’ailier de la Juventus dans le viseur du PSG",
+"Le Figaro"
+],
+[
+"Mercato PSG : pourquoi la piste menant à Kenan Yildiz (Juventus) paraît surprenante au vu de l'objectif du triplé en Ligue des champions ?",
+"RTL"
+],
+[
+"Mercato : Le PSG se lance sur la pépite turque de la Juve Kenan Yildiz pour remplacer Doué et Kvara",
+"20 Minutes"
+]
+]
+},
+{
 "titre": "\"Marcher sur la banquise ou boire un verre de champagne sous une aurore boréale\" : un réveillon hors du commun pour l'équipage de Tara Polaris",
 "media": "franceinfo",
 "zone": "F",
@@ -10797,16 +11391,16 @@
 "France 3 Régions"
 ],
 [
-"À Nantes, une jeune femme de 25 ans meurt écrasée par une porte de garage en quittant son travail",
-"Le Figaro"
+"Nantes. Une femme de 25 ans meurt écrasée par une porte de garage, devant des témoins impuissants",
+"Le Dauphiné Libéré"
 ],
 [
 "Elle quittait son travail quand le portail s’est refermé sur elle : une jeune femme de 25 ans meurt à Nantes",
 "La Montagne"
 ],
 [
-"Nantes : enquête ouverte pour homicide involontaire après la mort d’une femme écrasée par une porte de garage",
-"Sud Ouest"
+"Nantes : Une jeune femme décède écrasée par une porte de parking défectueus…",
+"20 Minutes"
 ]
 ]
 },
@@ -11047,6 +11641,32 @@
 "google": true
 },
 {
+"titre": "Plus de trente volontaires, huit heures de surveillance : à La Rochelle, des citoyens payés pour sillonner les rues la nuit du 31",
+"media": "Le Figaro",
+"zone": "F",
+"date": 1798705800,
+"lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZjlvSVFxMXVOV2NpZTIzTlE3VEJPTEktb3ZuNE9teTZFMmx6X282dUkyNG41VE4tOVpCbVlEZDN4bk9fSnIwWVpRR1RDeWtJR0tEWlZ5Y0NfNy01SV9ZR0xPdzRUQ1I0THF2SF82QnNZanFHY2hJbGkzODlUODNHdlJ3LWY2X3dJQnBDVjMyMnV5NF9faVJhZlFHZmh0c2hRYW1HLVlxakljS0hwVmRCcE8yZ01pX3ZnMklNWEhZTlB5cDJUbWlYQy03LWlWS0NXU05qZ3NMekdxV1UyakxWZDUyaFhiTHdMLW81NWlNLUZIYldUNjlGQUp0YjN1ZDZuWlk1ZE9n?oc=5",
+"google": true,
+"groupe": [
+[
+"Payés pour passer le réveillon dehors, ils veulent éviter les voitures brûlées à La Rochelle",
+"Passion Aquitaine"
+],
+[
+"Des habitants mobilisés à La Rochelle pour prévenir les violences dans les quartiers la nuit du Nouvel An",
+"Charente Libre"
+],
+[
+"« Il faut éviter les débordements » : à La Rochelle, un dispositif de médiation d’une ampleur inédite pour prévenir les violences urbaines la nuit du réveillon",
+"Sud Ouest"
+],
+[
+"À La Rochelle, des habitants recrutés comme \"citoyens relais\" pour prévenir les débordements de la Saint-Sylvestre",
+"BFM"
+]
+]
+},
+{
 "titre": "2027, j’irai pas",
 "media": "La Croix",
 "zone": "",
@@ -11095,20 +11715,20 @@
 "google": true,
 "groupe": [
 [
-"«Elle n’a pas atteint ses objectifs mais a été utile» : quel bilan pour la Finul, qui va disparaître après 48 ans de présence au Sud Liban ?",
-"Le Figaro"
-],
-[
 "Liban : « Se réveiller un matin et se dire que la Finul n’est plus là, c’est inimaginable »",
 "Mediapart"
+],
+[
+"«Elle n’a pas atteint ses objectifs mais a été utile» : quel bilan pour la Finul, qui va disparaître après 48 ans de présence au Sud Liban ?",
+"Le Figaro"
 ],
 [
 "Avant son départ de l'ONU, Antonio Guterres salue le travail de la Finul",
 "France 24"
 ],
 [
-"Dans le sud du Liban, des sociétés privées déjà prêtes à prendre le relais des casques bleus",
-"La Croix"
+"La fabrique du monde - Fin de la Finul: quel avenir pour les «casques bleus» de l’ONU?",
+"RFI"
 ]
 ]
 },
@@ -11520,6 +12140,32 @@
 ]
 },
 {
+"titre": "Cuba Taïwan : Trump a-t-il passé un marché avec Xi ?",
+"media": "Rolling Stone Magazine",
+"zone": "I",
+"date": 1798704444,
+"lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00cm85OUdMZW9TT0pLVjNUZTMyYWh0OHRBaW1FZzFwdmd6ejNSZzF2NlM1cS1CUmJjOWM5U2xwRXpMRnQ5Y1hlOWVCSGQxZC1GZ1J1MldQU211dGtPWnZIcG1fM0l6UnJaMnlLOG9lbVZhMzRlVTBkbg?oc=5",
+"google": true,
+"groupe": [
+[
+"Les derniers jours de l’ancien monde. Espoirs et contre-pouvoirs à l’ère trumpienne",
+"Le Monde diplomatique"
+],
+[
+"Frappes américaines sur Cuba : Trump et Poutine, même combat",
+"Le Canard enchaîné"
+],
+[
+"L’Ordre Mondial Fragilisé : l’Europe à la Croisée des Chemins",
+"Il Mattino"
+],
+[
+"Trump, Poutine, Iran et Cuba : le grand paradoxe géopolitique de 2026",
+"Tunisie Numérique"
+]
+]
+},
+{
 "titre": "INFO RMC. \"Une transparence sécuritaire\": bientôt un panneau \"label\" devant les bars et boîtes de nuit",
 "media": "BFM",
 "zone": "",
@@ -11595,8 +12241,8 @@
 "Le Point"
 ],
 [
-"Lisnard démissionnerait s’il est élu à l’Élysée mais perd les législatives",
-"20 Minutes"
+"Présidentielle 2027 : le chef de l’État peut-il vraiment démissionner quand il le souhaite ?",
+"CNews"
 ],
 [
 "OPINION. « Et si la percée de David Lisnard redessinait l’Assemblée nationale ? », par Clara Sabban, fondatrice de Clara Décode",
@@ -11895,16 +12541,16 @@
 "JeChange"
 ],
 [
-"Bonnes résolutions du Nouvel An : près de 6 personnes sur 10 parviennent à les tenir après un an, selon une étude",
-"Yahoo Life France"
-],
-[
 "Et si votre résolution pour janvier était d’hiberner comme un mammifère ?",
 "Courrier international"
 ],
 [
-"L’erreur à ne pas commettre quand on se fixe des résolutions, selon une psychologue",
-"Madame Figaro"
+"Bonnes résolutions du Nouvel An : près de 6 personnes sur 10 parviennent à les tenir après un an, selon une étude",
+"Yahoo Life France"
+],
+[
+"Bonnes résolutions : elles sont plus respectées qu’on ne le pense, selon cette étude",
+"Courrier picard"
 ]
 ]
 },
@@ -12056,12 +12702,12 @@
 "Le Figaro"
 ],
 [
-"L'oeil de la rédaction. Edito. En 2027, soyons assez fous pour y croire encore",
-"L'Est Républicain"
-],
-[
 "Ukraine, Iran, Cuba… 2027, une année sous le signe de la guerre ?",
 "CNews"
+],
+[
+"L'oeil de la rédaction. Edito. En 2027, soyons assez fous pour y croire encore",
+"L'Est Républicain"
 ]
 ]
 },
@@ -12209,14 +12855,14 @@
 ]
 },
 {
-"titre": "DIRECT. Réveillon du Nouvel An: Pékin, Hong Kong et Taïwan fêtent le passage en 2027",
+"titre": "Réveillon du Nouvel An: il est minuit, l’année 2026 est terminée, bienvenue en 2027",
 "media": "BFM",
 "zone": "",
 "date": 1798701265,
 "lien": "https://www.bfmtv.com/societe/direct-nouvel-an-le-monde-s-apprete-a-celebrer-le-reveillon-du-1er-janvier_LN-202612310125.html",
 "google": false,
 "desc": "À 14h en France, Sydney est passé en 2027, devenant ainsi le premier pays à célébrer le Nouvel An. À Paris, le passage à la nouvelle année sera accompagné d'un mapping projeté sur l'Arc de Triomphe et le traditionnel feu d'artifice sera tiré à minuit.",
-"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IzicRSW3jrYgIOeAUDAqsMmObcU=/0x0:1920x1080/800x0/images/Hong-Kong-fete-le-passage-en-2027-2409199.jpg"
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/t_okjvpywAeJgT-TQhAShmVTnj4=/0x106:2048x1258/800x0/images/Nouvel-An-Ukraine-2409304.jpg"
 },
 {
 "titre": "PSG : le dossier Randal Kolo Muani pourrait tout changer pour Kenan Yildiz",
@@ -12459,8 +13105,8 @@
 "Le Progrès"
 ],
 [
-"Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle",
-"PetitBleu.fr"
+"Maisons fissurées : 20 communes reconnues en état de catastrophe naturelle",
+"L'Est Républicain"
 ]
 ]
 },
@@ -12688,20 +13334,20 @@
 "google": true,
 "groupe": [
 [
-"Les 10 meilleurs jeux vidéo 2026",
-"rts.ch"
+"Les 10 meilleurs jeux vidéo de 2026 selon Écran Large (avec GTA 6 et Star Wars)",
+"Ecran Large"
 ],
 [
 "Rockstar Games | Le bilan de cette année 2026 complètement folle",
 "Rockstar Mag"
 ],
 [
-"Les 9 actualités jeux vidéo qui auront marqué l’année 2026",
-"ActuGaming"
+"Les TOPS et FLOPS 2026 de Gameblog, voici les jeux vidéo préférés de la rédac",
+"Gameblog"
 ],
 [
-"JOL d'or - Rétrospective 2026 - Le bilan de nos rédacteurs",
-"JeuxOnLine"
+"Les 9 actualités jeux vidéo qui auront marqué l’année 2026",
+"ActuGaming"
 ]
 ]
 },
@@ -12954,16 +13600,16 @@
 "Le Monde.fr"
 ],
 [
-"António Guterres quitte une ONU fragilisée et en proie aux désordres du monde",
-"Le Nouvel Obs"
+"L’ONU dans l’impasse, le monde sans arbitre",
+"La Tribune"
 ],
 [
 "Antonio Guterres, dont le mandat à l'ONU se termine, \"a placé la barre très haut\" en matière de lutte contre le réchauffement climatique, juge le Réseau action climat",
 "franceinfo"
 ],
 [
-"Secrétariat général de l’ONU: Antonio Guterres, un défenseur affiché de l’Afrique mais qui a peu pesé sur son sort",
-"RFI"
+"António Guterres quitte une ONU fragilisée et en proie aux désordres du monde",
+"Le Nouvel Obs"
 ]
 ]
 },
@@ -13109,6 +13755,32 @@
 "google": false,
 "desc": "Selon le Haut-Commissariat des Nations unies pour les réfugiés, le nombre de migrants morts ou disparus en mer a presque doublé en un an, alors même que les arrivées en Europe diminuent.",
 "img": "https://www.franceinfo.fr/pictures/gMcJMcPdBlJysEsoqviE4QxlEhs/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/31/6b35f3ea109a0580682881.jpg"
+},
+{
+"titre": "Au moins 4 400 migrants sont morts ou ont disparu en mer en 2026, près de deux fois plus qu’en 2025",
+"media": "franceinfo",
+"zone": "I",
+"date": 1798698134,
+"lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUmw1ZUNvSnNhTHJibGp0cE95dGs1akNWQkZBaW45aEpMX1NTYVVMZFRMNVpzcWh2MDdOb0ZpRkQzRDR6N3ZKczdGbHlvTVV4clVmUmxYZHFXeGJCUmZfM3Zadi11OHZIRGVsdmtlNXNDNDhQN0FFWHhCOE1RaW9rSFduM2hESmZmRzFwaHRfMkFaY2VOSjNKSGFLZTRUVk05U1pKUW5tTlRIaXhmcGZHSmpqUW84dEtlVjMwMEkwYk5fS2Q3NllvOXF5RTBjS0tNaFFIZ2FjWEE3RWlEQ3NGd2YwY05hZEZBU2xxXzhaUjVsQzQzXy1RUE13OENCNE5Y?oc=5",
+"google": true,
+"groupe": [
+[
+"Au moins 4 400 hommes, femmes et enfants sont morts ou ont disparu sur les voies migratoires maritimes en 2026, selon le HCR",
+"Le Monde.fr"
+],
+[
+"Au moins 4.400 morts ou disparus sur les routes maritimes migratoires",
+"20 Minutes"
+],
+[
+"Invité Afrique Midi - Immigration: «Aucune personne ne devrait mourir pour traverser une frontière»",
+"RFI"
+],
+[
+"Espagne : selon une ONG, 5750 personnes sont mortes en tentant de rejoindre l'Espagne en 2026",
+"Yahoo Actualités"
+]
+]
 },
 {
 "titre": "Après l’attaque contre Cuba, la gauche communiste et insoumise tente de rallumer la flamme révolutionnaire",
@@ -13269,7 +13941,7 @@
 "google": true
 },
 {
-"titre": "EN DIRECT Nouvel An : Macron reconnaît n’avoir « pas tout réussi » en dix ans, « l’histoire jugera » son bilan...",
+"titre": "EN DIRECT Nouvel An : La France bascule en 2027, Macron reconnaît n’avoir « pas tout réussi » en dix ans...",
 "media": "20 Minutes",
 "zone": "",
 "date": 1798697367,
@@ -13437,7 +14109,7 @@
 "Ouest-France"
 ],
 [
-"Tech et sciences 2026 : 40 découvertes réjouissantes, de la Lune aux Ig Nobel en passant par les babouins gamers et la pile biodégradable",
+"Rétrospective 2026 : 40 découvertes réjouissantes, de la Lune aux Ig Nobel en passant par les babouins gamers et la pile biodégradable",
 "Les Numériques"
 ]
 ]
@@ -13598,12 +14270,12 @@
 "google": true,
 "groupe": [
 [
-"Face à la panne qui dure sur le RER B, les usagers seront dédommagés",
-"Le Parisien"
-],
-[
 "RER B interrompu par un incendie : les usagers touchés pourront obtenir 75,40 euros de dédommagement",
 "Le Figaro"
+],
+[
+"RER B interrompu : pourrez-vous bénéficier du remboursement de 75,40 euros ?",
+"Le Point"
 ],
 [
 "RER B : où en est-on après l’incendie de Massy-Palaiseau ?",
@@ -13686,8 +14358,8 @@
 "Le Monde.fr"
 ],
 [
-"Rétrospective : voici les 11 films, séries, livres et podcasts qui ont marqué l’année 2026",
-"L'Union"
+"Les pires films de 2026 en vidéo : c’est quoi le flop 10 d’Écran Large ?",
+"Ecran Large"
 ],
 [
 "Avez-vous vu les 12 meilleurs films de 2026 ?",
@@ -15563,6 +16235,32 @@
 "img": "https://i.la-croix.com/x/2026/11/12/2586994-alain-remond-chroniqueur-pour-la-croix.jpg"
 },
 {
+"titre": "Prix du tabac, titres-restaurants, revalorisation des pensions de base... Tout ce qui va changer dans votre quotidien le 1er janvier 2027",
+"media": "Nice-Matin",
+"zone": "",
+"date": 1798686007,
+"lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcVQwUEtZWXBVaENMYzRTSWdxVGs3UHV5X2RJVjJIOHMxZnZESEJWYktTNjRXN3BHdEJrVnFSUS1mVHFTVnJXYU5jUFNJNjEyT3A3d3JXMkVURTNfSmxWTGJTcml4STBZbTVLQ2hKcUNLSC00LWdFeDEtRFBDcmE1OGVBa2k0Rm9KN1lGSlVweV9KUHpsbXl3M0xZekRfOThFN2o1WjFqSmRvTVREZklDMmdEVU9fUFB5M3l5MjFFVjhXa0JzM1UwYzNmb25WT01oOUVfOWJuTGtFOVkzZjZnR0FkOEV2SEhWTG9hcUx5bzdXQXJfMEdUdmlJUmR0SjdVUGQ0?oc=5",
+"google": true,
+"groupe": [
+[
+"Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+"Le Monde.fr"
+],
+[
+"Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
+"Le Figaro"
+],
+[
+"Retraites : de combien votre pension va augmenter en janvier 2027",
+"La République des Pyrénées"
+],
+[
+"Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux",
+"franceinfo"
+]
+]
+},
+{
 "titre": "Soudan : attaque de drones sur Gedaref près de la frontière éthiopienne, un caméraman tué",
 "media": "Orange Actualités",
 "zone": "I",
@@ -15637,16 +16335,16 @@
 "Outre-mer La 1ère"
 ],
 [
-"Homicide au Lamentin : vive émotion après la mort d'Éric Lauzéa, Serge Letchimy lui rend hommage",
+"Un homme tué dans le bourg du Lamentin",
 "martinique.franceantilles.fr"
 ],
 [
-"Un homme tué dans le bourg du Lamentin, des incertitudes sur les circonstances de sa mort",
+"Homme tué par balle au Lamentin : « On ne sait pas si c'est accidentel ou volontaire », précise Michel Aleu",
 "RCI"
 ],
 [
-"Lamentin : un commerçant tué à la veille du réveillon, une enquête face à deux récits",
-"ANTILLA MARTINIQUE"
+"Homicide au Lamentin : Serge Letchimy rend hommage à Éric Lauzea, ancien responsable de la Maison de la Canne",
+"ZayActu"
 ]
 ]
 },
@@ -15986,16 +16684,16 @@
 "Outre-mer La 1ère"
 ],
 [
-"Villefranche-sur-Saône. Une centaine de personnes rassemblées pour soutenir Cuba",
-"Le Progrès"
-],
-[
 "Après l’attaque contre Cuba, la gauche communiste et insoumise tente de rallumer la flamme révolutionnaire",
 "Mediapart"
 ],
 [
 "“Vive Cuba libre” versus “dictature détestable” : sur la nature du régime cubain, Mélenchon et Glucksmann aux antipodes",
 "Le Nouvel Obs"
+],
+[
+"Mélenchon, le dernier castriste",
+"Radio France"
 ]
 ]
 },
@@ -17944,20 +18642,20 @@
 "google": true,
 "groupe": [
 [
-"\"C'est une immense victoire\" : la Haute Autorité de Santé se dit favorable au remboursement d'un traitement innovant contre le cancer du pancréas",
-"France 3 Régions"
-],
-[
 "Cancer du pancréas : comment Sanofi est passé à côté du Rasonque, nouveau jackpot de la cancérologie mondiale",
 "L'Express"
+],
+[
+"\"C'est une immense victoire\" : la Haute Autorité de Santé se dit favorable au remboursement d'un traitement innovant contre le cancer du pancréas",
+"France 3 Régions"
 ],
 [
 "Cancer du pancréas : « Une nouvelle sensationnelle » pour les malades, ce traitement qui a presque doublé leur survie sera remboursé",
 "Le Point"
 ],
 [
-"\"Droit de vivre\" : le combat d'une patiente fait plier l'administration pour un traitement vital contre le cancer du pancréas",
-"La Provence"
+"Une victoire pour les patients : le Rasonque, un traitement révolutionnaire contre le cancer du pancréas, bientôt accessible en France",
+"Paris Match"
 ]
 ]
 },
@@ -20885,12 +21583,12 @@
 "France 3 Régions"
 ],
 [
-"Pyrénées : neige, redoux et vent fort avant le retour de l’hiver ce week-end",
-"Météo Pyrénées"
+"Quelques flocons, du vent et un temps maussade sont attendus dans les Pyrénées-Orientales pour commencer l'année 2027",
+"L'Indépendant"
 ],
 [
-"Montagne catalane - Les stations de Trio Pyrénées \"très près du record absolu de fréquentation journalier\"",
-"L'Indépendant"
+"Pyrénées : neige, redoux et vent fort avant le retour de l’hiver ce week-end",
+"Météo Pyrénées"
 ]
 ]
 },
@@ -20913,12 +21611,12 @@
 "google": true,
 "groupe": [
 [
-"« Mort pour rien » : à Valence, l’insondable détresse des proches du père de famille tué par des narcotrafiquants",
-"Le Parisien"
-],
-[
 "Valence: Thierry, père de famille, tué au hasard par un commando recruté pour \"intimider la population\"",
 "BFM"
+],
+[
+"« Mort pour rien » : à Valence, l’insondable détresse des proches du père de famille tué par des narcotrafiquants",
+"Le Parisien"
 ],
 [
 "Père de famille tué à Valence : les tirs au fusil mitrailleur visaient à \"intimider la population\"",
@@ -22998,12 +23696,12 @@
 "Le HuffPost"
 ],
 [
-"Netanyahou refuse de quitter son logement de fonction de Premier ministre",
-"20 Minutes"
-],
-[
 "En Israël, Benyamin Nétanyahou refuse de quitter la résidence officielle du Premier ministre, invoquant des travaux de sécurisation de sa maison privée",
 "franceinfo"
+],
+[
+"Benjamin Netanyahu bloque encore son successeur : l’ancien Premier ministre... refuse de quitter la résidence officielle",
+"RTL Info"
 ],
 [
 "Benjamin et Sara Netanyahou demandent à rester au moins un mois de plus dans le logement de fonction",
@@ -23333,16 +24031,16 @@
 "Le Monde.fr"
 ],
 [
+"Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+"France 24"
+],
+[
 "« Je ne demanderai plus rien au Père Noël » : en Ukraine, le miracle du Nouvel An pour des centaines de prisonniers de guerre",
 "Le Parisien"
 ],
 [
-"Guerre en Ukraine : Moscou et Kiev libèrent chacun 350 prisonniers pour le deuxième jour consécutif",
-"Le Figaro"
-],
-[
-"Guerre en Ukraine : échange de 350 prisonniers sur fond de trêve fragile",
-"Euronews.com"
+"Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
+"franceinfo"
 ]
 ]
 },
@@ -23765,16 +24463,16 @@
 "Le Monde.fr"
 ],
 [
-"Quelque 8 700 mortiers d’artifice saisis dans un entrepôt près de Lyon",
-"Ouest-France"
+"Lyon. Près de 8 700 mortiers d’artifice saisis dans un entrepôt avant le réveillon",
+"Le Progrès"
 ],
 [
-"De plus en plus de pays remettent en cause la tradition des feux d’artifice tirés par les particuliers",
-"franceinfo"
+"Alsace. Contrôles à la frontière avant la Saint-Sylvestre : déjà plusieurs kilos de pétards saisis",
+"Les Dernières Nouvelles d'Alsace"
 ],
 [
-"L’Allemagne doit cesser d’être un bastion de la culture du feu d’artifice !",
-"Courrier international"
+"Nouvel An : des milliers de feux d’artifice saisis en deux jours dans le Bas-Rhin",
+"Le Figaro"
 ]
 ]
 },
@@ -29596,20 +30294,20 @@
 "google": true,
 "groupe": [
 [
-"Saint-Sylvestre : dispositif de sécurité conséquent avec 93.000 policiers et gendarmes mobilisés",
-"Orange Actualités"
+"Réveillon du Nouvel An : 93 000 membres des forces de sécurité mobilisés, annonce Laurent Nuñez",
+"Le Monde.fr"
 ],
 [
-"Réveillon du Nouvel An en Gironde : les forces de sécurité se préparent à une nuit « très particulière »",
-"Sud Ouest"
+"Saint-Sylvestre : dispositif de sécurité conséquent avec 93.000 policiers et gendarmes mobilisés",
+"Orange Actualités"
 ],
 [
 "Nouvel an sous haute surveillance, tempête Eric et cyberattaques",
 "20 Minutes"
 ],
 [
-"Le Creusot. Avant le réveillon, 450 éthylotests distribués aux automobilistes",
-"Le JSL"
+"Réveillon du Nouvel An en Gironde : les forces de sécurité se préparent à une nuit « très particulière »",
+"Sud Ouest"
 ]
 ]
 },
@@ -33078,14 +33776,6 @@
 "Radio France"
 ]
 ]
-},
-{
-"titre": "30/30 de Mcfla X Colin à Toulouse 2027 | billetterie",
-"media": "jds.fr",
-"zone": "T",
-"date": 1798611456,
-"lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNam53cTJ3ZUF0eTBNajQxVGlVbnFPeXpITGktb2xYZmxkYzBiZjZzeWlTMEV1MjFqWWR4NlFIdmNmRUNWUEVaQldQT3E3a0dpSDMzQXF5Zm4yVDF2ZkRWNGtmaE1aQnBNLUw5SjB0WlRrUHd3VFYwdE9qMEVoSUhHWmVVUWJkdzZhY1lVeXdSLUN6UmNpVlQ1bDcwWjdSNmhZZk9jNUZn?oc=5",
-"google": true
 },
 {
 "titre": "Présidentielle 2027 : comment l’intelligence artificielle bouleverse la campagne électorale",
@@ -56088,102 +56778,6 @@
 "google": false,
 "desc": "En Californie, une mère de deux enfants est dans un état critique après avoir été aspergée de kérosène puis incendiée à Noël par son compagnon, rapporte People.com ce lundi",
 "img": "https://img.20mn.fr/7xQNzgb8SmOyPgzflrBrUCk/1200x768_des-agents-du-nypd-travaillent-sur-les-lieux-ou-un-homme-de-39-ans-a-ete-tue-d-une-balle-dans-la-tete-devant-le-2525-grand-avenue-dans-l-enceinte-du-52e-arrondissement-du-bronx-a-new-york-aux-etats-unis-le-mardi-18-aout-2026-mardi-vers-18-h-50-la-fusillade-s-est-produite-et-les-services-d-urgence-ont-declare-l-homme-de-39-ans-mort-sur-les-lieux-il-n-y-a-aucune-arrestation-et-l-enquete-se-poursuit-l-identite-du-defunt-est-en-attente-d-une-notification-familiale-en-bonne-et-due-forme-photo-de-kyle-mazza-sipa-etats-unis-72468969-kyle-mazza-2608190235"
-},
-{
-"titre": "Des lieux, des vies: en Italie, des cours de langue pour les enfants suisses d'origine italienne",
-"media": "RFI",
-"zone": "I",
-"date": 1798498803,
-"lien": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261228-des-lieux-des-vies-en-italie-des-cours-de-langue-pour-les-enfants-suisses-d-origine-italienne",
-"google": false,
-"desc": "En Italie, des écoles proposent chaque samedi matin des cours aux enfants originaires d’Italie, vivant en Suisse parfois depuis plusieurs générations. Les écoles de langue sont une grande tradition en Suisse. Quel est ce besoin de créer une telle communauté, à travers ces salles de classe ? Dominique Choffat, de la RTS, nous plonge dans l’ambiance de l’un de ces cours organisés par Le Comitato Pro",
-"img": "https://s.rfi.fr/media/display/34428958-0e58-11ea-9158-005056a9aa4d/w:1024/p:16x9/457029925_0.jpg"
-},
-{
-"titre": "Produits africains et fêtes de fin d'année: Sweet Choco, le chocolat de Yaoundé qui séduit jusqu'à la papauté [2/5]",
-"media": "RFI",
-"zone": "I",
-"date": 1798498802,
-"lien": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261228-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-sweet-choco-le-chocolat-de-yaound%C3%A9-qui-s%C3%A9duit-jusqu-%C3%A0-la-papaut%C3%A9-2-5",
-"google": false,
-"desc": "Moins de 2 % du cacao produit au Cameroun est transformé en chocolat. L'an dernier, le pays comptait 33 promoteurs actifs, selon l'Office national du cacao et du café (ONCC), qui évoque une instabilité chez les artisans. Quelques-uns se maintiennent pourtant, comme un couple de Yaoundé qui a fondé la marque Sweet Choco. Leur chocolat est très demandé pour les fêtes, et a même été servi au pape Léo",
-"img": "https://s.rfi.fr/media/display/2af3e478-02d9-11f2-9ef9-216aed18483f/w:1024/p:16x9/IMG-6685.jpeg"
-},
-{
-"titre": "TOULOUSE - À Toulouse, Hisuiko lance une émission YouTube qui fait dialoguer pop culture et philosophie",
-"media": "OCCITANIE tribune",
-"zone": "T",
-"date": 1798498800,
-"lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPejB4ajUyb3NGN1lVR0I0b3pteHdtM1VXdk0xV1pqQThLbUVyRHI2RkJTMmpLOFQ1SmpHTHJRNURCYTN6YjFIM2F5cUZPWVUtTWluSVhDMFZWTUZ1SklmTzdtZndzQWdaT2Naa2xHMkhjZWc3VUpJai1oY0h0VEpfX296amgzSWFRTmsySlludmNPMnhwOV9ib2ZmQ29uY0RfNGJxekppWkZGdlV4V1pENTFtRWs2NFA0Y2lVWEVkUmt0blRNclViTEZhSk55cWRWRUs5Sk5qNTVjOU8zWnFocmQ5QdIB3AFBVV95cUxQOTRiOUlfcTZOSGZqcTFScEF0WW5lM1kxdEZNM1BuejVqdUEwd25tcWFXNkpMRnV4Y1JWc2xGNGxXaUdDLURYaS1hSVZSSmxVWU96dkFYSWFfZ2QyZjEyQWNEay1BWWlILWFvbWFjT09TQmFpZTF4UmtuUmNvVUVreDh3XzFvQ2pBTG5TMnZpZGItR2xlanQtdFI0UmdaZHV6Y2V1T3NvYVZMQ1ZVM1A5V3g1dXJXeV9TaXNnbF9RMWM2YVNqNDZWdXdfcUhzdVVDUHZwYUJsTksxSnBB?oc=5",
-"google": true
-},
-{
-"titre": "États-Unis - Cuba : le retour d'un bras de fer historique",
-"media": "France 24",
-"zone": "I",
-"date": 1798497567,
-"lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique",
-"google": false,
-"desc": "Seulement 145 kilomètres séparent Cuba des côtes de la Floride, aux États-Unis. Pourtant, les deux pays s’opposent depuis près de 70 ans. Avec les frappes américaines de la nuit et l’annonce par La Havane de la rupture des relations diplomatiques avec Washington, cette confrontation historique franchit un nouveau cap. Le président américain Donald Trump affirme agir pour protéger la sécurité des É",
-"img": "https://s.france24.com/media/display/a963f9e4-030e-11f2-b2d5-b345180e84f4/w:1024/p:16x9/JT00025183-VOD-00062158-CS2200.jpg"
-},
-{
-"titre": "\"Les roseaux sont tellement hauts, on ne voyait plus\" : une retraitée sauvée de la noyade par un militaire",
-"media": "franceinfo",
-"zone": "F",
-"date": 1798497352,
-"lien": "https://www.franceinfo.fr/france/occitanie/aude/les-roseaux-sont-tellement-hauts-on-ne-voyait-plus-une-retraitee-sauvee-de-la-noyade-par-un-militaire_8347610.html#xtor=RSS-3-%5Bfrance%5D",
-"google": false,
-"desc": "Emilienne Poirot a vécu un cauchemar, il y a dix jours : après une sortie de route, elle s’est retrouvée prisonnière de sa voiture qui sombrait dans les eaux du canal du Midi. La sexagénaire a été secourue par un mystérieux inconnu, qu’elle a cherché pendant des jours et enfin retrouvé.",
-"img": "https://www.franceinfo.fr/pictures/pmDM-Cx3vDi0G4hy02Q4cJ9C2TA/0x83:1368x852/432x243/filters:format(jpg)/2026/12/28/6b32c0e0d9cf8563195849.png"
-},
-{
-"titre": "La présidente du Mexique sort de sa position de \"non ingérence\" et appelle au dialogue",
-"media": "France 24",
-"zone": "I",
-"date": 1798496497,
-"lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-pr%C3%A9sidente-du-mexique-sort-de-sa-position-de-non-ing%C3%A9rence-et-appelle-au-dialogue",
-"google": false,
-"desc": "La présidente mexicaine Claudia Sheinbaum a exigé lundi le respect \"sans condition\" de la souveraineté de Cuba et appelé au dialogue après les frappes américaines dans la nuit contre La Havane. \"La position du Mexique est restée la même depuis des mois, le pays a envoyé du pétrole comme aide humanitaire à Cuba\", rappelle Laurence Cuvillier, la correspondante de France 24 à Mexico, qui explique que",
-"img": "https://s.france24.com/media/display/038a4dfc-0309-11f2-9061-b345180e84f4/w:1024/p:16x9/NW329967-O-01-20261228-01.jpg"
-},
-{
-"titre": "États-Unis: Donald Trump menace d'interdire les transferts d'argent vers la Somalie",
-"media": "RFI",
-"zone": "I",
-"date": 1798495886,
-"lien": "https://www.rfi.fr/fr/afrique/20261228-%C3%A9tats-unis-donald-trump-menace-d-interdire-les-transferts-d-argent-vers-la-somalie",
-"google": false,
-"desc": "Des millions de Somaliens comptent sur les fonds envoyés par leurs proches installés à l'étranger. En menaçant de couper ceux qui partent des États-Unis, le président américain ouvre un nouveau front contre cette diaspora et suscite l'inquiétude jusqu'à Mogadiscio.",
-"img": "https://s.rfi.fr/media/display/f3bbaaf0-0304-11f2-88f3-b345180e84f4/w:1024/p:16x9/2026-12-28T163650Z-1912708253-RC24HPAWIFBI-RTRMADP-3-USA-TRUMP.jpg"
-},
-{
-"titre": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba",
-"media": "franceinfo",
-"zone": "F",
-"date": 1798495274,
-"lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bfrance%5D",
-"google": false,
-"desc": "Un drapeau des États-Unis a été mis à feu par des manifestants lors d'un rassemblement organisé place de la République à Paris, lundi 28 décembre au soir. Dans la nuit, Washington avait mené des frappes sur le port de la Havane, la capitale cubaine.",
-"img": "https://www.franceinfo.fr/pictures/wSK_Gd0wmmlTP_f9u2wDS5b0VM0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/28/6b32dbef4c066377115589.jpg"
-},
-{
-"titre": "Les brèves critiques « littérature » du « Monde des livres » : Amandine Agic, Wolfgang Borchert, Sena Jeter Naslund, Marie Petitcuénot, Arthur Rimbaud, Dominique Sigaud…",
-"media": "Le Monde",
-"zone": "",
-"date": 1798495210,
-"lien": "https://www.lemonde.fr/livres/article/2026/12/28/les-breves-critiques-litterature-du-monde-des-livres-amandine-agic-wolfgang-borchert-sena-jeter-naslund-marie-petitcuenot-arthur-rimbaud-dominique-sigaud_6826095_3260.html",
-"google": false,
-"desc": "Comme chaque semaine, notre sélection de parutions récentes, au-delà des titres phares.",
-"img": "https://img.lemde.fr/2026/12/23/160/0/1920/960/644/322/60/0/8e4256a_upload-1-zwaiu6mmcyyg-leb-litt.jpg"
-},
-{
-"titre": "Fermeture de la route de l’AIB : des députés anti-Hezbollah réunis pour « réclamer des comptes à l’armée",
-"media": "L'Orient-Le Jour",
-"zone": "I",
-"date": 1798495200,
-"lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR0RfcnY4c2RrVzYwWUJ4ODdVZUJocFR1Ri1WZGxyOWhQNlNqX3lZdkFXcUJWZzdNanJuMDFYVi1ta0dFaVVlTDhrcjJBd3QtcldKcmNTcFNWQVZYclB6bmtPUjN3OWZtYzJHejlPbkg1Nk1CR3E5NkFhVzl0N1gwdUhxZlQyclgyMkgwemI5Q2ZWQ0FMd0RSdEY2SHJrSHhtNGV4R0lOWkpFU09pZWYya2JMSVhrc0lfWWpwaXVKOENhbWNSN1ZNY25MaEJBWkNGb2RPdXk1bnBvVEpqTlpubU1rMA?oc=5",
-"google": true
 }
 ]
 }

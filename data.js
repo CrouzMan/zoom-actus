@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798742933,
- "maj": 1798754047,
+ "maj": 1798759549,
  "tabs": [
   {
    "name": "International",
@@ -19,6 +19,36 @@ const EDITION={
      "fresh": 0,
      "reach": 44,
      "arts": [
+      {
+       "title": "Volodymyr Zelensky affirme que l'Ukraine est une \"lionne blessée\" qui \"se bat et l'emportera\" contre la \"poule russe\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/europe/ukraine/volodymyr-zelensky-affirme-que-l-ukraine-est-une-lionne-blessee-qui-se-bat-et-l-emportera-contre-la-poule-russe_AD-202612310516.html",
+       "at": 1798756946,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Ce jeudi, dans son discours pour le Nouvel An, Le président ukrainien a appelé ses compatriotes à \"croire en nos propres forces et faire preuve de fermeté\". \"C’est la garantie que l’Ukraine l’emportera\", a-t-il estimé.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg"
+      },
+      {
+       "title": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+       "at": 1798754703,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.",
+       "img": "https://s.france24.com/media/display/8136a7d0-0563-11f2-a8f6-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3PY2ZQ-v1-HighRes-UkraineRussiaConflictWarPow.jpg"
+      },
+      {
+       "title": "Des moteurs chinois dans des drones russes, le nouveau casse-tête de la défense aérienne de l'Ukraine",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261231-des-moteurs-chinois-dans-des-drones-russes-le-nouveau-casse-t%C3%AAte-de-la-d%C3%A9fense-a%C3%A9rienne-de-l-ukraine",
+       "at": 1798749762,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Si la trêve est d'actualité en Ukraine, le pays a été et continuera d'être marqué par les frappes russes. Notamment avec une nouvelle génération de drones utilisés massivement, un véritable casse-tête pour les défenses de Kiev…",
+       "img": "https://s.rfi.fr/media/display/d1b6f8f4-0545-11f2-872d-dda51d11c6f2/w:1024/p:16x9/AP26356680933240-1.jpg"
+      },
       {
        "title": "Ukraine : trois civils tués et onze blessés malgré la trêve, selon Kiev",
        "media": "Le Figaro",
@@ -48,35 +78,6 @@ const EDITION={
        "acc": 2,
        "desc": "Revivez dans notre replay l'actualité de la guerre en Ukraine de ce jeudi 31 décembre 2026 sur Ladepeche.fr",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b35fa970cd72f30bb0059ac/standard/image.jpg?v=1"
-      },
-      {
-       "title": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
-       "at": 1798741224,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "La Russie a accusé l’Ukraine de ne pas avoir respecté cette trêve en menant plusieurs centaines d’attaques d’artillerie et de drones. Une dernière trêve doit avoir lieu du 6 au 8 janvier, pour la célébration de Noël orthodoxe.",
-       "img": "https://img.lemde.fr/2026/12/25/364/0/4366/2183/644/322/60/0/0599e2c_ftp-1-wfp9kov8fx4d-afp-e3ed7cq.jpg"
-      },
-      {
-       "title": "Guerre en Ukraine : La trêve « globalement respectée », les Ukrainiens redoutent les frappes",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4272949-20261231-guerre-ukraine-treve-globalement-respectee-ukrainiens-redoutent-frappes?at_medium=display&at_campaign=149",
-       "at": 1798740452,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce jeudi, la trêve semble globalement respectée malgré quelques bombardements de part et d’autre de la frontière. 700 nouveaux prisonniers ont été échangés…",
-       "img": "https://img.20mn.fr/AkoIXlU1TpOAKZj5y3p1vik/1200x768_russie-region-de-moscou-31-decembre-2026-des-militaires-sortent-d-un-avion-apres-un-echange-de-prisonniers-de-guerre-entre-la-russie-et-l-ukraine-image-de-credit-vladimir-gerdo-tass-via-zuma-press-20261231-zaa-t113-174-zeus-2612311809"
-      },
-      {
-       "title": "Guerre en Ukraine : échange de 350 prisonniers sur fond de trêve fragile",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2026/12/31/guerre-en-ukraine-echange-de-350-prisonniers-sur-fond-de-treve-fragile",
-       "at": 1798739422,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "L'échange de prisonniers de guerre a été l'un des rares domaines de coopération entre les pays depuis l'invasion à grande échelle de l'Ukraine par la Russie en 2022."
       }
      ],
      "neuf": [
@@ -115,8 +116,8 @@ const EDITION={
        "Trêve du Nouvel An : 350 prisonniers échangés de chaque côté, après des frappes meurtrières"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/8c3725b0fe6ac6d53a77ec77199fd6014bbcaa680b798ddff6c85a28589c9e82.JPG",
-     "credit": "Le Figaro"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Iran et États-Unis",
@@ -243,6 +244,16 @@ const EDITION={
      "reach": 44,
      "arts": [
       {
+       "title": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
+       "at": 1798755894,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une…",
+       "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg"
+      },
+      {
        "title": "Trump : patienter pour mieux frapper Cuba ? - 31/12",
        "media": "BFM",
        "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-trump-patienter-pour-mieux-frapper-cuba-31-12_VN-202612310500.html",
@@ -291,16 +302,6 @@ const EDITION={
        "acc": 1,
        "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés.",
        "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg"
-      },
-      {
-       "title": "PORTRAIT. Frappes américaines sur Cuba : qui est Marco Rubio, fils d’immigrés cubains devenu patron de la diplomatie américaine et homme clé de Donald Trump face à La Havane ?",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/portrait-frappes-americaines-sur-cuba-qui-est-marco-rubio-fils-dimmigres-cubains-devenu-patron-de-la-diplomatie-americaine-et-homme-cle-de-donald-13726495.php",
-       "at": 1798738203,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Fils d’un barman et d’une femme de ménage originaires de Cuba, Marco Rubio, patron de la diplomatie américaine, a fait de son opposition au régime communiste l’un des marqueurs de sa carrière politique. Ancien rival...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b366a52527bd97a2903c160/standard/image.jpg?v=1"
       }
      ],
      "neuf": [
@@ -339,8 +340,8 @@ const EDITION={
        "Le président cubain assure que son pays ne va pas « s'agenouiller devant l'empire »"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg",
-     "credit": "BFM"
+     "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg",
+     "credit": "RFI"
     },
     {
      "label": "Avalanche au Cachemire",
@@ -1272,6 +1273,14 @@ const EDITION={
        "acc": 1
       },
       {
+       "title": "Turquie : Ankara réclame à Washington la levée des sanctions après l’abandon des systèmes S-400 russes",
+       "media": "Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWDUzejBBV29mN05vR2tMUHlXUnNKN0RtSGlRYWNjbmg0dXdsNXJ3TjhMdzRvOUJvZjMwS2J0R3NCOHdwTERrQ3lyT043Y0FHSTB3UmVPN0tEX3N5V3k5WURyZmhYYnkwU2N5Sl8yRUM3eWxTazY0X3BYN2I1TzZ5SGtEcmQyN3JBWnJCb2kyNUkzdnhaMWNFQXB5dmRsSlcyWUhCMEt3YjJmUEFuTjc1UFE1b01WOGE0dVlsMTg1c0pRTDFUZnJTM1BHRzRqMnd3TXpHMlA2Zmo5cmxwTGZfQQ?oc=5",
+       "at": 1798712954,
+       "site": "lefigaro.fr",
+       "acc": 2
+      },
+      {
        "title": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
@@ -1299,16 +1308,6 @@ const EDITION={
        "acc": 1,
        "desc": "Sept ans après avoir été exclue du programme américain d'avions de combat F-35, la Turquie pourrait le réintégrer après le transfert de ses systèmes de défense aérienne S-400 d'origine russe.",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/p5XNAVUi2jaPw4ChTjb9ptIPavQ=/0x105:2048x1257/800x0/images/un-systeme-de-defense-antimissile-S-400-2407290.jpg"
-      },
-      {
-       "title": "Turquie : les systèmes russes de défense aérienne S-400 ont quitté le territoire",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/turquie-les-systemes-russes-de-defense-aerienne-s-400-ont-quitte-le-territoire-20261230",
-       "at": 1798621394,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "La Turquie a annoncé mercredi 30 décembre le retrait de ses missiles S-400 russes de son territoire, une décision qui pourrait ouvrir la voie à sa réintégration dans le programme américain d’avions de chasse F-35.",
-       "img": "https://i.la-croix.com/x/2026/12/30/2624617-les-systemes-de-defense-antiaerienne-s-400-de-fabr.jpg"
       }
      ],
      "neuf": [
@@ -1432,14 +1431,24 @@ const EDITION={
      "reach": 56,
      "arts": [
       {
-       "title": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+       "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798753601,
+       "at": 1798759205,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
        "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
+      },
+      {
+       "title": "Tempête Éric, la \"bombe météo\" va balayer la France - 31/12",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-tempete-eric-la-bombe-meteo-va-balayer-la-france-31-12_VN-202612310523.html",
+       "at": 1798758001,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6jAgx6aN0a0VZnZzp3AuJKjnGBw=/0x0:1280x720/800x0/images/Tempete-Eric-la-bombe-meteo-va-balayer-la-France-31-12-2409309.jpg"
       },
       {
        "title": "REPLAY. Tempête Eric : 63 départements placés en vigilance orange pour le 1er janvier, suivez l'évolution de la situation",
@@ -1450,16 +1459,6 @@ const EDITION={
        "acc": 2,
        "desc": "Revivez dans ce replay les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDépêche.fr.",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b3688f7a571d126cc024a72/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Tempête Éric: Sébastien Lecornu appelle à \"la plus grande prudence\" et à \"limiter les déplacements dans les départements concernés\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/gouvernement/tempete-eric-sebastien-lecornu-appelle-a-la-plus-grande-prudence-et-a-limiter-les-deplacements-dans-les-departements-concernes_AN-202612310483.html",
-       "at": 1798749395,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Sur son compte X, le Premier ministre a assuré ce jeudi que \"le gouvernement suit attentivement l’évolution de la situation\" liée au passage à travers la France de la tempête Éric à partir de ce vendredi 1er janvier.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/0P0S8qlACJ9f2fJR6JidMFb8NP0=/0x40:768x472/800x0/images/Le-Premier-ministre-Sebastien-Lecornu-a-la-sortie-de-l-Elysee-a-Paris-le-10-septembre-2026-2348543.jpg"
       },
       {
        "title": "Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier",
@@ -1731,6 +1730,26 @@ const EDITION={
      "reach": 56,
      "arts": [
       {
+       "title": "«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231",
+       "at": 1798757720,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Pour sa dernière allocution du Nouvel An, le chef de l’État a dressé un bilan de ses dix années passées au pouvoir. Pas de quoi attendrir ses opposants qui ont fait feu de tout bois.",
+       "img": "https://i.f1g.fr/media/cms/1770x995_crop/2026/12/31/e67c1efe3f6bf3f8d1c487fddf41e2fba1b04eec380dd3e997090a5c56cf975e.jpg"
+      },
+      {
+       "title": "REPLAY. \"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798754690,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Après avoir rappelé les différentes crises traversées par ses gouvernements, le chef de l'Etat a déclaré : \"Nous avons tenu ensemble, vous avez tenu.\"",
+       "img": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
+      },
+      {
        "title": "Les derniers vœux d’Emmanuel Macron: l’illusion d’un bilan",
        "media": "Mediapart",
        "url": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan",
@@ -1739,26 +1758,6 @@ const EDITION={
        "acc": 2,
        "desc": "Révolte profonde de la jeunesse, perte de boussole diplomatique, fiasco économique et montée de l’extrême droite: les ultimes vœux du président de la République ont dénié le vrai bilan de son double mandat.",
        "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-voeux-macron.jpg"
-      },
-      {
-       "title": "REPLAY. \"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798753601,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Après avoir rappelé les différentes crises traversées par ses gouvernements, le chef de l'Etat a déclaré : \"Nous avons tenu ensemble, vous avez tenu.\"",
-       "img": "https://www.franceinfo.fr/pictures/6sMkOzsP6LTi85c0xhap5fMwqpg/0x110:1200x785/432x243/filters:format(jpg)/2026/12/31/6b36963963a7a945717598.jpg"
-      },
-      {
-       "title": "EN DIRECT - «Le temps passera, l’Histoire jugera», estime Emmanuel Macron lors de ses derniers vœux aux Français",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231",
-       "at": 1798752483,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le chef de l’État a appelé à «l’esprit de résistance» et au «goût de l’avenir», à quatre mois de l’élection présidentielle.",
-       "img": "https://i.f1g.fr/media/cms/2365x1331_crop/2026/12/31/024b04eca2d1f3bde9156e7c96e747f38140aca6a891698af05523fbce7c6d77.jpg"
       },
       {
        "title": "Dix ans en 10 minutes : pour ses derniers vœux, Emmanuel Macron fait son bilan et une leçon",
@@ -1787,7 +1786,7 @@ const EDITION={
        "at": 1798749022,
        "site": "liberation.fr",
        "acc": 2,
-       "desc": "Entre souvenirs et perspectives, le chef de l’Etat s’est prévalu de plusieurs réformes, a mis en garde contre le racisme et s’est déclaré attaché par un «lien indéfectible» aux Français."
+       "desc": "Entre souvenirs et perspectives, le chef de l’Etat s’est prévalu de plusieurs réformes, a mis en garde contre le racisme et a déclaré sa «fidélité» aux Français."
       }
      ],
      "neuf": [
@@ -1805,8 +1804,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-voeux-macron.jpg",
-     "credit": "Mediapart"
+     "img": "https://i.f1g.fr/media/cms/1770x995_crop/2026/12/31/e67c1efe3f6bf3f8d1c487fddf41e2fba1b04eec380dd3e997090a5c56cf975e.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Budget 2027",
@@ -1953,8 +1952,8 @@ const EDITION={
        "at": 1798752568,
        "site": "20minutes.fr",
        "acc": 1,
-       "desc": "Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés",
-       "img": "https://img.20mn.fr/hyfnZbH8SmKhGvT87vcTPyk/1200x768_illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-des-radiateurs-dans-un-appartement-les-autorites-vous-encouragent-a-regler-le-thermostat-a-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-les-radiateurs-dans-un-appartement-les-autorites-encouragent-a-regler-le-thermostat-sur-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-scheiber-scheiber006-credit-fred-scheiber-sipa-2212141458"
+       "img": "https://img.20mn.fr/hyfnZbH8SmKhGvT87vcTPyk/1200x768_illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-des-radiateurs-dans-un-appartement-les-autorites-vous-encouragent-a-regler-le-thermostat-a-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-les-radiateurs-dans-un-appartement-les-autorites-encouragent-a-regler-le-thermostat-sur-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-scheiber-scheiber006-credit-fred-scheiber-sipa-2212141458",
+       "desc": "Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés"
       },
       {
        "title": "À partir du 1er janvier, attention aux places de stationnement près des passages piétons : vous garer dessus pourrait vous coûter 135 euros d'amende",
@@ -2656,8 +2655,28 @@ const EDITION={
      "pts": [],
      "scene": "justice",
      "fresh": 0,
-     "reach": 2,
+     "reach": 4,
      "arts": [
+      {
+       "title": "Les prisons françaises battent un nouveau record de surpopulation carcérale avec 91.606 détenus au 1er décembre",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/societe/les-prisons-francaises-battent-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_AD-202612310506.html",
+       "at": 1798754714,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Au 1er décembre, les prisons françaises ont battu un nouveau record de surpopulation carcérale avec 91.606 détenus pour 63.481 places.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9e50mC2Y0ULOlQJ-FXO2FA7K8lY=/0x0:1920x1080/800x0/images/Photo-d-illustration-d-une-prison-en-France-2345568.jpg"
+      },
+      {
+       "title": "Prisons : Avec 91.606 détenus, la France bat un énième record carcéral",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/societe/4272981-20261231-prisons-91-606-detenus-france-bat-enieme-record-carceral?at_medium=display&at_campaign=149",
+       "at": 1798754130,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Avec 91.606 détenus pour 63.481 places au 1er décembre, les prisons françaises battent un nouveau record de surpopulation carcérale. Près de 9.500 prisonniers dorment sur des matelas au sol",
+       "img": "https://img.20mn.fr/uLmXPjnLTrSylNrClcZkZyk/1200x768_greve-des-surveillants-penitentiaires-devant-la-maison-d-arret-de-douai-le-16-octobre-2026-greuezfrancois-14070523-credit-francois-greuez-sipa-2610161612"
+      },
       {
        "title": "La France atteint un nouveau record de surpopulation carcérale avec 91 606 détenus au 1er décembre",
        "media": "franceinfo",
@@ -2686,8 +2705,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/V761sTG8WUQ_qaukkbaT48Cl1R8/0x0:5385x3029/432x243/filters:format(jpg)/2026/12/31/6b36881e101c1919960337.jpg",
-     "credit": "franceinfo"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9e50mC2Y0ULOlQJ-FXO2FA7K8lY=/0x0:1920x1080/800x0/images/Photo-d-illustration-d-une-prison-en-France-2345568.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Cancer du pancréas",
@@ -3642,8 +3661,8 @@ const EDITION={
      "at": 1798753125,
      "site": "lefigaro.fr",
      "acc": 2,
-     "desc": "Les principaux responsables de la sécurité du président américain Donald Trump se sont réunis mercredi pour discuter des prochaines étapes d’un conflit qui a embrasé la région, dont une éventuelle reprise de l’action militaire.",
-     "img": "https://i.f1g.fr/media/cms/2051x1388_crop/2026/12/31/526ab3742e7d51f3bc831fce89491ea7a8ebaab1e7f012b61fbec9438d50cc1a.jpg"
+     "img": "https://i.f1g.fr/media/cms/2051x1388_crop/2026/12/31/526ab3742e7d51f3bc831fce89491ea7a8ebaab1e7f012b61fbec9438d50cc1a.jpg",
+     "desc": "Les principaux responsables de la sécurité du président américain Donald Trump se sont réunis mercredi pour discuter des prochaines étapes d’un conflit qui a embrasé la région, dont une éventuelle reprise de l’action militaire."
     },
     {
      "title": "« L'idée est de multiplier les solutions de repli » : dans le détroit d'Ormuz, le jeu du chat et de la souris entre les armateurs et les Gardiens de la révolution iraniens",
@@ -3839,8 +3858,8 @@ const EDITION={
        "at": 1798750971,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg"
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg",
+       "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…"
       },
       {
        "title": "PORTRAIT. Frappes américaines sur Cuba : qui est Marco Rubio, fils d’immigrés cubains devenu patron de la diplomatie américaine et homme clé de Donald Trump face à La Havane ?",
@@ -3975,14 +3994,24 @@ const EDITION={
    ],
    "arts": [
     {
+     "title": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
+     "media": "RFI",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
+     "at": 1798755894,
+     "site": "rfi.fr",
+     "acc": 1,
+     "desc": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une…",
+     "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg"
+    },
+    {
      "title": "Trump : patienter pour mieux frapper Cuba ? - 31/12",
      "media": "BFM",
      "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-trump-patienter-pour-mieux-frapper-cuba-31-12_VN-202612310500.html",
      "at": 1798752591,
      "site": "bfmtv.com",
      "acc": 1,
-     "desc": "Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.",
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg",
+     "desc": "Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir."
     },
     {
      "title": "\"On se sent menacé, personne ne dort plus\" : un 31 décembre aux côtés des Cubains inquiets",
@@ -3991,8 +4020,8 @@ const EDITION={
      "at": 1798752386,
      "site": "franceinfo.fr",
      "acc": 1,
-     "desc": "Une équipe de France Télévisons est arrivée à Cuba ce jeudi 31 décembre, à la veille du 68e anniversaire de la révolution. L’île est toujours sous pression américaine.",
-     "img": "https://www.franceinfo.fr/pictures/g__bVh9-ozVKp-ylIAcF8cV02R0/0x94:1140x735/432x243/filters:format(jpg)/2026/12/31/6b36b26272e6e537515797.png"
+     "img": "https://www.franceinfo.fr/pictures/g__bVh9-ozVKp-ylIAcF8cV02R0/0x94:1140x735/432x243/filters:format(jpg)/2026/12/31/6b36b26272e6e537515797.png",
+     "desc": "Une équipe de France Télévisons est arrivée à Cuba ce jeudi 31 décembre, à la veille du 68e anniversaire de la révolution. L’île est toujours sous pression américaine."
     },
     {
      "title": "Attaque contre Cuba : Un « dialogue respectueux » est possible avec les Etats-Unis, dit le président Diaz-Canel",
@@ -4001,8 +4030,8 @@ const EDITION={
      "at": 1798751732,
      "site": "20minutes.fr",
      "acc": 1,
-     "desc": "Quatre jours après les frappes américaines sur Cuba, le président Miguel Diaz-Canel s’est dit ouvert, ce jeudi, à un « dialogue respectueux » avec les Etats-Unis",
-     "img": "https://img.20mn.fr/BoP8QD6mQU6iM3fGfJyOVyk/1200x768_credit-obligatoire-photo-du-bureau-du-president-de-cuba-upi-shutterstock-17606448b-le-president-cubain-miguel-diaz-canel-2-l-brandit-le-drapeau-cubain-a-la-havane-lors-d-un-rassemblement-visant-a-condamner-les-frappes-militaires-americaines-sur-l-ile-des-caraibes-a-la-havane-a-cuba-le-lundi-28-decembre-2026-a-la-suite-d-une-frappe-militaire-americaine-visant-une-installation-militaire-du-port-de-la-ville-cuba-a-annonce-le-meme-jour-qu-elle-rompait-ses-relations-diplomatiques-avec-les-etats-unis-a-la-suite-de-cette-frappe-qui-selon-les-autorites-cubaines-a-blesse-une-personne-frappe-americaine-contre-une-installation-militaire-du-port-de-la-havane-a-cuba-le-28-decembre-2026-shutterstock-editorial-us-strike-on-military-facility-17606448b-2612290134"
+     "img": "https://img.20mn.fr/BoP8QD6mQU6iM3fGfJyOVyk/1200x768_credit-obligatoire-photo-du-bureau-du-president-de-cuba-upi-shutterstock-17606448b-le-president-cubain-miguel-diaz-canel-2-l-brandit-le-drapeau-cubain-a-la-havane-lors-d-un-rassemblement-visant-a-condamner-les-frappes-militaires-americaines-sur-l-ile-des-caraibes-a-la-havane-a-cuba-le-lundi-28-decembre-2026-a-la-suite-d-une-frappe-militaire-americaine-visant-une-installation-militaire-du-port-de-la-ville-cuba-a-annonce-le-meme-jour-qu-elle-rompait-ses-relations-diplomatiques-avec-les-etats-unis-a-la-suite-de-cette-frappe-qui-selon-les-autorites-cubaines-a-blesse-une-personne-frappe-americaine-contre-une-installation-militaire-du-port-de-la-havane-a-cuba-le-28-decembre-2026-shutterstock-editorial-us-strike-on-military-facility-17606448b-2612290134",
+     "desc": "Quatre jours après les frappes américaines sur Cuba, le président Miguel Diaz-Canel s’est dit ouvert, ce jeudi, à un « dialogue respectueux » avec les Etats-Unis"
     },
     {
      "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
@@ -4011,8 +4040,8 @@ const EDITION={
      "at": 1798751532,
      "site": "france24.com",
      "acc": 1,
-     "desc": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
-     "img": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg"
+     "img": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg",
+     "desc": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi."
     },
     {
      "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
@@ -4021,8 +4050,8 @@ const EDITION={
      "at": 1798750971,
      "site": "bfmtv.com",
      "acc": 1,
-     "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…",
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg",
+     "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…"
     },
     {
      "title": "Arrêté après l’attaque américaine à Cuba, Manuel Cuesta, figure de l’opposition, a été libéré",
@@ -4031,8 +4060,8 @@ const EDITION={
      "at": 1798746174,
      "site": "huffingtonpost.fr",
      "acc": 1,
-     "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés.",
-     "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg"
+     "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg",
+     "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés."
     },
     {
      "title": "PORTRAIT. Frappes américaines sur Cuba : qui est Marco Rubio, fils d’immigrés cubains devenu patron de la diplomatie américaine et homme clé de Donald Trump face à La Havane ?",
@@ -4070,16 +4099,6 @@ const EDITION={
      "at": 1798735340,
      "site": "fr.news.yahoo.com",
      "acc": 0
-    },
-    {
-     "title": "Cuba: bloqués à l’étranger après les frappes américaines, la joie des Cubains de retour à La Havane",
-     "media": "RFI",
-     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-apr%C3%A8s-des-nuits-d-angoisse-dans-les-a%C3%A9roports-des-cubains-ont-pu-atterrir-%C3%A0-la-havane",
-     "at": 1798735232,
-     "site": "rfi.fr",
-     "acc": 1,
-     "img": "https://s.rfi.fr/media/display/b476cc14-052d-11f2-b3e5-b345180e84f4/w:1024/p:16x9/AP26363820976029.jpg",
-     "desc": "Deux jours après les frappes américaines, qui ont visé une infrastructure militaire de La Havane, les premiers avions venus du Panama et de la Colombie ont atterri sur le tarmac de l’aéroport international José Martí ce mercredi…"
     },
     {
      "title": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
@@ -4122,8 +4141,8 @@ const EDITION={
        "at": 1798746174,
        "site": "huffingtonpost.fr",
        "acc": 1,
-       "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg"
+       "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg",
+       "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés."
       },
       {
        "title": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
@@ -4155,8 +4174,8 @@ const EDITION={
        "at": 1798750971,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg"
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg",
+       "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…"
       },
       {
        "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
@@ -4202,22 +4221,22 @@ const EDITION={
        "acc": 0
       },
       {
-       "title": "Après l’attaque contre Cuba, Trump donne-t-il le feu vert à la Chine pour envahir Taïwan ?",
-       "media": "Business AM",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM0dYdFZKbm5OdVpkZWZ6TXRCcURmUzFyWExQc0x2TTVrOXdLanFud1VJSUw1RGFXV1JQcjNuQlp4UzlUUTRzTzA2LXQwc1FZYjlmR1I4VXRaV3kwTlF1Z29DOU11UjJhTlRHWWNYSFhIdDRqcUVsRkhKc0tfM3pNVElScDRPMFRCVHg2MUtSRGNIc1Jyalk3VjZlMXdfQnBuc0JWUlZxLUN0NExuOEZ4ZkFB?oc=5",
-       "at": 1798651980,
-       "site": "fr.businessam.be",
+       "title": "Cuba Taïwan : Trump a-t-il passé un marché avec Xi ?",
+       "media": "Rolling Stone Magazine",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00cm85OUdMZW9TT0pLVjNUZTMyYWh0OHRBaW1FZzFwdmd6ejNSZzF2NlM1cS1CUmJjOWM5U2xwRXpMRnQ5Y1hlOWVCSGQxZC1GZ1J1MldQU211dGtPWnZIcG1fM0l6UnJaMnlLOG9lbVZhMzRlVTBkbg?oc=5",
+       "at": 1798704444,
+       "site": "",
        "acc": 0
       }
      ]
     }
    ],
-   "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg",
-   "credit": "BFM"
+   "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg",
+   "credit": "RFI"
   }
  },
  "audio": {
-  "id": "c1579936ad",
+  "id": "9c79dfaba4",
   "textes": [
    "Bonsoir. Voici l'essentiel de l'actualité, ce jeudi trente et un décembre.",
    "À l'international d'abord. En Ukraine, un enfant a été tué à Kharkiv par des drones russes, en pleine trêve du Nouvel An. Kiev et Moscou s'accusent de violer ce cessez-le-feu de quarante-huit heures. Il semble toutefois globalement respecté.",
