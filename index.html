@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-version="2.2" data-id="__ID__"><head><meta charset="utf-8">
+<html lang="fr" data-version="2.2.1" data-id="__ID__"><head><meta charset="utf-8">
 <script>try{const m=JSON.parse(localStorage.getItem("zoom-actu"));if(m.look?m.look==="light"||m.look==="auto"&&matchMedia("(prefers-color-scheme:light)").matches:m.light)document.documentElement.classList.add("light")}catch{}</script>
 <title>Zoom Actus</title>
 <meta name="claude:search" content="Application d'actualités pour iPhone, en français, avec de vrais articles de presse. On parcourt des thèmes numérotés par importance (International, France, Local), puis on en touche un pour ouvrir sa carte : résumé et articles. On glisse sur le côté pour passer au suivant et vers le bas pour refermer. Interface sombre et colorée, avec bandeaux illustrés. Proche d'un agrégateur comme Google Actualités.">
@@ -50,6 +50,8 @@ html,body{overscroll-behavior:none}
 .fiche>header{position:relative;padding-top:9px;cursor:grab}.fiche>header::before{content:"";position:absolute;left:50%;top:6px;width:40px;height:5px;margin-left:-20px;border-radius:9px;background:var(--low);opacity:.65}
 #stage .fiche>header,#stage .fiche>header *{touch-action:none}#stage.pince .fiche .sc,#stage.pince .fiche .sc *{touch-action:pan-y}
 .page .voile{background:linear-gradient(90deg,#0004,#000)}
+/* ces cadres ne doivent jamais défiler, même quand le clavier s'ouvre */
+@supports(overflow:clip){#stage,.panel,#set,.listes{overflow:clip!important}}
 /* listes des onglets, côte à côte */
 .listes{position:relative;flex:1;overflow:hidden}.listes>.sc{position:absolute;inset:0;will-change:transform}.listes>.sc[hidden]{display:block;visibility:hidden;transform:translateX(110%)}
 /* main qui montre le geste */

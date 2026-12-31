@@ -13,6 +13,8 @@ def ajoute(F,E,date):
         q=e[8] if len(e)>8 else None
         # sujet qui débute, ou édition sans champ « neuf » : c'est l'information principale qui fait foi
         n=e[2] if not L else q if q is not None else e[2] if e[2]!=L[-1][1] else ""
+        # même édition reconstruite avec une heure un peu différente : une seule ligne
+        L=[x for x in L if not(n and x[2]==n and date-x[0]<7200)]
         F[e[1]]=L+[[date,e[2],n]]
     return {k:L for k,L in F.items() if L[-1][0]>date-JOURS*86400}
 def ecrire(F): json.dump(F,open(P,"w",encoding="utf-8"),ensure_ascii=False,indent=0)
