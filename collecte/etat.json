@@ -1,5 +1,5 @@
 {
- "date": 1798735092,
+ "date": 1798739665,
  "flux": [
   {
    "media": "franceinfo",
@@ -12,8 +12,8 @@
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/titres.rss",
    "resultat": "ok",
-   "articles": 30,
-   "photos": 30
+   "articles": 32,
+   "photos": 32
   },
   {
    "media": "franceinfo",
@@ -194,8 +194,8 @@
    "media": "France 3 Régions",
    "flux": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/rss",
    "resultat": "ok",
-   "articles": 22,
-   "photos": 22
+   "articles": 20,
+   "photos": 20
   },
   {
    "media": "ICI",
@@ -222,7 +222,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 34,
+   "articles": 33,
    "photos": 0
   },
   {

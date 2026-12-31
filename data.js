@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798735030,
- "maj": 1798735096,
+ "maj": 1798739668,
  "tabs": [
   {
    "name": "International",
@@ -20,23 +20,32 @@ const EDITION={
      "reach": 42,
      "arts": [
       {
-       "title": "Pour préserver sa coalition, Giorgia Meloni suspend temporairement ses livraisons d’armes à l’Ukraine",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/europe/pour-preserver-sa-coalition-giorgia-meloni-suspend-temporairement-ses-livraisons-darmes-a-lukraine-20261231_AOSHL4NRCJHVFN6EHQXC32FMDA/",
-       "at": 1798734944,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Afin d’apaiser les tensions que suscite l’aide militaire à Kyiv au sein de la coalition au pouvoir, le gouvernement italien a confirmé cette semaine le gel des envois d’armes à l’Ukraine jusqu’aux élections législatives qui…"
+       "title": "Guerre en Ukraine : échange de 350 prisonniers sur fond de trêve fragile",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2026/12/31/guerre-en-ukraine-echange-de-350-prisonniers-sur-fond-de-treve-fragile",
+       "at": 1798739422,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "L'échange de prisonniers de guerre a été l'un des rares domaines de coopération entre les pays depuis l'invasion à grande échelle de l'Ukraine par la Russie en 2022."
       },
       {
-       "title": "L'Italie suspend ses livraisons d'armes à l'Ukraine jusqu'aux élections législatives de 2027",
+       "title": "Budget, Ukraine, élections… La Lituanie hérite d’une présidence décisive pour l’avenir de l’Europe",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/europe/budget-ukraine-elections-la-lituanie-herite-dune-presidence-decisive-pour-lavenir-de-leurope-20261231_4I2HMXP6QFBEDNZQQ7RATYFXHQ/",
+       "at": 1798735624,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "A partir de ce vendredi 1er janvier, le pays balte assure la présidence tournante du Conseil de l’UE. Un semestre qui s’annonce délicat, entre dossiers sensibles et échéances électorales."
+      },
+      {
+       "title": "Guerre en Ukraine: \"Il y a une capacité de résilience de l'Ukraine qui est admirable\", affirme Catherine Vautrin, ministre des Armées",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/italie/video-l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine-jusqu-aux-elections-legislatives-de-2027_VN-202612310383.html",
-       "at": 1798734056,
+       "url": "https://www.bfmtv.com/politique/video-guerre-en-ukraine-il-y-a-une-capacite-de-resilience-de-l-ukraine-qui-est-admirable-affirme-catherine-vautrin-ministre-des-armees_VN-202612310392.html",
+       "at": 1798735355,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Mardi 29 décembre 2026, le Conseil des ministres italien a bien renouvelé, comme chaque année depuis 2022, le décret cadre autorisant l'envoi d'aides civiles et militaires à l'Ukraine pour 2027. Mais pour préserver l'unité de sa…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/EKVeIjdHie2ku8edb0lMZfVZoQ8=/0x0:1280x720/800x0/images/L-Italie-suspend-ses-livraisons-d-armes-a-l-Ukraine-jusqu-aux-elections-legislatives-de-2027-2409204.jpg"
+       "desc": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi de se projeter dans le…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/StVG8Pp-lrI1oKwLH-608yMYjKc=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-Il-y-a-une-capacite-de-resilience-de-l-Ukraine-qui-est-admirable-affirme-Catherine-Vautrin-ministre-des-Armees-2409214.jpg"
       },
       {
        "title": "DIRECT. Guerre en Ukraine : Kiev et Moscou s'accusent mutuellement d'avoir violé la trêve du Nouvel An, un enfant tué à Kharkiv après deux frappes de drones russes",
@@ -67,16 +76,6 @@ const EDITION={
        "acc": 2,
        "desc": "Pour démontrer son absence de complaisance avec Vladimir Poutine, La France insoumise met en avant Alexeï Sakhnine, opposant russe réfugié en France, qu’elle aide matériellement. Mais ses positions sur l’Ukraine, jugées proches…",
        "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261231-img-guerre-en-ukraine-alexei-sakhnine-le-tres-conteste-opposant-russe-adoube-par-lfi.jpg"
-      },
-      {
-       "title": "EN DIRECT, guerre en Ukraine : l’armée ukrainienne a « repris [en 2026] le contrôle d’un territoire plus vaste qu’au cours des trois dernières années », affirme son commandant en chef",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
-       "at": 1798726578,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "« Vous avez contraint l’occupant à marquer le pas. Vous avez riposté plus fort », a déclaré Mykhaïlo Drapatyi, jeudi, aux soldats ukrainiens dans son discours du Nouvel An. La Russie accuse Kiev d’avoir violé la trêve du Nouvel…",
-       "img": "https://img.lemde.fr/2026/12/31/135/0/4203/2101/644/322/60/0/83e5600_ftp-1-1hkukzspi1u1-2026-12-31t150253z-401075719-rc2zipaqiw7q-rtrmadp-3-ukraine-crisis-ceasefire-attack-kharkiv.JPG"
       }
      ],
      "neuf": [
@@ -115,7 +114,7 @@ const EDITION={
        "Trêve du Nouvel An : 350 prisonniers échangés de chaque côté, après des frappes meurtrières"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/EKVeIjdHie2ku8edb0lMZfVZoQ8=/0x0:1280x720/800x0/images/L-Italie-suspend-ses-livraisons-d-armes-a-l-Ukraine-jusqu-aux-elections-legislatives-de-2027-2409204.jpg",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/StVG8Pp-lrI1oKwLH-608yMYjKc=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-Il-y-a-une-capacite-de-resilience-de-l-Ukraine-qui-est-admirable-affirme-Catherine-Vautrin-ministre-des-Armees-2409214.jpg",
      "credit": "BFM"
     },
     {
@@ -135,7 +134,7 @@ const EDITION={
        "title": "« L'idée est de multiplier les solutions de repli » : dans le détroit d'Ormuz, le jeu du chat et de la souris entre les armateurs et les Gardiens de la révolution iraniens",
        "media": "Les Echos",
        "url": "https://www.lesechos.fr/monde/enjeux-internationaux/lidee-est-de-multiplier-les-solutions-de-repli-dans-le-detroit-dormuz-le-jeu-du-chat-et-de-la-souris-entre-les-armateurs-et-les-gardiens-de-la-revolution-iraniens-2269979",
-       "at": 1798730960,
+       "at": 1798735730,
        "site": "lesechos.fr",
        "acc": 2,
        "desc": "En décembre, au moins 44 navires ont été attaqués dans les environs du détroit d'Ormuz, un record. Malgré les risques, le trafic maritime continue via des itinéraires alternatifs, parfois jusqu'aux côtes indiennes ou malaisiennes.",
@@ -243,6 +242,45 @@ const EDITION={
      "reach": 46,
      "arts": [
       {
+       "title": "PORTRAIT. Frappes américaines sur Cuba : qui est Marco Rubio, fils d’immigrés cubains devenu patron de la diplomatie américaine et homme clé de Donald Trump face à La Havane ?",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/31/portrait-frappes-americaines-sur-cuba-qui-est-marco-rubio-fils-dimmigres-cubains-devenu-patron-de-la-diplomatie-americaine-et-homme-cle-de-donald-13726495.php",
+       "at": 1798738203,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Fils d’un barman et d’une femme de ménage originaires de Cuba, Marco Rubio, patron de la diplomatie américaine, a fait de son opposition au régime communiste l’un des marqueurs de sa carrière politique. Ancien rival...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b366a52527bd97a2903c160/standard/image.jpg?v=1"
+      },
+      {
+       "title": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/lopposition-cubaine-grande-absente-du-dialogue-entre-washington-et-la-havane-20261231_AGXQEWPQQNEOVEDSHFCNYXUAVI/",
+       "at": 1798737535,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Après l’attaque aérienne du lundi 28 décembre, le régime communiste a arrêté plusieurs contestataires sur l’île et les maintient au secret. Qu’ils résistent aux persécutions à Cuba ou qu’ils militent depuis l’exil, ils ne sont…"
+      },
+      {
+       "title": "Cuba: dans l’ombre du président Miguel Diaz-Canel, comment la famille Castro continue de peser sur le pouvoir",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-dans-l-ombre-du-pr%C3%A9sident-miguel-diaz-canel-comment-la-famille-castro-continue-de-peser-sur-le-pouvoir",
+       "at": 1798737376,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Si Miguel Díaz-Canel préside Cuba depuis 2018, son prédécesseur, Raul Castro, frère de Fidel Castro, continue en réalité de prendre les décisions stratégiques sur le plan diplomatique, politique et économique. C'est même avec la…",
+       "img": "https://s.rfi.fr/media/display/8d8e5f4a-0537-11f2-9733-59ec80bf33d0/w:1024/p:16x9/AP26140641854121.jpg"
+      },
+      {
+       "title": "Vietnam: un homme arrêté pour avoir diffusé des vidéos soutenant les frappes américaines sur Cuba",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-cuba_VN-202612310391.html",
+       "at": 1798735408,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Visionnée plus de 4 millions de fois, cette série de vidéos publiées par Nguyen Van Tan sur Facebook a rapidement fait réagir les autorités vietnamiennes. Dedans, il explique que les frappes américaines \"ne constituent pas…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/j4EhLEbMsZbNp0PxmYj19KOmerM=/0x0:1280x720/800x0/images/Vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-Cuba-2409213.jpg"
+      },
+      {
        "title": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
        "media": "Courrier international",
        "url": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062",
@@ -253,16 +291,6 @@ const EDITION={
        "img": "https://focus.courrierinternational.com/2026/12/17/0/0/3870/2701/644/0/60/0/cf49472_ftp-1-r5yvb18u7oa1-2026-12-17t170334z-1003651785-rc2t9parbbgv-rtrmadp-3-usa-trump-epstein.JPG"
       },
       {
-       "title": "Frappes américaines sur Cuba: arrêté après l'attaque menée par les États-Unis, l'opposant au régime cubain Manuel Cuesta a été libéré",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-latine/frappes-americaines-sur-cuba-arrete-apres-l-attaque-menee-par-les-etats-unis-l-opposant-au-regime-cubain-manuel-cuesta-a-ete-libere_AD-202612310380.html",
-       "at": 1798733717,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Selon le Conseil pour la transition démocratique à Cuba (CTDC). Manuel Cuesta a été libéré mercredi \"après avoir passé 57 heures détenu dans une cellule\" de commissariat. Sa libération a été assortie d'une mesure d'assignation à…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/E9FIcSAllpcMOVdKdylhdfRTfcA=/0x103:2048x1255/800x0/images/Le-chef-de-l-opposition-cubaine-Manuel-Cuesta-Morua-pose-pour-une-photo-lors-d-un-entretien-avec-l-AFP-a-La-Havane-le-26-septembre-2023-2408499.jpg"
-      },
-      {
        "title": "\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/une-fois-le-premier-coup-parti-on-ne-sait-pas-comment-ca-peut-tourner-a-cuba-la-crainte-de-nouvelles-frappes-americaines_8351417.html#xtor=RSS-3-%5Bmonde%5D",
@@ -271,36 +299,6 @@ const EDITION={
        "acc": 1,
        "desc": "Donald Trump s'apprête-t-il à lancer de nouvelles frappes sur Cuba ? Les États-Unis suggèrent à leurs ressortissants de quitter l'île. A la veille du 68e anniversaire de la révolution cubaine, le président cubain martèle qu'il ne…",
        "img": "https://www.franceinfo.fr/pictures/YCMtDxEHWG5ssMcf1vi3UGcgCjM/0x94:1206x773/432x243/filters:format(jpg)/2026/12/31/6b365ebd412a2709711366.png"
-      },
-      {
-       "title": "« Le seul qui agit, c’est Trump » : pourquoi cet expatrié cubain voit d’un bon œil l’attaque américaine contre son pays",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/le-seul-qui-agit-cest-trump-pourquoi-cet-expatrie-cubain-voit-dun-bon-il-lattaque-americaine-contre-son-pays-1daaca02-0455-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798731063,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Si la communauté internationale condamne largement les frappes américaines menées le 28 décembre 2026 sur La Havane, des Cubains y voient le signe d’un nouvel avenir. C’est le cas de Juan (*), expatrié et désormais lié au Bocage…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTgzYTIwOWFhNGMyNGI1ZTVkMDZhNmIxMTI5ZjJkN2U?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=975fbb8773ebe55f750f432bc23ecbf9ca6c4ad543095cdf87c6f580bd0fae45"
-      },
-      {
-       "title": "Cuba : après les frappes, les inquiétudes des habitants",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-cuba-apr%C3%A8s-les-frappes-les-inqui%C3%A9tudes-des-habitants",
-       "at": 1798728084,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Cuba ne compte pas \"s'agenouiller devant l'empire américain\", a martelé mercredi son président, Miguel Díaz-Canel, trois jours après les frappes américaines sur l'île. Mais comment les habitants vivent-ils cette nouvelle escalade…",
-       "img": "https://s.france24.com/media/display/7fa130a8-0526-11f2-b311-c96e65c7c051/w:1024/p:16x9/FR-20261231-150418-150615-CS.jpg"
-      },
-      {
-       "title": "Cuba : l’opposant Manuel Cuesta Morua, arrêté après les bombardements américains, a été libéré",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/31/cuba-l-opposant-manuel-cuesta-morua-arrete-apres-les-bombardements-americains-a-ete-libere_6826991_3210.html",
-       "at": 1798726447,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Malgré sa libération, le dissident ne peut toutefois ni quitter son domicile ni recevoir de visites, et n’a pas été informé de la durée de ces restrictions, affirme le Conseil pour la transition démocratique à Cuba, dont il est…",
-       "img": "https://img.lemde.fr/2026/12/30/344/0/5000/2500/644/322/60/0/f3b0428_ftp-1-fxeocwfcztq5-28291aa686a04e63aadfd9c46a66cff7-0-5ff3822b51ff489aafa6c80be50426f5.jpg"
       }
      ],
      "neuf": [
@@ -339,8 +337,8 @@ const EDITION={
        "Le président cubain assure que son pays ne va pas « s'agenouiller devant l'empire »"
       ]
      ],
-     "img": "https://focus.courrierinternational.com/2026/12/17/0/0/3870/2701/644/0/60/0/cf49472_ftp-1-r5yvb18u7oa1-2026-12-17t170334z-1003651785-rc2t9parbbgv-rtrmadp-3-usa-trump-epstein.JPG",
-     "credit": "Courrier international"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b366a52527bd97a2903c160/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Avalanche au Cachemire",
@@ -543,6 +541,15 @@ const EDITION={
      "reach": 12,
      "arts": [
       {
+       "title": "Gaza : Israël donne jusqu’au 15 avril pour désarmer le Hamas, avant de se laisser le droit «d’agir par tous les moyens nécessaires»",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/gaza-israel-donne-jusquau-15-avril-pour-desarmer-le-hamas-avant-de-se-laisser-le-droit-dagir-par-tous-les-moyens-necessaires-20261231_4LQY66AAJVHVTE2OIJ6XO446YQ/",
+       "at": 1798737969,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Le nouveau ministre israélien de la Défense, Avigdor Liberman, a prévenu ce jeudi 31 décembre que l’Etat hébreu serait «en droit d’agir» militairement si le Conseil de paix, créé par Donald Trump, ne parvenait pas à remplir cet…"
+      },
+      {
        "title": "Gaza : trois officiers israéliens interrogés sur le recours présumé à des boucliers humains",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/gaza-trois-officiers-israeliens-interroges-sur-le-recours-presume-a-des-boucliers-humains-20261231",
@@ -588,14 +595,6 @@ const EDITION={
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODUtTU0zLTI5akRacDlSUnhGMVhkdWlPYUtQM2pkczRIZEM0b0NYOHBXM0FudHM4Y3pEcEZVR2R5QllmMEdkdklhWUU0Vy1tdzVSTGlHd01xOEo4dUk0ZkZYTVV3SmwwNFFPR0NhdGVpVmIwb0NIS1lfcDBpVi1SX3FvUjN5bU9HMWxXSC1XaF94dXVseDhlcDZfdmY1LWx3b3Y0N2tn?oc=5",
        "at": 1798724647,
        "site": "20min.ch",
-       "acc": 0
-      },
-      {
-       "title": "3 officiers supérieurs interrogés sur l’usage de boucliers humains à Gaza",
-       "media": "The Times of Israël",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMnUwcWxXMzhha2cyVVZmalI1Q1hzdHNrRWc5MWtBaVlzTVNaN1ZYcUtxanRNZ29pb3VnYXpNc25hRGd0cDQ5WFV0enhOclg2THd0dGlWSHdRUF9YbGJPWEdBczNNVjgyZG1iSWxGTlVsRTFBaEFjR0VtTW93M3NvcVhrQmlwVV9TbFFJMF8yZ081dmpuOGFOTU5ZNzd3aHhzWElwRdIBqgFBVV95cUxQOUpfQ21ES0x2TkdBeDZSWXV1cjRuOHlXNU1pNmYyTWFKNE1wVWtneHR5RUVIU1lDcVRRZDA3SldZbzB3cHZkRUVfS0Z6TWZOOWQ4T2cydC04Q0VrRFMxV0d0RjhuZ3RDMUZOTWFyb09DVklOYWNoRjc1bU9UVFcwSmlKU3JNNmdPYUtQLWVNU2xuT3hxOXRRLTFjLUN6UnlwdWxhaTlYUERJZw?oc=5",
-       "at": 1798722791,
-       "site": "fr.timesofisrael.com",
        "acc": 0
       }
      ],
@@ -819,6 +818,16 @@ const EDITION={
      "reach": 25,
      "arts": [
       {
+       "title": "Etats-Unis : Trump signe une loi interdisant la vente de voitures chinoises pendant 15 ans",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4272969-20261231-etats-unis-trump-signe-loi-interdisant-vente-voitures-chinoises-pendant-15-ans?at_medium=display&at_campaign=149",
+       "at": 1798738739,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Donald Trump a signé une loi interdisant la vente de voitures chinoises aux Etats-Unis jusqu’en 2042 au moins. Cette mesure est destinée à protéger l’industrie automobile américaine qui suscite la colère de Pékin",
+       "img": "https://img.20mn.fr/POWpAKgcThK98k20z0sAyCk/1200x768_le-president-donald-trump-assiste-a-une-reunion-du-bouclier-des-ameriques-dans-son-club-de-mar-a-lago-le-mardi-29-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab118-26364032041392-2612300155"
+      },
+      {
        "title": "Etats-Unis : Donald Trump fait interdire la vente de voitures chinoises pendant quinze ans",
        "media": "Libération",
        "url": "https://www.liberation.fr/international/amerique/etats-unis-donald-trump-fait-interdire-la-vente-de-voitures-chinoises-pendant-quinze-ans-20261231_2RX3RO5K3VDIRCWU5UGR5DRDWY/",
@@ -862,14 +871,6 @@ const EDITION={
        "at": 1798721782,
        "site": "atlasinfo.fr",
        "acc": 0
-      },
-      {
-       "title": "Les voitures chinoises interdites aux États-Unis : Donald Trump valide une mesure historique",
-       "media": "L'Automobile Magazine",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWlIyNDRGbzR4eWhsZ0tPeFFOMTV4LW1heGtDQlFWQzJqWi1JNFVoQU1pYjUyRUVOZmdEVnV4N1BSaE1rWXFicXFzVk5yUFRKV0M4aGtLaXdQN2RTa2ZvTVNKTGZQMEtSQVhwRU9FXzl6QXFHa3RvWlFFWlJzaEFqeHhuamtPalYwbUxRbzNPcHBfZFRJdTVtT1hnV05OM0JQWFFvZDc0aFlaRWxJdG5MWXZ0VkxiRkJjUTlQMVR0Tkt5T0p0NHdHZTJ1Q0t1b1FHYW0xSmFB?oc=5",
-       "at": 1798719040,
-       "site": "automobile-magazine.fr",
-       "acc": 0
       }
      ],
      "neuf": [
@@ -887,8 +888,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9hqAYW9rsz5Ks-nSylcMiE2Ro18=/0x106:2048x1258/800x0/images/Donald-Trump-et-Xi-Jinping-a-Pekin-le-14-mai-2026-2285832.jpg",
-     "credit": "BFM"
+     "img": "https://img.20mn.fr/POWpAKgcThK98k20z0sAyCk/1200x768_le-president-donald-trump-assiste-a-une-reunion-du-bouclier-des-ameriques-dans-son-club-de-mar-a-lago-le-mardi-29-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab118-26364032041392-2612300155",
+     "credit": "20 Minutes"
     },
     {
      "label": "Crans-Montana",
@@ -903,6 +904,16 @@ const EDITION={
      "fresh": 0,
      "reach": 52,
      "arts": [
+      {
+       "title": "Un an après l’incendie meurtrier de Crans-Montana, une nuit et une journée d’hommages et de recueillement à la mémoire des victimes",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/faits-divers/incendie/un-an-apres-lincendie-meurtrier-de-crans-montana-une-nuit-et-une-journee-dhommages-et-de-recueillement-a-la-memoire-des-victimes-5fa852f2-fac4-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798738273,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Un an après l’incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés, familles endeuillées, proches et habitants sont réunis à partir de ce jeudi 31 décembre au soir dans la station suisse. Avant l’organisation…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDU4YjBlY2MzZTk2MDMyNDA1Zjk1NDZiMmIyOWYxMzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=37d6b9eb73f7f12fb01f372705cdc633b6def7bff5587f76ae8d11f7fdd1ec00"
+      },
       {
        "title": "\"On ne peut plus rien nous rendre\" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents",
        "media": "franceinfo",
@@ -951,16 +962,6 @@ const EDITION={
        "acc": 2,
        "desc": "Conduites par le parquet du canton du Valais, les investigations sur l’incendie qui a fait 41 morts et 115 blessés le 1er janvier 2026 ont débouché sur des poursuites pour « homicide par négligence » contre 17 personnes.",
        "img": "https://i.la-croix.com/x/2026/12/30/2625041-sur-les-lieux-de-l-incendie-du-bar-le-constellatio.jpg"
-      },
-      {
-       "title": "\"Très compliqué\" et \"très long\": le père de l'Alsacien Mathieu Aubrun, grièvement blessé à Crans-Montana, raconte la reconstruction de son fils",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/alsace/faits-divers/tres-complique-et-tres-long-le-pere-de-l-alsacien-mathieu-aubrun-grievement-blesse-a-crans-montana-raconte-la-reconstruction-de-son-fils_AV-202612310249.html",
-       "at": 1798709753,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Les parents de Mathieu, un serveur originaire d'Alsace grièvement blessé dans l'incendie de Crans-Montana, participeront à l'hommage organisé dans la nuit du 31 décembre au 1er janvier en Suisse. Son père, Lionel Aubrun, a…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9fhXglwe57SKzZWgReEwwVofQEs=/0x0:800x450/800x0/images/Incendie-a-Crans-Montana-l-avocat-de-Matthieu-Aubrun-un-Alsacien-gravement-blesse-annonce-que-son-pronostic-vital-n-est-plus-engage-2214449.jpg"
       }
      ],
      "neuf": [
@@ -983,8 +984,8 @@ const EDITION={
        "Un an après l'incendie de Crans-Montana, l'indemnisation des victimes reste incertaine"
       ]
      ],
-     "img": "https://www.franceinfo.fr/pictures/_ycbJUhj1sF42OBYRA6FfpvmD2Q/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/18/6b2569a7aa68f450037433.png",
-     "credit": "franceinfo"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDU4YjBlY2MzZTk2MDMyNDA1Zjk1NDZiMmIyOWYxMzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=37d6b9eb73f7f12fb01f372705cdc633b6def7bff5587f76ae8d11f7fdd1ec00",
+     "credit": "Ouest-France"
     },
     {
      "label": "Niger",
@@ -1172,11 +1173,21 @@ const EDITION={
        "title": "En Hongrie, le Premier ministre appelle au calme après le meurtre \"horrible\" d'une fillette rom",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/en-hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-horrible-d-une-fillette-rom_8351456.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798728730,
+       "at": 1798736098,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Un homme de 56 ans a tiré au fusil de chasse dans la tête de la fillette \"sans avertissement\", selon Peter Magyar. Le chef du gouvernement a promis une enquête approfondie.",
        "img": "https://www.franceinfo.fr/pictures/hDR89bwcgaY06JJLpu25GqDVQYw/0x53:1024x629/432x243/filters:format(jpg)/2026/12/31/6b3668069bc38973729707.jpg"
+      },
+      {
+       "title": "L’émotion gagne la Hongrie après le meurtre « incompréhensible » d’une fille rom de 9 ans",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/article/l-emotion-gagne-la-hongrie-apres-le-meurtre-incomprehensible-d-une-fille-rom-de-9-ans_381383.html",
+       "at": 1798735269,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Le drame survenu à Zalaszentbalazs remet en lumière la discrimination dont sont victimes les Roms, qui représentent environ 7 % de la population hongroise.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/31/413/0/3072/1728/0/0/60/0/fd36ecd_upload-1-wtzpmmbgt2d1-afp-20261231-e3q96nq-v1-highres-hungaryromacrime.jpg"
       },
       {
        "title": "Une enfant rom de 9 ans tuée en Hongrie, le pays sous le choc",
@@ -1212,14 +1223,6 @@ const EDITION={
        "at": 1798721756,
        "site": "lefigaro.fr",
        "acc": 2
-      },
-      {
-       "title": "Une fillette rom de 9 ans abattue par un voisin en Hongrie",
-       "media": "20 Minutes",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb01YREVyeVdnb2VfWHRmTDVCVXRlUi1LVkJyNWpZS3g0WTU2YkFyZHJvcUs0TU9XN1Bpd29aQTFkazNnZXFqM1NrbkVDLWhISWJjcHNqaEk2VmRqc3Q5Wmdxc01EOGpkS01LV08xYlNWV2lpN2FsTE54SklPclczanpXRkVncFRMRXROYWpNTUYtZFUxT0F5aW41NTFTREtuZ2dOVUtyQkI5SVgzZE90aXdWOThkTF9GSWVLYWZpcEZNZEZJ?oc=5",
-       "at": 1798719420,
-       "site": "20minutes.fr",
-       "acc": 1
       }
      ],
      "neuf": [
@@ -1423,34 +1426,54 @@ const EDITION={
      "reach": 56,
      "arts": [
       {
-       "title": "Tempête Eric : des rafales allant jusqu’à 110 km/h attendues à Saumur, la Ville ferme les parcs en prévention de chutes de branches",
+       "title": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798739118,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
+       "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
+      },
+      {
+       "title": "DIRECT. Tempête Eric : 63 départements placés en vigilance orange pour le 1er janvier, suivez l'évolution de la situation",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/31/direct-tempete-eric-63-departements-places-en-vigilance-orange-pour-le-1er-janvier-suivez-levolution-de-la-situation-13726657.php",
+       "at": 1798738338,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Suivez dans ce direct les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDépêche.fr.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3688f7a571d126cc024a72/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Tempête Éric : vents, précipitations… À quoi faut-il s’attendre dans votre région ?",
        "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-des-rafales-allant-jusqua-110-km-h-attendues-a-saumur-la-ville-ferme-les-parcs-en-prevention-de-chutes-de-branches-1d57babe-0532-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798734794,
+       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-vents-precipitations-a-quoi-faut-il-sattendre-dans-votre-region-1f978f30-0531-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798736361,
        "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "En prévention de la Tempête Eric, la Ville de Saumur (Maine-et-Loire) annonce la fermeture des parcs dès le 31 décembre 2026 et pour la journée du 1er janvier 2027.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjE2YzVjOTQ4MzE0NzU4NjJhNjQwYzA5ZjIxM2QyYzE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0d7a372356c95242bc4ff9d0b82b10e7beb5a8572286c3ddde143d0650f4ced2"
+       "desc": "La tempête Éric touchera la France ce vendredi 1er janvier. Elle devrait charrier des vents dépassant les 130 km/h sur les côtes du Grand Ouest. Dans les terres, les rafales les plus puissantes dépasseront fréquemment les 100…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjE4YWVjMDg0NGRjMWRkNGE4OWI5YzY5MDJjNDI3ZDQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=39b5ada84eddd362b720f47f3291dc4d683997a944d2eda520acad83f09677ea"
+      },
+      {
+       "title": "Tempête Éric : 63 départements en vigilance orange vendredi",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/planete/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-20261231",
+       "at": 1798735582,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "La tempête Éric s’approche des côtes françaises. Météo France a annoncé jeudi 31 janvier une vigilance orange pour 63 départements dès vendredi. La circulation ferroviaire en Île-de-France sera interrompue une partie de la…",
+       "img": "https://i.la-croix.com/x/2026/12/31/2625254-passage-de-la-tempete-austen-sur-la-france-en-octo.jpg"
       },
       {
        "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
-       "at": 1798734657,
+       "at": 1798734655,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
        "img": "https://img.lemde.fr/2026/12/31/436/0/5240/2620/644/322/60/0/1b35bc4_ftp-1-vuvofej922wt-afp-e3q727g.jpg"
-      },
-      {
-       "title": "DIRECT. Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798734414,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
-       "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
       },
       {
        "title": "Tempête Eric : 63 départements désormais placés en vigilance orange, des trains supprimés en Normandie et en Bretagne vendredi",
@@ -1460,26 +1483,6 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera…"
-      },
-      {
-       "title": "Marschall Truchot : tempête demain, 44 millions de Français concernés - 31/12",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-tempete-demain-44-millions-de-francais-concernes-31-12_VN-202612310382.html",
-       "at": 1798733661,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7e6rtxh9cfHxX4Dv7-RSSFdLuj0=/0x0:1280x720/800x0/images/Marschall-Truchot-tempete-demain-44-millions-de-Francais-concernes-31-12-2409201.jpg"
-      },
-      {
-       "title": "La neige tombe dès 1000 mètres en Occitanie : la circulation commence à devenir difficile",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/bagneres-de-luchon_31042/la-neige-tombe-des-1000-metres-en-occitanie-la-circulation-commence-a-devenir-difficile_65238970.html",
-       "at": 1798733328,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "A quelques heures du réveillon, la neige tombe dès 1000 mètres en Occitanie. Les conditions de circulation risquent de se compliquer dans les Pyrénées, notamment vers l'Andorre.",
-       "img": "https://static.actu.fr/uploads/2026/12/chasse-neige-960x640-960x640-1-960x640-1-1024x557.jpg"
       }
      ],
      "neuf": [
@@ -1518,8 +1521,8 @@ const EDITION={
        "Tempête Éric : rafales jusqu'à 130 km/h et trains supprimés le 1er janvier"
       ]
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjE2YzVjOTQ4MzE0NzU4NjJhNjQwYzA5ZjIxM2QyYzE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0d7a372356c95242bc4ff9d0b82b10e7beb5a8572286c3ddde143d0650f4ced2",
-     "credit": "Ouest-France"
+     "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Piratage de l'Assemblée",
@@ -1534,6 +1537,45 @@ const EDITION={
      "fresh": 0,
      "reach": 45,
      "arts": [
+      {
+       "title": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
+       "at": 1798739425,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être à nouveau accessible « dans…",
+       "img": "https://img.lemde.fr/2023/05/31/297/0/5472/2736/644/322/60/0/e08daaf_1685535640242-000-1pj90d.jpg"
+      },
+      {
+       "title": "Cyberattaque: le site France Titres (ex-ANTS) sera fermé pendant les trois prochains jours, annonce Laurent Nuñez",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/video-cyberattaque-le-site-france-titres-ex-ants-sera-ferme-pendant-les-trois-prochains-jours-annonce-laurent-nunez_VN-202612310410.html",
+       "at": 1798737203,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Ce jeudi 31 décembre 2026 au matin sur BFMTV, le ministre de l'Intérieur Laurent Nuñez a confirmé une \"intrusion dans le système de France Titres\" (ex-ANTS), l'agence publique chargée des démarches liées aux cartes d'identité…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SB24NGR3VRXp57Si1dbVZqYT7ZU=/0x0:1280x720/800x0/images/Cyberattaque-le-site-France-Titres-ex-ANTS-sera-ferme-pendant-les-trois-prochains-jours-annonce-Laurent-Nunez-2409230.jpg"
+      },
+      {
+       "title": "Cyberattaques : le site des impôts suspendu jusqu’au 4 janvier, celui de France Titres fermé après un vol de données",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
+       "at": 1798736884,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Un pirate informatique, qui revendique sa quatrième attaque contre des institutions françaises en une semaine, affirme avoir dérobé 70 000 scans de cartes d’identité et de passeports ce jeudi. Des vérifications sont en cours…"
+      },
+      {
+       "title": "Parcoursup, Assemblée nationale, Beauvau… La semaine noire des services publics, criblés par les cyberattaques",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/flash-actu/parcoursup-assemblee-nationale-beauvau-la-semaine-noire-des-services-publics-cribles-par-les-cyberattaques-20261231",
+       "at": 1798736400,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "DÉCRYPTAGE - Ces derniers jours ont été marqués par la mise hors service de plusieurs sites gouvernementaux, à la suite de suspicions d’attaque ou d’intrusions avérées. Ces attaques témoignent de la faiblesse des moyens de…",
+       "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/31/4095edf4ca77d7958c6cd57498554d81bbeb9e9048c14f5cc066564d5daf0f03.jpg"
+      },
       {
        "title": "Cadastre, Assemblée nationale, Parcoursup, permis de conduire : pourquoi les hackers semblent multiplier les cyberattaques en France durant les vacances de Noël ?",
        "media": "La Dépêche",
@@ -1553,46 +1595,6 @@ const EDITION={
        "acc": 1,
        "desc": "France Titres, qui gère notamment les cartes d’identité et les permis de conduire a aussi été la cible d’un vol de données, alors que les cyberattaques se multiplient en France.",
        "img": "https://focus.huffingtonpost.fr/2026/06/03/45/0/1024/576/0/0/60/0/ac56df4_upload-1-ke92l81w3k2d-afp-20260311-hl-jmbarrere-3091648-v1-midres-parcoursupeducationfrance.jpg"
-      },
-      {
-       "title": "Le site de traitement des permis de conduire et des papiers d’identité suspendu par prévention après une suspicion de cyberattaque",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/cyberattaque/le-site-de-traitement-des-permis-de-conduire-suspendu-par-prevention-apres-une-suspicion-de-cyberattaque-5c1893c0-04f3-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798732376,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Les demandes de permis de conduire, de cartes d’identité et de passeports ne sont plus possibles sur le site France titres depuis mercredi 30 décembre au soir, à la suite de la suspension du système. Une cyberattaque est…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjRiOWY2MTI3NWI4NjEzZTY0ZmMyN2RjOGFiNjc3Mjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7bed74cc539c3d912d3f703ab91809c6a670fb5bf76e6b4eb4289995400684e0"
-      },
-      {
-       "title": "Cyberattaque : le site France Titres suspendu à la suite d’un vol de données",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231",
-       "at": 1798732338,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le site France Titres (ANTS) a été temporairement suspendu jeudi. Cette décision intervient après la détection d’une compromission de données personnelles, le temps de sécuriser les services en ligne.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/267231a1271b0d513247a65290a9aba534a99b022177ca685f4941db954dae0d.JPG"
-      },
-      {
-       "title": "Le ministère de l'Intérieur confirme que \"des données à caractère personnel\" ont pu être dérobées\", après la cyberattaque de France Titres",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
-       "at": 1798730016,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Le ministère indique jeudi qu'une \"compromission de données a été caractérisée en fin de matinée\", suite à la cyberattaque qui a touché le site France Titres.",
-       "img": "https://www.franceinfo.fr/pictures/fGnSqdxByAmdlQ0v-XvBLNxZ574/0x293:5000x3106/432x243/filters:format(jpg)/2026/12/31/6b366df9b6bd6096482154.jpg"
-      },
-      {
-       "title": "Cyberattaque : le site France Titres suspendu à la suite d’un vol de données",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/societe/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231",
-       "at": 1798729339,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Le ministère de l'intérieur a annoncé jeudi 31 décembre la suspension temporaire du site France Titres, après la détection d'une compromission de données personnelles sur le site de l’ANTS qui gère notamment les cartes…",
-       "img": "https://i.la-croix.com/x/2026/12/31/2625591-le-site-france-titres-ants-a-ete-suspendu-apres-un.jpg"
       }
      ],
      "neuf": [
@@ -1623,8 +1625,8 @@ const EDITION={
        "Piratage de l'Assemblée nationale : une enquête ouverte, Lecornu annonce des coupures"
       ]
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b367ac41c3ea5bd33037f5a/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://img.lemde.fr/2023/05/31/297/0/5472/2736/644/322/60/0/e08daaf_1685535640242-000-1pj90d.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Vœux du président",
@@ -1639,14 +1641,34 @@ const EDITION={
      "reach": 56,
      "arts": [
       {
-       "title": "Derniers vœux d'Emmanuel Macron: \"Son bilan intérieur est évidemment mauvais\", estime Philippe Brun, député non-inscrit de l'Eure",
+       "title": "DIRECT. Derniers vœux d'Emmanuel Macron : le président de la République s'adressera une dernière fois aux Français à 20 heures pour la nouvelle année",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2026/12/31/direct-derniers-voeux-demmanuel-macron-le-president-de-la-republique-sadressera-une-derniere-fois-aux-francais-a-20-heures-pour-la-nouvelle-annee-13725363.php",
+       "at": 1798739100,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Emmanuel Macron s'adressera aux Français, ce jeudi 31 décembre à 20 heures, pour prononcer ses derniers vœux depuis l'Élysée. Une prise de parole qui aura une saveur particulière pour le président, à quelques mois de...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b351fb16c5bc8382804c940/standard/image.jpg?v=1"
+      },
+      {
+       "title": "EN DIRECT - Présidentielle 2027 : Emmanuel Macron présente ses derniers vœux aux Français, quatre mois avant de quitter l’Élysée",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231",
+       "at": 1798738862,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Le chef de l’État, qui a travaillé sur son allocution au fort de Brégançon, où il a passé Noël, va rejoindre l’Élysée pour ce traditionnel rendez-vous télévisé du 31 décembre à 20 heures.",
+       "img": "https://i.f1g.fr/media/cms/3000x1999_crop/2026/12/31/1d507255a04900941d7b27160286992e2808b005fa5b9cda02eaa5662ccaef90.jpg"
+      },
+      {
+       "title": "Marschall Truchot : Derniers vœux de Macron, l'heure du bilan - 31/12",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/video-derniers-v-ux-d-emmanuel-macron-son-bilan-interieur-est-evidemment-mauvais-estime-philippe-brun-depute-non-inscrit-de-l-eure_VN-202612310387.html",
-       "at": 1798734540,
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-story/video-marschall-truchot-derniers-v-ux-de-macron-l-heure-du-bilan-31-12_VN-202612310394.html",
+       "at": 1798735311,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Emmanuel Macron adresse, pour la dernière fois en tant que président de la République, ce jeudi 31 décembre, ses derniers vœux aux Français pour l'année 2027. L'occasion de défendre son bilan mais aussi de se projeter dans le…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/0sTTfSpn6qAtGe0r6KZx_-IchiM=/0x0:1280x720/800x0/images/Derniers-voeux-d-Emmanuel-Macron-Son-bilan-interieur-est-evidemment-mauvais-estime-Philippe-Brun-depute-non-inscrit-de-l-Eure-2409209.jpg"
+       "desc": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TD1dDgver0RPTUgVKYmVuUsvBhM=/0x0:1280x720/800x0/images/Marschall-Truchot-Derniers-voeux-de-Macron-l-heure-du-bilan-31-12-2409216.jpg"
       },
       {
        "title": "Les derniers vœux d’Emmanuel Macron : un bilan contesté et un héritage compliqué",
@@ -1677,26 +1699,6 @@ const EDITION={
        "acc": 1,
        "desc": "Ce jeudi 31 décembre, Emmanuel Macron va prononcer à 20 heures ses derniers vœux aux Français. Au mois de mai, il quittera l’Élysée après l’élection de son successeur. Comment parlera-t-il de l’avenir de la France, alors que la…",
        "img": "https://s.rfi.fr/media/display/159e6806-0512-11f2-a90f-595a5dbdf734/w:1024/p:16x9/2026-12-16T130833Z-1808928521-RC209PARC2JM-RTRMADP-3-UKRAINE-CRISIS-FRANCE.jpg"
-      },
-      {
-       "title": "Derniers vœux présidentiels : en 2016, François Hollande face à une « période où tout peut basculer »",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/politique/derniers-voux-presidentiels-en-2016-francois-hollande-face-a-une-periode-ou-tout-peut-basculer-20261231",
-       "at": 1798713567,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "La Croix revient sur les derniers vœux des présidents de la République en fin de mandat, alors qu’Emmanuel Macron prononcera sa dernière allocution du Nouvel An jeudi 31 décembre 2026. Aujourd’hui, le discours de François…",
-       "img": "https://i.la-croix.com/x/2026/12/31/2624788-le-31-decembre-2016-francois-hollande-prononcait-s.jpg"
-      },
-      {
-       "title": "Derniers vœux d'Emmanuel Macron : de Giscard à Hollande, quand les ultimes prises de parole présidentielles prennent des airs d'adieu",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/derniers-voeux-demmanuel-macron-de-giscard-a-hollande-quand-les-ultimes-prises-de-parole-presidentielles-prennent-des-airs-dadieu-13724133.php",
-       "at": 1798701039,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Emmanuel Macron présentera ce jeudi 31 décembre ses derniers vœux aux Français. De Valéry Giscard d'Estaing à François Hollande, ses prédécesseurs ont abordé ce rendez-vous singulier de manières très différentes,...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b33d5f4930df247b8015190/standard/image.png?v=1"
       }
      ],
      "neuf": [
@@ -1714,8 +1716,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/0sTTfSpn6qAtGe0r6KZx_-IchiM=/0x0:1280x720/800x0/images/Derniers-voeux-d-Emmanuel-Macron-Son-bilan-interieur-est-evidemment-mauvais-estime-Philippe-Brun-depute-non-inscrit-de-l-Eure-2409209.jpg",
-     "credit": "BFM"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b351fb16c5bc8382804c940/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Budget 2027",
@@ -1730,6 +1732,16 @@ const EDITION={
      "fresh": 0,
      "reach": 64,
      "arts": [
+      {
+       "title": "Budget 2027 : l’État n’aidera plus directement les Régions à former plus d’infirmiers et d’infirmières",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-letat-naidera-plus-directement-les-regions-a-former-plus-dinfirmiers-et-dinfirmieres-6647e942-0500-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798737708,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Le budget 2027, publié au Journal officiel ce 31 décembre, supprime l’aide que l’État versait aux Régions pour aider à financer de nouvelles places dans les Instituts de formation en soins infirmiers (IFSI). Une mesure qui a…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjU2NDA2YTM1ZjQ3YTA1NDBlNjE0OThjYzg0ZjQ1YzQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f16bb50a0a7d8389dcb4ed53596225d360e5cf154c50a0f03b1800e402f628ac"
+      },
       {
        "title": "Fiscalité des indemnités de rupture de contrat : la taxation pourra être étalée dans le temps",
        "media": "Le Figaro",
@@ -1747,7 +1759,7 @@ const EDITION={
        "at": 1798731720,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Cette taxation, qui s'appliquera en 2027, concerne environ 40 000 personnes sur plus de 800 000 qui perçoivent une indemnité de rupture. Matignon demande à l'administration fiscale de faire preuve de \"bienveillance\", notamment si…",
+       "desc": "Cette taxation, qui s'appliquera en 2027, concerne environ 40 000 personnes sur plus de 800 000 qui perçoivent une indemnité de rupture.",
        "img": "https://www.franceinfo.fr/pictures/wId5Jub35If5n7WplFNIXU9O2SU/0x285:5472x3363/432x243/filters:format(jpg)/2026/12/31/6b367b37927eb011314363.jpg"
       },
       {
@@ -1779,16 +1791,6 @@ const EDITION={
        "acc": 1,
        "desc": "Plusieurs dizaines de milliers d’euros ont été retirés du budget du ministère des Sports. Officiellement, les crédits sont transférés aux Caf. Mais le doute est bien présent.",
        "img": "https://focus.huffingtonpost.fr/2024/05/18/237/0/4553/2561/0/0/60/0/e9e7892_1716062092950-gettyimages-1436372571.jpg"
-      },
-      {
-       "title": "Après l’aval du Conseil constitutionnel, le budget 2027 publié au Journal officiel",
-       "media": "L'Humanité",
-       "url": "https://www.humanite.fr/politique/assemblee-nationale/apres-laval-du-conseil-constitutionnel-le-budget-2027-publie-au-journal-officiel",
-       "at": 1798710007,
-       "site": "humanite.fr",
-       "acc": 2,
-       "desc": "Les budgets de l’Etat et de la Sécurité sociale pour 2027 entreront en vigueur ce vendredi 1er janvier, après leur publication au Journal officiel ce jeudi. La veille, le Conseil constitutionnel avait validé la quasi-totalité des…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-10.57.00.jpeg?w=1200"
       }
      ],
      "neuf": [
@@ -1806,8 +1808,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/6b1c7417f4d312aeedae8124c3a8797bcafd5702fea559a2b7816147b1469a14.JPG",
-     "credit": "Le Figaro"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjU2NDA2YTM1ZjQ3YTA1NDBlNjE0OThjYzg0ZjQ1YzQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f16bb50a0a7d8389dcb4ed53596225d360e5cf154c50a0f03b1800e402f628ac",
+     "credit": "Ouest-France"
     },
     {
      "label": "1er janvier 2027",
@@ -2387,6 +2389,35 @@ const EDITION={
      "reach": 21,
      "arts": [
       {
+       "title": "A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/",
+       "at": 1798738810,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Plus tôt dans la journée, un autre homme avait été interpellé pour les mêmes faits dans une autre église de la ville. «On ne connaît pas les profils et de ce que j’en sais on n’était pas sur des actes terroristes», a déclaré…"
+      },
+      {
+       "title": "Homme interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg: Laurent Nuñez assure qu'une enquête est en cours",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/politique/video-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg-laurent-nunez-assure-qu-une-enquete-est-en-cours_VN-202612310404.html",
+       "at": 1798736856,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "La cathédrale de Strasbourg a été évacuée après l’irruption d’un homme qui est entré dans l’édifice et a crié \"Allah Akbar\" (Dieu est grand), ce jeudi 31 décembre, a appris BFMTV de source policière.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Yqi55Pjgg6NSl33KNgDyRgNcJ-8=/0x0:1280x720/800x0/images/Homme-interpelle-apres-avoir-crie-Allah-Akbar-dans-la-cathedrale-de-Strasbourg-Laurent-Nunez-assure-qu-une-enquete-est-en-cours-2409222.jpg"
+      },
+      {
+       "title": "A Strasbourg, un homme interpellé après avoir crié « Allahou akbar ! » dans la cathédrale ; aucun objet dangereux découvert",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html",
+       "at": 1798735080,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Selon une source policière au « Monde », cet homme, âgé de 51 ans, a déjà été hospitalisé pour des troubles psychiatriques. Laurent Nuñez a évoqué un fait « heureusement (…) sans conséquence ».",
+       "img": "https://img.lemde.fr/2026/12/31/407/0/5934/2967/644/322/60/0/685b112_ftp-1-xcrnre3gj60x-afp-e3qd4fb.jpg"
+      },
+      {
        "title": "Strasbourg : un homme interpellé après avoir crié «Allah akbar» dans la cathédrale, plusieurs rues de la ville évacuées",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/faits-divers/strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-plusieurs-rues-de-la-ville-evacuees-20261231",
@@ -2407,16 +2438,6 @@ const EDITION={
        "img": "https://www.franceinfo.fr/pictures/DXZCavH21z52dKj1Rp6yuNNieEI/0x544:5914x3871/432x243/filters:format(jpg)/2026/12/31/6b366cb3170f4768452778.jpg"
       },
       {
-       "title": "Strasbourg: un homme non-armé interpellé après avoir crié \"Allah Akbar\" dans la cathédrale, l’édifice évacué",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/video-strasbourg-un-homme-non-arme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-l-edifice-evacue_VN-202612310365.html",
-       "at": 1798728744,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "La cathédrale de Strasbourg a été évacuée après l’irruption d’un homme qui est entré dans l’édifice et a crié \"Allah Akbar\" (Dieu est grand), ce jeudi 31 décembre, a appris BFMTV de source policière. L'homme est lui aussi…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/wbA-ZEBXjwVeCwvYVT3Nwc1MkDQ=/0x0:1280x720/800x0/images/Strasbourg-un-homme-non-arme-interpelle-apres-avoir-crie-Allah-Akbar-dans-la-cathedrale-l-edifice-evacue-2409180.jpg"
-      },
-      {
        "title": "Cathédrale de Strasbourg : un homme interpellé après avoir crié « Allah Akbar »",
        "media": "La Croix",
        "url": "https://www.la-croix.com/religion/cathedrale-de-strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-20261231",
@@ -2425,25 +2446,6 @@ const EDITION={
        "acc": 2,
        "desc": "La cathédrale de Strasbourg a été évacuée jeudi 31 décembre après qu’un homme y a crié « Allah Akbar », semant la panique parmi les touristes. La police indique toutefois qu’il n’existe pas de « risque avéré ».",
        "img": "https://i.la-croix.com/x/2026/12/31/2625559-la-cathedrale-de-strasbourg-a-ete-evacuee-jeudi-31.jpg"
-      },
-      {
-       "title": "A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/",
-       "at": 1798728521,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Notre-Dame a été évacuée vers 14 h 30 ce jeudi. Un individu a été arrêté et le périmètre est désormais bouclé. Plus tôt dans la journée, un autre homme avait été interpellé pour les mêmes faits dans une autre église de la ville."
-      },
-      {
-       "title": "Strasbourg : Un homme interpellé après avoir crié « Allahou akbar » dans la cathédrale",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/societe/4272947-20261231-strasbourg-homme-interpelle-apres-avoir-crie-allahou-akbar-cathedrale?at_medium=display&at_campaign=149",
-       "at": 1798727625,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "L’incident a entraîné l’évacuation de l’édifice religieux ainsi que de plusieurs artères de la vieille ville",
-       "img": "https://img.20mn.fr/XIX5z1PtSCWDUikja3jVVw/1200x768_cathedrale-strasbourg"
       }
      ],
      "neuf": [
@@ -2453,8 +2455,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/02ced1ac91e3dd97655ab12355c9ec0d4b5756be4f4d947b16b9a6c2510e0540.JPG",
-     "credit": "Le Figaro"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Yqi55Pjgg6NSl33KNgDyRgNcJ-8=/0x0:1280x720/800x0/images/Homme-interpelle-apres-avoir-crie-Allah-Akbar-dans-la-cathedrale-de-Strasbourg-Laurent-Nunez-assure-qu-une-enquete-est-en-cours-2409222.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Lycées",
@@ -2465,8 +2467,28 @@ const EDITION={
      ],
      "scene": "ecole",
      "fresh": 0,
-     "reach": 6,
+     "reach": 7,
      "arts": [
+      {
+       "title": "Trois enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, visage de la mobilisation lycéenne",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/france/article/trois-enquetes-ouvertes-apres-des-menaces-de-mort-contre-nathanael-combary-visage-de-la-mobilisation-lyceenne_381417.html",
+       "at": 1798738821,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Depuis qu’il est devenu l’un des leaders de la contestation des lycéens, cet automne, le jeune homme a déposé cinq plaintes. « Je ne céderai pas aux menaces », affirme-t-il.",
+       "img": "https://focus.huffingtonpost.fr/2026/10/04/231/0/8192/4608/0/0/60/0/c7f03e0_upload-1-nskhkfqy6qqi-afp-20261002-d22m77e-v1-highres-francepoliticseducationstudents.jpg"
+      },
+      {
+       "title": "Visage du mouvement lycéen, Nathanaël Combary porte plainte après avoir reçu des menaces de mort, plusieurs enquêtes ouvertes",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/education/ecole/visage-du-mouvement-lyceen-nathanael-combary-porte-plainte-apres-avoir-recu-des-menaces-de-mort-plusieurs-enquetes-ouvertes-2255c448-0519-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798735345,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Trois enquêtes sont ouvertes par le parquet de Paris après des menaces de mort proférées contre Nathanaël Combary. Exposé médiatiquement depuis le mouvement de contestation lycéen, l’ancien président de Renouveau lycéen avait…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOGUzMThkOWFlN2I2ZmQyODUyNGY4YWU0NWY4OTk0NGM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ff216c4d9031f3a4590fc19501a20908a73bfe2d759f45f3d22d5acc2b49d641"
+      },
       {
        "title": "Plusieurs enquêtes ouvertes après des menaces de mort contre l’un des leaders du mouvement lycéen",
        "media": "Le Figaro",
@@ -2476,16 +2498,6 @@ const EDITION={
        "acc": 2,
        "desc": "Nathanaël Combary, représentant du mouvement Renouveau lycéen, affirme avoir reçu des menaces de mort à caractère raciste et homophobe, ainsi que des actes d’intimidation à son domicile.",
        "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/31/a56d35a5548846579d3d577f33be6fcf7de4b9c91f0ec311625a4941038005bc.JPG"
-      },
-      {
-       "title": "Visage du mouvement lycéen, Nathanaël Combary porte plainte après avoir reçu des menaces de mort, plusieurs enquêtes ouvertes",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/education/ecole/visage-du-mouvement-lyceen-nathanael-combary-porte-plainte-apres-avoir-recu-des-menaces-de-mort-plusieurs-enquetes-ouvertes-2255c448-0519-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798724855,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Trois enquêtes sont ouvertes par le parquet de Paris après des menaces de mort proférées contre Nathanaël Combary. Exposé médiatiquement depuis le mouvement de contestation lycéen, l’ancien président de Renouveau lycéen avait…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOGUzMThkOWFlN2I2ZmQyODUyNGY4YWU0NWY4OTk0NGM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ff216c4d9031f3a4590fc19501a20908a73bfe2d759f45f3d22d5acc2b49d641"
       },
       {
        "title": "Blocus lycéen : des enquêtes ouvertes après des menaces de mort contre, Nathanaël Combary, un des leaders du mouvement",
@@ -2512,14 +2524,6 @@ const EDITION={
        "acc": 2,
        "desc": "L’étudiant de 18 ans, ancien président de Renouveau lycéen, est devenu une figure des manifestations lycéennes. Courriers de menaces lui reprochant de se « gauchiser », cyberharcèlement, injures racistes et homophobes en ligne……",
        "img": "https://img.lemde.fr/2026/12/28/142/0/2126/1063/644/322/60/0/cc37b60_upload-1-uurtllwz1wem-le-monde1.jpg"
-      },
-      {
-       "title": "Visage du mouvement lycéen, Nathanaël Combary porte plainte après avoir reçu des menaces de mort, plusieurs enquêtes ouvertes",
-       "media": "maville.com",
-       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNcEdadXNQallqSEVPdlRSY2pJWFZIeUJqb0pzZnpjY0xZa256clRzbGpDTTR2cDVSV3BkZXpMMWRzU1FQaUlRZmx0SzR4c2ZITTBROE92WlFiX3dkYndtRFpPbXE2Y2NPRi1PZFVoNml0VUtLbEJDSEVwb0FGeVdiaWlwUlFNVmlLMWtyUGlmUzVhb0F0SVdfUFY5VjRIeFJ1dC1YandleDJBenJDS0xhbWYyaHVVYjEyOWwwd3Bnb1c4SjRXYnRuYnM1aHBRaFRMR2FqejRRd1FVTWdSWm1XYkJrMzB6MkN5UHh4S2tMSVQ3VGVpUEZDWWp0Mk5zSTFsaEtWczBPdEJuQ01MM1lOMGRhMFkyZw?oc=5",
-       "at": 1798728420,
-       "site": "vannes.maville.com",
-       "acc": 0
       }
      ],
      "neuf": [
@@ -2542,8 +2546,8 @@ const EDITION={
        "Conseils de discipline : le décret sur les lycées inquiète les syndicats"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/31/a56d35a5548846579d3d577f33be6fcf7de4b9c91f0ec311625a4941038005bc.JPG",
-     "credit": "Le Figaro"
+     "img": "https://focus.huffingtonpost.fr/2026/10/04/231/0/8192/4608/0/0/60/0/c7f03e0_upload-1-nskhkfqy6qqi-afp-20261002-d22m77e-v1-highres-francepoliticseducationstudents.jpg",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Cancer du pancréas",
@@ -3488,8 +3492,7 @@ const EDITION={
        "at": 1798476718,
        "site": "actu.fr",
        "acc": 0,
-       "img": "https://static.actu.fr/uploads/2026/12/capture-decran-2026-12-28-173954-1024x557.png",
-       "desc": "A peine ouverte, la déviation de Saint-Béat, aux portes de l'Espagne, a dû être refermée. En cause, des malfaçons. Ce chantier est définitivement maudit..."
+       "img": "https://static.actu.fr/uploads/2026/12/capture-decran-2026-12-28-173954-1024x557.png"
       },
       {
        "title": "Argent gaspillé : cette route a fermé au bout de dix jours",
