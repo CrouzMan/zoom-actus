@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798713381,
- "maj": 1798713422,
+ "maj": 1798714196,
  "tabs": [
   {
    "name": "International",
@@ -19,6 +19,16 @@ const EDITION={
      "fresh": 0,
      "reach": 37,
      "arts": [
+      {
+       "title": "La Russie dit avoir de nouveau échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798713156,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Ce nouvel échange, après celui déjà intervenu mercredi, porte à 700 le nombre de soldats de chaque camp rapatriés cette semaine.",
+       "img": "https://www.franceinfo.fr/pictures/KDXb0N-Sc3mkTbH8DUSVd-mqzPE/0x0:1280x720/432x243/filters:format(jpg)/2026/12/31/6b362f0bdd2e7279062354.jpg"
+      },
       {
        "title": "Guerre en Ukraine : Moscou accuse Kiev d’avoir violé la trêve de Nouvel An",
        "media": "La Croix",
@@ -68,20 +78,8 @@ const EDITION={
        "acc": 1,
        "desc": "Une trêve de 48 heures négociée sous médiation américaine a débuté à 21h01 GMT entre l'Ukraine et la Russie pour le Nouvel an, après une journée d'échanges de frappes meurtrières.",
        "img": "https://s.france24.com/media/display/feed8d76-04fd-11f2-881d-c96e65c7c051/w:1024/p:16x9/FR-20261231-100115-100445-CS.jpg"
-      },
-      {
-       "title": "DIRECT. Guerre en Ukraine : début de la trêve entre Kiev et Moscou après des frappes meurtrières, Donald Trump dit avoir \"la forte impression que Poutine voudrait mettre fin à la guerre\"",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/direct-guerre-en-ukraine-debut-de-la-treve-entre-kiev-et-moscou-apres-des-frappes-meurtrieres-donald-trump-dit-avoir-la-forte-impression-que-poutine-13726098.php",
-       "at": 1798708588,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Retrouvez dans notre direct l'actualité de la guerre en Ukraine de ce jeudi 31 décembre 2026 sur Ladepeche.fr",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b35fa970cd72f30bb0059ac/standard/image.jpg?v=1"
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/12/31/2625263-parking-d-un-lotissement-du-quartier-de-dniprovsky.jpg",
-     "credit": "La Croix",
      "neuf": [
       [
        1798591846,
@@ -117,7 +115,9 @@ const EDITION={
        1798648595,
        "Trêve du Nouvel An : 350 prisonniers échangés de chaque côté, après des frappes meurtrières"
       ]
-     ]
+     ],
+     "img": "https://www.franceinfo.fr/pictures/KDXb0N-Sc3mkTbH8DUSVd-mqzPE/0x0:1280x720/432x243/filters:format(jpg)/2026/12/31/6b362f0bdd2e7279062354.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Iran et États-Unis",
@@ -132,6 +132,16 @@ const EDITION={
      "fresh": 0,
      "reach": 52,
      "arts": [
+      {
+       "title": "\"Nous avons entendu qu’une nouvelle vague de frappes contre l’Iran pourrait survenir\": Téhéran se dit \"prêt\" à toute éventuelle reprise de la guerre par les États-Unis",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/moyen-orient/iran/nous-avons-entendu-qu-une-nouvelle-vague-de-frappes-contre-l-iran-pourrait-survenir-teheran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_AD-202612310273.html",
+       "at": 1798713531,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Le ministre iranien des Affaires étrangères a déclaré ce jeudi que la République islamique se tenait prête en cas de reprise de la guerre par les États-Unis.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4tjoRMJQyTW0bPBNZCkv6RuwFJA=/0x40:768x472/800x0/images/Le-ministre-iranien-des-Affaires-etrangeres-Abbas-Araghchi-le-5-octobre-2025-a-Teheran-2154932.jpg"
+      },
       {
        "title": "Trump envisagerait de nouvelles frappes militaires contre l'Iran, selon les médias américains",
        "media": "Euronews",
@@ -172,16 +182,6 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b3602f1d4ddb4b1cc0b318c/standard/image.jpg?v=1"
       },
       {
-       "title": "Guerre en Iran: Donald Trump envisage une nouvelle salve de frappes, selon des médias américains",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump/guerre-en-iran-donald-trump-envisage-une-nouvelle-salve-de-frappes-selon-des-medias-americains_AD-202612310050.html",
-       "at": 1798695254,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Le président américain envisagerait de frapper à nouveau l'Iran, une semaine après avoir dit qu'il n'avait pas l'intention de reprendre, dans l'immédiat, la guerre contre Téhéran face au nouveau Premier ministre israélien.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cPpmYM7lmPk2nEKY5l3ChmimL10=/0x106:2048x1258/800x0/images/Un-explosion-a-Teheran-en-Iran-le-7-mars-2026-2248501.jpg"
-      },
-      {
        "title": "Guerre au Moyen-Orient : Donald Trump prêt à reprendre les frappes sur Téhéran, les Houthistes visent Riyad… Les dernières infos",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-pret-a-reprendre-les-frappes-sur-teheran-les-houthistes-visent-riyad-les-dernieres-infos-9fcdf1d6-0413-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -192,8 +192,6 @@ const EDITION={
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYWMxYjA2N2UxZDRmZWRjZWQ0ODg2NmIzM2EzNTI0NmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=320c7dd002cccc256ed71478c9b2d5683775101cf0a5b4f9d9aa71a171af614d"
       }
      ],
-     "img": "https://focus.courrierinternational.com/2026/12/23/0/0/4979/3360/644/0/60/0/2d61be8_ftp-1-ts0ki15woonh-2026-12-23t001226z-1175830896-hp1emcn00kn1j-rtrmadp-3-usa-trump.JPG",
-     "credit": "Courrier international",
      "neuf": [
       [
        1798526575,
@@ -229,7 +227,9 @@ const EDITION={
        1798648595,
        "Donald Trump envisage de reprendre des opérations d'envergure contre l'Iran"
       ]
-     ]
+     ],
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/4tjoRMJQyTW0bPBNZCkv6RuwFJA=/0x40:768x472/800x0/images/Le-ministre-iranien-des-Affaires-etrangeres-Abbas-Araghchi-le-5-octobre-2025-a-Teheran-2154932.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Frappes sur Cuba",
@@ -244,6 +244,26 @@ const EDITION={
      "fresh": 0,
      "reach": 44,
      "arts": [
+      {
+       "title": "Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-[lestitres]",
+       "at": 1798713813,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "\"Les citoyens américains devraient envisager de quitter Cuba\", a écrit l'ambassade américaine sur le réseau social X.",
+       "img": "https://www.franceinfo.fr/pictures/SC1-Up0xzS88ZtaNm1a7a3J9z8g/0x466:4478x2985/432x243/filters:format(jpg)/2026/12/31/6b36039d20e5a239758982.jpg"
+      },
+      {
+       "title": "Qui détient véritablement le pouvoir à Cuba ?",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/explainer/explainer-qui-detient-veritablement-le-pouvoir-a-cuba_298934",
+       "at": 1798713055,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "Partout dans la presse américaine, le même constat s’impose : une opération à Cuba n’est pas aussi simple que celle menée au Venezuela en janvier. Pour la bonne et simple raison que le pouvoir y est détenu par une structure…",
+       "img": "https://focus.courrierinternational.com/2026/12/28/0/0/4691/3127/644/0/60/0/b45cc37_ftp-1-ctmtjf56vdkt-afp-e3ju9ke.jpg"
+      },
       {
        "title": "Frappes américaines à Cuba : les renseignements américains n’ont pas trouvé la preuve des missiles cubains évoqués par Donald Trump",
        "media": "Ouest-France",
@@ -265,16 +285,6 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dZlKTtuagCuOplI7sc8Q9_qaOTE=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-un-rapport-recent-de-la-CIA-devoile-par-CNN-estime-que-les-drones-artisanaux-cubains-ne-pouvaient-pas-atteindre-le-territoire-continental-americain-2409093.jpg"
       },
       {
-       "title": "DIRECT. Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798708565,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "\"Les citoyens américains devraient envisager de quitter Cuba\", a écrit l'ambassade américaine sur le réseau social X.",
-       "img": "https://www.franceinfo.fr/pictures/SC1-Up0xzS88ZtaNm1a7a3J9z8g/0x466:4478x2985/432x243/filters:format(jpg)/2026/12/31/6b36039d20e5a239758982.jpg"
-      },
-      {
        "title": "Une possible salve de bombardements sur l’Iran, expulsion massive des Mahamid du Niger, Cuba refuse de « s’agenouiller devant l’empire »… Notre récap de l’actu internationale",
        "media": "L'Humanité",
        "url": "https://www.humanite.fr/monde/cuba/une-possible-salve-de-bombardements-sur-liran-expulsion-massive-des-mahamid-du-niger-cuba-refuse-de-sagenouiller-devant-lempire-notre-recap-de-lactu-internationale",
@@ -292,20 +302,8 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Après l’attaque aérienne du lundi 28 décembre, le régime communiste a arrêté plusieurs contestataires sur l’île et les maintient au secret. Qu’ils résistent aux persécutions à Cuba ou qu’ils militent depuis l’exil, ils ne sont…"
-      },
-      {
-       "title": "Bases d’espionnage russes et chinoises à Cuba : l’argument peu étayé des frappes américaines",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/31/bases-d-espionnage-russes-et-chinoises-a-cuba-l-argument-peu-etaye-des-frappes-americaines_6826953_3210.html",
-       "at": 1798700767,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Washington accuse La Havane d’abriter des bases d’espionnage non loin de la Floride. Si un faisceau d’indices suggère le rôle de Pékin dans l’installation de sites d’écoute, rien ne permet de prouver de façon certaine, à ce…",
-       "img": "https://img.lemde.fr/2026/12/29/129/0/4266/2133/644/322/60/0/cca2cad_ftp-1-p6u2bkdjmbxa-afp-e3lh4ud.jpg"
       }
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGYxYWRhNzBkMDdhODQ1YmE5ZjU5YzgxMzJjNWNlYzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c7f1aabe4e76467f2b35da4f5afca1b229a56ba7601c5cc1ed84486bd9090b3c",
-     "credit": "Ouest-France",
      "neuf": [
       [
        1798591846,
@@ -341,7 +339,9 @@ const EDITION={
        1798648595,
        "Le président cubain assure que son pays ne va pas « s'agenouiller devant l'empire »"
       ]
-     ]
+     ],
+     "img": "https://www.franceinfo.fr/pictures/SC1-Up0xzS88ZtaNm1a7a3J9z8g/0x466:4478x2985/432x243/filters:format(jpg)/2026/12/31/6b36039d20e5a239758982.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Soudan",
@@ -413,8 +413,6 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/30/549/0/4000/2000/644/322/60/0/c8ee781_ftp-1-4xtfq7cv0566-afp-e3nk8wg.jpg",
-     "credit": "Le Monde",
      "neuf": [
       [
        1798526575,
@@ -442,7 +440,9 @@ const EDITION={
        1798648595,
        "La Ligue arabe condamne à l'unanimité l'« agression » éthiopienne au Soudan"
       ]
-     ]
+     ],
+     "img": "https://img.lemde.fr/2026/12/30/549/0/4000/2000/644/322/60/0/c8ee781_ftp-1-4xtfq7cv0566-afp-e3nk8wg.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Casques bleus au Liban",
@@ -516,8 +516,6 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://s.france24.com/media/display/00f6c2b8-0503-11f2-85ed-59ec80bf33d0/w:1024/p:16x9/FR-20261231-100510-100707-CS.jpg",
-     "credit": "France 24",
      "neuf": [
       [
        1798713348,
@@ -528,7 +526,9 @@ const EDITION={
        "Le mandat de la Finul expire ce jeudi et le retrait de ses soldats commence"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://s.france24.com/media/display/00f6c2b8-0503-11f2-85ed-59ec80bf33d0/w:1024/p:16x9/FR-20261231-100510-100707-CS.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Accident en Turquie",
@@ -542,6 +542,15 @@ const EDITION={
      "fresh": 1,
      "reach": 22,
      "arts": [
+      {
+       "title": "Turquie : en route pour passer le nouvel an en Géorgie, un autocar de tourisme chute dans un ravin et fait 23 morts",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/turquie-en-route-pour-le-nouvel-an-un-autocar-de-tourisme-chute-dans-un-ravin-et-fait-23-morts-20261231_LVGBNPL6W5EGLFCDXRVIZQYXLA/",
+       "at": 1798713502,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "L’accident est survenu tôt ce jeudi 31 décembre sur la route Erzurum-Tortum. Le véhicule transportait 48 personnes et a dérapé sur une route verglacée. Le président turc a promis une enquête approfondie."
+      },
       {
        "title": "Un accident d'autocar fait 23 morts en Turquie, le président Recep Tayyip Erdogan promet une enquête",
        "media": "franceinfo",
@@ -591,18 +600,8 @@ const EDITION={
        "acc": 2,
        "desc": "Un autocar s’est renversé dans un fossé sur une autoroute dans le nord-est de la Turquie, à quelques heures de route de la Géorgie, faisant 23 morts et 25 blessés, a déclaré jeudi le ministre de l’Intérieur.",
        "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/05938791e1a8ab6f3d14cad57980370686a459c208966e9f2b93465a08514b32.jpg"
-      },
-      {
-       "title": "Au moins 23 morts dans un accident d’autocar en Turquie",
-       "media": "20 Minutes",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFBQdmhhZGZIcEVfaFRNRjFucnR4MkxjaGdvaGJqclpodjhLVDV0bmhaN3UwNnlEbXI1RUJxcGl2Y3d0aldiNEJfTkc1T3c5R2g5NDQxUmNIeXJwNWZGOElOUHU5VTF0a0wxaVk1UHQxRXptSjc1aGxUMWF4RVRpSXRfM1ZfWHVyZ2l3VDJiY3FWY0Z4NnBRLUY2MmRJVUxvVC0yZnJVYi0?oc=5",
-       "at": 1798703220,
-       "site": "20minutes.fr",
-       "acc": 1
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/EmsPm8Fi80UePtfyOHgESPSaAB4/0x0:5008x2817/432x243/filters:format(jpg)/2026/12/31/6b361743cdc41353175494.jpg",
-     "credit": "franceinfo",
      "neuf": [
       [
        1798713348,
@@ -613,7 +612,9 @@ const EDITION={
        "Le président Erdogan promet une enquête sur l'accident survenu tôt jeudi"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://www.franceinfo.fr/pictures/EmsPm8Fi80UePtfyOHgESPSaAB4/0x0:5008x2817/432x243/filters:format(jpg)/2026/12/31/6b361743cdc41353175494.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Crans-Montana",
@@ -687,8 +688,6 @@ const EDITION={
        "desc": "L'incendie du bar Le Constellation, à Crans-Montana, s'est déclaré aux premières heures du 1er janvier 2026, alors que des dizaines de fêtards, principalement des adolescents et de jeunes adultes, célébraient le Nouvel An."
       }
      ],
-     "img": "https://s.france24.com/media/display/4399c92a-0504-11f2-a793-c96e65c7c051/w:1024/p:16x9/FR-20261231-100805-101111-CS.jpg",
-     "credit": "France 24",
      "neuf": [
       [
        1798608971,
@@ -708,7 +707,9 @@ const EDITION={
        1798648595,
        "Un an après l'incendie de Crans-Montana, l'indemnisation des victimes reste incertaine"
       ]
-     ]
+     ],
+     "img": "https://s.france24.com/media/display/4399c92a-0504-11f2-a793-c96e65c7c051/w:1024/p:16x9/FR-20261231-100805-101111-CS.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Voitures chinoises",
@@ -775,8 +776,6 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9hqAYW9rsz5Ks-nSylcMiE2Ro18=/0x106:2048x1258/800x0/images/Donald-Trump-et-Xi-Jinping-a-Pekin-le-14-mai-2026-2285832.jpg",
-     "credit": "BFM",
      "neuf": [
       [
        1798713348,
@@ -787,7 +786,9 @@ const EDITION={
        "Pékin dénonce la loi que Donald Trump vient de signer"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9hqAYW9rsz5Ks-nSylcMiE2Ro18=/0x106:2048x1258/800x0/images/Donald-Trump-et-Xi-Jinping-a-Pekin-le-14-mai-2026-2285832.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Guerre à Gaza",
@@ -860,8 +861,6 @@ const EDITION={
        "desc": "Plus de 1 800 Palestiniens ont été tués depuis le cessez-le-feu négocié en 2025, a affirmé lundi 28 décembre l’instance placée sous le contrôle du Hamas. Un nombre indéterminé de corps restent ensevelis sous les décombres."
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/26/720/0/8640/4320/644/322/60/0/069a564_ftp-1-lrdhthi34tvq-adf70fd8491d431491fcc8333c1ffdb5-1-8379f78d98514ec49c9336affb2b99a1.jpg",
-     "credit": "Le Monde",
      "neuf": [
       [
        1798526575,
@@ -885,7 +884,9 @@ const EDITION={
        1798648595,
        "Le bilan de la guerre dépasse 75 000 morts, selon le ministère de la Santé de Gaza"
       ]
-     ]
+     ],
+     "img": "https://img.lemde.fr/2026/12/26/720/0/8640/4320/644/322/60/0/069a564_ftp-1-lrdhthi34tvq-adf70fd8491d431491fcc8333c1ffdb5-1-8379f78d98514ec49c9336affb2b99a1.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Tempêtes en Californie",
@@ -900,6 +901,16 @@ const EDITION={
      "fresh": 0,
      "reach": 16,
      "arts": [
+      {
+       "title": "Pluies, neige, tempêtes... En Californie, les intempéries perturbent le Nouvel An",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/video/pluies-neige-tempetes-en-californie-les-intemperies-perturbent-le-nouvel-an_381220.html",
+       "at": 1798713434,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Plusieurs villes ont reporté ou annulé les festivités de fin d’année en raison d’importantes pluies ayant causé des inondations.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/31/0/0/1920/1080/0/0/60/0/c8d7918_upload-1-hqyznxu67h1k-cap-ecran.png"
+      },
       {
        "title": "La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
        "media": "Le Monde",
@@ -948,20 +959,8 @@ const EDITION={
        "acc": 2,
        "desc": "D’importantes chutes de neige et des pluies torrentielles sont à prévoir dans tout l’État, faisant craindre des inondations et des glissements de terrain.",
        "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/51fe81f0febde2cc8ba494260cd33d665a7cebb150490d6524cbe1d801032b2e.JPG"
-      },
-      {
-       "title": "La Californie retient son souffle et s’attend à essuyer de violentes tempêtes",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/etats-unis/la-californie-retient-son-souffle-et-sattend-a-essuyer-de-violentes-tempetes-b22c60a6-03f0-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798600682,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Une violente dépression s’apprête à toucher la Californie au cours des quatre prochains jours et devrait entraîner d’importantes inondations sur une grande partie de la côte, ainsi de conséquentes chutes de neige dans la Sierra…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTk1N2U0NjhkM2FjNzM0ZWM3ZmMzMzYxODM1ZGNiOTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e2a77dea5bb234b8fc5c4725553acd15d8d2e26ecd71380ae3cc4d10de7c7d28"
       }
      ],
-     "img": "https://img.lemde.fr/2026/12/30/684/0/6192/3096/644/322/60/0/9d6b86b_ftp-1-v2t6n62o0j19-a1b51c2d3e7047d98cb528d21cce7b21-2-1db195d9e66044f7809476fc72487a2b.jpg",
-     "credit": "Le Monde",
      "neuf": [
       [
        1798608971,
@@ -981,7 +980,9 @@ const EDITION={
        1798648595,
        "De violentes tempêtes frappent la Californie, San Francisco sous les eaux"
       ]
-     ]
+     ],
+     "img": "https://focus.huffingtonpost.fr/2026/12/31/0/0/1920/1080/0/0/60/0/c8d7918_upload-1-hqyznxu67h1k-cap-ecran.png",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Niger",
@@ -1042,15 +1043,15 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0889464927h.jpg?w=1200",
-     "credit": "L'Humanité",
      "neuf": [
       [
        1798695456,
        "Sommés de quitter le Niger, des dizaines de milliers d'Arabes mahamid prennent la fuite"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0889464927h.jpg?w=1200",
+     "credit": "L'Humanité"
     },
     {
      "label": "Route migratoire",
@@ -1125,8 +1126,6 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/3000x2002_crop/2026/12/30/b9fa55591ae58734d1206b7423686cdc769fd7946637a101a46c538041177831.jpg"
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/gMcJMcPdBlJysEsoqviE4QxlEhs/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/31/6b35f3ea109a0580682881.jpg",
-     "credit": "franceinfo",
      "neuf": [
       [
        1798588938,
@@ -1142,7 +1141,9 @@ const EDITION={
        1798648595,
        "Plus de 5 700 migrants sont morts en 2026 en tentant de rejoindre l'Espagne"
       ]
-     ]
+     ],
+     "img": "https://www.franceinfo.fr/pictures/gMcJMcPdBlJysEsoqviE4QxlEhs/0x208:4000x2458/432x243/filters:format(jpg)/2026/12/31/6b35f3ea109a0580682881.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Turquie",
@@ -1214,8 +1215,6 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://s.rfi.fr/media/display/8b3dc6a8-0466-11f2-a292-b345180e84f4/w:1024/p:16x9/AFP-20151126-DV2188546-v2-MidRes.jpg",
-     "credit": "RFI",
      "neuf": [
       [
        1798626978,
@@ -1231,7 +1230,9 @@ const EDITION={
        1798648595,
        "La Turquie se sépare de ses missiles russes S-400, source de discorde avec Washington"
       ]
-     ]
+     ],
+     "img": "https://s.rfi.fr/media/display/8b3dc6a8-0466-11f2-a292-b345180e84f4/w:1024/p:16x9/AFP-20151126-DV2188546-v2-MidRes.jpg",
+     "credit": "RFI"
     },
     {
      "label": "Somalie",
@@ -1302,15 +1303,15 @@ const EDITION={
        "img": "https://s.rfi.fr/media/display/f3bbaaf0-0304-11f2-88f3-b345180e84f4/w:1024/p:16x9/2026-12-28T163650Z-1912708253-RC24HPAWIFBI-RTRMADP-3-USA-TRUMP.jpg"
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/1470x1016_crop/2026/12/31/3c535bcb5495d396eb8bd8e4b71aadb954551f0c523cb5677217b08c30cbbf12.jpg",
-     "credit": "Le Figaro",
      "neuf": [
       [
        1798695456,
        "Donald Trump interdit les transferts d'argent des États-Unis vers la Somalie"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://i.f1g.fr/media/cms/1470x1016_crop/2026/12/31/3c535bcb5495d396eb8bd8e4b71aadb954551f0c523cb5677217b08c30cbbf12.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Immeuble de Leverkusen",
@@ -1384,8 +1385,6 @@ const EDITION={
        "img": "https://img.lemde.fr/2026/12/28/1128/0/8256/4128/644/322/60/0/1cbd7c7_ftp-1-bcifjmja8cdg-afp-e3hp498.jpg"
       }
      ],
-     "img": "https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg",
-     "credit": "France 24",
      "neuf": [
       [
        1798626978,
@@ -1401,7 +1400,9 @@ const EDITION={
        1798648595,
        "Allemagne : huit morts dans l'effondrement d'un immeuble, un habitant soupçonné"
       ]
-     ]
+     ],
+     "img": "https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1024/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg",
+     "credit": "France 24"
     }
    ]
   },
@@ -1422,14 +1423,34 @@ const EDITION={
      "reach": 46,
      "arts": [
       {
-       "title": "Tempête Éric : une grande partie du pays en vigilance orange vendredi, toute l’Île-de-France concernée",
+       "title": "Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231",
-       "at": 1798712148,
+       "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
+       "at": 1798714023,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "Le pays entre dans une séquence de fortes intempéries avec le passage de la tempête Éric vendredi 1er janvier, de 06 h du matin au Nord-Ouest à la mi-journée en Île-de-France et en cours d’après-midi dans l’Est.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/4a8f2bc828433ce79dade51a1cc627c59e17fc1c63b3f1532e823102afc9582b.JPG"
+       "desc": "Dans plusieurs régions, la SNCF a choisi d’interrompre totalement la circulation des trains ce vendredi, tandis que d’importantes perturbations sont attendues sur le reste du réseau ferroviaire. Le ministre des Transports appelle…",
+       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/213e90cd6f77ab404ca7c6947211250db1da3cb80fb16b5858b89e8e33b34862.jpg"
+      },
+      {
+       "title": "Pluies, neige, tempêtes... En Californie, les intempéries perturbent le Nouvel An",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/video/pluies-neige-tempetes-en-californie-les-intemperies-perturbent-le-nouvel-an_381220.html",
+       "at": 1798713434,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Plusieurs villes ont reporté ou annulé les festivités de fin d’année en raison d’importantes pluies ayant causé des inondations.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/31/0/0/1920/1080/0/0/60/0/c8d7918_upload-1-hqyznxu67h1k-cap-ecran.png"
+      },
+      {
+       "title": "Une partie de la France passera le réveillon et la nouvelle année sous les rafales de la tempête Éric",
+       "media": "L'Humanité",
+       "url": "https://www.humanite.fr/environnement/intemperies/une-partie-de-la-france-passera-le-reveillon-et-la-nouvelle-annee-sous-les-rafales-de-la-tempete-eric",
+       "at": 1798712460,
+       "site": "humanite.fr",
+       "acc": 2,
+       "desc": "Le réveillon et le premier jour de l’an seront perturbés par l’arrivée et le passage sur une partie de l’Hexagone de la tempête Eric. Le 1er janvier, 56 départements sont placés en vigilance orange pour vent et pluie-inondation.",
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/tempete-Eric.jpg?w=1200"
       },
       {
        "title": "Tempête Eric : trajets annulés, retards, galères de correspondances… Votre voyage en train est-il perturbé ? Racontez-nous",
@@ -1452,16 +1473,6 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Knc2dwbnQA9LmcfClwIeYul0PwQ=/0x0:1280x720/800x0/images/Tempete-Eric-Aucun-train-ne-circulera-sur-le-reseau-ferre-normand-sur-la-journee-du-1er-janvier-annonce-la-SNCF-2409100.jpg"
       },
       {
-       "title": "Tempête Éric : 56 départements placés en vigilance orange pour le premier jour de l’année 2027",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/tempete-eric-une-vigilance-orange-prevue-dans-six-departements-pour-le-premier-jour-de-l-annee-2027_380987.html",
-       "at": 1798710293,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "L’importante perturbation attendue dans l’Hexagone le 1er janvier conduit Météo-France à déclencher une vigilance « vent » dans une cinquantaine de départements.",
-       "img": "https://focus.huffingtonpost.fr/2025/04/10/616/296/5176/2912/0/0/60/0/8257f2a_sirius-fs-upload-1-tgrplz5ljcbs-1744302218907-000-13z0ao.jpg"
-      },
-      {
        "title": "Tempête Eric : 56 départements désormais concernés par la vigilance orange pour \"vent\" ou \"pluie-inondation\" vendredi",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-[lestitres]",
@@ -1470,20 +1481,8 @@ const EDITION={
        "acc": 1,
        "desc": "Les premières rafales tempétueuses sont attendues au lever du jour sur l'ouest du pays, avec des pointes de 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes et normandes, accompagnées de fortes vagues.",
        "img": "https://www.franceinfo.fr/pictures/yVDTKkdlGLgnK7H0SHiyfvdCEro/0x491:4724x3149/432x243/filters:format(jpg)/2026/12/31/6b35f350cbce2677669990.jpg"
-      },
-      {
-       "title": "Tempête Éric : 56 départements en vigilance orange vendredi",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/planete/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-20261231",
-       "at": 1798709742,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "La tempête Éric s’approche des côtes françaises. Météo France a annoncé jeudi 31 janvier une vigilance orange pour 56 départements dès vendredi",
-       "img": "https://i.la-croix.com/x/2026/12/31/2625254-passage-de-la-tempete-austen-sur-la-france-en-octo.jpg"
       }
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/4a8f2bc828433ce79dade51a1cc627c59e17fc1c63b3f1532e823102afc9582b.JPG",
-     "credit": "Le Figaro",
      "neuf": [
       [
        1798588938,
@@ -1519,7 +1518,9 @@ const EDITION={
        1798648595,
        "Tempête Éric : rafales jusqu'à 130 km/h et trains supprimés le 1er janvier"
       ]
-     ]
+     ],
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/213e90cd6f77ab404ca7c6947211250db1da3cb80fb16b5858b89e8e33b34862.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Budget 2027",
@@ -1595,8 +1596,6 @@ const EDITION={
        "img": "https://www.franceinfo.fr/pictures/saT2rTdBdKBFG47ofVKUcfb9360/0x204:3981x2444/432x243/filters:format(jpg)/2026/12/30/6b354af85563f263354183.jpg"
       }
      ],
-     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-10.57.00.jpeg?w=1200",
-     "credit": "L'Humanité",
      "neuf": [
       [
        1798695456,
@@ -1607,7 +1606,9 @@ const EDITION={
        "Les deux budgets sont parus ce jeudi au Journal officiel"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-10.57.00.jpeg?w=1200",
+     "credit": "L'Humanité"
     },
     {
      "label": "Vœux du président",
@@ -1621,6 +1622,16 @@ const EDITION={
      "fresh": 0,
      "reach": 52,
      "arts": [
+      {
+       "title": "Derniers vœux présidentiels : en 2016, François Hollande face à une « période où tout peut basculer »",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/politique/derniers-voux-presidentiels-en-2016-francois-hollande-face-a-une-periode-ou-tout-peut-basculer-20261231",
+       "at": 1798713567,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "La Croix revient sur les derniers vœux des présidents de la République en fin de mandat, alors qu’Emmanuel Macron prononcera sa dernière allocution du Nouvel An jeudi 31 décembre 2026. Aujourd’hui, le discours de François…",
+       "img": "https://i.la-croix.com/x/2026/12/31/2624788-le-31-decembre-2016-francois-hollande-prononcait-s.jpg"
+      },
       {
        "title": "Présidentielle, \"grands défis français à venir\"... À quoi s'attendre pour les derniers vœux du Nouvel An d'Emmanuel Macron?",
        "media": "BFM",
@@ -1670,20 +1681,8 @@ const EDITION={
        "acc": 1,
        "desc": "Alors qu’Emmanuel Macron s’apprête à clôturer ses deux mandants, les vœux du président auront forcément cette année un goût particulier.",
        "img": "https://focus.huffingtonpost.fr/2026/12/22/0/0/1920/1080/0/0/60/0/0a07725_upload-1-twf1tgca65z7-voeux-presi-00-04-39-08-still002.jpg"
-      },
-      {
-       "title": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
-       "at": 1798693218,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Le chef de l’Etat adressera, jeudi 31 décembre, un dernier message à la nation. Un rendez-vous délicat pour un président de la République sortant, qui n’exclut pas de se porter candidat à un troisième mandat dans cinq ans.",
-       "img": "https://img.lemde.fr/2026/10/19/386/0/5000/2500/644/322/60/0/862822a_upload-1-2xbupen442dr-2026-10-18-paris-pol-lemonde-17oct-jour-apres-128.JPG"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dbXtMLerqjLRIEJrGqKtnKTc98w=/0x0:1600x900/800x0/images/Neuf-images-des-voeux-aux-Francais-d-Emmanuel-Macron-de-2017-a-2025-2409078.jpg",
-     "credit": "BFM",
      "neuf": [
       [
        1798695456,
@@ -1694,7 +1693,9 @@ const EDITION={
        "Un proche annonce un discours tourné vers les « grands défis » des années à venir"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://i.la-croix.com/x/2026/12/31/2624788-le-31-decembre-2016-francois-hollande-prononcait-s.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Piratage de l'Assemblée",
@@ -1712,7 +1713,7 @@ const EDITION={
        "title": "Le site de traitement des permis de conduire temporairement suspendu après une suspicion de cyberattaque",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html#xtor=RSS-3-[lestitres]",
-       "at": 1798711239,
+       "at": 1798713492,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "A ce stade, aucune exfiltration de données n'a été découverte, a assuré Laurent Nuñez jeudi. Le site était de nouveau accessible en fin de matinée.",
@@ -1768,8 +1769,6 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/37dfmRBT_yQVbegrpX4S2PfEQDo=/0x28:2048x1180/800x0/images/France-Veranne-20-avril-2026-Une-cyberattaque-a-ete-lancee-ce-lundi-20-avril-2026-a-l-Agence-nationale-des-documents-securises-l-ANTS-2273909.jpg"
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/gzqSVZJCeixtOVCqCeuYa_AkkFg/0x0:1600x900/432x243/filters:format(jpg)/2026/12/31/6b3615ac4a90a328202852.jpg",
-     "credit": "franceinfo",
      "neuf": [
       [
        1798626978,
@@ -1793,7 +1792,9 @@ const EDITION={
        1798648595,
        "Piratage de l'Assemblée nationale : une enquête ouverte, Lecornu annonce des coupures"
       ]
-     ]
+     ],
+     "img": "https://www.franceinfo.fr/pictures/gzqSVZJCeixtOVCqCeuYa_AkkFg/0x0:1600x900/432x243/filters:format(jpg)/2026/12/31/6b3615ac4a90a328202852.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Grève du Samu",
@@ -1808,13 +1809,13 @@ const EDITION={
      "reach": 12,
      "arts": [
       {
-       "title": "Le syndicat Samu-Urgences de France appelle les urgentistes à la grève à partir du 4 janvier pour obtenir plus de moyens",
+       "title": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-[lestitres]",
-       "at": 1798712440,
+       "at": 1798713859,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Pas moins de \"633 patients ont dormi sur un brancard dans 45 services d'urgence\" sur le territoire, dans la nuit du 21 au 22 décembre, une situation qui n'est ni \"acceptable\" ni \"une fatalité\", affirme le syndicat dans un…",
+       "desc": "Dans un communiqué, le syndicat d'urgentistes dénonce une \"crise de trop\" et \"l'absence de réponses\" du gouvernement. Il estimé que \"la qualité, la sécurité comme la continuité des soins sont directement menacées\".",
        "img": "https://www.franceinfo.fr/pictures/bul3-LRcxqOLtN4quk_dG0dC3qM/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/31/6b362c6733f45102567662.jpg"
       },
       {
@@ -1865,8 +1866,6 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/bul3-LRcxqOLtN4quk_dG0dC3qM/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/31/6b362c6733f45102567662.jpg",
-     "credit": "franceinfo",
      "neuf": [
       [
        1798713348,
@@ -1877,7 +1876,9 @@ const EDITION={
        "Le syndicat lance jeudi un appel à la grève nationale « sans limitation de durée »"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://www.franceinfo.fr/pictures/bul3-LRcxqOLtN4quk_dG0dC3qM/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/31/6b362c6733f45102567662.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Sécurité du réveillon",
@@ -1891,14 +1892,24 @@ const EDITION={
      "reach": 26,
      "arts": [
       {
-       "title": "Nouvel An 2027 : 93 000 policiers et gendarmes mobilisés en France",
+       "title": "Saint-Sylvestre : 93 000 policiers et gendarmes mobilisés, annonce Nuñez",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/societe/saint-sylvestre-93-000-policiers-et-gendarmes-mobilises-annonce-nunez-20261231",
+       "at": 1798714087,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Pour le réveillon de la Saint-Sylvestre, jeudi 31 décembre, le ministre de l’intérieur Laurent Nuñez a annoncé un dispositif sécuritaire « très renforcé » : 93 000 policiers et gendarmes mobilisés, surpassant les effectifs de…",
+       "img": "https://i.la-croix.com/x/2026/12/31/2625387-pour-le-reveillon-de-la-saint-sylvestre-jeudi-31-d.jpg"
+      },
+      {
+       "title": "Nouvel An 2027 : 93 000 policiers et gendarmes seront mobilisés en France, annonce Laurent Nunez",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/france/nouvel-an-2027-93-000-policiers-et-gendarmes-mobilises-en-france_8351159.html#xtor=RSS-3-%5Bfrance%5D",
-       "at": 1798711714,
+       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-[lestitres]",
+       "at": 1798713390,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Quelque 93 000 policiers et gendarmes seront mobilisés en France pour la Saint-Sylvestre, a annoncé le ministre de l’Intérieur, Laurent Nunez, jeudi 31 décembre, sur BFMTV.",
-       "img": "https://www.franceinfo.fr/pictures/d5xc_JEttNSjeLxnGU7MwVGOX8Q/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b36294d39799099932507.jpg"
+       "desc": "L'année dernière, quelque 90 000 membres des forces de l'ordre avaient été sollicités. Le ministre de l'Intérieur a promis qu'il n'y aurait \"pas de tolérance\".",
+       "img": "https://www.franceinfo.fr/pictures/ukAB2KO_H-h1Wy90ZRrAHj9e3k8/0x32:5960x3384/432x243/filters:format(jpg)/2026/12/31/6b3609c7c8374393507006.jpg"
       },
       {
        "title": "Réveillon du Nouvel an : 93.000 forces de sécurité intérieure mobilisées en France ce jeudi soir, annonce Laurent Nunez",
@@ -1938,20 +1949,8 @@ const EDITION={
        "acc": 2,
        "desc": "Le ministre de l’intérieur a mis en garde, sur BFM-TV, les éventuels fauteurs de troubles : « Le dispositif policier est très opérationnel et sera très réactif. »",
        "img": "https://img.lemde.fr/2026/12/31/326/0/5844/2922/644/322/60/0/c627549_upload-1-1v49xa4iloon-afp-20251231-89d93hr-v1-highres-francepolicesecuritynewyear2026.jpg"
-      },
-      {
-       "title": "Nouvel An 2027 : 93 000 policiers et gendarmes mobilisés en France ce soir, Laurent Nunez promet une \"tolérance zéro\" face aux débordements",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/nouvel-an-2027-93-000-policiers-et-gendarmes-mobilises-en-france-ce-soir-laurent-nunez-promet-une-tolerance-zero-face-aux-debordements-13726139.php",
-       "at": 1798704606,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Un important dispositif de sécurité va être déployé ce jeudi 31 décembre à l'occasion du réveillon du Nouvel An, avec 3 000 policiers et gendarmes supplémentaires par rapport à l'an dernier.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b360ce4a43b49cea0005204/standard/image.jpg?v=1"
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/d5xc_JEttNSjeLxnGU7MwVGOX8Q/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b36294d39799099932507.jpg",
-     "credit": "franceinfo",
      "neuf": [
       [
        1798713348,
@@ -1962,7 +1961,9 @@ const EDITION={
        "Laurent Nuñez annonce un dispositif supérieur à celui de l'an dernier"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://i.la-croix.com/x/2026/12/31/2625387-pour-le-reveillon-de-la-saint-sylvestre-jeudi-31-d.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "1er janvier 2027",
@@ -2035,8 +2036,6 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b36097d0066ca763e0faa4e/standard/image.jpg?v=1",
-     "credit": "La Dépêche",
      "neuf": [
       [
        1798526575,
@@ -2072,7 +2071,9 @@ const EDITION={
        1798648595,
        "Tabac, gaz, assurances, retraites : ce qui change au 1er janvier"
       ]
-     ]
+     ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b36097d0066ca763e0faa4e/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Sabrina Roubache",
@@ -2146,8 +2147,6 @@ const EDITION={
        "img": "https://i.la-croix.com/x/2026/12/31/2625259-sabrina-roubache-ministre-deleguee-a-l-enseignemen.jpg"
       }
      ],
-     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_E3P66G3.jpg?w=1200",
-     "credit": "L'Humanité",
      "neuf": [
       [
        1798695456,
@@ -2158,7 +2157,9 @@ const EDITION={
        "L'ex-ministre affirme avoir terminé « absolument toute » sa feuille de route"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_E3P66G3.jpg?w=1200",
+     "credit": "L'Humanité"
     },
     {
      "label": "Présidentielle 2027",
@@ -2231,8 +2232,6 @@ const EDITION={
        "img": "https://s.rfi.fr/media/display/71acb380-04a1-11f2-b3f7-59ec80bf33d0/w:1024/p:16x9/AP26362740592811.jpg"
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/cg8Ey-lr91kgrTx-5stl32eVoAs/0x0:1280x720/432x243/filters:format(jpg)/2026/12/31/6b361af09efad932748040.jpg",
-     "credit": "franceinfo",
      "neuf": [
       [
        1798588938,
@@ -2268,7 +2267,9 @@ const EDITION={
        1798648595,
        "Emmanuel Macron prononcera jeudi ses derniers vœux, les candidats cherchent leurs parrainages"
       ]
-     ]
+     ],
+     "img": "https://www.franceinfo.fr/pictures/cg8Ey-lr91kgrTx-5stl32eVoAs/0x0:1280x720/432x243/filters:format(jpg)/2026/12/31/6b361af09efad932748040.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Cancer du pancréas",
@@ -2343,8 +2344,6 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hVAeeYZZTP_jiC88xh6u0HIaclg=/0x106:2048x1258/800x0/images/HAS-2234303.jpg"
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/xDVaPnsmm0ZjLjktvTp8DgRGasI/0x0:886x499/432x243/filters:format(jpg)/2026/12/30/6b35594656eb7316753297.png",
-     "credit": "franceinfo",
      "neuf": [
       [
        1798648595,
@@ -2356,7 +2355,9 @@ const EDITION={
        1798648595,
        "Cancer du pancréas : feu vert au remboursement du Rasonque, un traitement très attendu"
       ]
-     ]
+     ],
+     "img": "https://www.franceinfo.fr/pictures/xDVaPnsmm0ZjLjktvTp8DgRGasI/0x0:886x499/432x243/filters:format(jpg)/2026/12/30/6b35594656eb7316753297.png",
+     "credit": "franceinfo"
     },
     {
      "label": "Virus de l'hiver",
@@ -2425,8 +2426,6 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/dN1-bv0Y4paRRrKDlFWrgvgmhzI/0x228:4450x2732/432x243/filters:format(jpg)/2026/12/30/6b3542063ab54082119888.jpg",
-     "credit": "franceinfo",
      "neuf": [
       [
        1798526575,
@@ -2458,7 +2457,9 @@ const EDITION={
        1798648595,
        "La grippe ralentit, mais les hôpitaux redoutent une reprise à la rentrée"
       ]
-     ]
+     ],
+     "img": "https://www.franceinfo.fr/pictures/dN1-bv0Y4paRRrKDlFWrgvgmhzI/0x228:4450x2732/432x243/filters:format(jpg)/2026/12/30/6b3542063ab54082119888.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Justice",
@@ -2532,8 +2533,6 @@ const EDITION={
        "img": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg"
       }
      ],
-     "img": "https://focus.huffingtonpost.fr/2026/06/11/65/0/5134/2887/0/0/60/0/d34268d_upload-1-t7zrj2npaxjg-afp-20260610-b6kq74v-v1-highres-francepoliticsgovernmentcabinet.jpg",
-     "credit": "Le HuffPost",
      "neuf": [
       [
        1798526575,
@@ -2557,7 +2556,9 @@ const EDITION={
        1798648595,
        "Mandat d'arrêt contre Mouez Kattoursi, narcotrafiquant libéré par erreur et disparu"
       ]
-     ]
+     ],
+     "img": "https://focus.huffingtonpost.fr/2026/06/11/65/0/5134/2887/0/0/60/0/d34268d_upload-1-t7zrj2npaxjg-afp-20260610-b6kq74v-v1-highres-francepoliticsgovernmentcabinet.jpg",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Essais nucléaires",
@@ -2629,15 +2630,15 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://i.la-croix.com/x/2026/12/31/2625256-le-conseil-constitutionnel-a-valide-mercredi-30-de.jpg",
-     "credit": "La Croix",
      "neuf": [
       [
        1798695456,
        "Essais nucléaires : la loi pour mieux indemniser les victimes est validée"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://i.la-croix.com/x/2026/12/31/2625256-le-conseil-constitutionnel-a-valide-mercredi-30-de.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Usine Huawei",
@@ -2708,8 +2709,6 @@ const EDITION={
        "img": "https://img.lemde.fr/2026/12/29/0/0/8064/4032/644/322/60/0/786812f_upload-1-xj0croc2oxtb-afp-20251209-87jr7cq-v2-highres-reportagesurunentrepotdehuaweiabandonne.jpg"
       }
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7E_suW14XhoCaePv9JyW_03jPqY=/4x3:1252x705/800x0/images/-476294.jpg",
-     "credit": "BFM",
      "neuf": [
       [
        1798713348,
@@ -2720,7 +2719,9 @@ const EDITION={
        "L'usine bâtie près de Strasbourg cherche un acheteur, sans avoir servi"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7E_suW14XhoCaePv9JyW_03jPqY=/4x3:1252x705/800x0/images/-476294.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Kering",
@@ -2792,8 +2793,6 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/08c8dee50c55cafef447613ee15c8c722e7e1ee1b304380f1c0bcd9043864aba.JPG"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3629827319fc66bb060472/standard/image.jpg?v=1",
-     "credit": "La Dépêche",
      "neuf": [
       [
        1798648595,
@@ -2809,7 +2808,9 @@ const EDITION={
        1798648595,
        "Le patron de Kering s'excuse après avoir comparé ses clients à des « vaches » à lait"
       ]
-     ]
+     ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3629827319fc66bb060472/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     }
    ]
   },
@@ -2839,8 +2840,6 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b361498612a44687a09c410/standard/image.jpg?v=1"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b361498612a44687a09c410/standard/image.jpg?v=1",
-     "credit": "La Dépêche",
      "neuf": [
       [
        1798713348,
@@ -2851,7 +2850,9 @@ const EDITION={
        "Une nouvelle fusillade a éclaté dans la nuit de mercredi à jeudi"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b361498612a44687a09c410/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Empalot",
@@ -2896,8 +2897,6 @@ const EDITION={
        "desc": "Nouvelle fusillade à Empalot, la troisième en quatre jours. Ce dimanche 27 décembre 2026, ce midi, deux personnes ont été blessées par des tireurs à scooter près de la place Aline-Viadieu, à Toulouse. Un jeune lié au narcotrafic…"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34e15eb2244292150dbcd4/standard/image.jpg?v=1",
-     "credit": "La Dépêche",
      "neuf": [
       [
        1798526575,
@@ -2921,7 +2920,9 @@ const EDITION={
        1798648595,
        "Après les fusillades, la présence policière va être renforcée à Empalot"
       ]
-     ]
+     ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34e15eb2244292150dbcd4/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Tirs mortels à Valence",
@@ -2993,8 +2994,6 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://www.franceinfo.fr/pictures/xxkkMuhXAhZgRS_suVrjRXsBEoc/0x270:5184x3186/432x243/filters:format(jpg)/2026/12/30/6b355015f2643881037930.jpg",
-     "credit": "franceinfo",
      "neuf": [
       [
        1798713348,
@@ -3005,7 +3004,9 @@ const EDITION={
        "Les trois suspects, originaires de Toulouse, sont en détention provisoire"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://www.franceinfo.fr/pictures/xxkkMuhXAhZgRS_suVrjRXsBEoc/0x270:5184x3186/432x243/filters:format(jpg)/2026/12/30/6b355015f2643881037930.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Nouvel An",
@@ -3070,8 +3071,6 @@ const EDITION={
        "acc": 1
       }
      ],
-     "img": "https://static.actu.fr/uploads/2026/12/pxl-20220217-0952341332-1024x557.jpg",
-     "credit": "Actu.fr",
      "neuf": [
       [
        1798526575,
@@ -3107,7 +3106,9 @@ const EDITION={
        1798648595,
        "Métro toute la nuit, vent et horaires modifiés : le Nouvel An à Toulouse"
       ]
-     ]
+     ],
+     "img": "https://static.actu.fr/uploads/2026/12/pxl-20220217-0952341332-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Samu 31",
@@ -3157,8 +3158,6 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b33960cd55924eae40b13d0/standard/image.jpg?v=1",
-     "credit": "La Dépêche",
      "neuf": [
       [
        1798526575,
@@ -3186,7 +3185,9 @@ const EDITION={
        1798648595,
        "À Toulouse, les urgences vivent leur semaine la plus tendue de l'année"
       ]
-     ]
+     ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b33960cd55924eae40b13d0/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Voie Nord",
@@ -3219,15 +3220,15 @@ const EDITION={
        "acc": 2
       }
      ],
-     "img": "https://static.actu.fr/uploads/2026/12/20241015-163521-960x640-1-1024x557.jpg",
-     "credit": "Actu.fr",
      "neuf": [
       [
        1798695456,
        "Bouchons au nord de Toulouse : le projet de Voie Nord franchit une étape"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://static.actu.fr/uploads/2026/12/20241015-163521-960x640-1-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Cité-jardin Georges-Hyon",
@@ -3251,8 +3252,6 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b2bfe3c00066710f40dbc5b/standard/image.jpg?v=1"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b2bfe3c00066710f40dbc5b/standard/image.jpg?v=1",
-     "credit": "La Dépêche",
      "neuf": [
       [
        1798713348,
@@ -3263,7 +3262,9 @@ const EDITION={
        "La présidente du bailleur affirme aux locataires qu'ils ne seront pas expulsés"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b2bfe3c00066710f40dbc5b/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Protoxyde d'azote",
@@ -3288,8 +3289,6 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b3513edf01047fd2800323e/standard/image.jpg?v=1"
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3513edf01047fd2800323e/standard/image.jpg?v=1",
-     "credit": "La Dépêche",
      "neuf": [
       [
        1798588938,
@@ -3305,7 +3304,9 @@ const EDITION={
        1798608971,
        "367 kilos de protoxyde d'azote saisis à Toulouse, deux jeunes hommes interpellés"
       ]
-     ]
+     ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3513edf01047fd2800323e/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Voitures et navette",
@@ -3338,8 +3339,6 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b33cda60556580318003eda/standard/image.jpg?v=1",
-     "credit": "La Dépêche",
      "neuf": [
       [
        1798608971,
@@ -3351,7 +3350,9 @@ const EDITION={
        1798648595,
        "Fin du stationnement gratuit pour les véhicules électriques à Toulouse dès vendredi"
       ]
-     ]
+     ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b33cda60556580318003eda/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Déviation de Saint-Béat",
@@ -3418,8 +3419,6 @@ const EDITION={
        "acc": 0
       }
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34bc60e9511944620b3880/standard/image.jpg?v=1",
-     "credit": "La Dépêche",
      "neuf": [
       [
        1798713348,
@@ -3430,7 +3429,9 @@ const EDITION={
        "La route a fermé après seulement dix jours de circulation"
       ]
      ],
-     "fil": []
+     "fil": [],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34bc60e9511944620b3880/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Stockage de CO2",
@@ -3471,8 +3472,6 @@ const EDITION={
        "img": "https://static.actu.fr/uploads/2026/12/usine-lafarge-martres-tolosane-1024x557.jpg"
       }
      ],
-     "img": "https://static.actu.fr/uploads/2026/12/usine-lafarge-martres-tolosane-1024x557.jpg",
-     "credit": "Actu.fr",
      "neuf": [
       [
        1798526575,
@@ -3496,7 +3495,9 @@ const EDITION={
        1798648595,
        "Le projet de stockage de CO2 sous le Comminges inquiète des élus"
       ]
-     ]
+     ],
+     "img": "https://static.actu.fr/uploads/2026/12/usine-lafarge-martres-tolosane-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Hôpital Tarbes-Lourdes",
@@ -3519,10 +3520,6 @@ const EDITION={
        "desc": "Après la validation de son financement, le futur hôpital de Tarbes-Lourdes, à Lanne, obtient sa déclaration d’utilité publique et son autorisation environnementale. Un double feu vert préfectoral qui permet de poursuivre la…"
       }
      ],
-     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Place_de_Verdun%2C_Tarbes%2C_Hautes-Pyr%C3%A9n%C3%A9es%2C_France.jpg/960px-Place_de_Verdun%2C_Tarbes%2C_Hautes-Pyr%C3%A9n%C3%A9es%2C_France.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "credit": "Florent Pécassou, CC BY-SA 4.0, Wikimedia Commons",
-     "lien": "https://commons.wikimedia.org/wiki/File:Place_de_Verdun,_Tarbes,_Hautes-Pyr%C3%A9n%C3%A9es,_France.jpg",
-     "illus": 1,
      "neuf": [
       [
        1798648595,
@@ -3534,7 +3531,11 @@ const EDITION={
        1798648595,
        "Le futur hôpital de Tarbes-Lourdes obtient deux autorisations décisives"
       ]
-     ]
+     ],
+     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Place_de_Verdun%2C_Tarbes%2C_Hautes-Pyr%C3%A9n%C3%A9es%2C_France.jpg/960px-Place_de_Verdun%2C_Tarbes%2C_Hautes-Pyr%C3%A9n%C3%A9es%2C_France.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credit": "Florent Pécassou, CC BY-SA 4.0, Wikimedia Commons",
+     "lien": "https://commons.wikimedia.org/wiki/File:Place_de_Verdun,_Tarbes,_Hautes-Pyr%C3%A9n%C3%A9es,_France.jpg",
+     "illus": 1
     }
    ]
   }
