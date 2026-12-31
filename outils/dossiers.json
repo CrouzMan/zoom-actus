@@ -4,7 +4,7 @@
   "titre": "Dix mois après le début de la guerre, Donald Trump étudie de nouvelles frappes sur l'Iran",
   "resume": "Les États-Unis et Israël sont en guerre contre l'Iran **depuis février**. Les principales opérations sont suspendues depuis plusieurs mois, mais la **médiation piétine** et les navires restent visés autour du **détroit d'Ormuz**. Le président américain a réuni ses conseillers mercredi. Téhéran se dit « prêt » à une reprise des combats.",
   "decor": "mer",
-  "maj": 1798740420,
+  "maj": 1798742933,
   "motif": "frappes.*\\biran|\\biran.*frappes|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran)|(trump|guerre|médiation).*\\biran\\b",
   "requete": "Iran États-Unis Trump frappes OR Ormuz OR négociations",
   "faits": [
@@ -27,6 +27,10 @@
    [
     "2026-12-30",
     "Donald Trump réunit ses conseillers en Floride pour examiner de nouvelles frappes"
+   ],
+   [
+    "2026-12-30",
+    "La télévision d'État iranienne accuse Israël d'avoir tué un scientifique dans un attentat à la voiture piégée à Téhéran"
    ],
    [
     "2026-12-31",
@@ -100,6 +104,134 @@
     "nom": "Téhéran",
     "texte": "Le ministre Abbas Araghchi dit son pays « prêt » et promet de riposter à « toute nouvelle agression ».",
     "source": "D'après France 24 et franceinfo"
+   }
+  ]
+ },
+ "Frappes sur Cuba": {
+  "onglet": "I",
+  "titre": "Après les frappes américaines sur La Havane, Cuba redoute une nouvelle attaque",
+  "resume": "Les États-Unis ont bombardé le **port de La Havane** dans la nuit du 27 au 28 décembre, leur première attaque directe contre Cuba **depuis 1961**. Donald Trump dit avoir visé des sites de drones menaçants, ce que conteste La Havane. Il assure que des **discussions** sont en cours. Le président cubain, Miguel Díaz-Canel, exclut de céder.",
+  "decor": "ville",
+  "maj": 1798742933,
+  "motif": "\\bcuba|cubain|la havane|díaz-canel|diaz-canel",
+  "requete": "frappes américaines Cuba La Havane",
+  "chiffres": [
+   {
+    "valeur": "32 bombes",
+    "texte": "guidées larguées sur le port de La Havane, selon Donald Trump",
+    "source": "Mediaterranee"
+   },
+   {
+    "valeur": "1 blessé",
+    "texte": "dans les frappes, selon le président cubain, sans bilan indépendant",
+    "source": "Mediaterranee"
+   },
+   {
+    "valeur": "1961",
+    "texte": "la précédente attaque américaine directe, à la baie des Cochons",
+    "source": "France 24"
+   },
+   {
+    "valeur": "57 heures",
+    "texte": "passées en cellule par l'opposant Manuel Cuesta",
+    "source": "BFM"
+   }
+  ],
+  "faits": [
+   [
+    "2026-03-13",
+    "La Havane et Washington confirment mener des discussions à haut niveau"
+   ],
+   [
+    "2026-12-28",
+    "Des F-35 américains bombardent un chantier naval et des sites militaires du port de La Havane"
+   ],
+   [
+    "2026-12-29",
+    "Au Conseil de sécurité de l'ONU, presque tous les pays condamnent l'attaque, sans mesure concrète"
+   ],
+   [
+    "2026-12-29",
+    "Donald Trump vante des discussions « extrêmement bonnes » avec des responsables cubains"
+   ],
+   [
+    "2026-12-30",
+    "Le pape Léon XIV appelle les deux pays à un « dialogue constructif »"
+   ],
+   [
+    "2026-12-30",
+    "Miguel Díaz-Canel refuse de « s'agenouiller devant l'empire »"
+   ],
+   [
+    "2026-12-30",
+    "L'opposant Manuel Cuesta sort de cellule, assigné à résidence"
+   ],
+   [
+    "2026-12-30",
+    "CNN révèle que la CIA jugeait les drones cubains incapables d'atteindre les États-Unis"
+   ],
+   [
+    "2026-12-31",
+    "L'ambassade américaine suggère à ses ressortissants d'envisager de quitter l'île"
+   ]
+  ],
+  "comprendre": [
+   {
+    "question": "Pourquoi Washington a-t-il frappé ?",
+    "texte": "L'administration Trump invoque des drones et des missiles menaçant son territoire. Mais une évaluation de la CIA, citée par CNN, juge ces drones incapables de l'atteindre. La presse évoque aussi des intérêts économiques, comme le nickel, le cobalt et le tourisme.",
+    "source": "D'après Le Figaro et franceinfo"
+   },
+   {
+    "question": "Qui décide vraiment à Cuba ?",
+    "texte": "Miguel Díaz-Canel préside depuis 2018, mais son prédécesseur Raul Castro continue de prendre les décisions stratégiques, selon RFI. La presse américaine fait état d'échanges entre le chef de la diplomatie Marco Rubio et le petit-fils de Raul Castro.",
+    "source": "D'après RFI et BFM"
+   },
+   {
+    "question": "Quelle est la situation des habitants ?",
+    "texte": "L'île était déjà en crise avant l'attaque. Le blocus pétrolier américain ralentit l'économie, et la nourriture comme l'eau viennent à manquer. Les touristes ont déserté Cuba depuis plusieurs années.",
+    "source": "D'après BFM"
+   }
+  ],
+  "positions": [
+   {
+    "nom": "Donald Trump",
+    "texte": "Il dit avoir protégé le territoire américain d'une menace militaire et assure négocier avec des responsables cubains.",
+    "source": "D'après France 24 et franceinfo"
+   },
+   {
+    "nom": "Miguel Díaz-Canel",
+    "texte": "Le président cubain affirme que ses drones n'ont menacé les États-Unis « à aucun moment » et refuse de se rendre.",
+    "source": "D'après Le Monde et BFM"
+   },
+   {
+    "nom": "Les élus démocrates américains",
+    "texte": "Bientôt majoritaires au Congrès, ils préparent une résolution pour empêcher une nouvelle attaque de Cuba.",
+    "source": "D'après Courrier international"
+   }
+  ],
+  "suite": [
+   "3 janvier : le nouveau Congrès américain, à majorité démocrate, prend ses fonctions",
+   "Les discussions annoncées par Donald Trump, dont le contenu reste flou",
+   "Le sort des opposants cubains toujours détenus au secret"
+  ],
+  "voisins": [
+   {
+    "nom": "L'opposition cubaine",
+    "texte": "Affaiblis par la prison et l'exil, les opposants défendent des lignes diverses et ne sont associés à aucune négociation, selon Mediapart et Libération.",
+    "motif": "oppos.*cub|cub.*oppos|cuesta|dissident",
+    "requete": "opposition cubaine Manuel Cuesta"
+   },
+   {
+    "nom": "Les Cubains de Miami",
+    "texte": "Une partie de la diaspora salue les frappes, mais les nouvelles générations privilégient une solution négociée, selon Le Monde.",
+    "motif": "miami|diaspora cubaine|floride.*cuba",
+    "requete": "diaspora cubaine Miami frappes"
+   },
+   {
+    "nom": "L'inquiétude de Taïwan",
+    "texte": "Les frappes offrent à la Chine un précédent pour justifier une éventuelle attaque contre l'île, craint-on à Taïwan, selon Libération.",
+    "motif": "ta[iï]wan.*(cuba|trump)|cuba.*ta[iï]wan",
+    "requete": "Taïwan Cuba frappes Chine précédent"
    }
   ]
  }
