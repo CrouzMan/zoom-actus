@@ -1,1 +1,87 @@
-{}
+{
+ "Iran et États-Unis": {
+  "onglet": "I",
+  "titre": "Dix mois après le début de la guerre, Donald Trump étudie de nouvelles frappes sur l'Iran",
+  "resume": "Les États-Unis et Israël sont en guerre contre l'Iran **depuis février**. Les principales opérations sont suspendues depuis plusieurs mois, mais la **médiation piétine** et les navires restent visés autour du **détroit d'Ormuz**. Le président américain a réuni ses conseillers mercredi. Téhéran se dit « prêt » à une reprise des combats.",
+  "decor": "mer",
+  "maj": 1798740420,
+  "motif": "frappes.*\\biran|\\biran.*frappes|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran)|(trump|guerre|médiation).*\\biran\\b",
+  "requete": "Iran États-Unis Trump frappes OR Ormuz OR négociations",
+  "faits": [
+   [
+    "2026-12-28",
+    "Un méthanier qatarien est touché par un drone dans la zone du détroit d'Ormuz"
+   ],
+   [
+    "2026-12-29",
+    "Trois pétroliers sont touchés par des mines dans le détroit, annoncent les Gardiens de la révolution"
+   ],
+   [
+    "2026-12-29",
+    "Téhéran confirme avoir reçu une offre américaine de négociations directes"
+   ],
+   [
+    "2026-12-30",
+    "Le New York Times publie une enquête attribuant la mort de 400 civils iraniens à des frappes israéliennes"
+   ],
+   [
+    "2026-12-30",
+    "Donald Trump réunit ses conseillers en Floride pour examiner de nouvelles frappes"
+   ],
+   [
+    "2026-12-31",
+    "L'Iran se dit « prêt » à une reprise de la guerre et affirme que 13 navires ont heurté des mines en deux nuits"
+   ],
+   [
+    "2026-12-31",
+    "Le pétrole bondit de plus de 5 %, le baril de Brent dépasse 88 dollars"
+   ]
+  ],
+  "angles": [
+   {
+    "nom": "Washington",
+    "texte": "Face à l'impasse diplomatique et aux attaques dans le détroit d'Ormuz, Donald Trump étudie une reprise des bombardements, une option qu'il avait écartée ces derniers mois. Aucune décision n'aurait encore été prise après la réunion de mercredi.",
+    "source": "D'après Courrier international et Le Figaro"
+   },
+   {
+    "nom": "Téhéran",
+    "texte": "Le chef de la diplomatie, Abbas Araghchi, affirme que son pays est « prêt » et lance : « Ne nous menacez pas. » Le pouvoir promet de riposter à « toute nouvelle agression », américaine ou israélienne, et prévient que « toute la région doit faire attention ».",
+    "source": "D'après France 24, franceinfo et Libération"
+   },
+   {
+    "nom": "Les civils iraniens",
+    "texte": "Selon une enquête du New York Times, des frappes israéliennes présentées comme visant des responsables militaires et des bâtiments stratégiques ont tué 400 civils. Les journalistes ont recoupé pendant neuf mois images satellites, vidéos et témoignages de familles.",
+    "source": "D'après BFM et L'Humanité"
+   },
+   {
+    "nom": "Le commerce maritime",
+    "texte": "Au moins 44 navires ont été attaqués en décembre près du détroit d'Ormuz, un record. Le trafic continue malgré les risques, par des itinéraires alternatifs. La crainte d'une escalade a fait bondir le pétrole jeudi.",
+    "source": "D'après Les Echos et Euronews"
+   }
+  ],
+  "suite": [
+   "3 janvier : le nouveau Congrès, à majorité démocrate, prend ses fonctions et veut mettre fin à la guerre, selon Courrier international",
+   "La décision de Donald Trump sur d'éventuelles nouvelles frappes"
+  ],
+  "voisins": [
+   {
+    "nom": "Les milices en Irak",
+    "texte": "Soutenu par Washington, le gouvernement irakien veut reprendre le contrôle des groupes armés pro-iraniens, dont certains résistent au désarmement.",
+    "motif": "irak.*(milices|pro-iranien|désarmement)|bagdad.*milices",
+    "requete": "Irak milices pro-iraniennes désarmement"
+   },
+   {
+    "nom": "Le Yémen et l'Arabie saoudite",
+    "texte": "Les houthistes du Yémen ont lancé une attaque contre Riyad, où une explosion a été entendue dans la nuit de mercredi à jeudi.",
+    "motif": "houthi|yémen|riyad",
+    "requete": "houthistes Yémen Riyad attaque"
+   },
+   {
+    "nom": "Les frappes sur Cuba",
+    "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
+    "motif": "frappes.*cuba|cuba.*(frappes|trump)",
+    "requete": "frappes américaines Cuba Congrès"
+   }
+  ]
+ }
+}
