@@ -1,5 +1,5 @@
 {
- "date": 1798742980,
+ "date": 1798745675,
  "flux": [
   {
    "media": "franceinfo",
@@ -97,7 +97,7 @@
    "flux": "https://www.france24.com/fr/rss",
    "resultat": "ok",
    "articles": 24,
-   "photos": 24
+   "photos": 23
   },
   {
    "media": "Euronews",
@@ -222,7 +222,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 34,
+   "articles": 33,
    "photos": 0
   },
   {
@@ -236,7 +236,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/NATION?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 60,
+   "articles": 62,
    "photos": 0
   },
   {

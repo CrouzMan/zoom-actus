@@ -304,6 +304,10 @@ const SOURCES=[
 "meteopyrenees.fr"
 ],
 [
+"Le N'Djam Post -",
+"lendjampost.com"
+],
+[
 "Nice-Matin",
 "nicematin.com"
 ],
