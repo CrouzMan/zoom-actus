@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798740420,
- "maj": 1798742728,
+ "maj": 1798742791,
  "tabs": [
   {
    "name": "International",
@@ -1553,8 +1553,8 @@ const EDITION={
        "at": 1798741680,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Un double carambolage a eu lieu jeudi 31 décembre sur l'autoroute A64 à Lahontan, dans les Pyrénées-Atlantiques, causant une trentaine de blessés, dont 10 graves. Les mauvaises conditions météorologiques, notamment la...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b369d1bc6d10225f103b568/standard/image.jpg?v=1"
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b369d1bc6d10225f103b568/standard/image.jpg?v=1",
+       "desc": "Un double carambolage a eu lieu jeudi 31 décembre sur l'autoroute A64 à Lahontan, dans les Pyrénées-Atlantiques, causant une trentaine de blessés, dont 10 graves. Les mauvaises conditions météorologiques, notamment la..."
       },
       {
        "title": "Accident spectaculaire sur l'autoroute A64, 29 blessés dont deux graves : circulation totalement coupée vers Toulouse après un carambolage impliquant douze véhicules avant le réveillon",
@@ -1720,6 +1720,16 @@ const EDITION={
      "reach": 55,
      "arts": [
       {
+       "title": "DIRECT VIDÉO. Vœux d’Emmanuel Macron : suivez la dernière allocution du 31 décembre du président de la République",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/politique/emmanuel-macron/direct-video-vux-demmanuel-macron-suivez-la-derniere-allocution-du-31-decembre-du-president-de-la-republique-11a4167e-0535-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798742723,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Emmanuel Macron prononce ses derniers vœux en tant que président de la République ce jeudi 31 décembre 2026, avant l’élection présidentielle en avril prochain. Regardez en direct sa prise de parole depuis l’Élysée.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZDg4NmQ0NTMzNDYxYzBmY2Q2ZTEwNjk0NTgzYTIxMjE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0f54a7e0bc8e47e2f1537082ddc2b9870bd45f6099f45aa1185de7f95193c6eb"
+      },
+      {
        "title": "DIRECT. Derniers vœux d'Emmanuel Macron : le président de la République s'adressera une dernière fois aux Français à 20 heures pour la nouvelle année",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2026/12/31/direct-derniers-voeux-demmanuel-macron-le-president-de-la-republique-sadressera-une-derniere-fois-aux-francais-a-20-heures-pour-la-nouvelle-annee-13725363.php",
@@ -1768,16 +1778,6 @@ const EDITION={
        "acc": 1,
        "desc": "Marschall Truchot, du lundi au jeudi de 17h à 18h45 avec Olivier Truchot & Alain Marschall. Deux heures pour faire un tour complet de l’actualité en présence d’invités pour expliquer et débattre sur les grands sujets qui ont…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TD1dDgver0RPTUgVKYmVuUsvBhM=/0x0:1280x720/800x0/images/Marschall-Truchot-Derniers-voeux-de-Macron-l-heure-du-bilan-31-12-2409216.jpg"
-      },
-      {
-       "title": "Les derniers vœux d’Emmanuel Macron : un bilan contesté et un héritage compliqué",
-       "media": "Courrier international",
-       "url": "https://www.courrierinternational.com/article/vu-d-espagne-les-derniers-v-ux-d-emmanuel-macron-un-bilan-conteste-et-un-heritage-complique_299059",
-       "at": 1798731242,
-       "site": "courrierinternational.com",
-       "acc": 2,
-       "desc": "En ce 31 décembre, jour de l’ultime discours de fin d’année d’Emmanuel Macron, les médias étrangers dressent des bilans sur ses dix années à la présidence. Succession de crises, verticalité et concentration du pouvoir… La…",
-       "img": "https://focus.courrierinternational.com/2025/01/02/0/0/4724/3149/644/0/60/0/c29568f_1735825069513-080-hl-fpetry-2618817.jpg"
       }
      ],
      "neuf": [
@@ -1795,8 +1795,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b351fb16c5bc8382804c940/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZDg4NmQ0NTMzNDYxYzBmY2Q2ZTEwNjk0NTgzYTIxMjE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0f54a7e0bc8e47e2f1537082ddc2b9870bd45f6099f45aa1185de7f95193c6eb",
+     "credit": "Ouest-France"
     },
     {
      "label": "Budget 2027",
@@ -1963,8 +1963,8 @@ const EDITION={
        "at": 1798741625,
        "site": "20minutes.fr",
        "acc": 1,
-       "desc": "Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés",
-       "img": "https://img.20mn.fr/hyfnZbH8SmKhGvT87vcTPyk/1200x768_illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-des-radiateurs-dans-un-appartement-les-autorites-vous-encouragent-a-regler-le-thermostat-a-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-les-radiateurs-dans-un-appartement-les-autorites-encouragent-a-regler-le-thermostat-sur-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-scheiber-scheiber006-credit-fred-scheiber-sipa-2212141458"
+       "img": "https://img.20mn.fr/hyfnZbH8SmKhGvT87vcTPyk/1200x768_illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-des-radiateurs-dans-un-appartement-les-autorites-vous-encouragent-a-regler-le-thermostat-a-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-les-radiateurs-dans-un-appartement-les-autorites-encouragent-a-regler-le-thermostat-sur-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-scheiber-scheiber006-credit-fred-scheiber-sipa-2212141458",
+       "desc": "Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés"
       }
      ],
      "neuf": [
@@ -2720,8 +2720,8 @@ const EDITION={
        "at": 1798694507,
        "site": "humanite.fr",
        "acc": 2,
-       "desc": "Réunie exceptionnellement ce 30 décembre, la Haute Autorité de Santé a décidé de rembourser ce médicament, qui pourrait prolonger la vie de malades atteints de cancer du pancréas. La ministre de la Santé, Stéphanie Rist, a…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/REA4131621_pr.jpg?w=800"
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/REA4131621_pr.jpg?w=800",
+       "desc": "Réunie exceptionnellement ce 30 décembre, la Haute Autorité de Santé a décidé de rembourser ce médicament, qui pourrait prolonger la vie de malades atteints de cancer du pancréas. La ministre de la Santé, Stéphanie Rist, a…"
       },
       {
        "title": "Cancer du pancréas : quel est ce médicament qui devrait prolonger la survie des milliers de malades français ?",

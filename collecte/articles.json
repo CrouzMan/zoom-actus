@@ -1,6 +1,26 @@
 {
-"date": 1798742724,
+"date": 1798742788,
 "articles": [
+{
+"titre": "DIRECT VIDÉO. Vœux d’Emmanuel Macron : suivez la dernière allocution du 31 décembre du président de la République",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798742723,
+"lien": "https://www.ouest-france.fr/politique/emmanuel-macron/direct-video-vux-demmanuel-macron-suivez-la-derniere-allocution-du-31-decembre-du-president-de-la-republique-11a4167e-0535-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Emmanuel Macron prononce ses derniers vœux en tant que président de la République ce jeudi 31 décembre 2026, avant l’élection présidentielle en avril prochain. Regardez en direct sa prise de parole depuis l’Élysée.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZDg4NmQ0NTMzNDYxYzBmY2Q2ZTEwNjk0NTgzYTIxMjE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0f54a7e0bc8e47e2f1537082ddc2b9870bd45f6099f45aa1185de7f95193c6eb"
+},
+{
+"titre": "La France toujours championne du pessimisme : l’année 2026 a été mauvaise pour 95% des habitants",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798742630,
+"lien": "https://www.lefigaro.fr/actualite-france/la-france-toujours-championne-du-pessimisme-l-annee-2026-a-ete-mauvaise-pour-95-des-habitants-20261231",
+"google": false,
+"desc": "Pour la seconde année consécutive, la France est la nation la plus pessimiste des 30 pays couverts par Ipsos.",
+"img": "https://i.f1g.fr/media/cms/2574x1716_crop/2026/12/31/819062ff22072db8ce4ded8b9345b2d386ceb016a3e195164b0a13c519eb4885.JPG"
+},
 {
 "titre": "Andrea Bocelli poursuivi en justice après un vol impressionnant dans la villa qu’il louait",
 "media": "Le HuffPost",
@@ -135,12 +155,12 @@
 "google": true,
 "groupe": [
 [
-"EN IMAGES. Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
-"franceinfo"
+"EN DIRECT, Nouvel An 2027 : Emmanuel Macron prononce ses derniers vœux à 20 heures, plusieurs candidats à la présidentielle se sont adressés aux Français",
+"Le Monde.fr"
 ],
 [
-"EN DIRECT, Nouvel An 2027 : l’Australie, le Japon et la Corée sont déjà passés à la nouvelle année ; suivez les festivités à travers le monde",
-"Le Monde.fr"
+"EN IMAGES. Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
+"franceinfo"
 ],
 [
 "EN DIRECT Nouvel An : Lecornu appelle à la prudence avec la tempête, l'Asie fête déjà 2027...",
@@ -396,12 +416,12 @@
 "Selectra"
 ],
 [
-"Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-"Le Monde.fr"
+"Un même hacker soupçonné de quatre cyberattaques visant des sites publics",
+"20 Minutes"
 ],
 [
-"Cyberattaques : un « même acteur malveillant » derrière les piratages contre Parcoursup, l’Assemblée, l’ANTS et du cadastre",
-"Le Parisien"
+"Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
+"Le Monde.fr"
 ],
 [
 "Le hacker qui revendique les cyberattaques contre l'Assemblée nationale affirme avoir agi \"pour l'argent\" et \"pour le fun\"",
@@ -497,16 +517,6 @@
 "google": false,
 "desc": "Le dictateur nord-coréen Kim Jun-un apparaît dans une photo peu ordinaire entouré de milliers de militaires. Un cliché organisé lors de l’ouverture de la station de ski de Samjyon fraîchement construite le 24/12. La Corée du Nord, un des pays les plus fermés au monde cherche à développer le tourisme en attirant surtout des visiteurs chinois. Le régime est soumis à des sanctions internationales pou",
 "img": "https://www.franceinfo.fr/pictures/936oUAe8T61xLn1CtTxvc8abphk/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/31/6b365fc5cabf8119692951.png"
-},
-{
-"titre": "La France toujours championne du pessimisme : l’année 2026 a été mauvaise pour 95% des habitants",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798739941,
-"lien": "https://www.lefigaro.fr/actualite-france/la-france-toujours-championne-du-pessimisme-l-annee-2026-a-ete-mauvaise-pour-95-des-habitants-20261231",
-"google": false,
-"desc": "Pour la seconde année consécutive, la France est la nation la plus pessimiste des 30 pays couverts par Ipsos.",
-"img": "https://i.f1g.fr/media/cms/2574x1716_crop/2026/12/31/a2fdc56ad0eeb095862e30ebe36cdbc1435233f03f36910ab84b72ce27ac5fc0.jpg"
 },
 {
 "titre": "Le site de traitement des permis de conduire et des papiers d’identité suspendu par prévention après une suspicion de cyberattaque",
@@ -987,32 +997,6 @@
 ]
 },
 {
-"titre": "Pour ses derniers vœux, Macron se présente lesté de toutes ses promesses non tenues",
-"media": "Le HuffPost",
-"zone": "F",
-"date": 1798736966,
-"lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTVUwQ3hoQUo3WmdOenZ5aWk2WHVmMnItSW5MNkVuZG1penlhZlpxM0Y0VTl3VEJjMHgwSnpyTDIyUVlQdkJmTG1EREU3ZmsyUlk2dTF2d25yZTZ6dlpTYWF5cTFhSlF5YnRGakNkM1hPNDFEYmpwSUJidkxFMlFDeG9Ma3FkQ2FFSnRXOFBpT2tyLVpDcTktSE00TzQ0cEg0UGE1X3dkaUJMWVdrQ2Q4ZEVlV1dpYi0wSHk2VVNGdFNZQ2lnVTlBMzg0S1A2TmZhVFZMZjh3RmRTNmlDU0FIR1A0N3Q0QQ?oc=5",
-"google": true,
-"groupe": [
-[
-"Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
-"Le Monde.fr"
-],
-[
-"DIRECT. Derniers vœux d’Emmanuel Macron : suivez en direct l’allocution du président de la République",
-"Le Parisien"
-],
-[
-"Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
-"franceinfo"
-],
-[
-"Derniers vœux d’Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
-"Reporterre, le média de l'écologie"
-]
-]
-},
-{
 "titre": "Homme interpellé après avoir crié \"Allah Akbar\" dans la cathédrale de Strasbourg: Laurent Nuñez assure qu'une enquête est en cours",
 "media": "BFM",
 "zone": "",
@@ -1187,8 +1171,8 @@
 "Le Monde.fr"
 ],
 [
-"Edition spéciale : Emmanuel Macron - Les derniers voeux du président",
-"Programme TV Ouest-France"
+"«Emmanuel Macron a un côté Schtroumpf à lunettes», estime Gabrielle Cluzel",
+"Europe 1"
 ],
 [
 "Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
@@ -1681,16 +1665,16 @@
 "franceinfo"
 ],
 [
-"Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
-"Le Figaro"
-],
-[
 "Particuliers : ce qui change au 1er janvier 2027",
 "economie.gouv.fr"
 ],
 [
-"Chaudières, loyers, soins, timbres… Ce qui change au 1er janvier 2027",
-"20 Minutes"
+"Retraites, impôts, énergie… Tout ce qui change à partir du 1er janvier 2027",
+"Orange Actualités"
+],
+[
+"Retraites : de combien votre pension va augmenter en janvier 2027",
+"La République des Pyrénées"
 ]
 ]
 },
@@ -1917,6 +1901,32 @@
 "google": false,
 "desc": "Le film phénomène, qui vient de débarquer ce mercredi 30 décembre dans 199 salles françaises, signe un démarrage très prometteur lors de sa première journée.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/j9a0B2P9k2zN0lcRWBM8A0B0knw=/7x4:2039x1147/800x0/images/You-Can-See-Everything-2407978.jpg"
+},
+{
+"titre": "Viser un triplé historique en Ligue des champions, gagner la Coupe de France, choisir un stade... Les sept défis du PSG en 2027",
+"media": "L'Équipe",
+"zone": "",
+"date": 1798733036,
+"lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2VhSWRiMWRhZHl4WFRoSG9ka3Y5Q241aV9PcEZnbFQ1dWZlMmNFNmZCVVZ6c3JLZ1F3N09ibTFXNWFMVnR3UXpGanZoYjdsU3FNQkQyRXZpT0swb2RfaHRZckdqak9aamRQczJ5Z1dqYWo0OUFBUE9mdk1WVW5DdDBtTnQtY1VPWjIxV3EzdmlzaWhhRE93aG1sMzBYVUxyRDZFSV8ybFYtOFYtenZUaEJRaUxjelNUZlJoZXF4WlZHOUhCZjRsOS1EQWlVRkdzTDJPTjd4cU9kYTI1aTJKX2JkdTBQRGRPclVnSGJKMEJUVzhLS21ISzIzZWpPdms?oc=5",
+"google": true,
+"groupe": [
+[
+"Rodri, Rice, Bellingham… Le patron, c’est Vitinha - Actualite - Paris PSG",
+"Paristeam"
+],
+[
+"« Une grande confiance en nous », Hakimi annonce la couleur !",
+"Football365"
+],
+[
+"[News-Pros] Aperçu : La réaction du président du Barça filmée lorsque Vitinha a été sacré meilleur milieu de terrain aux Globe Soccer Awards",
+"Les Titis du PSG"
+],
+[
+"Mercato PSG : Ce dont a besoin Paris pour réaliser le three peat en Europe selon Maxime Chanot",
+"PlanetePSG.com"
+]
+]
 },
 {
 "titre": "Vendée : le sauvetage périlleux d'un cargo en panne au large de Noirmoutier",
@@ -4228,6 +4238,14 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTgyMzM3ZDI1NDAzMTQyMTg1MjY3ZTA3MDU4MDk4YmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=247a1d95c4a18d2e273446fda020d5875a587662ac0f6ded89c9459941b54f3b"
 },
 {
+"titre": "Toute une histoire, un spectacle de théâtre à Toulouse au Théâtre de la Cité",
+"media": "jds.fr",
+"zone": "T",
+"date": 1798723577,
+"lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVJrTVlucTAtMnd4RjNNeXBZd1VTTkhHd1RnajVtRmNQSEpCdmFQUElKOUE2ZkQ2bXhyU0Uxa2NGb1hQSTJncFVvU2Q4eXB6YTgydlN3ajFaeXlhOGtzN2NQRFFuRU81M3RTcG9yWEZOUU1LcVllY3hFbWlhbWkwMXZ6TnVvZUhwZ1pvU3JRQzRwdDhNX3RIbDNCbTBYRWdCbHpITTJzY0hxMFN0LXNzY05QVGxxT1JIajJmVWVoVGpPdzhPSzc3aEotT0g?oc=5",
+"google": true
+},
+{
 "titre": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
 "media": "France 24",
 "zone": "I",
@@ -6536,6 +6554,32 @@
 "img": "https://s.france24.com/media/display/eb814b3a-0375-11f2-8d74-59ec80bf33d0/w:1024/p:16x9/billet-retour-FR-2.png"
 },
 {
+"titre": "Cyberattaques : le site des impôts inaccessible, la série noire continue",
+"media": "Les Echos",
+"zone": "F",
+"date": 1798714225,
+"lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVkRW9POS1qUWZLYVpLeDZXMldiVHF3ejNjdm55eHFmTk1WcjM1ZmtZak9ZbEFEYXN2TmJxeGJLU1FXVjcwOTR3M3hJMU5lV21BbmNnRUNFNUtzR25SelBIb1VLX3ZEM2d6LU9YQm5BVGpseDA4bUtZRkRQVWlsMnlSNXN2RmR2M1R0X0F6RE14QzZPdVRPYTFSdERHUVZ3c1FZVFEtTWtGXzYxcWI3bGY1eFluZnA1eTZCUzRaV2JqeUIyekJPUA?oc=5",
+"google": true,
+"groupe": [
+[
+"INFO RADIO FRANCE. Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
+"franceinfo"
+],
+[
+"Cyberattaques : France Titres, impôts, Assemblée nationale, Neoness, Sephora… la liste des sites touchés en France ces derniers jours",
+"Le Parisien"
+],
+[
+"France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+"Le Monde.fr"
+],
+[
+"Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
+"BFM"
+]
+]
+},
+{
 "titre": "TÉMOIGNAGE. \"J'ai commis une erreur, je l'assume\" : condamné à 4 362 euros d'amende après des vols de drone dans une réserve naturelle, un vidéaste veut aujourd'hui sensibiliser",
 "media": "La Dépêche",
 "zone": "",
@@ -7532,8 +7576,8 @@
 "Le Figaro"
 ],
 [
-"Mercato PSG : pourquoi la piste menant à Kenan Yildiz (Juventus) paraît surprenante au vu de l'objectif du triplé en Ligue des champions ?",
-"RTL"
+"Mercato : Le PSG se lance sur la pépite turque de la Juve Kenan Yildiz pour remplacer Doué et Kvara",
+"20 Minutes"
 ]
 ]
 },
@@ -8144,7 +8188,7 @@
 "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/354ca18f612742e2b69a4d19f9cba6cf3867eeec34896133a68c46ccc3becaa8.JPG"
 },
 {
-"titre": "The Blood of Dawnwalker : une saga déjà pensée comme telle avant même la sortie du premier épisode",
+"titre": "The Blood of Dawnwalker était pensé comme une saga avant même la commercialisation du premier jeu",
 "media": "Gamekult",
 "zone": "",
 "date": 1798709520,
@@ -10490,12 +10534,30 @@
 "img": "https://img.20mn.fr/3Ka1ZinSQuaF1ue2t9GeeSk/1200x768_usage-editorial-uniquement-interdit-d-utiliser-des-fichiers-audio-video-donnees-listes-de-matches-logos-de-club-ligue-ou-services-en-direct-non-autorises-l-utilisation-en-ligne-pendant-le-match-est-limitee-a-120-images-pas-d-emulation-video-aucune-utilisation-dans-les-paris-les-jeux-ou-les-publications-sur-un-seul-club-ligue-joueur-toutes-les-images-sont-protegees-par-le-droit-d-auteur-de-every-second-media-limited-aucune-image-ne-peut-etre-reproduite-sans-autorisation-prealable-tous-droits-reserves-les-images-de-la-premier-league-et-de-la-football-league-sont-soumises-a-des-contrats-de-licence-avec-football-data-co-limited-voir-https-www-footbal-credit-obligatoire-photo-de-craig-cowan-every-second-media-shutterstock-17593753fs-enzo-maresca-le-manager-de-manchester-city-donne-des-instructions-au-remplacant-rayan-cherki-de-manchester-city-lors-du-match-de-premier-league-newcastle-united-contre-manchester-city-a-st-james-park-newcastle-upon-tyne-angleterre-le-26-decembre-2026-credit-craig-cowan-every-second-media-newcastle-united-v-manchester-city-premier-league-st-james-park-newcastle-upon-tyne-tyne-and-wear-angleterre-26-decembre-2026-shutterstock-editorial-newcastle-united-v-manchester-17593753fs-usage-editorial-uniquement-aucune-utilisation-avec-des-donnees-audio-video-donnees-listes-de-matches-logos-de-club-ligue-ou-services-en-direct-non-autorises-l-utilisation-en-ligne-pendant-le-match-est-limitee-a-120-images-pas-d-emulation-video-aucune-utilisation-dans-les-paris-les-jeux-ou-les-publications-sur-un-seul-club-ligue-joueur-toutes-les-images-sont-protegees-par-le-droit-d-auteur-de-every-second-media-limited-aucune-image-ne-peut-etre-reproduite-sans-autorisation-prealable-tous-droits-reserves-les-images-de-la-premier-league-et-de-la-football-league-sont-soumises-a-des-contrats-de-licence-avec-football-data-co-limited-voir-https-www-footbal-2612270136"
 },
 {
-"titre": "DIRECT. Présidentielle : Marine Le Pen souhaite une «rennaissance de la France» lors de ses voeux pour 2027",
+"titre": "DIRECT. Présidentielle : Marine Le Pen souhaite une «renaissance de la France» lors de ses voeux pour 2027",
 "media": "Le Parisien",
 "zone": "F",
 "date": 1798700843,
 "lien": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNRU9CWnY5cUdoU1ZoSkpaaXM2UUlIVlVBeEZSdTRwRDF5cGIwc1hnaW8xMHRIVjYxZmNmTHFQSGlUdVlZLXJWdzhHMnQzVTdrLWs4ODBYLXZRQ1o0TlR6SmJmcVdDc29jY3RFVFh4MERxQzVUYnVjUkhvUmFQMnExWDl3NU54TzNZX25GbDhEVFVqMmxBalNObzhBSXIwUWV0cldsVGJzOEllY19tcjBDMWJLQjRMMnVscF9aUjlrc0tySDBwbm1rd0swSEhSeG14Q0tmUUlxT04zQ256VmxOMjZXY1FMU1VYOWRzSXk0dVlEcGFNMkU2OGxtT2ZpNVdQVkY2N0dSMXhHR2JlNFp1NkxYb2NabmVXODFPVHctN2M5UWIxOTVrOW9BaG15SVV2TWp5eXI1ZXZvTjNoMDhjbXAxUHZodW9OUUNQWlRBVExiV2dzU3c2Z0Q2eFU2Y0NyaUE?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"DIRECT. \"Que 2027 soit une année de changement\": Fabien Roussel présente ses vœux",
+"BFM"
+],
+[
+"Vidéos. Présidentielle 2027 : « changement », « sursaut », « apaisement », ce que souhaitent les personnalités politiques pour la nouvelle année",
+"Sud Ouest"
+],
+[
+"Du changement, « un sursaut »… Le Pen, Philippe, Hollande, ce que souhaitent les personnalités politiques pour 2027",
+"Le Parisien"
+],
+[
+"« Pour que vive la France, vive 2027 » : les vœux de Marine Le Pen aux allures de clip de campagne",
+"Paris Match"
+]
+]
 },
 {
 "titre": "Le temps se dégrade avant l’arrivée de la tempête Eric : découvrez la météo du dernier jour de 2026",
@@ -13289,6 +13351,32 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZmIwMTI5ODFhMjcxMGYyMWQ5MjM5ODRhMzk3OTIzZmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c596da3bfba788a1633e071bb6c386e1ebec6d343e1a9b06e44723a7019c1f00"
 },
 {
+"titre": "Pour ses derniers vœux, Macron se présente lesté de toutes ses promesses non tenues",
+"media": "Le HuffPost",
+"zone": "F",
+"date": 1798692302,
+"lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTVUwQ3hoQUo3WmdOenZ5aWk2WHVmMnItSW5MNkVuZG1penlhZlpxM0Y0VTl3VEJjMHgwSnpyTDIyUVlQdkJmTG1EREU3ZmsyUlk2dTF2d25yZTZ6dlpTYWF5cTFhSlF5YnRGakNkM1hPNDFEYmpwSUJidkxFMlFDeG9Ma3FkQ2FFSnRXOFBpT2tyLVpDcTktSE00TzQ0cEg0UGE1X3dkaUJMWVdrQ2Q4ZEVlV1dpYi0wSHk2VVNGdFNZQ2lnVTlBMzg0S1A2TmZhVFZMZjh3RmRTNmlDU0FIR1A0N3Q0QQ?oc=5",
+"google": true,
+"groupe": [
+[
+"EN DIRECT, Nouvel An 2027 : Emmanuel Macron prononce ses derniers vœux à 20 heures, plusieurs candidats à la présidentielle se sont adressés aux Français",
+"Le Monde.fr"
+],
+[
+"Edition spéciale : Emmanuel Macron - Les derniers voeux du président",
+"Programme TV Ouest-France"
+],
+[
+"Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron",
+"franceinfo"
+],
+[
+"Présidentielle, \"grands défis français à venir\"... À quoi s'attendre pour les derniers vœux du Nouvel An d'Emmanuel Macron?",
+"BFM"
+]
+]
+},
+{
 "titre": "Marché de Noël de Genève fermé en pleines festivités: colère et incompréhension",
 "media": "Blick",
 "zone": "I",
@@ -13816,20 +13904,20 @@
 "google": true,
 "groupe": [
 [
-"La vague de chaleur en Argentine a tué 37 personnes la semaine de Noël",
-"rts.ch"
+"Argentine : au moins 37 morts la semaine de Noël à cause de chaleurs extrêmes",
+"Le Figaro"
 ],
 [
 "Argentine: les chaleurs extrêmes de la semaine de Noël ont fait des dizaines des morts au nord-ouest du pays",
 "Yahoo Actualités"
 ],
 [
-"Jusqu’à 55 °C : au moins 37 morts en raison d’une vague de chaleur extrême en Argentine",
-"7sur7.be"
+"La vague de chaleur en Argentine a tué 37 personnes la semaine de Noël",
+"rts.ch"
 ],
 [
-"Argentine : au moins 37 morts la semaine de Noël à cause de chaleurs extrêmes",
-"Le Figaro"
+"Jusqu’à 55 °C : au moins 37 morts en raison d’une vague de chaleur extrême en Argentine",
+"7sur7.be"
 ]
 ]
 },
@@ -15036,12 +15124,12 @@
 "TF1 Info"
 ],
 [
-"Il fait bouillir un homard factice : le député LFI François Piquemal veut une loi contre une pratique \"cruelle\"",
-"Actu.fr"
+"\"Il faut cesser avec cette pratique\" : le député LFI François Piquemal veut interdire l’ébouillantage des homards avec une proposition de loi",
+"RTL"
 ],
 [
-"Homards, crabes, langoustes… Que ressentent vraiment les crustacés quand on les cuisine ?",
-"Le Point"
+"Il fait bouillir un homard factice : le député LFI François Piquemal veut une loi contre une pratique \"cruelle\"",
+"Actu.fr"
 ]
 ]
 },
@@ -16912,16 +17000,16 @@
 "Le Monde.fr"
 ],
 [
-"Le fisc devra \"faire preuve de bienveillance\": Matignon assure que le surplus d'impôt sur les ruptures de contrat pourra être étalé \"dans le temps\"",
-"BFM"
-],
-[
 "Ces salariés avaient négocié leur départ, ils devront payer plus d’impôts : le choc de la réforme des indemnités de rupture",
 "Le Figaro"
 ],
 [
 "Double peine pour les chômeurs, ils seront taxés plus sur leurs indemnités",
 "20 Minutes"
+],
+[
+"Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement",
+"franceinfo"
 ]
 ]
 },
@@ -16940,25 +17028,7 @@
 "zone": "I",
 "date": 1798655558,
 "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcVE5N3gzRHdOS05kVnVmeFl5TjVIRV9SY1pKdTlLSkhjUEI4aDF0eDhtaWRZOEtpOXUxSDF1UnJKWVRaTEdiNDh2TXRvZWRDdjdPR3U2X2lvcDBTWTBqdHk3R09EdHpwMzc5WjhFSUlsS0R0NWpKQ0RRcEtIVmdHelNPdXU2dHNvZ2Z6dlNMWHA1aVN4M3dBRVkzbm5USzZYV1lnOU5ETXZfbDVEVmJkVHY4ZTkzNDVFXzRVU2NBR1lqbkxuMllrVWhnbHlBV2R3aFV2QUxYWnBhOFFXTEkzN1pGcDZ2SlF5anpCaWZPeC1pN0o5OUtMYTdBV1Rta1c2ZEl3NnBIMA?oc=5",
-"google": true,
-"groupe": [
-[
-"Julio Londoño Paredes : « Renverser le régime castriste est une chose, installer la démocratie en est une autre »",
-"Le Figaro"
-],
-[
-"« Face à une telle misère, ils rêvent que quelqu’un les sauve » : cette Bretonne était présente à Cuba lors des frappes américaines",
-"Ouest-France"
-],
-[
-"TÉMOIGNAGE : \"Ici, on idéalise un régime où les gens meurent de faim\" : ces exilés cubains de Tarbes réagissent au bombardement, entre espoir et inquiétude",
-"NRPyrenees.fr"
-],
-[
-"« Paradoxalement, Trump donne l’espoir d’un changement » : en France, la diaspora cubaine tiraillée après les frappes",
-"La Croix"
-]
-]
+"google": true
 },
 {
 "titre": "\"La misère du monde n'est pas extérieure à la sacralité et à l'amour de Dieu\" : un repas de fêtes organisé dans la basilique Saint-Sernin de Toulouse",
@@ -24275,20 +24345,20 @@
 "google": true,
 "groupe": [
 [
-"Tempête Éric. En panne, le cargo Vega Philippa a été remorqué d'urgence à Saint-Nazaire",
-"France 3 Régions"
-],
-[
 "Vendée : un cargo de 89 mètres immobilisé après une avarie moteur, d’importants moyens de remorquage mobilisés",
 "Orange Actualités"
 ],
 [
-"Un cargo immobilisé au large de l'île de Noirmoutier : les images de l'opération de sauvetage",
-"TF1 Info"
-],
-[
 "Cargo en panne au large de la Vendée : le Vega Philippa remorqué vers Saint-Nazaire",
 "Hit West"
+],
+[
+"Après un remorquage réussi à l’île d'Yeu, l’Abeille Bretagne fait route vers Ouessant",
+"Actu.fr"
+],
+[
+"Le ministre des Transports annonce le \"remorquage réussi\" du cargo Vega Philippa, qui était en dérive au large des côtes vendéennes",
+"BFM"
 ]
 ]
 },
@@ -27633,12 +27703,12 @@
 "TF1 Info"
 ],
 [
-"Réveillon du Nouvel An : 93 000 membres des forces de sécurité mobilisés, annonce Laurent Nuñez",
-"Le Monde.fr"
+"Nouvel An 2027 : 93 000 policiers et gendarmes seront mobilisés en France, annonce Laurent Nunez",
+"franceinfo"
 ],
 [
-"Nouvel an sous haute surveillance, tempête Eric et cyberattaques",
-"20 Minutes"
+"Réveillon du Nouvel An : 93 000 membres des forces de sécurité mobilisés, annonce Laurent Nuñez",
+"Le Monde.fr"
 ],
 [
 "Jura. 50 policiers, 120 gendarmes et 400 pompiers veilleront sur la nuit du réveillon",
@@ -31347,20 +31417,20 @@
 "google": true,
 "groupe": [
 [
+"Vague de cyberattaques : pourquoi la France se fait voler plus de données que l'Allemagne ou l'Espagne",
+"Selectra"
+],
+[
+"Un même hacker soupçonné de quatre cyberattaques visant des sites publics",
+"20 Minutes"
+],
+[
 "Parcoursup, Assemblée nationale, Beauvau… La semaine noire des services publics, criblés par les cyberattaques",
 "Le Figaro"
 ],
 [
-"Malgré la vague de cyberattaques, la ministre du Numérique assure que « l’État n’est pas dépassé »",
-"Le HuffPost"
-],
-[
-"\"Nous avons beaucoup numérisé sans faire évoluer la sécurité au même rythme\": pourquoi les cyberattaques accompagnées de fuites de données se sont multipliées en France",
-"BFM"
-],
-[
-"Le hacker qui revendique les cyberattaques contre l'Assemblée nationale affirme avoir agi \"pour l'argent\" et \"pour le fun\"",
-"franceinfo"
+"Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
+"Le Monde.fr"
 ]
 ]
 },
@@ -53953,14 +54023,6 @@
 "google": false,
 "desc": "Alors que la campagne pour l’élection présidentielle a démarré, notre chroniqueur Alain Rémond entrevoit les mouvements et rapprochements susceptibles ou non de survenir.",
 "img": "https://i.la-croix.com/x/2026/11/12/2586994-alain-remond-chroniqueur-pour-la-croix.jpg"
-},
-{
-"titre": "Toute une histoire, un spectacle de théâtre à Toulouse au Théâtre de la Cité",
-"media": "jds.fr",
-"zone": "T",
-"date": 1798513085,
-"lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVJrTVlucTAtMnd4RjNNeXBZd1VTTkhHd1RnajVtRmNQSEpCdmFQUElKOUE2ZkQ2bXhyU0Uxa2NGb1hQSTJncFVvU2Q4eXB6YTgydlN3ajFaeXlhOGtzN2NQRFFuRU81M3RTcG9yWEZOUU1LcVllY3hFbWlhbWkwMXZ6TnVvZUhwZ1pvU3JRQzRwdDhNX3RIbDNCbTBYRWdCbHpITTJzY0hxMFN0LXNzY05QVGxxT1JIajJmVWVoVGpPdzhPSzc3aEotT0g?oc=5",
-"google": true
 },
 {
 "titre": "Israël: à Jaffa, l'inquiétude des citoyens arabes face à une vague d'agressions racistes",
