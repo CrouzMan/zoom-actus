@@ -1434,7 +1434,7 @@ const EDITION={
        "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798759205,
+       "at": 1798759838,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
@@ -4000,8 +4000,8 @@ const EDITION={
      "at": 1798755894,
      "site": "rfi.fr",
      "acc": 1,
-     "desc": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une…",
-     "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg"
+     "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg",
+     "desc": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une…"
     },
     {
      "title": "Trump : patienter pour mieux frapper Cuba ? - 31/12",

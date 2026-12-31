@@ -1,15 +1,33 @@
 {
-"date": 1798759545,
+"date": 1798760030,
 "articles": [
+{
+"titre": "Paul Scarfoglio à Toulouse 2027 | En rodage : billets",
+"media": "jds.fr",
+"zone": "T",
+"date": 1798759960,
+"lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNME15cWU5bmw3Yl9XV191UjgwX24tbm5BeEgwSC1CT0UxeWtEbEp2Y0JtYUctYmw3QXl2QkRKV21xa2RTUVg4RF9FanNTcEpWVVVqU3liNEplRnZ1WjBuYmdTeF9MVjhtdENJS0NIaHNaYXdPdG1tX1ZtSHU3RVFoRU9oOThlSGVL?oc=5",
+"google": true
+},
 {
 "titre": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
 "media": "franceinfo",
 "zone": "I",
-"date": 1798759205,
+"date": 1798759838,
 "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
 "google": false,
 "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
 "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
+},
+{
+"titre": "La Guyane se dote d’un CHU pour améliorer l’offre de soins",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798759699,
+"lien": "https://www.ouest-france.fr/region-guyane/la-guyane-se-dote-dun-chu-pour-ameliorer-loffre-de-soins-46d3dea4-056e-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Ce début d’année voit la Guyane se doter d’un CHU avec la fusion des trois principaux hôpitaux. Un changement destiné à améliorer l’accès aux soins, alors que le département fait face à une pénurie de spécialistes.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZmNjZDc0MTFkNzVkYWMwMjZmOTFmZTVhNWMxNzQ2MTE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e99f842846d6c610af26da241d47e23efa2cbb9f271c20f61468ba415516bb2b"
 },
 {
 "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Ukrainiens à rester unis et à œuvrer pour protéger leur mémoire à l’occasion du Nouvel An",
@@ -78,8 +96,8 @@
 "TF1 Info"
 ],
 [
-"Sophie Coignard – Le message à peine codé qu’Emmanuel Macron a glissé dans ses derniers vœux aux Français",
-"Le Point"
+"Présidentielle, réseaux sociaux, bilan... Ce qu'il faut retenir des derniers vœux d'Emmanuel Macron pour l'année 2027",
+"BFM"
 ]
 ]
 },
@@ -820,6 +838,32 @@
 "img": "https://img.20mn.fr/_ByfSDIkQoiM7ouE0kHTOyk/1200x768_emmanuel-macron-derniers-v-ux-du-president-de-la-republique-francaise-a-quelques-mois-de-l-election-presidentielle-2027-retransmission-televisee-sur-france-2-ultra-hd-paris-france-31-12-2026-syspeo-sys-c001-credit-syspeo-sipa-2612312038"
 },
 {
+"titre": "Clint Eastwood, Rolland Courbis, Lionel Jospin… Ces grandes personnalités qui nous ont quittés en 2026",
+"media": "Le Parisien",
+"zone": "",
+"date": 1798747945,
+"lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOY3h5SzlYSVoybnFkRzUyQzI0T1ZqRFAtQkN2UURWUEdRbldJalN1emJIem12Y2R1VElGVGE3c0ZDTXBiV0tGcDM4SXlORnM1cjQ0Sk9aMTdWME5TaEZRN01Oci15YUFzU2VnNFI5bGU4RVV2cEdhMWZabXVHbU1SdHcxd2tfSjU0U1pYYjE0TVBCdVQySFg0SzlxdVNRemsxZUJZNExmWEQzb0g5TlJSN3FabEd4WE1ZUjBkbjBTUUdsU2hOTG5CdU9RR2NLOVlmNE9MckNwQklkTzZxQ3p5T0lMSVJMUjN2RE9xMlhYTGU0ZmctZ3VpakhJNlhQOE42S2ROZUln?oc=5",
+"google": true,
+"groupe": [
+[
+"Nathalie Baye, Clint Eastwood, Marjane Satrapi, David Hockney, Ginette Kolinka… Ils nous ont quittés en 2026",
+"Telerama"
+],
+[
+"Hommage aux grandes icônes de la culture disparues en 2026",
+"Euronews.com"
+],
+[
+"Ces stars de cinéma nous ont quittés en 2026",
+"20 Minutes"
+],
+[
+"David Hockney, Catherine Ringer, Nathalie Baye... Les grandes figures de la culture qui nous ont quittés en 2026",
+"franceinfo"
+]
+]
+},
+{
 "titre": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
 "media": "franceinfo",
 "zone": "I",
@@ -1556,11 +1600,11 @@
 "ici.fr"
 ],
 [
-"Accident sur l’A64 : une vingtaine de véhicules impliqués, une trentaine de blessés, l’autoroute est coupée entre Béarn et Landes",
+"Accident sur l’A64 : une vingtaine de véhicules impliqués et plusieurs blessés graves, l’autoroute est coupée entre Béarn et Landes",
 "Sud Ouest"
 ],
 [
-"Carambolage sur l’A 64 à hauteur de Lahontan : une dizaine de blessés, l’autoroute toujours coupée",
+"Carambolage sur l’A 64 à hauteur de Lahontan : la circulation rétablie sur une voie dans les deux sens",
 "La République des Pyrénées"
 ],
 [
@@ -1650,16 +1694,16 @@
 "Le Monde.fr"
 ],
 [
-"Une motivation plus \"financière\" que \"politique ou idéologique\" : sur RTL, Sébastien Latombe, cofondateur de FrenchBreaches, révèle l'objectif du hacker derrière les cyberattaques d'instituts français",
-"RTL"
-],
-[
 "Un \"même acteur malveillant\" se trouve derrière les cyberattaques au préjudice de Parcoursup, l'Assemblée, l'ANTS et du cadastre",
 "franceinfo"
 ],
 [
 "Malgré la vague de cyberattaques, la ministre du Numérique assure que « l’État n’est pas dépassé »",
 "Le HuffPost"
+],
+[
+"Cyberattaques : « Un nouveau-né peut-être »… Reste-t-il un seul Français dont les données n’ont pas été piratées ?",
+"20 Minutes"
 ]
 ]
 },
@@ -2590,6 +2634,32 @@
 "google": true
 },
 {
+"titre": "\"Une dépression va se creuser rapidement\" : pourquoi la tempête Éric est appelée une \"bombe météorologique\"",
+"media": "RTL",
+"zone": "F",
+"date": 1798736400,
+"lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMC1IN29MeTZZcXRRSF9nVS1yQ1M1d1pFY1BKc1pPWTA2X3JHckRuNWYwWHVLZkctUXZKR1duZnlYaW84MzVxWWVpZlI2d1kxVnVpNWl0TGRhUE51LWZlWF9yQXZsLTg3T3NTSFNxSHFqcS1kV1pXcDY5M3U1MW9FSjQ5amdUUFBxb1lFTzdzZkJ1cWlYMDE0LUFIdnN4MTViQnVwV0hwOVpXN1dyVi1QY3NlNEw0akpZT0xKam1hM2FHV042LXBjdnl0TnZZZXlRQXl3OWhUVDFuQQ?oc=5",
+"google": true,
+"groupe": [
+[
+"La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+"Le Monde.fr"
+],
+[
+"Alerte Météo : Tempête Éric du Nouvel An, vents violents, pluies abondantes et tempête de neige en montagne",
+"La Chaîne Météo"
+],
+[
+"Tempête Eric en Bretagne : découvrez à quelle vitesse le vent souffle chez vous en direct",
+"Le Télégramme"
+],
+[
+"Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier",
+"franceinfo"
+]
+]
+},
+{
 "titre": "Tempête Éric : vents, précipitations… À quoi faut-il s’attendre dans votre région ?",
 "media": "Ouest-France",
 "zone": "F",
@@ -3511,16 +3581,16 @@
 "Le Point"
 ],
 [
-"Cuba évoque un « dialogue respectueux » possible avec les États-Unis",
-"20 Minutes"
-],
-[
 "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
 "Le Monde.fr"
 ],
 [
-"Contrairement à ce qu’affirme Donald Trump, les renseignements américains estiment que les drones de Cuba ne menacent pas le territoire américain",
-"Le Figaro"
+"\"Toute sa carrière a été guidée par cette idée\" : Marco Rubio, le secrétaire d'Etat américain d'origine cubaine qui rêve de renverser le régime castriste",
+"franceinfo"
+],
+[
+"Cuba évoque un « dialogue respectueux » possible avec les États-Unis",
+"20 Minutes"
 ]
 ]
 },
@@ -5219,14 +5289,6 @@
 "img": "https://img.lemde.fr/2026/12/31/178/0/5145/2572/644/322/60/0/431e84d_upload-1-7msxzfmlqiaq-ap26152653906225.jpg"
 },
 {
-"titre": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine",
-"media": "Le Monde.fr",
-"zone": "I",
-"date": 1798727409,
-"lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNHU5dmFlanVadFpjdlJ6WWY3di1kaEJPbVdpWThBMmtFV0hjVFlLa2EyU3VqamRfbTN5dDYwTHhJS2twTUhVZkhBd0djWHlJZ29UZzFFbmFCX204X0swX01SQWU4eGNLSVZZZFdVSkppbzZfalc0NVhubmJqODdqYWRMTHNxSXdSVnNJVGZNb2RsWG04b0pyTEpmZlJaSmZCcTQ2Q3VMZl9fUURvZzZhNFdGVmxLUUpWUk5FNmtHbTlKU1dZZnd2dUtZQW8xSHNKY3hPZE1RdTE5ZlFqOEhlcFIwaG1qaTR4cGg3M0JsLTZpcU5GdGpv?oc=5",
-"google": true
-},
-{
 "titre": "« La Bola Negra », « Pillion », « The Drama »... les huit coups de cœur ciné du HuffPost en 2026",
 "media": "Le HuffPost",
 "zone": "",
@@ -5734,6 +5796,32 @@
 "google": false,
 "desc": "Jamais dans l’histoire l’extrême droite n’a été si populaire et ses figures féminines aussi puissantes. Giorgia Meloni est la première femme à diriger le gouvernement italien. En Allemagne, aucune femme n’avait précédé Alice Weidel à la tête de l’AfD. En France, Marine Le Pen incarne un RN à la popularité inédite. Qu’est-ce qui explique le succès des femmes au sein de ces partis et l'attrait qu’il",
 "img": "https://s.france24.com/media/display/3248dd48-fad0-11f1-aa2c-216aed18483f/w:1024/p:16x9/FR-NW-IVS-TRIPTYQUE-LE-PEN-WEIDEL-LEPEN-ERBA-Valentine.png"
+},
+{
+"titre": "Haïti : après le Salvador, pourquoi la Côte d’Ivoire envoie-t-elle aussi des soldats pour lutter contre les gangs ?",
+"media": "CNews",
+"zone": "I",
+"date": 1798726023,
+"lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaS11TnBFUzdUTDhCM3RZTWxpRlFBbWJoemxvekZXZUNvSkl0QnQ4OFZ6Ni1ZdWtWZV9qRWhLeUd3YWpCeU1naWpkSF9GVjhQUDNmc0U3bzdwbEJMSjlUVzdWSTBxaDNVWHdQUWNSN1hVZm5kbGxqbUhicmdoSU84aDF6a0t0blI5TXZ2SkhjY3BhZElBV3hCR1NLaFdDanVhdkt6dFlrTFkxclU3bGZjcVJ4NXJwbDJWLVE?oc=5",
+"google": true,
+"groupe": [
+[
+"Arrivée d’un premier contingent ivoirien en Haïti pour rejoindre la force contre les gangs",
+"Ouest-France"
+],
+[
+"Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+"RFI"
+],
+[
+"La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti",
+"Le Monde.fr"
+],
+[
+"Haïti : arrivée d'un premier contingent ivoirien pour rejoindre la force contre les gangs",
+"Outre-mer La 1ère"
+]
+]
 },
 {
 "titre": "Les Sybelles : 310 km de pistes, des studios dès 295 € la semaine",
@@ -6550,8 +6638,8 @@
 "L'Expression"
 ],
 [
-"La région reste très convoitée et sujette à de fortes rivalités géopolitiques : Alger reprend les clés du Sahel",
-"El Moudjahid"
+"Algérie-Niger : deux accords pour le financement du bitumage d'un tronçon de la route transsaharienne",
+"Algerie Eco"
 ]
 ]
 },
@@ -7626,16 +7714,16 @@
 "Le Point"
 ],
 [
-"Cuba évoque un « dialogue respectueux » possible avec les États-Unis",
-"20 Minutes"
-],
-[
 "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
 "Le Monde.fr"
 ],
 [
-"Des Cubains vivants en Martinique sous le choc après l'attaque des États-Unis à Cuba",
-"Outre-mer La 1ère"
+"\"Toute sa carrière a été guidée par cette idée\" : Marco Rubio, le secrétaire d'Etat américain d'origine cubaine qui rêve de renverser le régime castriste",
+"franceinfo"
+],
+[
+"Cuba évoque un « dialogue respectueux » possible avec les États-Unis",
+"20 Minutes"
 ]
 ]
 },
@@ -8032,25 +8120,7 @@
 "zone": "F",
 "date": 1798716608,
 "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMWNGXy1tZkN5UUo2aVc2eVJCOXBzYnh4UkNKS2Vic0d3R0RNRmEyV1c3VmdjdmtTbVl5WnNzMkZqZVlRY2U4M3lQZlI1U1VKU1Q3ZDM3bWJzcHZZT2VLbV9URXNjUTBINVBzTk5CVVg2NWJxcXZKS2ZKSkgwblB0V0l6NG1VUTdiVUk1RW1QVDBZRV9tR21sTzY3NklPbFE1ZXVUU1NDVk1HWEZTOXptcmktUmVwQ0oyTUZjZTRGN0dHV19SaHlHYlpfalhXZmZBZkFOb3hOUEZoRnFEWFZ5TzV2SmFIcF9ObnpxQlRzckRqWm82REpRWHlMZk1zUmdJSG50OWhpUGk?oc=5",
-"google": true,
-"groupe": [
-[
-"Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
-"Le Parisien"
-],
-[
-"Paris : la préfecture de police annonce l’interdiction des rassemblements près de lycées et sites universitaires dès lundi",
-"Le Figaro"
-],
-[
-"La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi",
-"maville.com"
-],
-[
-"Augmentation des mobilisations: 73 000 manifestants en France ce samedi",
-"L'essentiel"
-]
-]
+"google": true
 },
 {
 "titre": "\"Je vais te tuer, te mettre le feu...\" Le père qui entend des voix menace de mort ses filles : il demande à être libéré de prison avant son procès",
@@ -8187,12 +8257,12 @@
 "Le Figaro"
 ],
 [
-"Guerre en Ukraine : un tournant dans le conflit ? En 2026, Kiev réalise sa plus grande reprise de territoires face à l’armée russe en quatre ans",
-"Midi Libre"
-],
-[
 "Guerre en Ukraine : comment 2026 a déjoué les pronostics et quelles sont les perspectives d’avenir ?",
 "BBC"
+],
+[
+"Pourquoi la Russie s’acharne-t-elle autant contre les civils ukrainiens? “Poutine n’a pas d’autre choix”",
+"7sur7.be"
 ],
 [
 "Guerre en Ukraine : Kyiv assure avoir regagné la plus grande superficie de territoire occupé par la Russie depuis quatre ans alors que la guerre va entrer dans sa 5e année",
@@ -9481,7 +9551,7 @@
 {
 "titre": "Détroit d'Ormuz: l'Iran affirme que 13 navires ont heurté des mines navales ces deux dernières nuits",
 "media": "Boursorama",
-"zone": "",
+"zone": "I",
 "date": 1798712153,
 "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaXk2ai1XXzNOc2RKWExEOTIwQTBEZlBGQXRDWGhuNmxjQkZOdkhLQ0JwZl9WOGxMSHhpeGlGRlFFelVsckJrRDNhVHN4Y0RCaEgtNFpwSnE3Q2hvNzRaWjdQaFFkR2RkN0ZwWlE0ZVBIWnhxZFBGdFdabl9PcHZLTTJmYUtFNVZvTEduejYtbzFwN1RsQXNVc05mVVpkbXJYcm4wZ3dqeElDZzd0T0pVaDlXNU1yb2VqNUplamNuZWthTmxFVzNHTWlpUUdxU1lWcmJhSld4WUlBVWVfeGxrOHdUSGFrRzhlTEV4cFZkZWFVckROcFFWT2t0UHBBeDNwTGNSX01qdENpMTh1UjVXUy1SdmV5UDJLYWtF0gGgAkFVX3lxTE44MjhGajUyN0g4WjdRLUxMOElubXZJeGpXU0tuRjlnLW1ETUw2ZU85UUROZGctSTRNY3JvLTctQW5JalVTeV9WVFFOdmc1bUxIWGhUWFZIbGprT19HZHJCTmhqTFc4Ym5EcXF6RjJabXJrWDhQV0NFVXFzZm5WdTJJM2hTNVlQVkxNcThvV1ZWXzZQWk9TdnBnTHFBRktHWTU4Wl9CZ3VPbHNqWWx3Nk1WamFoelhTUnF3cFU0ZUxQcm11bHBhUnQtOU9rY2ZWaXJUTU5DU1ZTcWYxc1lyNENmUXdkdGZrNjBWTFdma2lFM2VDZUVBc3AzcXZocC1PbWFUajRlekdCUVFiSzd6S3dVYTFERVV3ZDZEQjdvSHEzdw?oc=5",
 "google": true,
@@ -9491,16 +9561,16 @@
 "Les Echos"
 ],
 [
+"Pétrole : nette hausse des stocks hebdomadaires de brut aux Etats-Unis...",
+"Fortuneo"
+],
+[
 "Détroit d’Ormuz : l’Iran affirme que 13 navires ont heurté des mines ces deux dernières nuits",
 "Le Figaro"
 ],
 [
-"Pétrole : le baril recule d'un cran avec la forte hausse des stocks américains...",
-"Fortuneo"
-],
-[
-"Le pétrole recule de 3% en raison de la hausse des stocks américains, mais les prix restent en forte hausse su",
-"Boursorama"
+"Pétrole : le marché relativise les tensions géopolitiques et les cours reculent",
+"Le Revenu"
 ]
 ]
 },
@@ -15970,8 +16040,8 @@
 "www.prudencia.media"
 ],
 [
-"Le «mauvais film» vécu par les Latino-Américains expulsés par Trump",
-"Le Quotidien d'Oran"
+"Expulsée des États-Unis en Centrafrique, une femme trans cubaine contrainte de \"détransitionner\"",
+"France 24"
 ],
 [
 "Une femme trans cubaine forcée de cacher son identité après son expulsion en Centrafrique",
@@ -16461,8 +16531,8 @@
 "Boursorama"
 ],
 [
-"Etats-Unis : A partir de dimanche, Donald Trump va faire face à un Congrès démocrate largement hostile",
-"Yahoo Actualités"
+"Trump confronté dès dimanche à un Congrès démocrate hostile",
+"Orange Actualités"
 ]
 ]
 },
@@ -16631,6 +16701,14 @@
 "google": false,
 "desc": "Loïc Besson vous accompagne de 21h à 00h dans BFM Grand Soir.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/pLLrSkFZHNeowVkZ0CQ5F1Z2iXg=/0x0:1280x720/800x0/images/Trump-frapper-l-Iran-Reunion-ce-soir-30-12-2408911.jpg"
+},
+{
+"titre": "En Russie, le déclin de la population met à mal les rêves impérialistes de Vladimir Poutine",
+"media": "Le Monde.fr",
+"zone": "I",
+"date": 1798673448,
+"lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNHU5dmFlanVadFpjdlJ6WWY3di1kaEJPbVdpWThBMmtFV0hjVFlLa2EyU3VqamRfbTN5dDYwTHhJS2twTUhVZkhBd0djWHlJZ29UZzFFbmFCX204X0swX01SQWU4eGNLSVZZZFdVSkppbzZfalc0NVhubmJqODdqYWRMTHNxSXdSVnNJVGZNb2RsWG04b0pyTEpmZlJaSmZCcTQ2Q3VMZl9fUURvZzZhNFdGVmxLUUpWUk5FNmtHbTlKU1dZZnd2dUtZQW8xSHNKY3hPZE1RdTE5ZlFqOEhlcFIwaG1qaTR4cGg3M0JsLTZpcU5GdGpv?oc=5",
+"google": true
 },
 {
 "titre": "\"4.000 places parties en huit minutes\": le président de l'US Endoume raconte le succès fou de la billetterie pour le choc contre l'OL en Coupe de France",
@@ -19309,8 +19387,8 @@
 "google": true,
 "groupe": [
 [
-"Il saute en parachute du haut de la tour de Pise sous les yeux ébahis des nombreux visiteurs",
-"Yahoo Actualités"
+"Il saute en parachute du haut de la tour de Pise avant de prendre la fuite",
+"20 Minutes"
 ],
 [
 "Italie. Il saute en parachute depuis le sommet de la tour de Pise avant de fuir... et d'être arrêté par la police",
@@ -19321,8 +19399,8 @@
 "Ouest-France"
 ],
 [
-"Un homme interpellé après avoir sauté en parachute du haut de la tour de Pise, il risque une lourde amende",
-"maville.com"
+"Il saute en parachute du haut de la tour de Pise puis prend la fuite : un homme de 32 ans arrêté",
+"Le Parisien"
 ]
 ]
 },
@@ -22612,6 +22690,10 @@
 "google": true,
 "groupe": [
 [
+"La météo de la Vendée du jeudi 31 décembre 2026 : un Nouvel An sous les vents violents !",
+"TV Vendée"
+],
+[
 "Prévisions météo du jeudi 31 décembre 2026 à Bordeaux",
 "20 Minutes"
 ],
@@ -22620,12 +22702,8 @@
 "Le Populaire du Centre"
 ],
 [
-"Le Lot-et-Garonne placé en vigilance pour inondation : la météo sera agitée pour le passage à la nouvelle année",
+"Vents violents à 110 km/h, orages et averses : ce que Météo France prévoit avec le passage de la tempête Éric en Gironde",
 "Actu.fr"
-],
-[
-"Pluies et fortes rafales dans l’Yonne au menu de la Saint-Sylvestre 2026",
-"L'Yonne Républicaine"
 ]
 ]
 },
