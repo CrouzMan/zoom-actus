@@ -1,5 +1,5 @@
 {
- "date": 1798712325,
+ "date": 1798713418,
  "flux": [
   {
    "media": "franceinfo",
@@ -97,7 +97,7 @@
    "flux": "https://www.france24.com/fr/rss",
    "resultat": "ok",
    "articles": 24,
-   "photos": 21
+   "photos": 22
   },
   {
    "media": "Euronews",
@@ -236,7 +236,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/NATION?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 50,
+   "articles": 52,
    "photos": 0
   },
   {

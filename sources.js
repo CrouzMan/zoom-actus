@@ -4,12 +4,24 @@ const SOURCES=[
 "20minutes.fr"
 ],
 [
+"21News",
+"21news.be"
+],
+[
+"ABC Bourse",
+"abcbourse.com"
+],
+[
 "actu-locale.fr",
 "actu-locale.fr"
 ],
 [
 "Actu.fr",
 "actu.fr"
+],
+[
+"Actualités Tunisie Focus",
+"tunisiefocus.com"
 ],
 [
 "Africa Intelligence",
@@ -102,6 +114,10 @@ const SOURCES=[
 [
 "economiematin.fr",
 "economiematin.fr"
+],
+[
+"Epoch Times",
+"epochtimes.fr"
 ],
 [
 "Euronews",
@@ -220,6 +236,10 @@ const SOURCES=[
 "midilibre.fr"
 ],
 [
+"MiGFlug",
+"migflug.com"
+],
+[
 "Mizane Info",
 "mizane.info"
 ],
@@ -272,8 +292,16 @@ const SOURCES=[
 "leparisien.fr"
 ],
 [
+"Le Petit Journal",
+"lepetitjournal.net"
+],
+[
 "Le Point",
 "lepoint.fr"
+],
+[
+"Politique Matin",
+"politiquematin.fr"
 ],
 [
 "Le Progrès",
@@ -290,6 +318,10 @@ const SOURCES=[
 [
 "Radio Totem",
 "radiototem.net"
+],
+[
+"Le Revenu",
+"lerevenu.com"
 ],
 [
 "RFI",
@@ -336,12 +368,20 @@ const SOURCES=[
 "tntvnews.pf"
 ],
 [
+"Toulouseblog.fr",
+"toulouseblog.fr"
+],
+[
 "Traders Union",
 "tradersunion.com"
 ],
 [
 "TradingView",
 "fr.tradingview.com"
+],
+[
+"TRT Français",
+"trtfrancais.com"
 ],
 [
 "Tunisie Numérique",
@@ -358,5 +398,9 @@ const SOURCES=[
 [
 "Yahoo Actualités",
 "fr.news.yahoo.com"
+],
+[
+"Zonebourse Suisse",
+"ch.zonebourse.com"
 ]
 ];
