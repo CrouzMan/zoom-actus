@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798695456,
- "maj": 1798710623,
+ "maj": 1798711413,
  "tabs": [
   {
    "name": "International",
@@ -19,6 +19,16 @@ const EDITION={
      "fresh": 0,
      "reach": 48,
      "arts": [
+      {
+       "title": "Guerre en Ukraine : début de la trêve sous médiation américaine",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-guerre-en-ukraine-d%C3%A9but-de-la-tr%C3%AAve-sous-m%C3%A9diation-am%C3%A9ricaine",
+       "at": 1798711255,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Une trêve de 48 heures négociée sous médiation américaine a débuté à 21h01 GMT entre l'Ukraine et la Russie pour le Nouvel an, après une journée d'échanges de frappes meurtrières.",
+       "img": "https://s.france24.com/media/display/feed8d76-04fd-11f2-881d-c96e65c7c051/w:1024/p:16x9/FR-20261231-100115-100445-CS.jpg"
+      },
       {
        "title": "Moscou fait la promotion d’une « Russie sans frontières » avec des œuvres pillées pendant l’invasion de l’Ukraine",
        "media": "Le Figaro",
@@ -48,16 +58,6 @@ const EDITION={
        "acc": 1,
        "desc": "\"Des autorisations d’exportation de produits de défense ont été accordées à des entreprises qui coopèrent avec des partenaires en Amérique du Nord, en Europe, au Moyen-Orient, en Asie et en Afrique\", se félicite l'Ukraine.",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OpBVaPTu5PrIoNfvnonIdhPsvek=/0x0:2048x1152/800x0/images/Volodymyr-Zelensky-2348726.jpg"
-      },
-      {
-       "title": "Début de la trêve du Nouvel An entre l'Ukraine et la Russie après des frappes meurtrières",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-l-ukraine-et-la-russie-apr%C3%A8s-des-frappes-meurtri%C3%A8res",
-       "at": 1798706005,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Une trêve de 48 heures négociée sous médiation américaine a débuté mercredi soir entre l'Ukraine et la Russie pour le Nouvel an, après une journée d'échanges de frappes meurtrières. Les précisions d'Emmanuelle Chaze…",
-       "img": "https://s.france24.com/media/display/b23c1656-04ed-11f2-806d-595a5dbdf734/w:1024/p:16x9/NW331109-O-01-20261231.jpg"
       },
       {
        "title": "Guerre en Ukraine : début de la trêve du Nouvel an entre Moscou et Kiev",
@@ -116,8 +116,8 @@ const EDITION={
        "Trêve du Nouvel An : 350 prisonniers échangés de chaque côté, après des frappes meurtrières"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/f50451a676fbe5fa426ca550c46c98e3d6fff83cf8afd3a8094c9fc2ed9fe7ac.jpg",
-     "credit": "Le Figaro"
+     "img": "https://s.france24.com/media/display/feed8d76-04fd-11f2-881d-c96e65c7c051/w:1024/p:16x9/FR-20261231-100115-100445-CS.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Frappes sur Cuba",
@@ -132,6 +132,16 @@ const EDITION={
      "fresh": 0,
      "reach": 41,
      "arts": [
+      {
+       "title": "Frappes américaines sur Cuba: un rapport récent de la CIA, dévoilé par CNN, estime que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-sur-cuba-un-rapport-recent-de-la-cia-devoile-par-cnn-estime-que-les-drones-artisanaux-cubains-ne-pouvaient-pas-atteindre-le-territoire-continental-americain_VN-202612310257.html",
+       "at": 1798710710,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dZlKTtuagCuOplI7sc8Q9_qaOTE=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-un-rapport-recent-de-la-CIA-devoile-par-CNN-estime-que-les-drones-artisanaux-cubains-ne-pouvaient-pas-atteindre-le-territoire-continental-americain-2409093.jpg"
+      },
       {
        "title": "DIRECT. Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île",
        "media": "franceinfo",
@@ -180,16 +190,6 @@ const EDITION={
        "acc": 2,
        "desc": "Pris en étau entre l’escalade guerrière états-unienne et un régime verrouillé, les opposants restés sur l’île défendent des lignes diverses, de la gauche critique au centre-droit. Minés par la prison et l’exil, ils peinent à se…",
        "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/30/261228-img-cuba-une-opposition-plurielle-mais-affaiblie.jpg"
-      },
-      {
-       "title": "« Paradoxalement, Trump donne l’espoir d’un changement » : en France, la diaspora cubaine tiraillée après les frappes",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/societe/paradoxalement-trump-donne-l-espoir-dun-changement-en-france-la-diaspora-cubaine-tiraillee-apres-les-frappes-20261230",
-       "at": 1798696814,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Après l’attaque américaine sur une infrastructure militaire dans le port de La Havane le 28 décembre, la diaspora cubaine en France oscille entre volonté d’en finir avec un régime « dictatorial » et scepticisme quant à…",
-       "img": "https://i.la-croix.com/x/2026/12/30/2624777-une-femme-agite-un-drapeau-cubain-a-paris-lors-d-u.jpg"
       }
      ],
      "neuf": [
@@ -228,8 +228,8 @@ const EDITION={
        "Le président cubain assure que son pays ne va pas « s'agenouiller devant l'empire »"
       ]
      ],
-     "img": "https://www.franceinfo.fr/pictures/SC1-Up0xzS88ZtaNm1a7a3J9z8g/0x466:4478x2985/432x243/filters:format(jpg)/2026/12/31/6b36039d20e5a239758982.jpg",
-     "credit": "franceinfo"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dZlKTtuagCuOplI7sc8Q9_qaOTE=/0x0:1280x720/800x0/images/Frappes-americaines-sur-Cuba-un-rapport-recent-de-la-CIA-devoile-par-CNN-estime-que-les-drones-artisanaux-cubains-ne-pouvaient-pas-atteindre-le-territoire-continental-americain-2409093.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Iran et États-Unis",
@@ -243,6 +243,16 @@ const EDITION={
      "fresh": 0,
      "reach": 29,
      "arts": [
+      {
+       "title": "“Plus enclin à passer à l’action”, Trump envisage de nouvelles frappes contre l’Iran",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/geopolitique-plus-enclin-a-passer-a-l-action-trump-envisage-de-nouvelles-frappes-contre-l-iran_299016",
+       "at": 1798710696,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "Face à l’impasse des négociations diplomatiques et à la poursuite des attaques iraniennes dans le détroit d’Ormuz, le président américain étudie la possibilité de reprendre les bombardements contre Téhéran. Une perspective qu’il…",
+       "img": "https://focus.courrierinternational.com/2026/12/23/0/0/4979/3360/644/0/60/0/2d61be8_ftp-1-ts0ki15woonh-2026-12-23t001226z-1175830896-hp1emcn00kn1j-rtrmadp-3-usa-trump.JPG"
+      },
       {
        "title": "Iran : Donald Trump envisagerait de nouvelles frappes militaires, six mois après l'échec des négociations avec Téhéran",
        "media": "La Dépêche",
@@ -284,24 +294,14 @@ const EDITION={
        "img": "https://s.france24.com/media/display/7bf9d946-03e1-11f2-9a2c-b345180e84f4/w:1024/p:16x9/2026-12-29T202533Z-1264052689-RC22HPAQU4S6-RTRMADP-3-CUBA-CRISIS-DONROE-DOCTRINE.jpg"
       },
       {
-       "title": "Guerre au Moyen-Orient : Trump envisage une nouvelle salve de frappes contre l’Iran",
+       "title": "Guerre au Moyen-Orient : Donald Trump envisage une nouvelle salve de frappes contre l’Iran",
        "media": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149",
        "at": 1798683175,
        "site": "20minutes.fr",
        "acc": 1,
-       "desc": "Donald Trump envisage de nouvelles frappes contre l’Iran, rapporte la presse américaine ce mercredi, alors que les tensions persistent dans le détroit d’Ormuz",
+       "desc": "Les attaques contre les navires marchands se poursuivent dans le détroit d’Ormuz, dont Téhéran bloque l’accès",
        "img": "https://img.20mn.fr/Bge1VAktQyKOT_zfqFMrRCk/1200x768_le-president-donald-trump-ecoute-david-star-frere-du-regrette-major-richard-star-prendre-la-parole-lors-de-la-signature-d-un-projet-de-loi-sur-les-anciens-combattants-a-mar-a-lago-le-lundi-28-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flpu518-26362594027182-2612281731"
-      },
-      {
-       "title": "Guerre en Iran : Donald Trump réunit ses conseillers à Mar-a-Lago et envisage de nouvelles frappes",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231",
-       "at": 1798679803,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Selon Axios et CBS, le président américain a convoqué de hauts responsables, mercredi, en Floride. Aucune décision n’aurait encore été prise.",
-       "img": "https://i.f1g.fr/media/cms/2051x1388_crop/2026/12/31/2a45c9a810c633bfb5c75f8b432accbe864642d54b44d6df3376bf725b416aea.jpg"
       }
      ],
      "neuf": [
@@ -336,8 +336,8 @@ const EDITION={
        "Donald Trump envisage de reprendre des opérations d'envergure contre l'Iran"
       ]
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3602f1d4ddb4b1cc0b318c/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://focus.courrierinternational.com/2026/12/23/0/0/4979/3360/644/0/60/0/2d61be8_ftp-1-ts0ki15woonh-2026-12-23t001226z-1175830896-hp1emcn00kn1j-rtrmadp-3-usa-trump.JPG",
+     "credit": "Courrier international"
     },
     {
      "label": "Soudan",
@@ -450,6 +450,16 @@ const EDITION={
      "reach": 54,
      "arts": [
       {
+       "title": "Crans-Montana : une année d’enquête suivie de près par les parties civiles",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/crans-montana-une-annee-d-enquete-suivie-de-pres-par-les-parties-civiles-20261231",
+       "at": 1798711380,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Conduites par le parquet du canton du Valais, les investigations sur l’incendie qui a fait 41 morts et 115 blessés le 1er janvier 2026 ont débouché sur des poursuites pour « homicide par négligence » contre 17 personnes.",
+       "img": "https://i.la-croix.com/x/2026/12/30/2625041-sur-les-lieux-de-l-incendie-du-bar-le-constellatio.jpg"
+      },
+      {
        "title": "\"Très compliqué\" et \"très long\": le père de l'Alsacien Mathieu Aubrun, grièvement blessé à Crans-Montana, raconte la reconstruction de son fils",
        "media": "BFM",
        "url": "https://www.bfmtv.com/alsace/faits-divers/tres-complique-et-tres-long-le-pere-de-l-alsacien-mathieu-aubrun-grievement-blesse-a-crans-montana-raconte-la-reconstruction-de-son-fils_AV-202612310249.html",
@@ -497,16 +507,6 @@ const EDITION={
        "acc": 2,
        "desc": "PORTRAIT – Grièvement brûlé dans l’incendie du Constellation, Hugo Hare a vu son rêve de devenir footballeur professionnel brutalement contrarié. Un an après le drame, malgré les longues heures de rééducation et le traumatisme…",
        "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/21/279bb9e8153ee0843fc186bb6652ed1fd1b1753e44d2e3695c8fd124aabf2594.jpg"
-      },
-      {
-       "title": "\"On ne peut plus rien nous rendre\" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/on-ne-peut-plus-rien-nous-rendre-un-an-apres-la-mort-de-leo-dans-l-incendie-de-crans-montana-l-impossible-deuil-de-ses-parents_8331675.html#xtor=RSS-3-[lestitres]",
-       "at": 1798697133,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Dominique et Anne-Martine Sanglard ont perdu leur fils de 21 ans dans l'incendie du bar Le Constellation, en Suisse, lors du réveillon du Nouvel An 2026. Ils racontent à franceinfo une année de douleur, de colère, mais aussi de…",
-       "img": "https://www.franceinfo.fr/pictures/_ycbJUhj1sF42OBYRA6FfpvmD2Q/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/18/6b2569a7aa68f450037433.png"
       }
      ],
      "neuf": [
@@ -525,8 +525,8 @@ const EDITION={
        "Un an après l'incendie de Crans-Montana, l'indemnisation des victimes reste incertaine"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9fhXglwe57SKzZWgReEwwVofQEs=/0x0:800x450/800x0/images/Incendie-a-Crans-Montana-l-avocat-de-Matthieu-Aubrun-un-Alsacien-gravement-blesse-annonce-que-son-pronostic-vital-n-est-plus-engage-2214449.jpg",
-     "credit": "BFM"
+     "img": "https://i.la-croix.com/x/2026/12/30/2625041-sur-les-lieux-de-l-incendie-du-bar-le-constellatio.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Immeuble de Leverkusen",
@@ -1007,7 +1007,7 @@ const EDITION={
        "img": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0889464927h.jpg?w=1200"
       },
       {
-       "title": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
+       "title": "Les Mahamid fuient le Niger alors que l'échéance d'expulsion approche",
        "media": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
        "at": 1798665623,
@@ -1441,7 +1441,7 @@ const EDITION={
        "site": "humanite.fr",
        "acc": 2,
        "desc": "Les budgets de l’Etat et de la Sécurité sociale pour 2027 entreront en vigueur ce vendredi 1er janvier, après leur publication au Journal officiel ce jeudi. La veille, le Conseil constitutionnel avait validé la quasi-totalité des…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/11/conseil-constitutionnel.jpg?w=1200"
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-10.57.00.jpeg?w=1200"
       },
       {
        "title": "Le Conseil constitutionnel valide l’essentiel du budget de l’État et de la Sécurité sociale",
@@ -1501,7 +1501,7 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://www.humanite.fr/wp-content/uploads/2026/11/conseil-constitutionnel.jpg?w=1200",
+     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-10.57.00.jpeg?w=1200",
      "credit": "L'Humanité"
     },
     {
@@ -1517,6 +1517,16 @@ const EDITION={
      "fresh": 0,
      "reach": 50,
      "arts": [
+      {
+       "title": "Tempête Éric. Trafic des trains interrompu le 1er janvier par mesure de sécurité : comment allez-vous vous adapter ? Racontez-nous !",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-trafic-des-trains-interrompu-le-1er-janvier-par-mesure-de-securite-comment-allez-vous-vous-adapter-racontez-nous-1a708964-04f3-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798711063,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Face au risque de vents violents avec le passage de la tempête Éric, la SNCF a annoncé adapter le trafic des trains. Pas de TER le 1er janvier 2027, des mesures de prévention (limitation de vitesse, interruptions de circulation…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTE4MzJhZDU4ODQ4ZjQ4OGI1NTIyY2JkMDJiODQyOTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8d20f0245f5d70f709354d24e4847ce843aae27837e2e64ca11ca6e61071820c"
+      },
       {
        "title": "Tempête Éric : 56 départements placés en vigilance orange pour le premier jour de l’année 2027",
        "media": "Le HuffPost",
@@ -1565,16 +1575,6 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera…"
-      },
-      {
-       "title": "Tempête Eric : une grande partie du pays en vigilance orange vendredi, toute l’Île-de-France concernée",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231",
-       "at": 1798709414,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le pays entre dans une séquence de fortes intempéries avec le passage de la tempête Eric vendredi 1er janvier, de 06 h du matin au Nord-Ouest à la mi-journée en Île-de-France et en cours d’après-midi dans l’Est.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/4a8f2bc828433ce79dade51a1cc627c59e17fc1c63b3f1532e823102afc9582b.JPG"
       }
      ],
      "neuf": [
@@ -1613,8 +1613,8 @@ const EDITION={
        "Tempête Éric : rafales jusqu'à 130 km/h et trains supprimés le 1er janvier"
       ]
      ],
-     "img": "https://focus.huffingtonpost.fr/2025/04/10/616/296/5176/2912/0/0/60/0/8257f2a_sirius-fs-upload-1-tgrplz5ljcbs-1744302218907-000-13z0ao.jpg",
-     "credit": "Le HuffPost"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTE4MzJhZDU4ODQ4ZjQ4OGI1NTIyY2JkMDJiODQyOTQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8d20f0245f5d70f709354d24e4847ce843aae27837e2e64ca11ca6e61071820c",
+     "credit": "Ouest-France"
     },
     {
      "label": "Vœux du président",
@@ -1628,6 +1628,16 @@ const EDITION={
      "fresh": 0,
      "reach": 35,
      "arts": [
+      {
+       "title": "Au travail \"jusqu'au dernier jour\", budget des Armées, réseaux sociaux... Les thèmes de prédilection des vœux d'Emmanuel Macron",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/politique/elysee/au-travail-jusqu-au-dernier-jour-budget-des-armees-reseaux-sociaux-les-themes-de-predilection-des-v-ux-d-emmanuel-macron_AN-202612310008.html",
+       "at": 1798710960,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Le président s'exprimera une dernière fois ce jeudi soir pour présenter ses vœux aux Français. Amateur de l'exercice, Emmanuel Macron a pris l'habitude d'aborder régulièrement les mêmes thématiques ces dernières années. Cette…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zFd6_OmHKt4RIp61xEltixsUxcQ=/0x40:768x472/800x0/images/Capture-d-ecran-du-president-francais-Emmanuel-Macron-lors-de-ses-voeux-pour-le-Nouvel-An-depuis-le-palais-de-l-Elysee-Paris-le-31-decembre-2024-2030091.jpg"
+      },
       {
        "title": "Derniers vœux d'Emmanuel Macron : de Giscard à Hollande, quand les ultimes prises de parole présidentielles prennent des airs d'adieu",
        "media": "La Dépêche",
@@ -1677,15 +1687,6 @@ const EDITION={
        "acc": 2,
        "desc": "Le chef de l’Etat adressera, jeudi 31 décembre, un dernier message à la nation. Un rendez-vous délicat pour un président de la République sortant, qui n’exclut pas de se porter candidat à un troisième mandat dans cinq ans.",
        "img": "https://img.lemde.fr/2026/10/19/386/0/5000/2500/644/322/60/0/862822a_upload-1-2xbupen442dr-2026-10-18-paris-pol-lemonde-17oct-jour-apres-128.JPG"
-      },
-      {
-       "title": "«Qui aurait pu prédire ?», réforme des retraites et gilets jaunes : les yeux dans les vœux d’Emmanuel Macron depuis dix ans",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/politique/elections/qui-aurait-pu-predire-reforme-des-retraites-et-gilets-jaunes-les-yeux-dans-les-voeux-demmanuel-macron-depuis-dix-ans-20261231_JDX5YZYPH5BOXKZSWN2XXJ2FDA/",
-       "at": 1798693201,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Pour son ultime prise de parole télévisée du nouvel an, retour sur neuf phrases marquantes des précédents vœux d’Emmanuel Macron."
       }
      ],
      "neuf": [
@@ -1695,8 +1696,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b33d5f4930df247b8015190/standard/image.png?v=1",
-     "credit": "La Dépêche"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zFd6_OmHKt4RIp61xEltixsUxcQ=/0x40:768x472/800x0/images/Capture-d-ecran-du-president-francais-Emmanuel-Macron-lors-de-ses-voeux-pour-le-Nouvel-An-depuis-le-palais-de-l-Elysee-Paris-le-31-decembre-2024-2030091.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Piratage de l'Assemblée",
@@ -1888,6 +1889,15 @@ const EDITION={
      "reach": 27,
      "arts": [
       {
+       "title": "Présidentielle 2027 : pourquoi le Marathon d’Albi est avancé de trois semaines",
+       "media": "Le Journal Toulousain",
+       "url": "https://www.lejournaltoulousain.fr/occitanie/tarn/albi/presidentielle-2027-marathon-dalbi-avance-408478/",
+       "at": 1798711080,
+       "site": "lejournaltoulousain.fr",
+       "acc": 1,
+       "desc": "L’association du Marathon d’Albi a annoncé l’avancement de sa 47e édition au dimanche 4 avril 2027 à Albi, au lieu du 25 avril initialement prévu. Ce changement de calendrier découle de la modification des dates de l’élection…"
+      },
+      {
        "title": "Frappes américaines à Cuba, relations avec Jean-Luc Mélenchon, avenir du BHV... Le \"8h30 franceinfo\" de Ian Brossat",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-relations-avec-jean-luc-melenchon-avenir-du-bhv-le-8h30-franceinfo-de-ian-brossat_8314803.html#xtor=RSS-3-%5Bmonde%5D",
@@ -1935,16 +1945,6 @@ const EDITION={
        "acc": 1,
        "desc": "L'attaque américaine à Cuba s’est invitée dans la campagne présidentielle française. Le candidat de La France insoumise, Jean-Luc Mélenchon, se retrouve attaqué à droite et au centre pour sa défense du régime cubain et le refus…",
        "img": "https://s.rfi.fr/media/display/71acb380-04a1-11f2-b3f7-59ec80bf33d0/w:1024/p:16x9/AP26362740592811.jpg"
-      },
-      {
-       "title": "\"Je ne fixe pas de frontière\": Guillaume Kasbarian, soutien de David Lisnard, précise sa position sur un rapprochement avec Sarah Knafo",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html",
-       "at": 1798665430,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Invité sur BFMTV ce mercredi 30 décembre, l'ancien ministre et soutien récent à David Lisnard a répété que le candidat Nouvelle Énergie ne souhaitait pas \"être associé ou travailler avec un groupe européen qui contient en son…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/J1CouK7NgpKWrs2Qg2DnA3eRwf4=/0x0:1920x1080/800x0/images/Guillaume-Kasbarian-sur-le-plateau-de-BFMTV-ce-mercredi-30-decembre-2026-2408881.jpg"
       }
      ],
      "neuf": [
@@ -2466,6 +2466,15 @@ const EDITION={
      "reach": 34,
      "arts": [
       {
+       "title": "Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/",
+       "at": 1798710703,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "La démission de cette Marseillaise fidèle d’Emmanuel Macron, qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens, est «effective» à partir de ce jeudi 31 décembre."
+      },
+      {
        "title": "«J’arrête la politique pour l’instant»: la ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, quitte le gouvernement",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230",
@@ -2484,15 +2493,6 @@ const EDITION={
        "acc": 1,
        "desc": "La désormais ex-ministre déléguée à l'Enseignement professionnel a remis mercredi 30 décembre sa lettre de démission au président de la République. Elle se dit ce jeudi matin \"à l'aise\" avec son choix, jugeant avoir rempli toute…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7JwMoSPMupUXD-yVO5uLhuCEJwY=/0x0:2048x1152/800x0/images/Sabrina-Agresti-Roubache-deputee-Renaissance-ici-le-21-juin-2022-a-l-Assemblee-nationale-a-Paris-1677577.jpg"
-      },
-      {
-       "title": "Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/",
-       "at": 1798703752,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "La démission de cette Marseillaise fidèle d’Emmanuel Macron qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens est «effective» à partir de ce jeudi 31 décembre."
       },
       {
        "title": "La ministre Sabrina Roubache, proche d’Emmanuel Macron, quitte le gouvernement",
