@@ -1,5 +1,5 @@
 {
- "date": 1798776955,
+ "date": 1798781641,
  "flux": [
   {
    "media": "franceinfo",
@@ -55,7 +55,7 @@
    "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
    "resultat": "ok",
    "articles": 19,
-   "photos": 17
+   "photos": 18
   },
   {
    "media": "Le Figaro",
@@ -89,8 +89,8 @@
    "media": "RFI",
    "flux": "https://www.rfi.fr/fr/rss",
    "resultat": "ok",
-   "articles": 24,
-   "photos": 24
+   "articles": 23,
+   "photos": 23
   },
   {
    "media": "France 24",
@@ -138,8 +138,8 @@
    "media": "Les Echos",
    "flux": "https://services.lesechos.fr/rss/les-echos-monde.xml",
    "resultat": "ok",
-   "articles": 20,
-   "photos": 20
+   "articles": 19,
+   "photos": 19
   },
   {
    "media": "La Croix",
@@ -166,7 +166,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alepoint.fr%20when%3A1d",
    "resultat": "ok",
-   "articles": 49,
+   "articles": 48,
    "photos": 0
   },
   {
@@ -187,14 +187,14 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 68,
+   "articles": 67,
    "photos": 0
   },
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/NATION?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 56,
+   "articles": 55,
    "photos": 0
   },
   {
@@ -215,7 +215,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aici.fr%20%22Toulouse%22%20when%3A2d",
    "resultat": "ok",
-   "articles": 79,
+   "articles": 82,
    "photos": 0
   },
   {
