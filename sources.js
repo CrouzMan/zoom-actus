@@ -192,6 +192,10 @@ const SOURCES=[
 "financefeeds.com"
 ],
 [
+"Forbes Belgique",
+"forbes.be"
+],
+[
 "France 24",
 "france24.com"
 ],
@@ -250,6 +254,10 @@ const SOURCES=[
 [
 "jds.fr",
 "jds.fr"
+],
+[
+"Jeune Afrique",
+"jeuneafrique.com"
 ],
 [
 "Journal de Brazza",
