@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798781882,
- "maj": 1798782417,
+ "maj": 1798783943,
  "tabs": [
   {
    "name": "International",
@@ -253,6 +253,16 @@ const EDITION={
      "reach": 43,
      "arts": [
       {
+       "title": "EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html",
+       "at": 1798782307,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Derrière les Etats-Unis, dont l’Union européenne est de plus en plus dépendante, la Russie restait, en 2026, le deuxième fournisseur de gaz naturel liquéfié, jusqu’à jeudi soir.",
+       "img": "https://img.lemde.fr/2026/12/18/432/0/5152/2576/644/322/60/0/0958901_ftp-1-dx75orpnmvpx-2026-12-18t162030z-469277933-rc2onfa8qs27-rtrmadp-3-autos-eu-britain-trade.JPG"
+      },
+      {
        "title": "L'ÉDITO INTERNATIONAL - Ukraine, Chine, Iran... Ces conflits à surveiller en 2027",
        "media": "BFM",
        "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-edito-international-ukraine-chine-iran-ces-conflits-a-surveiller-en-2027_VN-202701010058.html",
@@ -301,16 +311,6 @@ const EDITION={
        "acc": 1,
        "desc": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.",
        "img": "https://s.france24.com/media/display/8136a7d0-0563-11f2-a8f6-59ec80bf33d0/w:1024/p:16x9/AFP-20261231-E3PY2ZQ-v1-HighRes-UkraineRussiaConflictWarPow.jpg"
-      },
-      {
-       "title": "Ukraine : trois civils tués et onze blessés malgré la trêve, selon Kiev",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/ukraine-trois-civils-tues-et-onze-blesses-malgre-la-treve-selon-kiev-20261231",
-       "at": 1798748597,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "L'état-major ukrainien accuse l'armée russe d'avoir violé le cessez-le-feu entré en vigueur mercredi, avec au moins 3142 attaques de drones et 750 bombardements d'artillerie. Il affirme en revanche que Moscou n'a lancé ni…",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/8c3725b0fe6ac6d53a77ec77199fd6014bbcaa680b798ddff6c85a28589c9e82.JPG"
       }
      ],
      "neuf": [
@@ -353,8 +353,8 @@ const EDITION={
        "Un enfant tué à Kharkiv en pleine trêve, Kiev et Moscou s'accusent de la violer"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/WefHN-J4ZsEB5OjPUAOQBBDv1v0=/0x0:1280x720/800x0/images/L-EDITO-INTERNATIONAL-Ukraine-Chine-Iran-Ces-conflits-a-surveiller-en-2027-2409321.jpg",
-     "credit": "BFM"
+     "img": "https://img.lemde.fr/2026/12/18/432/0/5152/2576/644/322/60/0/0958901_ftp-1-dx75orpnmvpx-2026-12-18t162030z-469277933-rc2onfa8qs27-rtrmadp-3-autos-eu-britain-trade.JPG",
+     "credit": "Le Monde"
     },
     {
      "label": "Guerre à Gaza",
@@ -825,14 +825,14 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
-       "title": "Un \"terrible anniversaire\": un an après l'incendie meurtrier de Crans-Montana, les proches de victimes réunis entre pleurs et recueillement",
+       "title": "Près de 80 auditions, 650 heures de vidéosurveillance... Un an après le drame de Crans-Montana, où en est l'enquête sur l'incendie?",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/suisse/un-terrible-anniversaire-un-an-apres-l-incendie-meurtrier-de-crans-montana-les-proches-de-victimes-reunis-entre-pleurs-et-recueillement_AD-202701010063.html",
-       "at": 1798781829,
+       "url": "https://www.bfmtv.com/international/europe/suisse/pres-de-80-auditions-650-heures-de-videosurveillance-un-an-apres-le-drame-de-crans-montana-ou-en-est-l-enquete-sur-l-incendie_AN-202701010033.html",
+       "at": 1798783620,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "41 personnes sont mortes et 115 ont été blessées dans l'incendie du bar Le Constellation à Crans-Montana lors du réveillon de la Saint-Sylvestre 2025. Un an après la catastrophe, les familles des victimes et les autorités…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/nby74YS3f_jjp-1r-9S-ifsqmY8=/0x106:2048x1258/800x0/images/Les-proches-des-victimes-se-rassemblent-pres-d-un-memorial-pour-les-commemorations-marquant-le-premier-anniversaire-de-l-incendie-meurtrier-a-Crans-Montana-le-1er-janvier-2027-2409317.jpg"
+       "desc": "Après un an d'enquête sur l'incendie meurtrier de Crans-Montana, en Suisse, le dossier d'instruction compte près de 11.000 pages, dont de nombreux procès-verbaux d'auditions et des rapports d'expertise.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/eDD5nOSTMBk61H_THThk_LEwuTc=/7x111:2039x1254/800x0/images/LE-CONSTELLATION-INCENDIE-BAR-SUISSE-2211258.jpg"
       },
       {
        "title": "Incendie du Nouvel an à Crans-Montana : greffes, traumatismes, reconstruction… Que sont devenues les personnes blessées au Constellation ?",
@@ -913,7 +913,7 @@ const EDITION={
        "Un an après l'incendie, Crans-Montana se recueille cette nuit pour ses 41 morts"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/nby74YS3f_jjp-1r-9S-ifsqmY8=/0x106:2048x1258/800x0/images/Les-proches-des-victimes-se-rassemblent-pres-d-un-memorial-pour-les-commemorations-marquant-le-premier-anniversaire-de-l-incendie-meurtrier-a-Crans-Montana-le-1er-janvier-2027-2409317.jpg",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/eDD5nOSTMBk61H_THThk_LEwuTc=/7x111:2039x1254/800x0/images/LE-CONSTELLATION-INCENDIE-BAR-SUISSE-2211258.jpg",
      "credit": "BFM"
     },
     {
@@ -1434,21 +1434,31 @@ const EDITION={
        "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798782390,
+       "at": 1798783665,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
        "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
       },
       {
-       "title": "Tempête Éric: les Bretons appelés à rester chez eux",
+       "title": "DIRECT. La tempête Éric balaye la France, 64 départements placés en vigilance orange \"vent\", \"pluie-inondation\" ou \"neige-verglas\"",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/meteo/video-tempete-eric-les-bretons-appeles-a-rester-chez-eux_VN-202701010066.html",
-       "at": 1798782205,
+       "url": "https://www.bfmtv.com/meteo/intemperies/direct-la-tempete-eric-balaye-la-france-64-departements-places-en-vigilance-orange-vent-pluie-inondation-ou-neige-verglas_LN-202701010071.html",
+       "at": 1798782766,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "L'année 2027 commence vendredi en France avec un appel à la vigilance en raison de la tempête Éric qui va traverser les deux tiers des départements, accompagnée de vents violents et de fortes précipitations.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/K9ZILqe_76MnJe3HT_49rd3j5qo=/0x0:1280x720/800x0/images/Tempete-Eric-les-Bretons-appeles-a-rester-chez-eux-2409329.jpg"
+       "desc": "La tempête Éric arrive en France ce vendredi 1er janvier, obligeant Météo-France à placer 64 départements en vigilance orange vent, pluie-inondation et neige-verglas dans la journée. Les forts cumuls de neige aggravent également…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Vjt9K6O0kSpF5rvtF0JTEIgtMxo=/0x106:2048x1258/800x0/images/Tempete-Eric-Illustration-vagues-2409326.jpg"
+      },
+      {
+       "title": "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
+       "at": 1798781374,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange…",
+       "img": "https://img.lemde.fr/2026/12/31/868/0/5206/2603/644/322/60/0/88e9fd2_ftp-1-z5nkmx8tebaj-afp-e3q727h.jpg"
       },
       {
        "title": "Les tempêtes comme Eric, qui traverse la France pour le Nouvel an, sont-elles dopées par le réchauffement ?",
@@ -1460,34 +1470,24 @@ const EDITION={
        "desc": "De fortes rafales, localement à plus de 100 km/h, sont attendues sur le pays ce vendredi 1er janvier, notamment en Normandie et en Bretagne. Si le dérèglement du climat ne semble pas avoir, dans l’Hexagone, d’incidence sur le…"
       },
       {
-       "title": "Tempête Eric : 63 départements en vigilance orange et appel à la prudence pour le Jour de l’an",
+       "title": "Tempête Eric : 64 départements en vigilance orange et appel à la prudence pour le Jour de l’an",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-63-departements-en-vigilance-orange-et-appel-a-la-vigilance-pour-le-jour-de-lan-fd41947c-057a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
        "at": 1798779727,
        "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "La tempête Eric va toucher les deux tiers du pays au cours de cette première journée de l’année avec parfois des rafales de vent à 130 km/h et d’importants cumuls de pluie. 63 départements ont été placés en vigilance orange pour…",
+       "desc": "La tempête Eric va toucher les deux tiers du pays au cours de cette première journée de l’année avec parfois des rafales de vent à 130 km/h et d’importants cumuls de pluie. 64 départements ont été placés en vigilance orange pour…",
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTMxZTBkZmY0ZDdkZGNkNzcwYTYxNTYwNGRkMThkY2U?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a1519b4040b5a0e634baf241d6c6482feef03368cb2cdde5c97e6f83cbe92944"
       },
       {
-       "title": "REPLAY. Tempête Eric : 63 départements placés en vigilance orange pour le 1er janvier, suivez l'évolution de la situation",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/direct-tempete-eric-63-departements-places-en-vigilance-orange-pour-le-1er-janvier-suivez-levolution-de-la-situation-13726657.php",
-       "at": 1798751575,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Revivez dans ce replay les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDépêche.fr.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3688f7a571d126cc024a72/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
-       "at": 1798742416,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Dans plusieurs régions, la SNCF a choisi d’interrompre totalement la circulation des trains ce vendredi, tandis que d’importantes perturbations sont attendues sur le reste du réseau ferroviaire. Le ministre des Transports appelle…",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/b93f92a11f2248f56251930eeb6dfe8c761ffb551cbecf359e9b58231f933eb9.JPG"
+       "title": "La tempête Éric déferle sur la France, appels à la vigilance pour le jour de l'An",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/france/20270101-la-temp%C3%AAte-%C3%A9ric-d%C3%A9ferle-sur-la-france-appels-%C3%A0-la-vigilance-pour-le-jour-de-l-an",
+       "at": 1798764258,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Alors que la tempête Éric doit traverser la France vendredi, les autorités appellent à la prudence en ce premier jour de 2027. Des rafales de vent jusqu'à 130 km/h sont attendues avec des cumuls de pluie entre 70 et 100 mm par…",
+       "img": "https://s.france24.com/media/display/7996e238-057c-11f2-b062-59ec80bf33d0/w:1024/p:16x9/f5d58de325301e030e6ebb6445a55ffc6e817119.jpg"
       }
      ],
      "neuf": [
@@ -1546,7 +1546,7 @@ const EDITION={
      "reach": 19,
      "arts": [
       {
-       "title": "Au moins 20 blessés, dont six graves, et des immeubles endommagés, après l’explosion d’un feu de Nouvel an",
+       "title": "Au moins 20 blessés, dont six graves et des bâtiments endommagés, après l’explosion d’un feu de Nouvel an dans l’Oise",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
        "at": 1798782158,
@@ -1726,6 +1726,15 @@ const EDITION={
      "reach": 51,
      "arts": [
       {
+       "title": "L'IA en 2027 : maths, robots humanoïdes, cyberattaques et loi européenne sur l'IA",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2027/01/01/lia-en-2027-maths-robots-humanoides-cyberattaques-et-loi-europeenne-sur-lia",
+       "at": 1798783246,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "De la robotique à la cybersécurité et à la régulation, voici ce que l'on peut attendre de l'IA en 2027."
+      },
+      {
        "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
@@ -1774,16 +1783,6 @@ const EDITION={
        "acc": 1,
        "desc": "Le mis en cause \"0xRuby\" a notamment revendiqué les attaques de l'Assemblée nationale et du site du cadastre. L'Office anti-cybercriminalité de la police nationale enquête notamment pour \"entrave au fonctionnement d'un système de…",
        "img": "https://www.franceinfo.fr/pictures/SZf4bzLDbF8UB6t1vUqaE_25994/0x53:1024x629/432x243/filters:format(jpg)/2026/12/31/6b369dca6a2fa274345816.jpg"
-      },
-      {
-       "title": "\"Un même acteur malveillant\": le parquet de Paris sur la piste d'un seul hacker après les cyberattaques contre l'Assemblée et Parcoursup",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/tech/actualites/un-meme-acteur-malveillant-le-parquet-de-paris-sur-la-piste-d-un-seul-hacker-apres-les-cyberattaques-contre-l-assemblee-et-parcoursup_AD-202612310439.html",
-       "at": 1798740814,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Un pirate informatique, surnommé \"0xRuby\", a revendiqué plusieurs cyberattaques visant des sites de l'État comme Parcoursup. Le parquet de Paris confirme que ces attaques ont été menées par \"le même acteur malveillant\".",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6QgHStT4iIqmWjJqhpf3dSO3vPE=/8x1:1192x667/800x0/images/Les-cyberattaques-menacent-le-secteur-financier-selon-Bercy-et-la-Banque-de-France-2405515.jpg"
       }
      ],
      "neuf": [
@@ -2094,6 +2093,16 @@ const EDITION={
      "reach": 20,
      "arts": [
       {
+       "title": "\"Tous les ans, on tire la sonnette d'alarme\": le Samu appelle à une grève nationale illimitée à partir du 4 janvier",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-tous-les-ans-on-tire-la-sonnette-d-alarme-le-samu-appelle-a-une-greve-nationale-illimitee-a-partir-du-4-janvier_VN-202701010073.html",
+       "at": 1798782724,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Confronté à une crise chronique faute de moyens financiers, le Samu-Urgences de France appelle à une \"grève nationale\" à partir du 4 janvier et \"sans limitation de durée.\"",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5iBL-POBmH1jmoWryDv8iLD-tXE=/0x0:1280x720/800x0/images/Tous-les-ans-on-tire-la-sonnette-d-alarme-le-Samu-appelle-a-une-greve-nationale-illimitee-a-partir-du-4-janvier-2409333.jpg"
+      },
+      {
        "title": "Le Samu-Urgences de France appelle à une grève nationale le 4 janvier pour réclamer plus de moyens",
        "media": "L'Humanité",
        "url": "https://www.humanite.fr/social-et-economie/greve-des-urgences/le-samu-urgences-de-france-appelle-a-une-greve-nationale-le-4-janvier-pour-reclamer-plus-de-moyens",
@@ -2141,16 +2150,6 @@ const EDITION={
        "acc": 2,
        "desc": "Le syndicat dénonce l’absence de réponse du gouvernement face à une crise qui menace la sécurité et la continuité des soins. L’augmentation de l’activité des Samu-SAS est de près de 40 % en fin d’année. 633 patients ont dû dormir…",
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzZhM2M1MGQ0OThiYzZkMzBlNzNlNmY3YzE2NDU0NGE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d382d8e54d2cf55041c7f14d59f5f0594793934d6989119b2f8c4e49abbc8f8b"
-      },
-      {
-       "title": "Le Samu-Urgences de France appelle à une grève nationale à partir du 4 janvier “sans limitation de durée”",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/societe/greves/le-samu-urgences-de-france-appelle-a-une-greve-nationale-a-partir-du-4-janvier-sans-limitation-de-duree_AD-202612310237.html",
-       "at": 1798707796,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Confronté à une crise chronique faute de moyens financiers, le Samu-Urgences de France appelle à une \"grève nationale\" à partir du 4 janvier et \"sans limitation de durée.\"",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yvD78M1-7gOrcNuOUnRT1hykq2U=/0x190:2032x1333/800x0/images/Un-camion-Samu-le-16-septembre-2026-2397874.jpg"
       }
      ],
      "neuf": [
@@ -2164,8 +2163,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_33794KH.jpg?w=1200",
-     "credit": "L'Humanité"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5iBL-POBmH1jmoWryDv8iLD-tXE=/0x0:1280x720/800x0/images/Tous-les-ans-on-tire-la-sonnette-d-alarme-le-Samu-appelle-a-une-greve-nationale-illimitee-a-partir-du-4-janvier-2409333.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Budget 2027",
@@ -2398,20 +2397,20 @@ const EDITION={
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTE2OTdjNjQ3NDg1OTMwMWZiZWFmYTA1MTExMDExNzE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=230f6649adfc73adca344e18e32e94d12be2db247ae6557b407a7ad48f6dfd04"
       },
       {
+       "title": "Surpopulation carcérale : nouveau record dans les prisons françaises avec 91 606 détenus pour 63 481 places",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYTVEbmlyMVhMck5NOGgzRTdXa0VkZ3JudXJqN3o1RGFmNHQxOURtMTZyWlRud0MxNW1rZUxJbmRhbHpzYkVIVlNIcW5faVpuVkVDRmNxR08tTTZjLTRnN2FyUWx3NzlvSDFyNTR5Q2N0a1lnSmtuWGZ5Z01oRHBiYkFXMlhNY0xNMkxrNGhHblFmcGl1RXNPdkMwVV9OZWhOMFU3Q0FOTDZSTVBrRWg3N0MzTUhqYlNsTXQ1blZBN3dHRmpsMFo4QnA3dVVOVVdPODB0THBzS1BSbzBWUVVLSFFOclZGSXJKMGxoajlpWnVMWUpGOGVpUHYxZDJlYjc5dW5TcWg0NVp2WEk2d3c?oc=5",
+       "at": 1798749408,
+       "site": "leparisien.fr",
+       "acc": 2
+      },
+      {
        "title": "France : la population carcérale atteint un nouveau record avec 91 606 détenus au 1er décembre",
        "media": "Anadolu Ajansı",
        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSFYwR3VueWRESmVFeUtFNWh4dTBfeW1jeWNHdVFXZm5jU2JDY25mNlh4ZnpidndKbnJhdWgwbmxYblBxblZfQ2RPdVhzVUpsVVV5UDBtbXh3d1VnX3VvMjNiUE5sUXJBdFlTUi1Pc0RkbDQ1c1AzWFZTY0ZEeG04WndHeHhPRnVrR3JXUHNCOEJUbHF1T2lsbEdSQU8xeGFRa29oZUFLTDdZaWVzZXV3cVZnamVXM1hrODFNME5sdEV2djl1SXJGUlBvN1hnZFVqc2JHdlJERG1HRFh6QzV0OQ?oc=5",
        "at": 1798750381,
        "site": "aa.com.tr",
        "acc": 0
-      },
-      {
-       "title": "Nouveau record de surpopulation dans les prisons françaises, avec 91 606 détenus",
-       "media": "La Provence",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWVdtdS1QbWYtLTE2dXhHLTRrM2NzWmtlVkNPTnZIblVsSmd1Q1BRV1YtWWoxM1pNMmQtTExwWjQzbHVxUTBjcl9GNk1Mei1Eelo2N1dRX0NuQnpYOFNPaEJTYUw5Q056cWlScjFsdFEwMEFxaU1IZ2ZqYklqTlRKZ2dPeXFzck0zQVVWS3MxZGlvcTdJQkJvNEZlYzVSd215ZVZhbnFvSlBvYTN6ZEd6VGtLZDMyMUMyM0JKNEJtUWlnSVB1eGhpYUpoRkRnMWZwWDdxWVA5R1NyWFpJTkpwdlBUMzJHazQ?oc=5",
-       "at": 1798746313,
-       "site": "laprovence.com",
-       "acc": 2
       }
      ],
      "neuf": [
@@ -3921,8 +3920,8 @@ const EDITION={
        "at": 1798781705,
        "site": "20minutes.fr",
        "acc": 1,
-       "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba",
-       "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312"
+       "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312",
+       "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba"
       },
       {
        "title": "Frappes américaines à Cuba: Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
@@ -4067,8 +4066,8 @@ const EDITION={
      "at": 1798781705,
      "site": "20minutes.fr",
      "acc": 1,
-     "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba",
-     "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312"
+     "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312",
+     "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba"
     },
     {
      "title": "Frappes américaines à Cuba: Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
@@ -4235,6 +4234,16 @@ const EDITION={
      "texte": "Une partie de la diaspora salue les frappes, mais les nouvelles générations privilégient une solution négociée, selon Le Monde.",
      "arts": [
       {
+       "title": "\"J'espère que les choses vont changer\": le Nouvel an célébré à Miami en dépit des inquiétudes sur les prochaines actions de Donald Trump",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-j-espere-que-les-choses-vont-changer-le-nouvel-an-celebre-a-miami-en-depit-des-inquietudes-sur-les-prochaines-actions-de-donald-trump_VN-202701010079.html",
+       "at": 1798783195,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Le monde accueille 2027 vendredi, laissant derrière lui une année marquée par les conflits, la flambée des prix de l'énergie, les inquiétudes suscitées par l'intelligence artificielle, et des catastrophes climatiques qui ont…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/L4D5kH9dmbscKmnHOE9tehlb1KU=/0x0:1280x720/800x0/images/J-espere-que-les-choses-vont-changer-le-Nouvel-an-celebre-a-Miami-en-depit-des-inquietudes-sur-les-prochaines-actions-de-Donald-Trump-2409336.jpg"
+      },
+      {
        "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
        "media": "BFM",
        "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-un-reveillon-dans-le-flou-a-miami_VN-202612310492.html",
@@ -4253,16 +4262,6 @@ const EDITION={
        "acc": 2,
        "img": "https://img.lemde.fr/2026/12/31/690/0/2400/1200/644/322/60/0/097c148_upload-1-jsa50q5yisfp-12302026-lemonde-0025.jpg",
        "desc": "Une partie de la diaspora cubaine a salué les frappes américaines sur le port de La Havane du 28 décembre, fidèle à son anticommunisme né du rejet de la révolution castriste. Mais derrière l’euphorie de ces exilés qui ne rêvent…"
-      },
-      {
-       "title": "« Paradoxalement, Trump donne l’espoir d’un changement » : en France, la diaspora cubaine tiraillée après les frappes",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/societe/paradoxalement-trump-donne-l-espoir-dun-changement-en-france-la-diaspora-cubaine-tiraillee-apres-les-frappes-20261230",
-       "at": 1798696814,
-       "site": "la-croix.com",
-       "acc": 2,
-       "img": "https://i.la-croix.com/x/2026/12/30/2624777-une-femme-agite-un-drapeau-cubain-a-paris-lors-d-u.jpg",
-       "desc": "Après l’attaque américaine sur une infrastructure militaire dans le port de La Havane le 28 décembre, la diaspora cubaine en France oscille entre volonté d’en finir avec un régime « dictatorial » et scepticisme quant à…"
       }
      ]
     },
