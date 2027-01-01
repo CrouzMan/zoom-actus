@@ -92,6 +92,10 @@ const SOURCES=[
 "boursenews.ma"
 ],
 [
+"Boursorama",
+"boursorama.com"
+],
+[
 "Business AM",
 "fr.businessam.be"
 ],
@@ -290,6 +294,10 @@ const SOURCES=[
 [
 "lecourrier.vn",
 "lecourrier.vn"
+],
+[
+"letarnlibre.com",
+"letarnlibre.com"
 ],
 [
 "Libnanews",
