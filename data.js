@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798742933,
- "maj": 1798762370,
+ "maj": 1798776958,
  "tabs": [
   {
    "name": "International",
@@ -20,14 +20,24 @@ const EDITION={
      "reach": 43,
      "arts": [
       {
-       "title": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
+       "title": "Guerre en Ukraine : Pour ses vœux, Zelensky tacle Trump et promet la victoire face à la « poule russe »",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4272995-20270101-guerre-ukraine-voeux-zelensky-tacle-trump-promet-victoire-face-poule-russe?at_medium=display&at_campaign=149",
+       "at": 1798768377,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Dans son discours pour le Nouvel An, Volodymyr Zelensky a assuré que l’Ukraine « l’emportera » face à la Russie de Vladimir Poutine",
+       "img": "https://img.20mn.fr/o7vFq-UNRxOk_BAj-doY0Sk/1200x768_conference-de-presse-le-president-francais-emmanuel-macron-rencontre-le-president-ukrainien-volodymyr-zelensky-au-palais-de-l-elysee-a-paris-en-france-le-16-decembre-2026-pour-une-reunion-de-la-coalition-anti-balistique-sipa-sipa0030-credit-eric-tschaen-pool-sipa-2612161428"
+      },
+      {
+       "title": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
        "media": "RFI",
-       "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde",
-       "at": 1798760120,
+       "url": "https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher",
+       "at": 1798762960,
        "site": "rfi.fr",
        "acc": 1,
-       "desc": "Des premières célébrations dans le Pacifique aux derniers coups de minuit sur le continent américain, la planète bascule progressivement en 2027. Feux d'artifice et rassemblements populaires : au fil des fuseaux horaires, les…",
-       "img": "https://s.rfi.fr/media/display/d97c5e20-0564-11f2-b0c6-c96e65c7c051/w:1024/p:16x9/AP26365754520671.jpg"
+       "desc": "Une enquête du quotidien américain The Wall Street Journal, publiée mercredi 30 décembre 2026, révèle la présence d'une mission secrète des forces spéciales ukrainiennes au Darfour, dans l'ouest du Soudan. Ces soldats, issus de…",
+       "img": "https://s.rfi.fr/media/display/95be4f7a-3749-11f1-8beb-005056a97e36/w:1024/p:16x9/000-824J3ZR-1.jpg"
       },
       {
        "title": "Volodymyr Zelensky affirme que l'Ukraine est une \"lionne blessée\" qui \"se bat et l'emportera\" contre la \"poule russe\"",
@@ -68,16 +78,6 @@ const EDITION={
        "acc": 2,
        "desc": "La Russie accuse l’Ukraine d’avoir violé la trêve de Nouvel An. Des drones russes ont frappé à deux reprises la ville de Kharkiv, faisant au moins trois morts. Retrouvez l’actualité de la guerre en Ukraine de ce jeudi 31 décembre.",
        "img": "https://i.la-croix.com/x/2026/12/31/2625263-parking-d-un-lotissement-du-quartier-de-dniprovsky.jpg"
-      },
-      {
-       "title": "REPLAY. Guerre en Ukraine : Kiev et Moscou s'accusent mutuellement d'avoir violé la trêve du Nouvel An, un enfant tué à Kharkiv après deux frappes de drones russes",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/31/direct-guerre-en-ukraine-debut-de-la-treve-entre-kiev-et-moscou-apres-des-frappes-meurtrieres-donald-trump-dit-avoir-la-forte-impression-que-poutine-13726098.php",
-       "at": 1798745669,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Revivez dans notre replay l'actualité de la guerre en Ukraine de ce jeudi 31 décembre 2026 sur Ladepeche.fr",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b35fa970cd72f30bb0059ac/standard/image.jpg?v=1"
       }
      ],
      "neuf": [
@@ -116,8 +116,8 @@ const EDITION={
        "Trêve du Nouvel An : 350 prisonniers échangés de chaque côté, après des frappes meurtrières"
       ]
      ],
-     "img": "https://s.rfi.fr/media/display/d97c5e20-0564-11f2-b0c6-c96e65c7c051/w:1024/p:16x9/AP26365754520671.jpg",
-     "credit": "RFI"
+     "img": "https://img.20mn.fr/o7vFq-UNRxOk_BAj-doY0Sk/1200x768_conference-de-presse-le-president-francais-emmanuel-macron-rencontre-le-president-ukrainien-volodymyr-zelensky-au-palais-de-l-elysee-a-paris-en-france-le-16-decembre-2026-pour-une-reunion-de-la-coalition-anti-balistique-sipa-sipa0030-credit-eric-tschaen-pool-sipa-2612161428",
+     "credit": "20 Minutes"
     },
     {
      "label": "Iran et États-Unis",
@@ -244,6 +244,16 @@ const EDITION={
      "reach": 45,
      "arts": [
       {
+       "title": "Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
+       "at": 1798772541,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Trois jours après l’attaque américaine sur La Havane, le président des États-Unis a estimé que la famille Castro, toujours influente sur l’île communiste, allait quitter le pays. Il n’a pas exclu une nouvelle intervention…",
+       "img": "https://i.f1g.fr/media/cms/3000x2015_crop/2027/01/01/df2fa67bb305760cd2f0c3da1eafac5623997e5c58186fa65be6e89259f662d4.jpg"
+      },
+      {
        "title": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
@@ -292,16 +302,6 @@ const EDITION={
        "acc": 1,
        "desc": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
        "img": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg"
-      },
-      {
-       "title": "Arrêté après l’attaque américaine à Cuba, Manuel Cuesta, figure de l’opposition, a été libéré",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/arrete-apres-l-attaque-americaine-a-cuba-manuel-cuesta-figure-de-l-opposition-a-ete-libere_381549.html",
-       "at": 1798746174,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg"
       }
      ],
      "neuf": [
@@ -340,8 +340,8 @@ const EDITION={
        "Le président cubain assure que son pays ne va pas « s'agenouiller devant l'empire »"
       ]
      ],
-     "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg",
-     "credit": "RFI"
+     "img": "https://i.f1g.fr/media/cms/3000x2015_crop/2027/01/01/df2fa67bb305760cd2f0c3da1eafac5623997e5c58186fa65be6e89259f662d4.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Avalanche au Cachemire",
@@ -439,6 +439,16 @@ const EDITION={
      "reach": 19,
      "arts": [
       {
+       "title": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher",
+       "at": 1798762960,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Une enquête du quotidien américain The Wall Street Journal, publiée mercredi 30 décembre 2026, révèle la présence d'une mission secrète des forces spéciales ukrainiennes au Darfour, dans l'ouest du Soudan. Ces soldats, issus de…",
+       "img": "https://s.rfi.fr/media/display/95be4f7a-3749-11f1-8beb-005056a97e36/w:1024/p:16x9/000-824J3ZR-1.jpg"
+      },
+      {
        "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
        "media": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
@@ -466,16 +476,6 @@ const EDITION={
        "acc": 2,
        "desc": "Les forces armées du Soudan ont frappé pour la première fois le pays voisin le 29 décembre, après une offensive des forces paramilitaires ennemies lancée depuis l’Ethiopie. Les attaques, qui se poursuivent depuis lors le long de…",
        "img": "https://img.lemde.fr/2026/12/30/549/0/4000/2000/644/322/60/0/c8ee781_ftp-1-4xtfq7cv0566-afp-e3nk8wg.jpg"
-      },
-      {
-       "title": "Est du Soudan: attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9",
-       "at": 1798688347,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Un caméraman de la chaîne qatarie Al Jazeera a été tué au Soudan, jeudi 31 décembre 2026, dans une attaque de drones sur la ville de Gedaref, dans le sud-est du pays, où Khartoum dénonce des attaques menées par les paramilitaires…",
-       "img": "https://s.rfi.fr/media/display/97afc228-94e9-11ee-995c-005056a97e36/w:1024/p:16x9/000_33YJ3GM.jpg"
       },
       {
        "title": "Frappe de drones au Soudan sur un hôtel dans une ville près de la frontière éthiopienne, un caméraman tué",
@@ -528,8 +528,8 @@ const EDITION={
        "La Ligue arabe condamne à l'unanimité l'« agression » éthiopienne au Soudan"
       ]
      ],
-     "img": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg",
-     "credit": "France 24"
+     "img": "https://s.rfi.fr/media/display/95be4f7a-3749-11f1-8beb-005056a97e36/w:1024/p:16x9/000-824J3ZR-1.jpg",
+     "credit": "RFI"
     },
     {
      "label": "Guerre à Gaza",
@@ -907,14 +907,14 @@ const EDITION={
      "reach": 49,
      "arts": [
       {
-       "title": "Un an après l’incendie meurtrier de Crans-Montana, une nuit et une journée d’hommages et de recueillement à la mémoire des victimes",
+       "title": "À Crans-Montana, la Suisse marque un « terrible anniversaire » entre pleurs et recueillement",
        "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/faits-divers/incendie/un-an-apres-lincendie-meurtrier-de-crans-montana-une-nuit-et-une-journee-dhommages-et-de-recueillement-a-la-memoire-des-victimes-5fa852f2-fac4-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798738273,
+       "url": "https://www.ouest-france.fr/europe/suisse/a-crans-montana-la-suisse-marque-un-terrible-anniversaire-entre-pleurs-et-recueillement-2b903512-0595-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798776484,
        "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "Un an après l’incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés, familles endeuillées, proches et habitants sont réunis à partir de ce jeudi 31 décembre au soir dans la station suisse. Avant l’organisation…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDU4YjBlY2MzZTk2MDMyNDA1Zjk1NDZiMmIyOWYxMzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=37d6b9eb73f7f12fb01f372705cdc633b6def7bff5587f76ae8d11f7fdd1ec00"
+       "desc": "La station de ski suisse de Crans-Montana a vu les familles et proches des victimes du terrible incendie survenu l’année passée au sein du bar Le Constellation venir se recueillir devant les lieux de la tragédie.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxN2ZhYzA4OWI0OWYzYzg2M2ZkNjA4NTdkNTNhM2NhOWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=031ee097771eaebcf4715259206bba791d94d077424d7b90b08981cdefc8eba3"
       },
       {
        "title": "\"On ne peut plus rien nous rendre\" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents",
@@ -986,7 +986,7 @@ const EDITION={
        "Un an après l'incendie de Crans-Montana, l'indemnisation des victimes reste incertaine"
       ]
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDU4YjBlY2MzZTk2MDMyNDA1Zjk1NDZiMmIyOWYxMzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=37d6b9eb73f7f12fb01f372705cdc633b6def7bff5587f76ae8d11f7fdd1ec00",
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxN2ZhYzA4OWI0OWYzYzg2M2ZkNjA4NTdkNTNhM2NhOWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=031ee097771eaebcf4715259206bba791d94d077424d7b90b08981cdefc8eba3",
      "credit": "Ouest-France"
     },
     {
@@ -1434,7 +1434,7 @@ const EDITION={
        "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798762136,
+       "at": 1798776610,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
@@ -1567,8 +1567,8 @@ const EDITION={
        "at": 1798741680,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Un double carambolage a eu lieu jeudi 31 décembre sur l'autoroute A64 à Lahontan, dans les Pyrénées-Atlantiques, causant une trentaine de blessés, dont 10 graves. Les mauvaises conditions météorologiques, notamment la...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b369d1bc6d10225f103b568/standard/image.jpg?v=1"
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b369d1bc6d10225f103b568/standard/image.jpg?v=1",
+       "desc": "Un double carambolage a eu lieu jeudi 31 décembre sur l'autoroute A64 à Lahontan, dans les Pyrénées-Atlantiques, causant une trentaine de blessés, dont 10 graves. Les mauvaises conditions météorologiques, notamment la..."
       },
       {
        "title": "Accident sur l’A64 : une vingtaine de véhicules impliqués, une trentaine de blessés, l’autoroute est coupée entre Béarn et Landes",
@@ -1623,6 +1623,26 @@ const EDITION={
      "reach": 51,
      "arts": [
       {
+       "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+       "at": 1798767150,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de…",
+       "img": "https://img.lemde.fr/2026/12/31/453/0/5434/2717/644/322/60/0/5296972_ftp-1-62oqnm2qzv5u-afp-e3qh2cr.jpg"
+      },
+      {
+       "title": "Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez?at_medium=display&at_campaign=149",
+       "at": 1798764628,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Le hacker « 0xRuby » a revendiqué jeudi soir une cyberattaque contre le site de la ville de Bourges, où il s’est directement adressé au ministre de l’Intérieur Laurent Nuñez",
+       "img": "https://img.20mn.fr/FhXse0TQS1ywIZrvB2qtfyk/1200x768_le-ministre-de-l-interieur-laurent-nunez-et-sa-ministre-deleguee-marie-pierre-vedrenne-tiennent-une-conference-de-presse-en-fin-de-journee-a-l-issue-de-la-reunion-annuelle-des-ministres-de-l-interieur-du-g7-organisee-dans-le-cadre-de-la-presidence-francaise-cette-rencontre-rassemble-les-etats-unis-le-royaume-uni-le-canada-l-allemagne-l-italie-le-japon-et-la-france-avec-l-association-de-l-union-europeenne-afin-de-renforcer-la-coordination-face-a-la-criminalite-organisee-au-terrorisme-a-la-cybercriminalite-et-a-l-exploitation-sexuelle-des-mineurs-en-ligne-a-l-hotel-de-beauvau-paris-8e-a-paris-en-france-le-18-decembre-2026-interior-minister-laurent-nunez-and-his-minister-delegate-marie-pierre-vedrenne-hold-an-end-of-day-press-conference-following-the-annual-g7-interior-ministers-meeting-organized-under-the-french-presidency-the-gathering-brings-together-the-united-states-the-united-kingdom-canada-germany-italy-japan-and-france-alongside-the-european-union-to-strengthen-coordination-against-organized-crime-terrorism-cybercrime-and-the-online-sexual-exploitation-of-children-at-hotel-de-beauvau-paris-8th-district-paris-france-on-december-18-2026-nicolasmessyasz-2026-12-18b-105a-credit-nicolas-messyasz-sipa-2612182140"
+      },
+      {
        "title": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
@@ -1661,25 +1681,6 @@ const EDITION={
        "acc": 1,
        "desc": "Un pirate informatique, surnommé \"0xRuby\", a revendiqué plusieurs cyberattaques visant des sites de l'État comme Parcoursup. Le parquet de Paris confirme que ces attaques ont été menées par \"le même acteur malveillant\".",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6QgHStT4iIqmWjJqhpf3dSO3vPE=/8x1:1192x667/800x0/images/Les-cyberattaques-menacent-le-secteur-financier-selon-Bercy-et-la-Banque-de-France-2405515.jpg"
-      },
-      {
-       "title": "Cyberattaques : après plusieurs fuites, les sites du ministère de l’Intérieur normalement ouverts au public seront fermés pendant trois jours",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
-       "at": 1798740712,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Un pirate informatique, qui revendique sa quatrième attaque contre des institutions françaises en une semaine, affirme avoir dérobé 70 000 scans de cartes d’identité et de passeports ce jeudi. Des vérifications sont en cours…"
-      },
-      {
-       "title": "Parcoursup, Assemblée nationale, Beauvau… La semaine noire des services publics, criblés par les cyberattaques",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/flash-actu/parcoursup-assemblee-nationale-beauvau-la-semaine-noire-des-services-publics-cribles-par-les-cyberattaques-20261231",
-       "at": 1798740386,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "DÉCRYPTAGE - Ces derniers jours ont été marqués par la mise hors service de plusieurs sites gouvernementaux à la suite d’attaques informatiques. Toutes pourraient avoir été menées par un seul et même acteur. Cette série témoigne…",
-       "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/31/4095edf4ca77d7958c6cd57498554d81bbeb9e9048c14f5cc066564d5daf0f03.jpg"
       }
      ],
      "neuf": [
@@ -1714,8 +1715,8 @@ const EDITION={
        "Piratage de l'Assemblée nationale : une enquête ouverte, Lecornu annonce des coupures"
       ]
      ],
-     "img": "https://s.rfi.fr/media/display/5f48beda-056b-11f2-8586-dda51d11c6f2/w:1024/p:16x9/AP26364311227898.jpg",
-     "credit": "RFI"
+     "img": "https://img.lemde.fr/2026/12/31/453/0/5434/2717/644/322/60/0/5296972_ftp-1-62oqnm2qzv5u-afp-e3qh2cr.jpg",
+     "credit": "Le Monde"
     },
     {
      "label": "Vœux du président",
@@ -1942,8 +1943,8 @@ const EDITION={
        "at": 1798762042,
        "site": "20minutes.fr",
        "acc": 1,
-       "desc": "Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés",
-       "img": "https://img.20mn.fr/hyfnZbH8SmKhGvT87vcTPyk/1200x768_illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-des-radiateurs-dans-un-appartement-les-autorites-vous-encouragent-a-regler-le-thermostat-a-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-les-radiateurs-dans-un-appartement-les-autorites-encouragent-a-regler-le-thermostat-sur-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-scheiber-scheiber006-credit-fred-scheiber-sipa-2212141458"
+       "img": "https://img.20mn.fr/hyfnZbH8SmKhGvT87vcTPyk/1200x768_illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-des-radiateurs-dans-un-appartement-les-autorites-vous-encouragent-a-regler-le-thermostat-a-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-illustration-d-une-chaudiere-a-gaz-pour-chauffer-l-eau-et-les-radiateurs-dans-un-appartement-les-autorites-encouragent-a-regler-le-thermostat-sur-19-degres-et-a-faire-preuve-de-sobriete-energetique-30-novembre-2022-toulouse-france-scheiber-scheiber006-credit-fred-scheiber-sipa-2212141458",
+       "desc": "Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés"
       },
       {
        "title": "Pensions de retraite, prix du gaz et des timbres, calcul du DPE… Ce qui change au 1er janvier 2027",
@@ -1962,8 +1963,8 @@ const EDITION={
        "at": 1798757621,
        "site": "humanite.fr",
        "acc": 2,
-       "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200"
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200",
+       "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…"
       },
       {
        "title": "Ce qui change au 1er janvier 2027 : prix du gaz et des cigarettes, réduction des taux de remboursement de la Sécu, calcul du DPE, Erasmus+…",
@@ -2770,8 +2771,8 @@ const EDITION={
        "at": 1798694507,
        "site": "humanite.fr",
        "acc": 2,
-       "desc": "Réunie exceptionnellement ce 30 décembre, la Haute Autorité de Santé a décidé de rembourser ce médicament, qui pourrait prolonger la vie de malades atteints de cancer du pancréas. La ministre de la Santé, Stéphanie Rist, a…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/REA4131621_pr.jpg?w=800"
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/REA4131621_pr.jpg?w=800",
+       "desc": "Réunie exceptionnellement ce 30 décembre, la Haute Autorité de Santé a décidé de rembourser ce médicament, qui pourrait prolonger la vie de malades atteints de cancer du pancréas. La ministre de la Santé, Stéphanie Rist, a…"
       },
       {
        "title": "Cancer du pancréas : quel est ce médicament qui devrait prolonger la survie des milliers de malades français ?",
@@ -3527,8 +3528,16 @@ const EDITION={
      ],
      "scene": "usine",
      "fresh": 0,
-     "reach": 3,
+     "reach": 4,
      "arts": [
+      {
+       "title": "Le bilan carbone de la Terre : mesurer les flux mondiaux de CO2",
+       "media": "Le Point",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON0dOWXhNWE5OUE5tMTQ2azdTUHdWbHl6WmNpaWFtSkdZN0tUYnpoUG9oZlVSTGlpLUpIbmRtMFpYSnJFdkx6U21ZeTBrWjdCR21iQ2lUOWFXdFZDTkZtVFZLRHdkTlpLWjlaelk5N3ljUjZYZ0Nza0FSRjJPaHJJZ0ZuTDF1OG80TGJ6bnhUbXhxbXMwZm80aVUtMWF0ckY0YWZNd2tLVVpjbmw3dkJDLWpIQWF4VC1jaHdMQXh3?oc=5",
+       "at": 1798756654,
+       "site": "",
+       "acc": 2
+      },
       {
        "title": "Stocker du CO₂ à 2 500 mètres sous terre : ce projet qui inquiète les élus du Comminges",
        "media": "Le Journal Toulousain",
@@ -3675,6 +3684,16 @@ const EDITION={
    ],
    "arts": [
     {
+     "title": "Guerre en Iran : Trump dit qu’il n’y a «rien d’imminent» mais juge que Téhéran «se comporte mal»",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-rien-d-imminent-n-est-prevu-20270101",
+     "at": 1798770265,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "Le président américain avait réuni mercredi de hauts responsables de son administration pour discuter d’une reprise des opérations militaires.",
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/0799397c71a724f868d8649e05250e1f58974cc5f645982dd72a3717f6b42e6b.jpg"
+    },
+    {
      "title": "Guerre en Iran : l’émir du Qatar et Trump ont échangé sur les efforts à mener pour éviter une extension du conflit régional",
      "media": "Le Figaro",
      "url": "https://www.lefigaro.fr/international/guerre-en-iran-l-emir-du-qatar-et-trump-ont-echange-sur-les-efforts-a-mener-pour-eviter-une-extension-du-conflit-regional-20261231",
@@ -3786,14 +3805,6 @@ const EDITION={
      "at": 1798718852,
      "site": "",
      "acc": 1
-    },
-    {
-     "title": "États-Unis-Iran: Le spectre d’une reprise de la guerre ressurgit",
-     "media": "Boursenews.ma",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbUYxZkt6ZU12MVJySmEtX1VaLXdEX1lZSFFEZy1aUVNzX1dnRDUxVk1RNjVzcHVTSUFrZUMzMTlSYlRNNHlsQ0pVUkJxandBZm1KRXNmRFB1UkI0SDRBVHZ3czI4WU1Jbm9kM2NvOXhuRG5aVDNWbFNHcVpwdjZabHVaTTVfYVU?oc=5",
-     "at": 1798717945,
-     "site": "boursenews.ma",
-     "acc": 0
     }
    ],
    "voisins": [
@@ -3872,6 +3883,14 @@ const EDITION={
      "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
      "arts": [
       {
+       "title": "Après sa frappe à Cuba, Donald Trump exhume une loi anticommuniste de la Guerre froide",
+       "media": "Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWlg2ZjRXUDdtWUd0b1BLTjN0UlBhZGtWNGV6dlZ5eDZ2N2hVYk9GcjNvbmNIelNNV25IVEhEU3BlTU5nOWVvOUx4cm1JYkxidnkxc0g4UzRqYlFtS1AxWVl4bHFPd1ozenEySkZHVzk1blZXc0dROWxOV2ZMOTZHTmcxUnVPM09uX2h2NzdzSnZXV084YXF1cXVQS3NfVkJiVnNmTFNpNGtpcWplNjk0YWRGRFN5aTJuZ2RvZzZmUmlERG5GZ0k1WHZXYjY?oc=5",
+       "at": 1798763294,
+       "site": "lefigaro.fr",
+       "acc": 2
+      },
+      {
        "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
        "media": "BFM",
        "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-un-reveillon-dans-le-flou-a-miami_VN-202612310492.html",
@@ -3890,21 +3909,11 @@ const EDITION={
        "acc": 2,
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b366a52527bd97a2903c160/standard/image.jpg?v=1",
        "desc": "Fils d’un barman et d’une femme de ménage originaires de Cuba, Marco Rubio, patron de la diplomatie américaine, a fait de son opposition au régime communiste l’un des marqueurs de sa carrière politique. Ancien rival..."
-      },
-      {
-       "title": "Vietnam: un homme arrêté pour avoir diffusé des vidéos soutenant les frappes américaines sur Cuba",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-cuba_VN-202612310391.html",
-       "at": 1798735408,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/j4EhLEbMsZbNp0PxmYj19KOmerM=/0x0:1280x720/800x0/images/Vietnam-un-homme-arrete-pour-avoir-diffuse-des-videos-soutenant-les-frappes-americaines-sur-Cuba-2409213.jpg",
-       "desc": "Visionnée plus de 4 millions de fois, cette série de vidéos publiées par Nguyen Van Tan sur Facebook a rapidement fait réagir les autorités vietnamiennes. Dedans, il explique que les frappes américaines \"ne constituent pas…"
       }
      ]
     }
    ],
-   "img": "https://i.f1g.fr/media/cms/2051x1388_crop/2026/12/31/526ab3742e7d51f3bc831fce89491ea7a8ebaab1e7f012b61fbec9438d50cc1a.jpg",
+   "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/0799397c71a724f868d8649e05250e1f58974cc5f645982dd72a3717f6b42e6b.jpg",
    "credit": "Le Figaro"
   },
   "Frappes sur Cuba": {
@@ -4013,6 +4022,24 @@ const EDITION={
     "Le sort des opposants cubains toujours détenus au secret"
    ],
    "arts": [
+    {
+     "title": "Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
+     "at": 1798772541,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "Trois jours après l’attaque américaine sur La Havane, le président des États-Unis a estimé que la famille Castro, toujours influente sur l’île communiste, allait quitter le pays. Il n’a pas exclu une nouvelle intervention…",
+     "img": "https://i.f1g.fr/media/cms/3000x2015_crop/2027/01/01/df2fa67bb305760cd2f0c3da1eafac5623997e5c58186fa65be6e89259f662d4.jpg"
+    },
+    {
+     "title": "Après sa frappe à Cuba, Donald Trump exhume une loi anticommuniste de la Guerre froide",
+     "media": "Le Figaro",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWlg2ZjRXUDdtWUd0b1BLTjN0UlBhZGtWNGV6dlZ5eDZ2N2hVYk9GcjNvbmNIelNNV25IVEhEU3BlTU5nOWVvOUx4cm1JYkxidnkxc0g4UzRqYlFtS1AxWVl4bHFPd1ozenEySkZHVzk1blZXc0dROWxOV2ZMOTZHTmcxUnVPM09uX2h2NzdzSnZXV084YXF1cXVQS3NfVkJiVnNmTFNpNGtpcWplNjk0YWRGRFN5aTJuZ2RvZzZmUmlERG5GZ0k1WHZXYjY?oc=5",
+     "at": 1798763294,
+     "site": "lefigaro.fr",
+     "acc": 2
+    },
     {
      "title": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
      "media": "RFI",
@@ -4127,24 +4154,6 @@ const EDITION={
      "at": 1798735340,
      "site": "fr.news.yahoo.com",
      "acc": 0
-    },
-    {
-     "title": "Crainte de nouvelles frappes américaines | Cuba tourne la page de 2026 dans l’incertitude",
-     "media": "La Presse",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOUtwT2p6dTJqbmpHQVo5MkEtQkVrWmpGWjJ1Tld0NHNlQkVBQ0ZUQVl4N0hxTVJPSVZ6ZHM2UU5ldGVjRlBVOW5CYkNDcmJ2R252WXFjZ2NoeDVyU1NyeER0TkJOM1hNMXZwSl9TMnowRDlSLVUxNFVGOGx3QzdVbzZoV3JReVJHOFZDZDNYa294WnkzYU4xUlVPMFNFdkxWdHZNYzZnMGNoeWdrU3VHMkRCdVJXR1d2aGdoSVNYM1ZpTklpOTc4YzZWR2Fnckk4RXppLU50b2xoa3ZWNE5QRXZIRQ?oc=5",
-     "at": 1798735069,
-     "site": "lapresse.ca",
-     "acc": 0
-    },
-    {
-     "title": "Cuba, Iran : le nouveau Congrès démocrate peut-il stopper Trump ?",
-     "media": "Courrier international",
-     "url": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062",
-     "at": 1798734613,
-     "site": "courrierinternational.com",
-     "acc": 2,
-     "img": "https://focus.courrierinternational.com/2026/12/17/0/0/3870/2701/644/0/60/0/cf49472_ftp-1-r5yvb18u7oa1-2026-12-17t170334z-1003651785-rc2t9parbbgv-rtrmadp-3-usa-trump-epstein.JPG",
-     "desc": "La nouvelle majorité démocrate, élue en novembre, contrôlera la Chambre des représentants et le Sénat des États-Unis à compter du 3 janvier. Elle prépare notamment une résolution pour empêcher le président d’attaquer de nouveau…"
     }
    ],
    "voisins": [
@@ -4249,8 +4258,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg",
-   "credit": "RFI"
+   "img": "https://i.f1g.fr/media/cms/3000x2015_crop/2027/01/01/df2fa67bb305760cd2f0c3da1eafac5623997e5c58186fa65be6e89259f662d4.jpg",
+   "credit": "Le Figaro"
   }
  },
  "audio": {
