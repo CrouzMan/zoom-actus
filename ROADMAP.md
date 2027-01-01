@@ -1,6 +1,6 @@
 # Feuille de route de Zoom Actus
 
-Version actuelle : v2.6 (1er janvier 2027).
+Version actuelle : v3.0 (1er janvier 2027).
 
 ## Actus
 - [ ] Éditions des jours précédents
@@ -26,6 +26,7 @@ Version actuelle : v2.6 (1er janvier 2027).
 - Réglage « animations réduites » (l'application suit déjà celui de l'iPhone)
 
 ## Déjà fait
+- v3.0 : version grand public. Boutons réservés au propriétaire, mode test, visite guidée à faire soi-même, une des quotidiens régionaux pour toutes les villes, « Tout marquer lu » complet, vitesse de lecture à quatre choix, bas de page corrigé quand Safari agrandit la page
 - v2.6 : ville au choix (actualités, météo, vigilance), visite guidée, onglets en boucle, lecture hors connexion, vitesse de lecture, sources réparées (La Dépêche, ICI, Le Point, Le Parisien, L’Opinion Indépendante)
 - v2.5 : voix d’Hélène pour le résumé audio, chaque paragraphe réécouté automatiquement
 - v2.4 : résumé audio de l’édition, listes courtes, sommaire des dossiers, pluie dans l’heure, réglages avancés repliés, plein écran corrigé

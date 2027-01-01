@@ -5,7 +5,7 @@ import json,re,html,time,email.utils,datetime,urllib.request,urllib.error,os,sys
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import ville
+import ville,regions
 RACINE=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
 G="hl=fr&gl=FR&ceid=FR:fr"
 FLUX=[
@@ -23,7 +23,11 @@ FLUX=[
 # Le Point et Le Parisien n'ont plus de flux utilisable : on passe par Google Actualités
 ("Google Actualités","","https://news.google.com/rss/search?"+G+"&q=site%3Alepoint.fr%20when%3A1d"),("Google Actualités","F","https://news.google.com/rss/search?"+G+"&q=site%3Aleparisien.fr%20when%3A1d"),
 ("Google Actualités","","https://news.google.com/rss?"+G),("Google Actualités","I","https://news.google.com/rss/headlines/section/topic/WORLD?"+G),
-("Google Actualités","F","https://news.google.com/rss/headlines/section/topic/NATION?"+G)]+ville.flux()
+("Google Actualités","F","https://news.google.com/rss/headlines/section/topic/NATION?"+G)]
+# Le quotidien de référence du département nourrit l'onglet local avec tous ses titres, pas seulement ceux sur la ville
+QR=regions.DEP.get(ville.V["dep"])
+if QR: FLUX=[f for f in FLUX if f[2] not in QR[2]]+[(QR[0],"T",u) for u in QR[2]]+[("Google Actualités","T",regions.google(QR[1]))]
+FLUX+=ville.flux()
 now=time.time()
 def texte(s): return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",html.unescape(s or ""))).strip()
 def date(s):

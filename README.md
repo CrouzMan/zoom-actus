@@ -8,6 +8,7 @@ Application web d'actualités pensée pour l'iPhone : trois focus (International
 - `tuto.js` : textes de la visite guidée. **À mettre à jour à chaque évolution de l'application** : corriger les étapes concernées, et donner `v` = numéro suivant aux étapes nouvelles pour que les lecteurs déjà guidés ne voient que celles-là
 - `sw.js` : garde la dernière édition pour la lecture sans connexion. Tout nouveau fichier de l'application doit être ajouté à la liste `fichiers` de `app.js` et à `actus.yml`
 - `ville.json`, `outils/ville.py`, `.github/workflows/ville.yml` : ville du troisième onglet, choisie dans l'application
+- `outils/regions.py` : quotidien de référence de chaque département, et sa une pour l'onglet local
 - `outils/collecte.py` : lit les flux RSS publics des médias, garde titres, liens et adresses des photos
 - `outils/enrichir.py` : relie les photos et les liens directs aux articles de l'édition
 - `outils/edition.py`, `outils/construire.py` : textes de l'édition et assemblage de `data.js`

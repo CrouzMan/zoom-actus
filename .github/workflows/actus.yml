@@ -71,6 +71,9 @@ jobs:
           python3 outils/vigilance.py site || curl -sf -m 20 -o site/vigilance.json https://crouzman.github.io/zoom-actus/vigilance.json || rm -f site/vigilance.json
           # Carte indisponible : on garde celle déjà en ligne
           [ -s site/pluie.json ] || for f in pluie.json pluie.png; do curl -sf -m 20 -o site/$f "https://crouzman.github.io/zoom-actus/$f" || rm -f site/$f; done
+          # Une des quotidiens régionaux, pour les lecteurs des autres villes ; un journal muet garde sa une précédente
+          timeout 100 python3 outils/regions.py site/local || true
+          for d in $(python3 -c "import sys;sys.path.insert(0,'outils');import regions;print(*regions.DEP)"); do [ -s site/local/$d.json ] || curl -sf -m 10 -o site/local/$d.json "https://crouzman.github.io/zoom-actus/local/$d.json" || rm -f site/local/$d.json; done
           cp -r logos index.html app.js scenes.js data.js sources.js carte.js meteo.js pluie.js tuto.js sw.js manifest.webmanifest *.png site/
           # Empreinte du contenu : l'application la compare à la sienne pour savoir si elle est à jour
           ID=$(cat index.html app.js scenes.js data.js sources.js carte.js meteo.js pluie.js tuto.js sw.js *.png | sha1sum | cut -c1-10)
