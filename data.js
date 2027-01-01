@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798821497,
- "maj": 1798821991,
+ "maj": 1798825866,
  "tabs": [
   {
    "name": "International",
@@ -20,63 +20,63 @@ const EDITION={
      "reach": 31,
      "arts": [
       {
-       "title": "Trump justifie la frappe à Cuba… grâce à une loi de 1954 contre les communistes",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/trump-justifie-la-frappe-a-cuba-grace-a-une-loi-de-1954-contre-les-communistes_381946.html",
-       "at": 1798821552,
-       "site": "huffingtonpost.fr",
+       "title": "REPORTAGE. « Ils ne lâcheront le pouvoir que par la force » : à Cuba, les opposants au régime divisés sur l’intervention des États-Unis",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/reportage-ils-ne-lacheront-le-pouvoir-que-par-la-force-a-cuba-les-opposants-au-regime-divises-sur-lintervention-des-etats-unis-650e1284-05bb-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798824622,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Trois jours après les bombardements américains sur La Havane, certains adversaires du régime communiste espèrent que Washington ira jusqu’à provoquer sa chute. D’autres, victimes de la répression, refusent de voir le sort de leur…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBjZTM5NjdlNTdlZjYyYWVmNTQ4MjA4YmFiMjg2ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=855077c23593f5fcf1cfdb990413390cddc2906a48f3c031e2cc715be41eadb5"
+      },
+      {
+       "title": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/frappes-americaines-sur-cuba-pourquoi-l-iran-se-retrouve-t-il-au-cour-de-la-crise-20270101",
+       "at": 1798824454,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Donald Trump affirme que les armes « très puissantes » qu’il accuse Cuba de produire pourraient venir d’Iran. Alors que Washington envisagerait de lancer de nouvelles frappes sur la République islamique, cette dernière a démenti…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2626081-le-porte-parole-du-ministere-iranien-des-affaires-.jpg"
+      },
+      {
+       "title": "Bombardements des Etats-Unis sur La Havane : Cuba reconnaît la fabrication de drones «défensifs» dans les installations touchées",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/",
+       "at": 1798824130,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Lors d’une visite ouverte à la presse d’un entrepôt frappé par Washington, un militaire cubain a expliqué ce vendredi que son pays y fabriquait des engins «aériens» et «navals» à vocation uniquement «défensive»."
+      },
+      {
+       "title": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798823745,
+       "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "L’utilisation de ce texte qui remonte aux débuts de la Guerre froide a notamment indigné Fabien Roussel et Jean-Luc Mélenchon en France.",
-       "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg"
+       "desc": "\"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse.",
+       "img": "https://www.franceinfo.fr/pictures/NWKvgUdN8TJeq-ENgalf5XojH8w/0x0:4267x2400/432x243/filters:format(jpg)/2027/01/01/6b37da7a0fe3c679637504.jpg"
+      },
+      {
+       "title": "Les agences de renseignement américaines ont informé le Congrès du danger des drones cubains, sans pouvoir évaluer l'imminence d'une menace",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/les-agences-de-renseignement-americaines-ont-informe-le-congres-du-danger-des-drones-cubains-sans-pouvoir-evaluer-l-imminence-d-une-menace_AN-202701010300.html",
+       "at": 1798823439,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Des documents déclassifiés, présentés au Congrès par les principales agences de renseignement américaines, montrent que Cuba développe ses capacités en matière de drones pour répondre à une éventuelle action militaire des…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/YJG5Wc2jKv__9js0MPyg7PxQ4xI=/4x118:1140x757/800x0/images/Une-photo-publiee-par-Donald-Trump-ce-lundi-28-decembre-montrant-ce-qui-serait-un-drone-sur-un-rail-de-lancement-a-Cuba-2407877.jpg"
       },
       {
        "title": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
-       "at": 1798821106,
+       "at": 1798822419,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Le directeur du complexe militaro-industriel Granma a confirmé l’authenticité des photos de drones diffusées par le gouvernement américain, tout en affirmant qu’ils étaient purement défensifs.",
        "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg"
-      },
-      {
-       "title": "Donald Trump exhume une loi anticommuniste de la guerre froide après sa frappe à Cuba, Fabien Roussel et Jean-Luc Mélenchon lui répondent",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-exhume-une-loi-de-la-guerre-froide-pour-punir-les-communistes-apres-sa-frappe-a-cuba-fabien-roussel-repond-au-president-americain_AD-202701010273.html",
-       "at": 1798818443,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre froide de criminaliser les personnes adhérentes à des organisations communistes. Fabien Roussel et…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
-      },
-      {
-       "title": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-iran-dement-avoir-fourni-des-armes-a-cuba-apres-des-accusations-americaines_8352536.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798815502,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Les Etats-Unis \"ont dit que les Cubains ont reçu des drones et des armes offensives de la part de l'Iran. C'est un mensonge éhonté\", a affirmé le porte-parole du ministère iranien des Affaires étrangères dans une interview…",
-       "img": "https://www.franceinfo.fr/pictures/D2NX9il_gS6GAYnj6HmkjzxEdes/0x283:5397x3319/432x243/filters:format(jpg)/2027/01/01/6b37b9a1a0a70422925321.jpg"
-      },
-      {
-       "title": "Des chamans péruviens à Lima accueillent 2027 et prédisent un dialogue entre Washington et La Havane",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/video/2027/01/01/des-chamans-peruviens-a-lima-accueillent-2027-et-predisent-un-dialogue-entre-washington-et",
-       "at": 1798812013,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Sur une colline de Lima, des chamans péruviens accueillent 2027 avec des offrandes, de la musique et une colombe blanche, espérant la paix et prévoyant un dialogue entre les États-Unis et Cuba."
-      },
-      {
-       "title": "« Je suis en prison dans un pays avec lequel je n’ai aucun lien » : un Cubain expulsé des Etats-Unis raconte son calvaire en Eswatini",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2027/01/01/je-suis-en-prison-dans-un-pays-avec-lequel-je-n-ai-aucun-lien-un-cubain-expulse-des-etats-unis-raconte-son-calvaire-en-eswatini_6827308_3212.html",
-       "at": 1798810202,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "« Afrique, les expulsés de Trump » (2/4). Depuis quinze mois, Roberto Mosquera est détenu dans une prison de haute sécurité du royaume enclavé dans l’Afrique du Sud. « Le Monde » s’est entretenu avec celui qui est présenté à tort…",
-       "img": "https://img.lemde.fr/2026/12/27/888/0/6378/3189/644/322/60/0/80052b6_upload-1-inbtrye5th5h-se-rieice-mondeafrique-image2.jpg"
       }
      ],
      "carte": {
@@ -132,8 +132,8 @@ const EDITION={
        "Cuba libère l'opposant Manuel Cuesta, arrêté après les frappes américaines"
       ]
      ],
-     "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg",
-     "credit": "Le HuffPost"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBjZTM5NjdlNTdlZjYyYWVmNTQ4MjA4YmFiMjg2ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=855077c23593f5fcf1cfdb990413390cddc2906a48f3c031e2cc715be41eadb5",
+     "credit": "Ouest-France"
     },
     {
      "label": "Iran et États-Unis",
@@ -148,6 +148,26 @@ const EDITION={
      "fresh": 0,
      "reach": 65,
      "arts": [
+      {
+       "title": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/frappes-americaines-sur-cuba-pourquoi-l-iran-se-retrouve-t-il-au-cour-de-la-crise-20270101",
+       "at": 1798824454,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Donald Trump affirme que les armes « très puissantes » qu’il accuse Cuba de produire pourraient venir d’Iran. Alors que Washington envisagerait de lancer de nouvelles frappes sur la République islamique, cette dernière a démenti…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2626081-le-porte-parole-du-ministere-iranien-des-affaires-.jpg"
+      },
+      {
+       "title": "L'Iran resserre son blocus sur le détroit d'Ormuz contre les navires transitant par Israël",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20270101-l-iran-resserre-son-blocus-sur-le-d%C3%A9troit-d-ormuz-contre-les-navires-transitant-par-isra%C3%ABl",
+       "at": 1798822808,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Il n'y a « rien d'imminent » concernant une éventuelle reprise de la guerre contre l'Iran, assure Donald Trump. Mais le président américain prévient : Téhéran « se comporte mal ». Le pensionnaire de la Maison Blanche fait…",
+       "img": "https://s.rfi.fr/media/display/bdaf65d4-0604-11f2-8c4f-59ec80bf33d0/w:1024/p:16x9/IRAN-ORMUZ-DETROIT.jpg"
+      },
       {
        "title": "C'était un \"petit prix à payer\" pour Trump: propulsés par la guerre au Moyen-Orient, les cours du pétrole ont bondi de plus de 40% en 2026 (mais l'offre devrait devenir excédentaire en 2027)",
        "media": "BFM",
@@ -186,26 +206,6 @@ const EDITION={
        "acc": 1,
        "desc": "L'année 2027 démarre sur une nouvelle hausse des cours du brut sur le marché international.",
        "img": "https://www.franceinfo.fr/pictures/V8o6-NQbPP4rXF1lJp7o3DFAsLU/0x31:7000x3968/432x243/filters:format(jpg)/2027/01/01/6b37594b9a3a9785765022.jpg"
-      },
-      {
-       "title": "Guerre au Moyen-Orient : Donald Trump met l’Iran en garde, les Houthistes posent des mines en mer Rouge… Les dernières infos",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-met-liran-en-garde-les-houthistes-posent-des-mines-en-mer-rouge-les-dernieres-infos-44949bd2-04d9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798778043,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Interrogé sur d’éventuelles nouvelles frappes contre l’Iran, Donald Trump a lancé qu’il n’y avait « rien d’imminent » et que Téhéran « se comportait mal ». Le conflit entre la coalition menée par l’Arabie saoudite et les…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNjlhMDk0NDk2NmY0YWEyMjNlNzZjY2RkNjIyMDI0YmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7538d5a469543afefc89e033255b2dd77dc26a8323b6a7101c1e6b1f2a8cf036"
-      },
-      {
-       "title": "L’Iran se dit “prêt” à une reprise de la guerre, alors que Trump envisagerait de nouvelles frappes",
-       "media": "Courrier international",
-       "url": "https://www.courrierinternational.com/article/geopolitique-l-iran-se-dit-pret-a-une-reprise-de-la-guerre-alors-que-trump-envisagerait-de-nouvelles-frappes_299148",
-       "at": 1798777808,
-       "site": "courrierinternational.com",
-       "acc": 2,
-       "desc": "Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump…",
-       "img": "https://focus.courrierinternational.com/2026/12/31/0/0/8192/5464/644/0/60/0/a4133f8_ftp-1-avxqk2ai08sz-afp-e3pk6qf.jpg"
       }
      ],
      "carte": {
@@ -254,8 +254,8 @@ const EDITION={
        "L'Iran se dit « prêt » à la guerre, Donald Trump étudie de nouvelles frappes"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/caExkmp_9yeO-yZtJUxLU-tqnBs=/0x105:2048x1257/800x0/images/Des-barils-de-petrole-2248768.jpg",
-     "credit": "BFM"
+     "img": "https://i.la-croix.com/x/2027/01/01/2626081-le-porte-parole-du-ministere-iranien-des-affaires-.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Guerre en Ukraine",
@@ -270,6 +270,16 @@ const EDITION={
      "fresh": 0,
      "reach": 44,
      "arts": [
+      {
+       "title": "DIRECT. Guerre en Ukraine : \"Le pays tient la ligne de front, libère son territoire et deviendra un pays membre de l'Union européenne\", affirme Volodymyr Zelensky",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/direct-guerre-en-ukraine-le-pays-tient-la-ligne-de-front-libere-son-territoire-et-deviendra-un-pays-membre-de-lunion-europeenne-affirme-volodymyr-13727103.php",
+       "at": 1798825060,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Retrouvez en direct l'actualité de la guerre en Ukraine de ce vendredi 1er janvier 2026 sur La depeche.fr",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b374f6f446ebf33d40b961c/standard/image.jpg?v=1"
+      },
       {
        "title": "Guerre en Ukraine : six civils tués pendant la trêve… Le bilan du vendredi 1er janvier",
        "media": "La Croix",
@@ -288,16 +298,6 @@ const EDITION={
        "site": "france24.com",
        "acc": 1,
        "img": "https://s.france24.com/media/display/a307a4d8-05f7-11f2-abba-595a5dbdf734/w:1024/p:16x9/FR-20270101-160711-161021-CS.jpg"
-      },
-      {
-       "title": "DIRECT. Guerre en Ukraine : \"Le pays tient la ligne de front, libère son territoire et deviendra un pays membre de l'Union européenne\", affirme Volodymyr Zelensky",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/direct-guerre-en-ukraine-le-pays-tient-la-ligne-de-front-libere-son-territoire-et-deviendra-un-pays-membre-de-lunion-europeenne-affirme-volodymyr-13727103.php",
-       "at": 1798815409,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Retrouvez en direct l'actualité de la guerre en Ukraine de ce vendredi 1er janvier 2026 sur La depeche.fr",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b374f6f446ebf33d40b961c/standard/image.jpg?v=1"
       },
       {
        "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
@@ -383,8 +383,8 @@ const EDITION={
        "Un enfant tué à Kharkiv en pleine trêve, Kiev et Moscou s'accusent de la violer"
       ]
      ],
-     "img": "https://i.la-croix.com/x/2027/01/01/2625881-des-agents-municipaux-deblayent-les-debris-pres-d-.jpg",
-     "credit": "La Croix"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b374f6f446ebf33d40b961c/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Guerre à Gaza",
@@ -571,7 +571,7 @@ const EDITION={
        "at": 1798787432,
        "site": "fr.euronews.com",
        "acc": 1,
-       "desc": "L'interdiction de l'Union européenne (UE) des importations de gaz naturel liquéfié russe prendra pleinement effet le 1er janvier, mettant fin à un commerce lucratif malgré la guerre contre l'Ukraine. Les consommateurs européens…"
+       "desc": "L'interdiction de l'Union européenne (UE) des importations de gaz naturel liquéfié russe prend pleinement effet ce 1er janvier, mettant fin à un commerce lucratif malgré la guerre contre l'Ukraine. Les consommateurs européens ne…"
       },
       {
        "title": "L'Europe ferme ses ports au GNL russe: à partir de ce 1er janvier, l'UE interdit officiellement les importations de gaz naturel liquifié depuis la Russie (mais les approvisionnements par gazoduc pourront continuer jusqu’à la fin de l'année)",
@@ -915,6 +915,25 @@ const EDITION={
      "reach": 49,
      "arts": [
       {
+       "title": "Un an après le drame de Crans-Montana, la Suisse promet justice aux victimes",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2027/01/01/lun-an-apres-le-drame-de-crans-montana-la-suisse-promet-justice-aux-victimes",
+       "at": 1798825247,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "L'incendie du bar Le Constellation s'est déclaré aux premières heures du 1er janvier 2026, alors que des fêtards, surtout des ados et jeunes adultes, célébraient le Nouvel An."
+      },
+      {
+       "title": "Incendie de Crans-Montana: le témoignage de Coline Lanseigne, rescapée du Constellation",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/societe/video-incendie-de-crans-montana-le-temoignage-de-coline-lanseigne-rescapee-du-constellation_VN-202701010310.html",
+       "at": 1798825034,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Un an jour pour jour après l'incendie qui s'est déclaré au sous-sol du bar Le Constellation à Crans-Montana en Suisse, dans lequel 41 personnes ont perdu la vie et 115 autres ont été blessées, familles des victimes, rescapés et…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/EalMSlfInhhgFyJ-ISz0KrkvEy4=/0x0:1280x720/800x0/images/Incendie-de-Crans-Montana-le-temoignage-de-Coline-Lanseigne-rescapee-du-Constellation-2409526.jpg"
+      },
+      {
        "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
@@ -933,25 +952,6 @@ const EDITION={
        "acc": 2,
        "desc": "Un an après l’incendie qui a fait 41 morts et 115 blessés, une cérémonie d’hommage était organisée à Grône, commune voisine de Crans-Montana.",
        "img": "https://img.lemde.fr/2027/01/01/323/0/3871/1935/644/322/60/0/48b0199_ftp-1-v7zifugetarz-2027-01-01t104453z-183444106-rc2mjpaftacs-rtrmadp-3-swiss-fire.JPG"
-      },
-      {
-       "title": "Crans-Montana commémore les 41 victimes de l'incendie du bar Le Constellation",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/video/2027/01/01/crans-montana-commemore-les-41-victimes-de-lincendie-du-bar-le-constellation",
-       "at": 1798809924,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Les survivants et les familles commémorent un an depuis l'incendie du bar de Crans-Montana qui a fait 41 morts, avec un hommage au bord du lac, une veillée aux chandelles et une enquête toujours en cours."
-      },
-      {
-       "title": "\"Aujourd'hui j'ai peur d'une simple bougie\": Charlotte, rescapée de l'incendie de Crans-Montana, témoigne lors de la cérémonie d'hommage",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/suisse/aujourd-hui-j-ai-peur-d-une-simple-bougie-charlotte-rescapee-de-l-incendie-de-crans-montana-temoigne-lors-de-la-ceremonie-d-hommage_AV-202701010224.html",
-       "at": 1798807175,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Un an jour pour jour après l'incendie qui s'est déclaré au sous-sol du bar Le Constellation à Crans-Montana en Suisse, dans lequel 41 personnes ont perdu la vie et 115 autres ont été blessées, familles des victimes, rescapés et…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZKP0FToLpIVMywnBTzTCqK5pwRU=/0x0:1920x1080/800x0/images/Charlotte-rescapee-de-l-incendie-de-Crans-Montana-temoigne-lors-des-hommages-en-Suisse-le-1er-janvier-2027-2409431.jpg"
       },
       {
        "title": "EN IMAGES. « Nos vies ont basculé sans prévenir » : un an après, la Suisse rend hommage aux victimes de l’incendie de Crans-Montana",
@@ -1022,8 +1022,8 @@ const EDITION={
        "Un an après l'incendie, Crans-Montana se recueille cette nuit pour ses 41 morts"
       ]
      ],
-     "img": "https://www.franceinfo.fr/pictures/y-ggvJeukfBdmtWELtqGh9Y9YuI/0x0:9984x5616/432x243/filters:format(jpg)/2027/01/01/6b37bd0a45172400676951.jpg",
-     "credit": "franceinfo"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/EalMSlfInhhgFyJ-ISz0KrkvEy4=/0x0:1280x720/800x0/images/Incendie-de-Crans-Montana-le-temoignage-de-Coline-Lanseigne-rescapee-du-Constellation-2409526.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Tempêtes en Californie",
@@ -1618,24 +1618,44 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
-       "title": "Tempête Éric: près de 40 records de rafales de vent battus",
+       "title": "Tempête Éric: les images de la montée des eaux en Gironde, placée en vigilance rouge pluie-inondation",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/meteo/neige/video-tempete-eric-pres-de-40-records-de-rafales-de-vent-battus_VN-202701010288.html",
-       "at": 1798821741,
+       "url": "https://www.bfmtv.com/meteo/video-tempete-eric-les-images-de-la-montee-des-eaux-en-gironde-placee-en-vigilance-rouge-pluie-inondation_VN-202701010313.html",
+       "at": 1798825614,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "La tempête Éric arrive en France ce vendredi 1er janvier, obligeant Météo-France à placer 66 départements en vigilance orange vent, pluie-inondation et neige-verglas dans la journée. Les Landes et la Gironde seront en vigilance…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KZEN3Dp-dTs0ciQo60qmTEi2pGs=/0x0:1280x720/800x0/images/Tempete-Eric-pres-de-40-records-de-rafales-de-vent-battus-2409510.jpg"
+       "desc": "Les départements de la Gironde et des Landes basculent en vigilance rouge pluie-inondation, jusqu'à samedi, à 8 heures. Météo-France s'attend à des cumuls de pluie de 100 à 120 millimètres, entre aujourd'hui et demain. Cela…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5_-yhpQRSU0Z2rAVkQtHapL_jkI=/0x0:1280x720/800x0/images/Tempete-Eric-les-images-de-la-montee-des-eaux-en-Gironde-placee-en-vigilance-rouge-pluie-inondation-2409529.jpg"
       },
       {
-       "title": "Tempête Éric : 57 départements en vigilance orange ; 400 000 foyers privés d’électricité",
+       "title": "EN DIRECT - Tempête Eric : 400.000 clients privés d’électricité, indique Enedis",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
+       "at": 1798824745,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Cette tempête, qui concerne 40 départements placés en «vigilance orange», a entraîné des rafales de vent jusqu’à 130 km/h. Des cumuls de pluie jusqu’à 150 millimètres sont attendus dans le Sud-Ouest",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/298b1e081045d37a491e8acbc4f9dcfe44adab5e187a99124a0f645c71c3050b.jpg"
+      },
+      {
+       "title": "Tempête Eric : un arbre chute sur une avenue très passante de Toulouse et écrase deux voitures, par miracle, aucun blessé n’est à déplorer",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/tempete-eric-un-arbre-chute-sur-une-avenue-tres-passante-de-toulouse-et-ecrase-deux-voitures-par-miracle-aucun-blesse-nest-a-deplorer-13727434.php",
+       "at": 1798823894,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Le 1ᵉʳ janvier, un arbre s'est effondré sur l'avenue Jules-Julien à Toulouse, bloquant la circulation. Heureusement, aucun blessé n'est à déplorer, bien qu'une voiture ait été détruite. La chute, causée par la tempête...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37da32694d9ebcaf0805d0/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Au Royaume-Uni, le nouvel « impôt BBC » sème la tempête",
        "media": "La Croix",
-       "url": "https://www.la-croix.com/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-l-an-20261231",
-       "at": 1798820724,
+       "url": "https://www.la-croix.com/international/au-royaume-uni-le-nouvel-impot-bbc-seme-la-tempete-20270101",
+       "at": 1798822545,
        "site": "la-croix.com",
        "acc": 2,
-       "desc": "La tempête Éric balaie la France ce vendredi 1er janvier avec des rafales, perturbant les transports. Les départements du sud-ouest de la Gironde et des Landes ont été placés sous vigilance rouge pluie-inondation, 57 départements…",
-       "img": "https://i.la-croix.com/x/2026/12/31/2625576-des-passants-devant-une-mer-agitee-a-l-arrivee-de-.jpg"
+       "desc": "Moins élevée que l’actuelle redevance mais appliquée à tous, la taxe destinée à renflouer les caisses de l’audiovisuel public entera en vigueur dans un an tout juste. Un changement qui a provoqué une levée de boucliers…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2625661-ce-nouvel-impot-universel-qui-sera-mis-en-place-le.jpg"
       },
       {
        "title": "Stade Brestois - OM. « Les conditions vont être un facteur » : et si la tempête Éric aidait les Ti-Zefs à bousculer l’OM",
@@ -1656,26 +1676,6 @@ const EDITION={
        "acc": 1,
        "desc": "Des rafales de vent à plus de 130 km/h, des réseaux ferroviaires à l’arrêt, des risques d’inondations et d’avalanche… La tempête Eric balaie la France vendredi 1er janvier. Les Landes et la Gironde sont en vigilance rouge…",
        "img": "https://www.franceinfo.fr/pictures/blCUz8sy5K-4wwLDvhku94cwOu8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2027/01/01/6b37d1c020ff5461334513.png"
-      },
-      {
-       "title": "DIRECT. Tempête Éric : la préfecture de Gironde alerte sur une \"situation inédite\", 400 000 foyers privés d'électricité en France",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/direct-tempete-eric-des-rafales-a-plus-de-130-kmh-enregistrees-63-departements-en-vigilance-orange-13727147.php",
-       "at": 1798819891,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Retrouvez en direct les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDepeche.fr.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b377141984accdeca021298/standard/image.png?v=1"
-      },
-      {
-       "title": "EN DIRECT - Tempête Eric : 400.000 clients privés d’électricité, indique Enedis",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
-       "at": 1798819322,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Cette tempête, qui devrait concerner plus de 60 départements placés en «vigilance orange», verra des rafales de vent jusqu’à 130 km/h s’abattre à partir de vendredi matin, avec des cumuls de pluie jusqu’à 150 millimètres par…",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/298b1e081045d37a491e8acbc4f9dcfe44adab5e187a99124a0f645c71c3050b.jpg"
       }
      ],
      "carte": {
@@ -1735,7 +1735,7 @@ const EDITION={
        "Tempête Éric : 63 départements en vigilance orange vendredi, des trains à l'arrêt"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KZEN3Dp-dTs0ciQo60qmTEi2pGs=/0x0:1280x720/800x0/images/Tempete-Eric-pres-de-40-records-de-rafales-de-vent-battus-2409510.jpg",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5_-yhpQRSU0Z2rAVkQtHapL_jkI=/0x0:1280x720/800x0/images/Tempete-Eric-les-images-de-la-montee-des-eaux-en-Gironde-placee-en-vigilance-rouge-pluie-inondation-2409529.jpg",
      "credit": "BFM"
     },
     {
@@ -1855,6 +1855,15 @@ const EDITION={
      "reach": 25,
      "arts": [
       {
+       "title": "Piratage d’un site de voyeurs et d’un «Tinder pour Nazis» : une Allemande déguisée en Power Ranger revendique des cyberattaques éthiques",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/economie/economie-numerique/piratage-dun-site-de-voyeurs-et-dun-tinder-pour-nazis-une-allemande-deguisee-en-power-ranger-revendique-des-cyberattaques-ethiques-20270101_SJECK7DFQNEIDPOESRXGYNU4UQ/",
+       "at": 1798822620,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Celle qui se fait appeler Martha Root a révélé mercredi avoir fait tomber une plateforme où s’échangeaient des vidéos volées de femmes. L’an passé, elle s’en était prise à des sites de suprémacistes blancs."
+      },
+      {
        "title": "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html#xtor=RSS-3-%5Bmonde%5D",
@@ -1863,15 +1872,6 @@ const EDITION={
        "acc": 1,
        "desc": "Cette décision prise \"à titre préventif\" prive temporairement quelque cinq millions d'utilisateurs de leurs accès de services bancaires en ligne.",
        "img": "https://www.franceinfo.fr/pictures/WuUmg1HN_Ix3PlKhFvEbH5y5r_c/0x421:4500x2953/432x243/filters:format(jpg)/2027/01/01/6b379ffd22ed8435207164.jpg"
-      },
-      {
-       "title": "«Salut Laurent Nuñez, c’est ici que tu as grandi ?» : le pirate à l’origine des attaques sur des sites gouvernementaux hacke celui de la ville de Bourges",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/economie/economie-numerique/salut-laurent-nunez-cest-ici-que-tu-as-grandi-le-pirate-a-lorigine-des-attaques-sur-des-sites-gouvernementaux-hacke-celui-de-la-ville-de-bourges-20270101_VXQZWU5SV5DELM4FY4CLZBJLK4/",
-       "at": 1798816714,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "«0xRuby», qui a revendiqué les piratages des sites de l’Assemblée nationale et de Parcoursup, a piraté jeudi soir le site de la ville d’origine du ministre de l’Intérieur et l’a interpellé dans un message."
       },
       {
        "title": "Appel à témoignages : la multiplication des cyberattaques vous inquiète-t-elle ? En avez-vous déjà été victime ? Racontez-nous",
@@ -2188,6 +2188,16 @@ const EDITION={
      "reach": 73,
      "arts": [
       {
+       "title": "Frais médicaux, chèque énergie, impôts… Tout ce qui change au 1er janvier 2027",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/france/article/frais-medicaux-cheque-energie-impots-tout-ce-qui-change-au-1er-janvier-2027_380239.html",
+       "at": 1798822825,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "L’année 2027 sera marquée par un important chamboulement politique, mais d’autres changements sont à prévoir, notamment pour le portefeuille des Français.",
+       "img": "https://focus.huffingtonpost.fr/2025/10/16/159/0/4176/2349/0/0/60/0/b44f538_upload-1-hogtxvaphdvk-afp-20240206-hl-rdoucelin-2284865-v1-highres-franceenergycheckclonas.jpg"
+      },
+      {
        "title": "Stationnement: à partir du 1er janvier, fini les places près des passages piétons",
        "media": "BFM",
        "url": "https://www.bfmtv.com/societe/video-stationnement-a-partir-du-1er-janvier-fini-les-places-pres-des-passages-pietons_VN-202701010284.html",
@@ -2225,16 +2235,6 @@ const EDITION={
        "acc": 2,
        "desc": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
        "img": "https://img.lemde.fr/2026/11/27/125/0/1500/750/644/322/60/0/41b88e6_upload-1-1lkkynalih8x-money-money.jpg"
-      },
-      {
-       "title": "Frais médicaux, chèque énergie, impôts… Tout ce qui change au 1er janvier 2027",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/frais-medicaux-cheque-energie-impots-tout-ce-qui-change-au-1er-janvier-2027_380239.html",
-       "at": 1798785007,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "L’année 2027 sera marquée par un important chamboulement politique, mais d’autres changements sont à prévoir, notamment pour le portefeuille des Français.",
-       "img": "https://focus.huffingtonpost.fr/2025/10/16/159/0/4176/2349/0/0/60/0/b44f538_upload-1-hogtxvaphdvk-afp-20240206-hl-rdoucelin-2284865-v1-highres-franceenergycheckclonas.jpg"
       },
       {
        "title": "Smic, prix du gaz, cadmium… Ce qui change au 1er janvier 2027",
@@ -2279,8 +2279,8 @@ const EDITION={
        "Tabac, gaz, assurances, retraites : ce qui change au 1er janvier"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IRMCQcLY3gCK2tN2bQVqTwxqEHo=/0x0:1280x720/800x0/images/Stationnement-a-partir-du-1er-janvier-fini-les-places-pres-des-passages-pietons-2409506.jpg",
-     "credit": "BFM"
+     "img": "https://focus.huffingtonpost.fr/2025/10/16/159/0/4176/2349/0/0/60/0/b44f538_upload-1-hogtxvaphdvk-afp-20240206-hl-rdoucelin-2284865-v1-highres-franceenergycheckclonas.jpg",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Adolescent tué à Marseille",
@@ -2734,13 +2734,13 @@ const EDITION={
      "reach": 12,
      "arts": [
       {
-       "title": "Face à \"la persistance de débordements et de blocages\", la préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi",
+       "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\"",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html#xtor=RSS-3-[lestitres]",
-       "at": 1798819713,
+       "at": 1798821712,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "A l'occasion de la rentrée scolaire, elle craint \"des risques de perturbations des activités scolaires au moyen, notamment, d'actions de blocage des accès des établissements\".",
+       "desc": "A l'occasion de la rentrée scolaire, la préfecture redoute \"des risques de perturbations des activités scolaires au moyen, notamment, d'actions de blocage des accès des établissements\".",
        "img": "https://www.franceinfo.fr/pictures/TiO3QqiJc7WwVN7cr3oeQQdA92w/0x383:4853x3113/432x243/filters:format(jpg)/2027/01/01/6b37cf51b0e3e844545298.jpg"
       },
       {
@@ -3426,6 +3426,16 @@ const EDITION={
      "reach": 7,
      "arts": [
       {
+       "title": "Tempête Eric : un arbre chute sur une avenue très passante de Toulouse et écrase deux voitures, par miracle, aucun blessé n’est à déplorer",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/tempete-eric-un-arbre-chute-sur-une-avenue-tres-passante-de-toulouse-et-ecrase-deux-voitures-par-miracle-aucun-blesse-nest-a-deplorer-13727434.php",
+       "at": 1798823894,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Le 1ᵉʳ janvier, un arbre s'est effondré sur l'avenue Jules-Julien à Toulouse, bloquant la circulation. Heureusement, aucun blessé n'est à déplorer, bien qu'une voiture ait été détruite. La chute, causée par la tempête...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37da32694d9ebcaf0805d0/standard/image.jpg?v=1"
+      },
+      {
        "title": "Routes fermées, déneigement en cours… Quelles conditions de circulation en Occitanie ce 1er janvier 2027 ?",
        "media": "Actu.fr",
        "url": "https://actu.fr/societe/routes-fermees-deneigement-en-cours-quelles-conditions-de-circulation-en-occitanie-ce-1er-janvier-2027_65239626.html",
@@ -3442,14 +3452,6 @@ const EDITION={
        "at": 1798785900,
        "site": "ici.fr",
        "acc": 1
-      },
-      {
-       "title": "Tempête Eric : \"Des branches sont tombées sur les voies…\" La ligne de train Toulouse-Auch momentanément perturbée ce jeudi",
-       "media": "La Dépêche",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTkRkekkybGZyQUtBUlp3LWVOR2tXejJrdEQyOGc4dXFJODZ5U3llb3kwNGhDUVd6dVNmX1JjbGU1TUplOUVqYTFycHNwa0xtT29ZMVB3NUsxaGNmRE9wY0xSaDNULWhSbWQtdWI2OGpneWVvNTdaR2toT0tGYXBYY3NyZERPZ2FkNkJLdHlyUHl0R3ZXSGhDeUlaQUJVNVVNenRqWkNEbGF0UE9jY2FHVnJuUmMtQkR5enhyb1B1b20tQjhXb29HRXhDOUpaLUtWdWhNOE93bnM4STBXcUZUaDMyMTJDeHlkY3R6bXozdTJCMjlhaTlrQVhB?oc=5",
-       "at": 1798737360,
-       "site": "ladepeche.fr",
-       "acc": 2
       },
       {
        "title": "Une tempête en France pour le Nouvel An : des rafales et de la neige en Haute-Garonne pour 2027",
@@ -3500,8 +3502,8 @@ const EDITION={
        "La neige tombe dès 1 000 mètres en Occitanie, la circulation se complique"
       ]
      ],
-     "img": "https://static.actu.fr/uploads/2027/01/pxl-20261222-125857315mp-1-censored-1024x557.jpg",
-     "credit": "Actu.fr"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b37da32694d9ebcaf0805d0/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Nouvel An",
@@ -4037,6 +4039,26 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
+     "media": "La Croix",
+     "url": "https://www.la-croix.com/international/frappes-americaines-sur-cuba-pourquoi-l-iran-se-retrouve-t-il-au-cour-de-la-crise-20270101",
+     "at": 1798824454,
+     "site": "la-croix.com",
+     "acc": 2,
+     "desc": "Donald Trump affirme que les armes « très puissantes » qu’il accuse Cuba de produire pourraient venir d’Iran. Alors que Washington envisagerait de lancer de nouvelles frappes sur la République islamique, cette dernière a démenti…",
+     "img": "https://i.la-croix.com/x/2027/01/01/2626081-le-porte-parole-du-ministere-iranien-des-affaires-.jpg"
+    },
+    {
+     "title": "L'Iran resserre son blocus sur le détroit d'Ormuz contre les navires transitant par Israël",
+     "media": "RFI",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20270101-l-iran-resserre-son-blocus-sur-le-d%C3%A9troit-d-ormuz-contre-les-navires-transitant-par-isra%C3%ABl",
+     "at": 1798822808,
+     "site": "rfi.fr",
+     "acc": 1,
+     "desc": "Il n'y a « rien d'imminent » concernant une éventuelle reprise de la guerre contre l'Iran, assure Donald Trump. Mais le président américain prévient : Téhéran « se comporte mal ». Le pensionnaire de la Maison Blanche fait…",
+     "img": "https://s.rfi.fr/media/display/bdaf65d4-0604-11f2-8c4f-59ec80bf33d0/w:1024/p:16x9/IRAN-ORMUZ-DETROIT.jpg"
+    },
+    {
      "title": "Donald Trump s’apprête-t-il à lancer de nouvelles frappes contre l’Iran ?",
      "media": "Le Nouvel Obs",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM1hfMGt1SUtScTZqNWVUVEdrc0RQMENoU1VNcm1xNzlQSVprSjdXcHdqSFFoMEl6ZVdrZ05KTkhOcW5qV2R1YS01QmU2SW16Zk0ydVJyZC1GVUlxNWI2U3pPZkU0djFMMGFuTzdxT2RaREI3NFVEeUs2OEpzMHNiRmZqcEpQRzNubTJ2eU91NWZ3bXY1MFpvSkpfWFdFYlJqajFBWnhDSk44amlyRFZvYW5PSHk2VTlHejZaeWdPSXlxOEZEVVE?oc=5",
@@ -4144,22 +4166,6 @@ const EDITION={
      "acc": 1,
      "img": "https://www.franceinfo.fr/pictures/V8o6-NQbPP4rXF1lJp7o3DFAsLU/0x31:7000x3968/432x243/filters:format(jpg)/2027/01/01/6b37594b9a3a9785765022.jpg",
      "desc": "L'année 2027 démarre sur une nouvelle hausse des cours du brut sur le marché international."
-    },
-    {
-     "title": "Guerre au Moyen-Orient: Trump affirme qu'il n'y a \"rien d'imminent\" concernant de nouvelles frappes contre l'Iran",
-     "media": "La Libre.be",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOR2stZ0F1R2dGQmtVOXk2ckJvUE00RmE0TEUzNE5hem02aWg2cG9jVFlnRTdreHlJVVNWakZ6QS1iZ1h5MWdIaTczNldNVEpWVDJQYURUTVdiMHJXME11WWhXRGFxWHowRnViTlRVMHF4MnpaTW5MUUs3Y2dHMDNzRXZjeGlWaFR1bUpLUHBqWVBYNHdrR3pKR0I3ajh3c21mLWZMZ2ZjdjhwcjFkWEsxdEJKTnY2LXdHODJDODV4RjFmZGJoSHF5QllYeUNPWnlQc2pXWkpGT1dSanNYS1NjZkZza2c3VEtUUlBKU2VpaS1RVm5HQ0h0RENKejJrdm9RTXZwaFlub2swamxNYTViMWdYUTVLRGV5aUJSSEpKUk8?oc=5",
-     "at": 1798789680,
-     "site": "lalibre.be",
-     "acc": 0
-    },
-    {
-     "title": "Les prix du pétrole bondissent alors que Trump dit ne pas avoir décidé de nouvelles frappes en Iran",
-     "media": "Forbes Belgique",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oU3pSbzdlUGpkMmJSR2FVM1hHUl9WM0t5VVdjYV9RSnU0OERlRUhFSUkyZWdGb2FDajUyZjJnLTV0X3lSTUxUOXA1X2E4TnlEdUc3aHFZalpEUV9BWHlUNjRR?oc=5",
-     "at": 1798787103,
-     "site": "forbes.be",
-     "acc": 0
     }
    ],
    "voisins": [
@@ -4236,6 +4242,26 @@ const EDITION={
      "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
      "arts": [
       {
+       "title": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/frappes-americaines-sur-cuba-pourquoi-l-iran-se-retrouve-t-il-au-cour-de-la-crise-20270101",
+       "at": 1798824454,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Donald Trump affirme que les armes « très puissantes » qu’il accuse Cuba de produire pourraient venir d’Iran. Alors que Washington envisagerait de lancer de nouvelles frappes sur la République islamique, cette dernière a démenti…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2626081-le-porte-parole-du-ministere-iranien-des-affaires-.jpg"
+      },
+      {
+       "title": "Frappes sur Cuba : le « Communist Control Act », cette loi de la guerre froide que Trump veut exhumer",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/frappes-sur-cuba-le-communist-control-act-cette-loi-de-la-guerre-froide-que-trump-veut-exhumer-20270101",
+       "at": 1798823411,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Donald Trump a demandé, jeudi 31 décembre 2026, à son administration d’examiner l’application du « Communist Control Act » de 1954 contre des personnes et organisations liées à Cuba, exhumant une loi héritée du maccarthysme et…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2626078-donald-trump-a-demande-jeudi-31-decembre-2026-a-so.jpg"
+      },
+      {
        "title": "Ce que la CIA savait sur les drones cubains avant que Donald Trump n’ordonne les frappes",
        "media": "Le HuffPost",
        "url": "https://www.huffingtonpost.fr/international/article/ce-que-la-cia-savait-sur-les-drones-cubains-avant-que-donald-trump-n-ordonne-les-frappes_381647.html",
@@ -4244,30 +4270,12 @@ const EDITION={
        "acc": 1,
        "img": "https://focus.huffingtonpost.fr/2026/12/28/78/0/8133/4574/0/0/60/0/10786fd_upload-1-wwqkimw3i7zt-afp-20261228-e3jb9nm-v1-highres-cubausconflictdiplomacy-1.jpg",
        "desc": "Selon CNN, les renseignements américains avaient établi que les drones de La Havane ne pouvaient pas atteindre le territoire continental des États-Unis."
-      },
-      {
-       "title": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798814033,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "img": "https://www.franceinfo.fr/pictures/9DZENLqou6U83OhNTZXQbOPW2ro/0x0:1024x576/432x243/filters:format(jpg)/2025/10/22/063-2242452052-68f8718f65e71555626386.jpg",
-       "desc": "Mise en application une première fois en 1954, cette loi a été exhumée par le chef d'Etat américain jeudi dans la foulée de l'attaque qu'il a lui-même ordonnée afin d'identifier tout individu affiler au régime cubain qui…"
-      },
-      {
-       "title": "Frappes américaines à Cuba : le Nigeria rappelle son ambassadeur à l'ONU",
-       "media": "Le Figaro",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNlVoQmNvdTEtcGxQN1ZjQTA1T2V4SzhwU25NaklJUndTWlZUczhJUzJZV19CWUFsSEFjUDhsU2Q2TFJEYktienhpVi1WOUM3VWdVQmpydW1ZM1NXRUczcU8ySW1XREw3RWFIRGVDWG9wYjVRTnRwWTJ1V1BfX2VnVDhKZmRJZktSWmVjYV9nTnBnT015dGZqcjVvdzI3dnNPMUtWSWE3R0hYczBkV0ZLd1J1NENFSl9E?oc=5",
-       "at": 1798812137,
-       "site": "lefigaro.fr",
-       "acc": 2
       }
      ]
     }
    ],
-   "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/caExkmp_9yeO-yZtJUxLU-tqnBs=/0x105:2048x1257/800x0/images/Des-barils-de-petrole-2248768.jpg",
-   "credit": "BFM"
+   "img": "https://i.la-croix.com/x/2027/01/01/2626081-le-porte-parole-du-ministere-iranien-des-affaires-.jpg",
+   "credit": "La Croix"
   },
   "Frappes sur Cuba": {
    "onglet": "I",
@@ -4393,24 +4401,103 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "REPORTAGE. « Ils ne lâcheront le pouvoir que par la force » : à Cuba, les opposants au régime divisés sur l’intervention des États-Unis",
+     "media": "Ouest-France",
+     "url": "https://www.ouest-france.fr/monde/cuba/reportage-ils-ne-lacheront-le-pouvoir-que-par-la-force-a-cuba-les-opposants-au-regime-divises-sur-lintervention-des-etats-unis-650e1284-05bb-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "at": 1798824622,
+     "site": "ouest-france.fr",
+     "acc": 2,
+     "desc": "Trois jours après les bombardements américains sur La Havane, certains adversaires du régime communiste espèrent que Washington ira jusqu’à provoquer sa chute. D’autres, victimes de la répression, refusent de voir le sort de leur…",
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBjZTM5NjdlNTdlZjYyYWVmNTQ4MjA4YmFiMjg2ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=855077c23593f5fcf1cfdb990413390cddc2906a48f3c031e2cc715be41eadb5"
+    },
+    {
+     "title": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
+     "media": "La Croix",
+     "url": "https://www.la-croix.com/international/frappes-americaines-sur-cuba-pourquoi-l-iran-se-retrouve-t-il-au-cour-de-la-crise-20270101",
+     "at": 1798824454,
+     "site": "la-croix.com",
+     "acc": 2,
+     "desc": "Donald Trump affirme que les armes « très puissantes » qu’il accuse Cuba de produire pourraient venir d’Iran. Alors que Washington envisagerait de lancer de nouvelles frappes sur la République islamique, cette dernière a démenti…",
+     "img": "https://i.la-croix.com/x/2027/01/01/2626081-le-porte-parole-du-ministere-iranien-des-affaires-.jpg"
+    },
+    {
+     "title": "Bombardements des Etats-Unis sur La Havane : Cuba reconnaît la fabrication de drones «défensifs» dans les installations touchées",
+     "media": "Libération",
+     "url": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/",
+     "at": 1798824130,
+     "site": "liberation.fr",
+     "acc": 2,
+     "desc": "Lors d’une visite ouverte à la presse d’un entrepôt frappé par Washington, un militaire cubain a expliqué ce vendredi que son pays y fabriquait des engins «aériens» et «navals» à vocation uniquement «défensive»."
+    },
+    {
+     "title": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-%5Bmonde%5D",
+     "at": 1798823745,
+     "site": "franceinfo.fr",
+     "acc": 1,
+     "desc": "\"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse.",
+     "img": "https://www.franceinfo.fr/pictures/NWKvgUdN8TJeq-ENgalf5XojH8w/0x0:4267x2400/432x243/filters:format(jpg)/2027/01/01/6b37da7a0fe3c679637504.jpg"
+    },
+    {
+     "title": "Les agences de renseignement américaines ont informé le Congrès du danger des drones cubains, sans pouvoir évaluer l'imminence d'une menace",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/les-agences-de-renseignement-americaines-ont-informe-le-congres-du-danger-des-drones-cubains-sans-pouvoir-evaluer-l-imminence-d-une-menace_AN-202701010300.html",
+     "at": 1798823439,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Des documents déclassifiés, présentés au Congrès par les principales agences de renseignement américaines, montrent que Cuba développe ses capacités en matière de drones pour répondre à une éventuelle action militaire des…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/YJG5Wc2jKv__9js0MPyg7PxQ4xI=/4x118:1140x757/800x0/images/Une-photo-publiee-par-Donald-Trump-ce-lundi-28-decembre-montrant-ce-qui-serait-un-drone-sur-un-rail-de-lancement-a-Cuba-2407877.jpg"
+    },
+    {
+     "title": "Frappes sur Cuba : le « Communist Control Act », cette loi de la guerre froide que Trump veut exhumer",
+     "media": "La Croix",
+     "url": "https://www.la-croix.com/international/frappes-sur-cuba-le-communist-control-act-cette-loi-de-la-guerre-froide-que-trump-veut-exhumer-20270101",
+     "at": 1798823411,
+     "site": "la-croix.com",
+     "acc": 2,
+     "desc": "Donald Trump a demandé, jeudi 31 décembre 2026, à son administration d’examiner l’application du « Communist Control Act » de 1954 contre des personnes et organisations liées à Cuba, exhumant une loi héritée du maccarthysme et…",
+     "img": "https://i.la-croix.com/x/2027/01/01/2626078-donald-trump-a-demande-jeudi-31-decembre-2026-a-so.jpg"
+    },
+    {
+     "title": "Cuba reconnaît la fabrication de drones \"défensifs\" sur les installations frappées par les États-Unis",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/amerique-latine/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-frappees-par-les-etats-unis_AD-202701010298.html",
+     "at": 1798823294,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Un responsable militaire cubain a affirmé que Cuba fabriquait des drones \"aériens\" et \"navals\", à vocation \"défensive\" sur les installations bombardées par les États-Unis.",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZjYhejwAA961q2FCNB0tPhVoioo=/144x1:1232x613/800x0/images/Une-photo-publiee-par-Donald-Trump-ce-lundi-28-decembre-montrant-ce-qui-aurait-ete-vise-par-les-forces-americaines-a-Cuba-2407875.jpg"
+    },
+    {
+     "title": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
+     "at": 1798822419,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "Le directeur du complexe militaro-industriel Granma a confirmé l’authenticité des photos de drones diffusées par le gouvernement américain, tout en affirmant qu’ils étaient purement défensifs.",
+     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg"
+    },
+    {
+     "title": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+     "media": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+     "at": 1798822385,
+     "site": "lemonde.fr",
+     "acc": 2,
+     "desc": "« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a affirmé le capitaine Lazaro Hernandez Gomez, directeur de l’entreprise militaire…",
+     "img": "https://img.lemde.fr/2027/01/01/458/0/5500/2750/644/322/60/0/2c9ec4c_ftp-1-15uam8yfawvc-2027-01-01t160403z-1719910466-rc2sjpa1pa02-rtrmadp-3-cuba-crisis.JPG"
+    },
+    {
      "title": "Trump justifie la frappe à Cuba… grâce à une loi de 1954 contre les communistes",
      "media": "Le HuffPost",
      "url": "https://www.huffingtonpost.fr/international/article/trump-justifie-la-frappe-a-cuba-grace-a-une-loi-de-1954-contre-les-communistes_381946.html",
      "at": 1798821552,
      "site": "huffingtonpost.fr",
      "acc": 1,
-     "desc": "L’utilisation de ce texte qui remonte aux débuts de la Guerre froide a notamment indigné Fabien Roussel et Jean-Luc Mélenchon en France.",
-     "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg"
-    },
-    {
-     "title": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
-     "at": 1798821106,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg",
-     "desc": "Le directeur du complexe militaro-industriel Granma a confirmé l’authenticité des photos de drones diffusées par le gouvernement américain, tout en affirmant qu’ils étaient purement défensifs."
+     "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg",
+     "desc": "L’utilisation de ce texte qui remonte aux débuts de la Guerre froide a notamment indigné Fabien Roussel et Jean-Luc Mélenchon en France."
     },
     {
      "title": "Ce que la CIA savait sur les drones cubains avant que Donald Trump n’ordonne les frappes",
@@ -4423,31 +4510,22 @@ const EDITION={
      "desc": "Selon CNN, les renseignements américains avaient établi que les drones de La Havane ne pouvaient pas atteindre le territoire continental des États-Unis."
     },
     {
+     "title": "Attaque contre Cuba : L’île reconnaît la fabrication de drones « défensifs » sur les installations bombardées",
+     "media": "20 Minutes",
+     "url": "https://www.20minutes.fr/monde/4273025-20270101-attaque-contre-cuba-ile-reconnait-fabrication-drones-defensifs-installations-bombardees?at_medium=display&at_campaign=149",
+     "at": 1798820147,
+     "site": "20minutes.fr",
+     "acc": 1,
+     "desc": "Donald Trump avait évoqué les risques d’une attaque cubaine pour motiver sa frappe contre l’île fin décembre",
+     "img": "https://img.20mn.fr/GwR8vsXlTY2A6Z0RDGbTiSk/1200x768_261228-la-havane-28-decembre-2026-xinhua-des-sauveteurs-travaillent-sur-le-site-percute-par-les-etats-unis-dans-le-port-de-la-havane-a-cuba-le-28-decembre-2026-les-forces-armees-cubaines-sont-pleinement-pretes-au-combat-et-pretes-a-repousser-toute-agression-a-declare-le-president-cubain-miguel-diaz-canel-dans-un-billet-publie-sur-x-cuba-n-avait-ni-acquis-ni-developpe-d-armes-offensives-pour-attaquer-le-territoire-americain-et-ne-le-ferait-pas-a-l-avenir-a-declare-le-president-photo-de-joaquin-hernandez-xinhua-ding-hongfa-chine-nouvelle-xxjp-bee000402-20261228-pepfn0a001-credit-chine-nouvelle-sipa-2612281757"
+    },
+    {
      "title": "Cuba : Diaz-Canel et Raul Castro appellent à l'unité dans leur message de Nouvel An",
      "media": "martinique.franceantilles.fr",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaGJ6ZU1oeFNsLVRxb2xXYlg5WXYzbHBvLW5yT2VBY2NOaTZ0ZGpCVVF1WE5EcmRyWFRlLWc3TVpHeU1HaURwTElNVlVWZWdPT0lRbU9DTFEyVVlxNUtsWGhtUHo3UktrOThLbkRVT3dHd2czMFY1Y3RKcnVOV0lVdHdSRThhVVJPSVFGSGJVNXpRR2VqTE5UVU1wTmtjdFF2SF8wQkxXazdVWWhCVGIzamsya2NhSzFCcFZ4QVZxSFFPSTRoYm9BOWFyYUIxOUtkaWpwR3lfaFFVd0NGQUlWdXNBRXN5NS1ycnBIMQ?oc=5",
      "at": 1798819431,
      "site": "martinique.franceantilles.fr",
      "acc": 0
-    },
-    {
-     "title": "Donald Trump exhume une loi de la guerre froide pour punir les communistes après sa frappe à Cuba, Fabien Roussel répond au président américain",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-exhume-une-loi-de-la-guerre-froide-pour-punir-les-communistes-apres-sa-frappe-a-cuba-fabien-roussel-repond-au-president-americain_AD-202701010273.html",
-     "at": 1798818443,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
-    },
-    {
-     "title": "Donald Trump exhume une loi anticommuniste de la guerre froide après sa frappe à Cuba, Fabien Roussel et Jean-Luc Mélenchon lui répondent",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-exhume-une-loi-de-la-guerre-froide-pour-punir-les-communistes-apres-sa-frappe-a-cuba-fabien-roussel-repond-au-president-americain_AD-202701010273.html",
-     "at": 1798818443,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre froide de criminaliser les personnes adhérentes à des organisations communistes. Fabien Roussel et…",
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
     },
     {
      "title": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
@@ -4458,71 +4536,6 @@ const EDITION={
      "acc": 1,
      "img": "https://www.franceinfo.fr/pictures/D2NX9il_gS6GAYnj6HmkjzxEdes/0x283:5397x3319/432x243/filters:format(jpg)/2027/01/01/6b37b9a1a0a70422925321.jpg",
      "desc": "Les Etats-Unis \"ont dit que les Cubains ont reçu des drones et des armes offensives de la part de l'Iran. C'est un mensonge éhonté\", a affirmé le porte-parole du ministère iranien des Affaires étrangères dans une interview…"
-    },
-    {
-     "title": "Frappes américaines à Cuba : le Nigeria rappelle son ambassadeur à l'ONU",
-     "media": "Cridem",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLdUtUeE1CbXJ2Q25SUDQxdlFtOS14TlZiQ3FtLVBQR1RRbi02NGY4TmE3b1RpUVhZdTJyTE04aGt0eExlc2RxdW5NLS1aYjVKV3JGN3RLVQ?oc=5",
-     "at": 1798815060,
-     "site": "cridem.org",
-     "acc": 0
-    },
-    {
-     "title": "Embargo à Cuba : « Des banques françaises suspendent ou ferment les comptes de ressortissants français résidant sur l'île",
-     "media": "Les Echos",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOERNRmRyX2FQYUpyeGRBTlpwUzBQLWh1X1hUVk9GOFY1LVYwcUE4N2xwQWRYN1IzZWVLWV8zZmFpN0FVTHBtbFBUV0tMaXVpR2JSOUxCblBWd29yTG9tNkdoVjczZWwyRHZxak5JWk4wS3RhTndyRFA2S2hvSVU3eElLa1BfZTV4bWtKNHozOHFyMmhkQTFPcVpNdDNCSU1vTElCekxiVEJLLXhZTExtMURLQ0ktTUE5cVRkdjNoMFp1NlFockdlZlExWndsbUQxN1Y4UklGd0VmYjNXc2paZ1k1LWRhQjBjbW5Nbkl2bWlGVERuUl9VTkctZWYzX1YzX3VMWFU1ZnZ1ZWxlMEtj?oc=5",
-     "at": 1798814110,
-     "site": "lesechos.fr",
-     "acc": 2
-    },
-    {
-     "title": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
-     "media": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-%5Bmonde%5D",
-     "at": 1798814033,
-     "site": "franceinfo.fr",
-     "acc": 1,
-     "img": "https://www.franceinfo.fr/pictures/9DZENLqou6U83OhNTZXQbOPW2ro/0x0:1024x576/432x243/filters:format(jpg)/2025/10/22/063-2242452052-68f8718f65e71555626386.jpg",
-     "desc": "Mise en application une première fois en 1954, cette loi a été exhumée par le chef d'Etat américain jeudi dans la foulée de l'attaque qu'il a lui-même ordonnée afin d'identifier tout individu affiler au régime cubain qui…"
-    },
-    {
-     "title": "Qu’est-ce que le Communist Control Act, texte datant de la Guerre froide et exhumé par Trump pour cibler des «personnes liées au régime cubain» ?",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/qu-est-ce-que-le-communist-control-act-texte-datant-de-la-guerre-froide-et-exhume-par-trump-pour-cibler-des-personnes-liees-au-regime-cubain-20270101",
-     "at": 1798812142,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "desc": "DÉCRYPTAGE - Un mémorandum publié jeudi réactive une loi promulguée en 1954 à la fin du maccarthysme. La Maison-Blanche entend resserrer l’étau sur les organisations soupçonnées de «conspirer» avec Cuba, bombardée le 28 décembre…",
-     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/192be108d2c04f66de23c7a93c3a5f72b31f3ead3dcd4c70b35d30419c44339d.jpg"
-    },
-    {
-     "title": "Des chamans péruviens à Lima accueillent 2027 et prédisent un dialogue entre Washington et La Havane",
-     "media": "Euronews",
-     "url": "https://fr.euronews.com/video/2027/01/01/des-chamans-peruviens-a-lima-accueillent-2027-et-predisent-un-dialogue-entre-washington-et",
-     "at": 1798812013,
-     "site": "fr.euronews.com",
-     "acc": 1,
-     "desc": "Sur une colline de Lima, des chamans péruviens accueillent 2027 avec des offrandes, de la musique et une colombe blanche, espérant la paix et prévoyant un dialogue entre les États-Unis et Cuba."
-    },
-    {
-     "title": "« Je suis en prison dans un pays avec lequel je n’ai aucun lien » : un Cubain expulsé des Etats-Unis raconte son calvaire en Eswatini",
-     "media": "Le Monde",
-     "url": "https://www.lemonde.fr/afrique/article/2027/01/01/je-suis-en-prison-dans-un-pays-avec-lequel-je-n-ai-aucun-lien-un-cubain-expulse-des-etats-unis-raconte-son-calvaire-en-eswatini_6827308_3212.html",
-     "at": 1798810203,
-     "site": "lemonde.fr",
-     "acc": 2,
-     "img": "https://img.lemde.fr/2026/12/27/888/0/6378/3189/644/322/60/0/80052b6_upload-1-inbtrye5th5h-se-rieice-mondeafrique-image2.jpg",
-     "desc": "« Afrique, les expulsés de Trump » (2/4). Depuis quinze mois, Roberto Mosquera est détenu dans une prison de haute sécurité du royaume enclavé dans l’Afrique du Sud. « Le Monde » s’est entretenu avec celui qui est présenté à tort…"
-    },
-    {
-     "title": "« Viva Marco Rubio ! » : Cuba, un pari risqué sur la route de la Maison-Blanche",
-     "media": "Les Echos",
-     "url": "https://www.lesechos.fr/monde/etats-unis/viva-marco-rubio-cuba-un-pari-risque-sur-la-route-de-la-maison-blanche-2270013",
-     "at": 1798806621,
-     "site": "lesechos.fr",
-     "acc": 2,
-     "img": "https://media.lesechos.com/api/v1/images/view/6b379c5b335a985fae0cd330/640x360/0220234097864-web-tete.jpg",
-     "desc": "Marco Rubio s'est imposé comme la figure de proue de l'administration Trump sur Cuba alors que le vice-président J.D. Vance se fait discret. L'avenir de l'île et du régime castriste risque de peser sur leurs ambitions…"
     }
    ],
    "voisins": [
@@ -4530,6 +4543,16 @@ const EDITION={
      "nom": "L'opposition cubaine",
      "texte": "Affaiblis par la prison et l'exil, les opposants défendent des lignes diverses et ne sont associés à aucune négociation, selon Mediapart et Libération.",
      "arts": [
+      {
+       "title": "REPORTAGE. « Ils ne lâcheront le pouvoir que par la force » : à Cuba, les opposants au régime divisés sur l’intervention des États-Unis",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/reportage-ils-ne-lacheront-le-pouvoir-que-par-la-force-a-cuba-les-opposants-au-regime-divises-sur-lintervention-des-etats-unis-650e1284-05bb-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798824622,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Trois jours après les bombardements américains sur La Havane, certains adversaires du régime communiste espèrent que Washington ira jusqu’à provoquer sa chute. D’autres, victimes de la répression, refusent de voir le sort de leur…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBjZTM5NjdlNTdlZjYyYWVmNTQ4MjA4YmFiMjg2ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=855077c23593f5fcf1cfdb990413390cddc2906a48f3c031e2cc715be41eadb5"
+      },
       {
        "title": "Arrêté après l’attaque américaine à Cuba, Manuel Cuesta, figure de l’opposition, a été libéré",
        "media": "Le HuffPost",
@@ -4547,15 +4570,6 @@ const EDITION={
        "at": 1798744760,
        "site": "lesinguliersete.fr",
        "acc": 0
-      },
-      {
-       "title": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/lopposition-cubaine-grande-absente-du-dialogue-entre-washington-et-la-havane-20261231_AGXQEWPQQNEOVEDSHFCNYXUAVI/",
-       "at": 1798737535,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Après l’attaque aérienne du lundi 28 décembre, le régime communiste a arrêté plusieurs contestataires sur l’île et les maintient au secret. Qu’ils résistent aux persécutions à Cuba ou qu’ils militent depuis l’exil, ils ne sont…"
       }
      ]
     },
@@ -4563,6 +4577,16 @@ const EDITION={
      "nom": "Les Cubains de Miami",
      "texte": "Une partie de la diaspora salue les frappes, mais les nouvelles générations privilégient une solution négociée, selon Le Monde.",
      "arts": [
+      {
+       "title": "Ronaldinho : \"Je voulais un pied-à-terre...\" Appartements jusqu'à 1,6 million d'euros, piscine sur le toit, terrain de foot, cinéma... Le Brésilien s'associe à un projet hors norme à Miami",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/ronaldinho-je-voulais-un-pied-a-terre-appartements-jusqua-16-million-deuros-piscine-sur-le-toit-terrain-de-foot-cinema-le-bresilien-sassocie-a-un-13727408.php",
+       "at": 1798822036,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "L'ancien joueur brésilien Ronaldinho s'est étroitement associé à un projet immobilier à Miami. Celui-ci prévoit la livraison, pour 2028, d'une immense tour comportant 283 logements, dont certains s'obtiennent pour...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37d618dbfc9b018d02069e/standard/image.jpg?v=1"
+      },
       {
        "title": "« Quelque chose de grand va se produire à Cuba » : à Miami, la diaspora cubaine entre espoir et crainte",
        "media": "La Croix",
@@ -4582,16 +4606,6 @@ const EDITION={
        "acc": 1,
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/L4D5kH9dmbscKmnHOE9tehlb1KU=/0x0:1280x720/800x0/images/J-espere-que-les-choses-vont-changer-le-Nouvel-an-celebre-a-Miami-en-depit-des-inquietudes-sur-les-prochaines-actions-de-Donald-Trump-2409336.jpg",
        "desc": "Le monde accueille 2027 vendredi, laissant derrière lui une année marquée par les conflits, la flambée des prix de l'énergie, les inquiétudes suscitées par l'intelligence artificielle, et des catastrophes climatiques qui ont…"
-      },
-      {
-       "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-un-reveillon-dans-le-flou-a-miami_VN-202612310492.html",
-       "at": 1798750971,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg",
-       "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…"
       }
      ]
     },
@@ -4628,8 +4642,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg",
-   "credit": "Le HuffPost"
+   "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBjZTM5NjdlNTdlZjYyYWVmNTQ4MjA4YmFiMjg2ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=855077c23593f5fcf1cfdb990413390cddc2906a48f3c031e2cc715be41eadb5",
+   "credit": "Ouest-France"
   }
  },
  "audio": {
