@@ -1,5 +1,5 @@
 {
- "date": 1798783939,
+ "date": 1798792294,
  "flux": [
   {
    "media": "franceinfo",
@@ -12,8 +12,8 @@
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/titres.rss",
    "resultat": "ok",
-   "articles": 31,
-   "photos": 31
+   "articles": 26,
+   "photos": 26
   },
   {
    "media": "franceinfo",
@@ -26,8 +26,8 @@
    "media": "Le Monde",
    "flux": "https://www.lemonde.fr/rss/une.xml",
    "resultat": "ok",
-   "articles": 16,
-   "photos": 16
+   "articles": 15,
+   "photos": 15
   },
   {
    "media": "Le Monde",
@@ -54,8 +54,8 @@
    "media": "Le Figaro",
    "flux": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
    "resultat": "ok",
-   "articles": 19,
-   "photos": 18
+   "articles": 20,
+   "photos": 19
   },
   {
    "media": "Le Figaro",
@@ -75,8 +75,8 @@
    "media": "20 Minutes",
    "flux": "https://www.20minutes.fr/feeds/rss-une.xml",
    "resultat": "ok",
-   "articles": 27,
-   "photos": 27
+   "articles": 26,
+   "photos": 26
   },
   {
    "media": "BFM",
@@ -156,17 +156,10 @@
    "photos": 20
   },
   {
-   "media": "La Dépêche",
-   "flux": "https://www.ladepeche.fr/rss.xml",
-   "resultat": "ok",
-   "articles": 100,
-   "photos": 100
-  },
-  {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alepoint.fr%20when%3A1d",
    "resultat": "ok",
-   "articles": 54,
+   "articles": 48,
    "photos": 0
   },
   {
@@ -187,14 +180,28 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 67,
+   "articles": 70,
    "photos": 0
   },
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/NATION?hl=fr&gl=FR&ceid=FR:fr",
+   "resultat": "HTTP 429",
+   "articles": 0,
+   "photos": 0
+  },
+  {
+   "media": "La Dépêche",
+   "flux": "https://www.ladepeche.fr/rss.xml",
    "resultat": "ok",
-   "articles": 56,
+   "articles": 100,
+   "photos": 100
+  },
+  {
+   "media": "Google Actualités",
+   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aladepeche.fr%20when%3A1d",
+   "resultat": "ok",
+   "articles": 100,
    "photos": 0
   },
   {
@@ -214,8 +221,8 @@
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aici.fr%20%22Toulouse%22%20when%3A2d",
-   "resultat": "ok",
-   "articles": 84,
+   "resultat": "HTTP 429",
+   "articles": 0,
    "photos": 0
   },
   {
@@ -236,8 +243,8 @@
    "media": "France 3 Régions",
    "flux": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/rss",
    "resultat": "ok",
-   "articles": 20,
-   "photos": 20
+   "articles": 19,
+   "photos": 19
   },
   {
    "media": "Le Journal Toulousain",
@@ -250,7 +257,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alopinion.com%20when%3A3d",
    "resultat": "ok",
-   "articles": 40,
+   "articles": 39,
    "photos": 0
   }
  ]

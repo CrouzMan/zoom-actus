@@ -80,6 +80,10 @@ const SOURCES=[
 "bienpublic.com"
 ],
 [
+"Blick",
+"blick.ch"
+],
+[
 "Bourse Direct",
 "boursedirect.fr"
 ],
@@ -264,6 +268,14 @@ const SOURCES=[
 "laclepublique.fr"
 ],
 [
+"Le360 - Le média des actualités du Maroc",
+"fr.le360.ma"
+],
+[
+"Le360 Afrique",
+"afrique.le360.ma"
+],
+[
 "lecourrier.vn",
 "lecourrier.vn"
 ],
@@ -278,6 +290,10 @@ const SOURCES=[
 [
 "Libération",
 "liberation.fr"
+],
+[
+"Linfo.re",
+"linfo.re"
 ],
 [
 "LSi Africa",
@@ -532,11 +548,19 @@ const SOURCES=[
 "upday.com"
 ],
 [
+"Le Vif",
+"levif.be"
+],
+[
 "Yahoo Actualités",
 "fr.news.yahoo.com"
 ],
 [
 "Zonebourse Suisse",
 "ch.zonebourse.com"
+],
+[
+"재경일보",
+"news.jkn.co.kr"
 ]
 ];
