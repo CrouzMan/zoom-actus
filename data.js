@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude
 const EDITION={
  "at": 1798781882,
- "maj": 1798781927,
+ "maj": 1798782417,
  "tabs": [
   {
    "name": "International",
@@ -19,6 +19,16 @@ const EDITION={
      "fresh": 0,
      "reach": 27,
      "arts": [
+      {
+       "title": "Attaque contre Cuba : « Je pense qu’ils vont partir »… Trump parie sur l’exil des Castro",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149",
+       "at": 1798781705,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba",
+       "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312"
+      },
       {
        "title": "Frappes américaines à Cuba: Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
        "media": "BFM",
@@ -58,16 +68,6 @@ const EDITION={
        "acc": 1,
        "desc": "Une équipe de France Télévisons est arrivée à Cuba ce jeudi 31 décembre, à la veille du 68e anniversaire de la révolution. L’île est toujours sous pression américaine.",
        "img": "https://www.franceinfo.fr/pictures/g__bVh9-ozVKp-ylIAcF8cV02R0/0x94:1140x735/432x243/filters:format(jpg)/2026/12/31/6b36b26272e6e537515797.png"
-      },
-      {
-       "title": "Attaque contre Cuba : Un « dialogue respectueux » est possible avec les Etats-Unis, dit le président Diaz-Canel",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4272974-20261231-attaque-contre-cuba-dialogue-respectueux-possible-etats-unis-dit-president-diaz-canel?at_medium=display&at_campaign=149",
-       "at": 1798751732,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Quatre jours après les frappes américaines sur Cuba, le président Miguel Diaz-Canel s’est dit ouvert, ce jeudi, à un « dialogue respectueux » avec les Etats-Unis",
-       "img": "https://img.20mn.fr/BoP8QD6mQU6iM3fGfJyOVyk/1200x768_credit-obligatoire-photo-du-bureau-du-president-de-cuba-upi-shutterstock-17606448b-le-president-cubain-miguel-diaz-canel-2-l-brandit-le-drapeau-cubain-a-la-havane-lors-d-un-rassemblement-visant-a-condamner-les-frappes-militaires-americaines-sur-l-ile-des-caraibes-a-la-havane-a-cuba-le-lundi-28-decembre-2026-a-la-suite-d-une-frappe-militaire-americaine-visant-une-installation-militaire-du-port-de-la-ville-cuba-a-annonce-le-meme-jour-qu-elle-rompait-ses-relations-diplomatiques-avec-les-etats-unis-a-la-suite-de-cette-frappe-qui-selon-les-autorites-cubaines-a-blesse-une-personne-frappe-americaine-contre-une-installation-militaire-du-port-de-la-havane-a-cuba-le-28-decembre-2026-shutterstock-editorial-us-strike-on-military-facility-17606448b-2612290134"
       },
       {
        "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
@@ -120,8 +120,8 @@ const EDITION={
        "Cuba libère l'opposant Manuel Cuesta, arrêté après les frappes américaines"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IzqTEw8mamJea_0phB8puf9nRjs=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Donald-Trump-dit-s-attendre-a-ce-que-la-famille-Castro-quitte-Cuba-2409322.jpg",
-     "credit": "BFM"
+     "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312",
+     "credit": "20 Minutes"
     },
     {
      "label": "Iran et États-Unis",
@@ -1434,21 +1434,21 @@ const EDITION={
        "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798781706,
+       "at": 1798782390,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
        "img": "https://www.franceinfo.fr/pictures/3H9dOzZsESLlX1dPEM020x2gvJ0/0x0:5845x3287/432x243/filters:format(jpg)/2026/12/31/6b364cb736dfc838257361.jpg"
       },
       {
-       "title": "Tempête Éric: le point sur les perturbations dans les transports",
+       "title": "Tempête Éric: les Bretons appelés à rester chez eux",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-tempete-eric-le-point-sur-les-perturbations-dans-les-transports_VN-202701010054.html",
-       "at": 1798780999,
+       "url": "https://www.bfmtv.com/meteo/video-tempete-eric-les-bretons-appeles-a-rester-chez-eux_VN-202701010066.html",
+       "at": 1798782205,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "La tempête Éric, décrite par Météo-France comme une \"bombe météorologique\", va s'abattre ce vendredi sur une partie importante du pays, en particulier la moitié nord et la façade Atlantique.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qzvNj76yVfk6QyfsGsIdiJQEfKA=/0x0:1280x720/800x0/images/Tempete-Eric-le-point-sur-les-perturbations-dans-les-transports-2409318.jpg"
+       "desc": "L'année 2027 commence vendredi en France avec un appel à la vigilance en raison de la tempête Éric qui va traverser les deux tiers des départements, accompagnée de vents violents et de fortes précipitations.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/K9ZILqe_76MnJe3HT_49rd3j5qo=/0x0:1280x720/800x0/images/Tempete-Eric-les-Bretons-appeles-a-rester-chez-eux-2409329.jpg"
       },
       {
        "title": "Les tempêtes comme Eric, qui traverse la France pour le Nouvel an, sont-elles dopées par le réchauffement ?",
@@ -1546,6 +1546,16 @@ const EDITION={
      "reach": 19,
      "arts": [
       {
+       "title": "Au moins 20 blessés, dont six graves, et des immeubles endommagés, après l’explosion d’un feu de Nouvel an",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798782158,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Des festivités du Nouvel an ont dégénéré dans l’Oise avec l’allumage incontrôlé d’un feu de joie qui a blessé une vingtaine de personnes, dont six dans un état grave, et nécessité l’intervention de plus d’une centaine de pompiers…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzg1MjZlNGY4NTVkNThmMjBhOGRkYzNiNGNlMDBiZTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=889f863b9ff5f44aa934d60e26d37914d293bf6b8911f05d8fe9319221a34ce0"
+      },
+      {
        "title": "Oise: une violente explosion lors d'un feu de joie à Montataire fait une vingtaine de blessés",
        "media": "BFM",
        "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-oise-une-violente-explosion-lors-d-un-feu-de-joie-a-montataire-fait-une-vingtaine-de-blesses_VN-202701010055.html",
@@ -1554,16 +1564,6 @@ const EDITION={
        "acc": 1,
        "desc": "Peu avant minuit, une violente explosion a retenti à Montataire, près de Creil (Oise), lors de l'allumage d'un feu de joie. Des vidéos montrent notamment un homme en flammes tentant de fuir les lieux. Face à l'ampleur de…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UjxNbZ0tBTsJlM8RTKZWd32rDi8=/0x0:1280x720/800x0/images/Oise-une-violente-explosion-lors-d-un-feu-de-joie-a-Montataire-fait-une-vingtaine-de-blesses-2409319.jpg"
-      },
-      {
-       "title": "Au moins 20 blessés, dont six graves, et des immeubles endommagés, après l’explosion d’un feu de Nouvel an",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798774836,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Des festivités du Nouvel an ont dégénéré dans l’Oise avec l’allumage incontrôlé d’un feu de joie qui a blessé une vingtaine de personnes, dont six dans un état grave, et nécessité l’intervention de plus d’une centaine de pompiers…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzg1MjZlNGY4NTVkNThmMjBhOGRkYzNiNGNlMDBiZTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=889f863b9ff5f44aa934d60e26d37914d293bf6b8911f05d8fe9319221a34ce0"
       },
       {
        "title": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
@@ -1609,8 +1609,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UjxNbZ0tBTsJlM8RTKZWd32rDi8=/0x0:1280x720/800x0/images/Oise-une-violente-explosion-lors-d-un-feu-de-joie-a-Montataire-fait-une-vingtaine-de-blesses-2409319.jpg",
-     "credit": "BFM"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzg1MjZlNGY4NTVkNThmMjBhOGRkYzNiNGNlMDBiZTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=889f863b9ff5f44aa934d60e26d37914d293bf6b8911f05d8fe9319221a34ce0",
+     "credit": "Ouest-France"
     },
     {
      "label": "Vœux du président",
@@ -2011,14 +2011,14 @@ const EDITION={
      "reach": 9,
      "arts": [
       {
-       "title": "Sur l'A64, un double carambolage entre Bayonne et Orthez fait une trentaine de blessés",
+       "title": "Un double carambolage fait une trentaine de blessés dont 4 en urgence absolue sur l'A64 dans les Pyrénées-Atlantiques",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/accident/sur-l-a64-un-double-carambolage-entre-bayonne-et-orthez-fait-une-trentaine-de-blesses_8351810.html#xtor=RSS-3-%5Bfrance%5D",
-       "at": 1798745518,
+       "url": "https://www.franceinfo.fr/faits-divers/accident/un-double-carambolage-fait-une-trentaine-de-blesses-dont-10-graves-sur-l-a64-dans-les-pyrenees-atlantiques_8351747.html#xtor=RSS-3-[lestitres]",
+       "at": 1798782126,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Un double carambolage a eu lieu dans la soirée du jeudi 31 décembre sur l’autoroute A64, entre Toulouse et Bayonne dans les deux sens de circulation. Selon la gendarmerie, l’accident qui a fait une trentaine de blessés, dont dix…",
-       "img": "https://www.franceinfo.fr/pictures/dIqAA92K2XuRmHanuTDmo7rj5nQ/0x98:1316x839/432x243/filters:format(jpg)/2026/12/31/6b36ad62239bf916412834.png"
+       "desc": "Selon la gendarmerie, la météo a provoqué l'accident. Une partie de la circulation a été totalement fermée entre Bayonne et Toulouse, après ce double carambolage survenu jeudi à hauteur de Lahontan (Pyrénées-Atlantiques).",
+       "img": "https://www.franceinfo.fr/pictures/VkXOVSVI9mKI_mmd3_bMnAJ3voA/0x339:4300x2758/432x243/filters:format(jpg)/2026/12/31/6b3692df64323059804706.jpg"
       },
       {
        "title": "Pyrénées-Atlantiques : un carambolage fait 18 blessés dont quatre en urgence absolue",
@@ -2078,7 +2078,7 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/dIqAA92K2XuRmHanuTDmo7rj5nQ/0x98:1316x839/432x243/filters:format(jpg)/2026/12/31/6b36ad62239bf916412834.png",
+     "img": "https://www.franceinfo.fr/pictures/VkXOVSVI9mKI_mmd3_bMnAJ3voA/0x339:4300x2758/432x243/filters:format(jpg)/2026/12/31/6b3692df64323059804706.jpg",
      "credit": "franceinfo"
     },
     {
@@ -3915,6 +3915,16 @@ const EDITION={
      "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
      "arts": [
       {
+       "title": "Attaque contre Cuba : « Je pense qu’ils vont partir »… Trump parie sur l’exil des Castro",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149",
+       "at": 1798781705,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba",
+       "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312"
+      },
+      {
        "title": "Frappes américaines à Cuba: Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
        "media": "BFM",
        "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-frappes-americaines-a-cuba-donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba_VN-202701010059.html",
@@ -3933,16 +3943,6 @@ const EDITION={
        "acc": 2,
        "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/ba75ec6cd52fef772a67c88e8fbb8112effe5c82d6c2e1ae4337a1cd812a07e0.jpg",
        "desc": "Cette initiative intervient alors que la gauche du Parti démocrate a vivement condamné l’intervention militaire américaine."
-      },
-      {
-       "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-frappes-americaines-a-cuba-un-reveillon-dans-le-flou-a-miami_VN-202612310492.html",
-       "at": 1798750971,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg",
-       "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…"
       }
      ]
     }
@@ -4061,6 +4061,16 @@ const EDITION={
    ],
    "arts": [
     {
+     "title": "Attaque contre Cuba : « Je pense qu’ils vont partir »… Trump parie sur l’exil des Castro",
+     "media": "20 Minutes",
+     "url": "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149",
+     "at": 1798781705,
+     "site": "20minutes.fr",
+     "acc": 1,
+     "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba",
+     "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312"
+    },
+    {
      "title": "Frappes américaines à Cuba: Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
      "media": "BFM",
      "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-frappes-americaines-a-cuba-donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba_VN-202701010059.html",
@@ -4137,14 +4147,6 @@ const EDITION={
      "acc": 1,
      "img": "https://img.20mn.fr/BoP8QD6mQU6iM3fGfJyOVyk/1200x768_credit-obligatoire-photo-du-bureau-du-president-de-cuba-upi-shutterstock-17606448b-le-president-cubain-miguel-diaz-canel-2-l-brandit-le-drapeau-cubain-a-la-havane-lors-d-un-rassemblement-visant-a-condamner-les-frappes-militaires-americaines-sur-l-ile-des-caraibes-a-la-havane-a-cuba-le-lundi-28-decembre-2026-a-la-suite-d-une-frappe-militaire-americaine-visant-une-installation-militaire-du-port-de-la-ville-cuba-a-annonce-le-meme-jour-qu-elle-rompait-ses-relations-diplomatiques-avec-les-etats-unis-a-la-suite-de-cette-frappe-qui-selon-les-autorites-cubaines-a-blesse-une-personne-frappe-americaine-contre-une-installation-militaire-du-port-de-la-havane-a-cuba-le-28-decembre-2026-shutterstock-editorial-us-strike-on-military-facility-17606448b-2612290134",
      "desc": "Quatre jours après les frappes américaines sur Cuba, le président Miguel Diaz-Canel s’est dit ouvert, ce jeudi, à un « dialogue respectueux » avec les Etats-Unis"
-    },
-    {
-     "title": "Cuba évoque un « dialogue respectueux » possible avec les États-Unis",
-     "media": "20 Minutes",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLTR5NFhwVm8yTy1rSTE2a29QeEU2N19ZN3lRS25OdXppU3dmclBWRS1JWFBRX0tJS1Z6aUtLb2QtcUF6bllBalVWZUdLanhsbFY2SzlMd1RCazNhNWpJa3ZvakhmQUtoMDFoeW9DeUo3UTYyUjdyYkVyS190Q2ZqMXJpYU80Nk5UYXNkNTlrNm5yZ0J5b2tRam0wcGZDQTU1SWVkV3puUS1zalp3bVExVTl3ZFNGQjc3djZaVndIWEVjNjNyelZEaktkekxtQmw1Sy1JbHNMc2NPQ2xw?oc=5",
-     "at": 1798751700,
-     "site": "20minutes.fr",
-     "acc": 1
     },
     {
      "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
@@ -4296,8 +4298,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IzqTEw8mamJea_0phB8puf9nRjs=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Donald-Trump-dit-s-attendre-a-ce-que-la-famille-Castro-quitte-Cuba-2409322.jpg",
-   "credit": "BFM"
+   "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312",
+   "credit": "20 Minutes"
   }
  },
  "audio": {
