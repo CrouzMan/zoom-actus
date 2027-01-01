@@ -1,10 +1,10 @@
 {
  "Iran et États-Unis": {
   "onglet": "I",
-  "titre": "Dix mois après le début de la guerre, Donald Trump étudie de nouvelles frappes sur l'Iran",
-  "resume": "Les États-Unis et Israël sont en guerre contre l'Iran **depuis février**. Les principales opérations sont suspendues depuis plusieurs mois, mais la **médiation piétine** et les navires restent visés autour du **détroit d'Ormuz**. Le président américain a réuni ses conseillers mercredi. Téhéran se dit « prêt » à une reprise des combats.",
+  "titre": "Guerre en Iran : Donald Trump assure que de nouvelles frappes ne sont pas imminentes",
+  "resume": "Les États-Unis et Israël sont en guerre contre l'Iran **depuis février**. Les principales opérations sont suspendues depuis plusieurs mois, mais la **médiation piétine** et des navires sont visés autour du **détroit d'Ormuz**. Le président américain a discuté mercredi d'une reprise des bombardements, puis assuré jeudi qu'il n'y avait « rien d'imminent ».",
   "decor": "mer",
-  "maj": 1798742933,
+  "maj": 1798781882,
   "motif": "frappes.*\\biran|\\biran.*frappes|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran)|(trump|guerre|médiation).*\\biran\\b",
   "requete": "Iran États-Unis Trump frappes OR Ormuz OR négociations",
   "faits": [
@@ -39,6 +39,10 @@
    [
     "2026-12-31",
     "Le pétrole bondit de plus de 5 %, le baril de Brent dépasse 88 dollars"
+   ],
+   [
+    "2026-12-31",
+    "Donald Trump déclare qu'il n'y a « rien d'imminent », mais que Téhéran « se comporte mal »"
    ]
   ],
   "suite": [
@@ -54,7 +58,7 @@
    },
    {
     "nom": "Le Yémen et l'Arabie saoudite",
-    "texte": "Les houthistes du Yémen ont lancé une attaque contre Riyad, où une explosion a été entendue dans la nuit de mercredi à jeudi.",
+    "texte": "Une coalition menée par Riyad affronte les houthistes du Yémen. L'Arabie saoudite les accuse désormais de poser des mines en mer Rouge, selon Ouest-France.",
     "motif": "houthi|yémen|riyad",
     "requete": "houthistes Yémen Riyad attaque"
    },
@@ -85,8 +89,8 @@
   "comprendre": [
    {
     "question": "Pourquoi de nouvelles frappes ?",
-    "texte": "La médiation piétine et les attaques de navires se multiplient autour du détroit d'Ormuz. Donald Trump étudie donc une reprise des bombardements, qu'il avait écartée ces derniers mois. Aucune décision n'aurait encore été prise.",
-    "source": "D'après Courrier international et Le Figaro"
+    "texte": "La médiation piétine et les attaques de navires se multiplient autour du détroit d'Ormuz. Donald Trump étudie donc une reprise des bombardements, qu'il avait écartée fin décembre. Il assure toutefois que rien n'est imminent.",
+    "source": "D'après Courrier international, franceinfo et Le Figaro"
    },
    {
     "question": "Qu'est-ce que ça change ailleurs ?",
@@ -97,8 +101,8 @@
   "positions": [
    {
     "nom": "Washington",
-    "texte": "Donald Trump examine une reprise des bombardements, faute d'avancée diplomatique.",
-    "source": "D'après Courrier international"
+    "texte": "Donald Trump a discuté d'une reprise des bombardements. Il dit que rien n'est imminent, mais que Téhéran « se comporte mal ».",
+    "source": "D'après Le Figaro et Courrier international"
    },
    {
     "nom": "Téhéran",
@@ -109,10 +113,10 @@
  },
  "Frappes sur Cuba": {
   "onglet": "I",
-  "titre": "Après les frappes américaines sur La Havane, Cuba redoute une nouvelle attaque",
-  "resume": "Les États-Unis ont bombardé le **port de La Havane** dans la nuit du 27 au 28 décembre, leur première attaque directe contre Cuba **depuis 1961**. Donald Trump dit avoir visé des sites de drones menaçants, ce que conteste La Havane. Il assure que des **discussions** sont en cours. Le président cubain, Miguel Díaz-Canel, exclut de céder.",
+  "titre": "Après les frappes sur La Havane, Donald Trump s'attend au départ de la famille Castro",
+  "resume": "Les États-Unis ont bombardé le **port de La Havane** dans la nuit du 27 au 28 décembre, leur première attaque directe contre Cuba **depuis 1961**. Donald Trump n'exclut pas une nouvelle intervention et dit s'attendre au départ de la **famille Castro**, toujours influente. Le président cubain, Miguel Díaz-Canel, juge possible un « dialogue respectueux ».",
   "decor": "ville",
-  "maj": 1798742933,
+  "maj": 1798781882,
   "motif": "\\bcuba|cubain|la havane|díaz-canel|diaz-canel",
   "requete": "frappes américaines Cuba La Havane",
   "chiffres": [
@@ -173,6 +177,10 @@
    [
     "2026-12-31",
     "L'ambassade américaine suggère à ses ressortissants d'envisager de quitter l'île"
+   ],
+   [
+    "2026-12-31",
+    "Donald Trump dit s'attendre à ce que la famille Castro quitte l'île"
    ]
   ],
   "comprendre": [
@@ -195,13 +203,13 @@
   "positions": [
    {
     "nom": "Donald Trump",
-    "texte": "Il dit avoir protégé le territoire américain d'une menace militaire et assure négocier avec des responsables cubains.",
-    "source": "D'après France 24 et franceinfo"
+    "texte": "Il dit avoir protégé le territoire américain, s'attend au départ de la famille Castro et n'exclut pas de frapper encore.",
+    "source": "D'après Le Figaro et France 24"
    },
    {
     "nom": "Miguel Díaz-Canel",
-    "texte": "Le président cubain affirme que ses drones n'ont menacé les États-Unis « à aucun moment » et refuse de se rendre.",
-    "source": "D'après Le Monde et BFM"
+    "texte": "Le président cubain refuse de « s'agenouiller devant l'empire », mais juge possible un « dialogue respectueux » avec Washington.",
+    "source": "D'après Le Figaro et RFI"
    },
    {
     "nom": "Les élus démocrates américains",
