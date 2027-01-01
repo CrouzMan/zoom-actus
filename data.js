@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798799819,
- "maj": 1798799890,
+ "maj": 1798800394,
  "tabs": [
   {
    "name": "International",
@@ -19,6 +19,25 @@ const EDITION={
      "fresh": 0,
      "reach": 39,
      "arts": [
+      {
+       "title": "Pour la nouvelle année, Cuba espère «un changement, oui, mais pas la guerre»",
+       "media": "Mediapart",
+       "url": "https://www.mediapart.fr/journal/international/010127/pour-la-nouvelle-annee-cuba-espere-un-changement-oui-mais-pas-la-guerre",
+       "at": 1798800040,
+       "site": "mediapart.fr",
+       "acc": 2,
+       "desc": "Quelques jours après les bombardements états-uniens sur La Havane, l’attente d’un avenir meilleur est sur toutes les lèvres. Fêtant modestement le Nouvel An, des habitants rencontrés dans la capitale cubaine et alentour…",
+       "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg"
+      },
+      {
+       "title": "Cuba peut «surmonter tous les obstacles», affirme Raúl Castro dans son premier message depuis la frappe américaine",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-son-premier-message-depuis-la-frappe-americaine-20270101_ULX5WL6KTNDUXGY3DGSGUOHDDQ/",
+       "at": 1798799769,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "De son côté, Donald Trump a estimé que la famille Castro devait quitter l’île. Le président américain a déclaré que son pays menait des «discussions extrêmement bonnes» avec des dirigeants cubains. Ce que dément le gouvernement…"
+      },
       {
        "title": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
        "media": "Le Monde",
@@ -58,25 +77,6 @@ const EDITION={
        "acc": 2,
        "desc": "L’Iran dément l’accusation américaine selon laquelle la république islamique aurait fourni Cuba en drones et en armes.",
        "img": "https://i.f1g.fr/media/cms/2500x1667_crop/2027/01/01/e4a4525107920fd4989886b1ed9eae8e27c1651c87f37666b6eb131fe0f9ed02.jpg"
-      },
-      {
-       "title": "Raúl Castro assure que Cuba vaincra « tous les obstacles »",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/01/raul-castro-assure-que-cuba-vaincra-tous-les-obstacles",
-       "at": 1798794932,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Castro, qui a quitté la présidence en 2018, reste influent sur l'île que sa famille a dirigée pendant près de six décennies après la révolution de 1959, dont l'anniversaire est célébré chaque jour de l'An."
-      },
-      {
-       "title": "Raul Castro s'exprime pour la première fois depuis les frappes américaines et assure que Cuba peut \"surmonter tous les obstacles\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-latine/raul-castro-s-exprime-pour-la-premiere-fois-depuis-les-frappes-americaines-et-assure-que-cuba-peut-surmonter-tous-les-obstacles_AD-202701010154.html",
-       "at": 1798792977,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "L'ancien président cubain Raul Castro s'est exprimé pour la première fois depuis les frappes américaines. Il assure que son pays peut \"surmonter tous les obstacles.\"",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-Z2WbPTpTMA7A8GvNh-q3s4-5RI=/0x60:768x492/800x0/images/Photo-de-l-Agence-cubaine-de-presse-ACN-de-l-ex-dirigeant-du-Parti-communiste-cubain-Raul-Castro-a-La-Havane-le-19-avril-2021-1010420.jpg"
       }
      ],
      "carte": {
@@ -132,8 +132,8 @@ const EDITION={
        "Cuba libère l'opposant Manuel Cuesta, arrêté après les frappes américaines"
       ]
      ],
-     "img": "https://img.lemde.fr/2026/12/28/473/0/5679/2839/644/322/60/0/c625911_ftp-1-r9wkfz31cqdk-afp-e3h96nr.jpg",
-     "credit": "Le Monde"
+     "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg",
+     "credit": "Mediapart"
     },
     {
      "label": "Guerre en Ukraine",
@@ -798,7 +798,7 @@ const EDITION={
      "reach": 20,
      "arts": [
       {
-       "title": "Avalanche dans le Cachemire indien : 31 morts et 26 disparus",
+       "title": "«Plusieurs villages ont été coupés du monde» : une avalanche dans le Cachemire indien fait 31 morts et 26 disparus",
        "media": "Libération",
        "url": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/",
        "at": 1798793882,
@@ -902,6 +902,16 @@ const EDITION={
      "reach": 50,
      "arts": [
       {
+       "title": "Incendie de Crans-Montana : « Vous avez droit à la justice », assure le président suisse aux proches des victimes",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/incendie-de-crans-montana-vous-avez-droit-a-la-justice-assure-le-president-suisse-aux-proches-des-victimes-20270101",
+       "at": 1798800054,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Un an après le drame du Constellation à Crans-Montana, le président suisse Ignazio Cassis s’est exprimé vendredi 1er janvier devant les familles des victimes, lors d’une cérémonie officielle d’hommage aux 41 morts et 115 blessés.",
+       "img": "https://i.la-croix.com/x/2027/01/01/2625948-le-president-suisse-ignazio-cassis-lors-d-une-cere.jpg"
+      },
+      {
        "title": "«Vous avez droit à la vérité, vous avez droit à la justice», assure le président suisse aux proches des victimes de Crans-Montana",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/vous-avez-droit-a-la-verite-vous-avez-droit-a-la-justice-assure-le-president-suisse-aux-proches-des-victimes-de-crans-montana-20270101",
@@ -950,16 +960,6 @@ const EDITION={
        "acc": 1,
        "desc": "Un an après le tragique incendie du bar Le Constellation à Crans-Montana, une cérémonie officielle rend hommage aux victimes vendredi. La veille, familles endeuillées, proches des victimes et habitants de la station de ski suisse…",
        "img": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg"
-      },
-      {
-       "title": "A Crans-Montana, un an après le drame, une cérémonie officielle organisée pour rendre hommage aux victimes : « Vous avez droit à la justice »",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-crans-montana-un-an-apres-le-drame-les-proches-des-victimes-se-sont-recueillis-durant-la-nuit-avant-une-ceremonie-officielle-vendredi_6827281_3210.html",
-       "at": 1798786226,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Quelques heures avant cette cérémonie officielle, durant la nuit de la Saint-Sylvestre, des proches des victimes se sont réunis sous la neige devant le bar, dont la façade a été transformée en mémorial provisoire par les…",
-       "img": "https://img.lemde.fr/2027/01/01/415/0/5000/2500/644/322/60/0/c2f7da3_ftp-1-ujrkex3ilr1l-0fbcbc66e5e44d9c942d9afa64561c52-0-3e596e358deb4ff38ee2472e033e6f1e.jpg"
       }
      ],
      "carte": {
@@ -1006,8 +1006,8 @@ const EDITION={
        "Un an après l'incendie, Crans-Montana se recueille cette nuit pour ses 41 morts"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/3996ac0bf17586a364d16e43e8f1b652b3f8e6cd866c8b58b53161a9632d79ef.jpg",
-     "credit": "Le Figaro"
+     "img": "https://i.la-croix.com/x/2027/01/01/2625948-le-president-suisse-ignazio-cassis-lors-d-une-cere.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Soudan",
@@ -1450,14 +1450,12 @@ const EDITION={
        "acc": 2
       },
       {
-       "title": "Inondations, chutes de neige, vent... De violentes tempêtes touchent la Californie",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/inondations-chutes-de-neige-vent-de-violentes-tempetes-touchent-la-californie_AD-202612300348.html",
-       "at": 1798639439,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "La semaine va être marquée par de nombreuses intempéries dans plusieurs secteurs de la Californie, jusqu'au Nouvel An. Pluie, chutes abondantes de neige, rafales de vent... Le phénomène est dangereux pour la population. Plusieurs…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZeAIQJ6NEtXl2DCoVpPRx6RDQOg=/0x106:2048x1258/800x0/images/Une-voiture-prise-dans-des-inondations-a-Kentflied-en-Californie-aux-Etats-Unis-ce-mardi-29-decembre-2026-2408740.jpg"
+       "title": "Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
+       "media": "Orange Actualités",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQVlDcWQ0U2FFSjRWMnJhV3g4c21GS1N2QWNPeDNQSVJHc1E5QlRyZGtBZTlGMjZNbms1T2Z6SWdxS3AyVjVsZllqNW1mdDl2R3Y5eVhCY1VOLUtfUk1GRGZOVkRnRjVvUWhQaklXSzRIRW9BR3pUbkJyMEtLMWRmVDJGOEM0RlZhZmw4RVZ3elhEMUUwLUFMeDR0cHA1MkZDVTVpdHI5MVVVb0FPazZ1Qml0VkFUX3lRQlZXLTlsS0pOZkkwY0JSUHRnZERxRTVIdE9TclJMR2dsRk1zd3o4?oc=5",
+       "at": 1798793595,
+       "site": "",
+       "acc": 1
       }
      ],
      "carte": {
@@ -1609,6 +1607,35 @@ const EDITION={
      "reach": 62,
      "arts": [
       {
+       "title": "La tempête Éric a commencé à balayer la France, la Gironde et les Landes en vigilance rouge",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/france/article/la-tempete-eric-a-commence-a-balayer-la-france-64-departements-en-vigilance-orange_381714.html",
+       "at": 1798800301,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Au programme ce vendredi, des vents violents pouvant aller jusqu’à 130 km/h, des fortes précipitations et des chutes de neige.",
+       "img": "https://focus.huffingtonpost.fr/2027/01/01/625/0/6000/3375/0/0/60/0/49ef316_upload-1-ts7v5inphtxo-afp-20261231-e3q727l-v8-highres-correctionfranceweather.jpg"
+      },
+      {
+       "title": "EN DIRECT – Tempête Eric : la Gironde et les Landes placées en vigilance rouge pluie-inondations à partir de 18 heures",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
+       "at": 1798800148,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements."
+      },
+      {
+       "title": "EN DIRECT - Tempête Eric : des rafales à plus de 130 km/h enregistrées, les Landes et la Gironde basculent en vigilance rouge pluie-inondation",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
+       "at": 1798799904,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Cette tempête, qui devrait concerner plus de 60 départements placés en «vigilance orange», verra des rafales de vent jusqu’à 130 km/h s’abattre à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 mm par endroits.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/62ef20aa79f4666ad9bad63bfc9df0d79e97901b4d226b2031a4d32195b98a34.jpg"
+      },
+      {
        "title": "Tempête Éric : des vents violents balaient la France ; 68 départements en vigilance orange",
        "media": "La Croix",
        "url": "https://www.la-croix.com/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-l-an-20261231",
@@ -1617,15 +1644,6 @@ const EDITION={
        "acc": 2,
        "desc": "La tempête Éric balaie la France ce vendredi 1er janvier avec des rafales atteignant 130 km/h sur les côtes bretonnes et normandes, perturbant les transports. Météo France a placé 68 départements en vigilance orange.",
        "img": "https://i.la-croix.com/x/2026/12/31/2625576-des-passants-devant-une-mer-agitee-a-l-arrivee-de-.jpg"
-      },
-      {
-       "title": "EN DIRECT – Tempête Eric : 68 départements placés en vigilance orange, jusqu’à 135 km/h relevés en Bretagne",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
-       "at": 1798798079,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements."
       },
       {
        "title": "Routes fermées, déneigement en cours… Quelles conditions de circulation en Occitanie ce 1er janvier 2027 ?",
@@ -1646,26 +1664,6 @@ const EDITION={
        "acc": 2,
        "desc": "Retrouvez en direct les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDépêche.fr.",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b377141984accdeca021298/standard/image.png?v=1"
-      },
-      {
-       "title": "Tempête Eric : l'Ain, les Alpes-Maritimes, l'Allier et le Puy-de-Dôme passent en vigilance orange, 68 départements concernés au total",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
-       "at": 1798796643,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Au total, 68 départements sont concernés vendredi par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
-       "img": "https://www.franceinfo.fr/pictures/_n-XnIThwqe6gf7QI1EOpiOild0/0x342:5240x3290/432x243/filters:format(jpg)/2027/01/01/6b3748aa1b473846976815.jpg"
-      },
-      {
-       "title": "La tempête Éric a commencé à balayer la France, 68 départements en vigilance orange",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/la-tempete-eric-a-commence-a-balayer-la-france-64-departements-en-vigilance-orange_381714.html",
-       "at": 1798796546,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Au programme ce vendredi, des vents violents pouvant aller jusqu’à 130 km/h, des fortes précipitations et des chutes de neige.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/01/625/0/6000/3375/0/0/60/0/49ef316_upload-1-ts7v5inphtxo-afp-20261231-e3q727l-v8-highres-correctionfranceweather.jpg"
       }
      ],
      "neuf": [
@@ -1708,8 +1706,8 @@ const EDITION={
        "Tempête Éric : 63 départements en vigilance orange vendredi, des trains à l'arrêt"
       ]
      ],
-     "img": "https://i.la-croix.com/x/2026/12/31/2625576-des-passants-devant-une-mer-agitee-a-l-arrivee-de-.jpg",
-     "credit": "La Croix"
+     "img": "https://focus.huffingtonpost.fr/2027/01/01/625/0/6000/3375/0/0/60/0/49ef316_upload-1-ts7v5inphtxo-afp-20261231-e3q727l-v8-highres-correctionfranceweather.jpg",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Feu de joie dans l'Oise",
@@ -2040,6 +2038,16 @@ const EDITION={
      "reach": 53,
      "arts": [
       {
+       "title": "Vœux d’Emmanuel Macron : « Il ouvre une petite porte d’un avenir politique dans lequel il se voit », souligne le politologue Bruno Cautrès",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/politique/emmanuel-macron/vux-demmanuel-macron-il-ouvre-une-petite-porte-dun-avenir-politique-dans-lequel-il-se-voit-souligne-le-politologue-bruno-cautres-c123c6ac-05b8-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798800243,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Emmanuel Macron a pris la parole pour les vœux du président de la République jeudi 31 décembre. Le chef de l’État est revenu sur ses dix ans d’exercice du pouvoir, exprimé des regrets et souligné le lien qui l’unissait aux…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZWQ1NWVkOWI5M2E4NmZjZDY1YmM1NTUyM2MyMGM0N2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8164364f56a84021c083c35ccb601028ab4ea4f1fa17489f71476a81b221e11c"
+      },
+      {
        "title": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique",
@@ -2088,16 +2096,6 @@ const EDITION={
        "acc": 1,
        "desc": "Emmanuel Macron a présenté ses dixième et derniers vœux ce jeudi 31 décembre 2026 dans un contexte particulier : le président ne sera plus au pouvoir dans quelques mois. Que retenir de cette allocution ?",
        "img": "https://www.franceinfo.fr/pictures/66swb5CqE6mCDZuhMteOE8lXIxs/138x0:1100x541/432x243/filters:format(jpg)/2027/01/01/6b37486d95f9b057257589.jpg"
-      },
-      {
-       "title": "Dix ans en 10 minutes : pour ses derniers vœux, Emmanuel Macron fait son bilan et une leçon",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/politique/video/dix-ans-en-10-minutes-pour-ses-derniers-v-ux-emmanuel-macron-fait-son-bilan-et-une-lecon_381482.html",
-       "at": 1798784681,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Après une décennie à l’Élysée, le président de la République a présenté ses derniers vœux aux Français.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/31/52/0/1024/576/0/0/60/0/f71fd07_upload-1-5lbhlule0l26-afp-20261231-hl-rdoucelin-3431001-v1-midres-francepresidentmacronsnewyearsaddre.jpg"
       }
      ],
      "neuf": [
@@ -2128,8 +2126,8 @@ const EDITION={
        "Emmanuel Macron prononce à 20 heures ses derniers vœux de président"
       ]
      ],
-     "img": "https://s.rfi.fr/media/display/d1210a58-e766-11f1-ad05-13439ca2fe89/w:1024/p:16x9/000-D8CW322.jpg",
-     "credit": "RFI"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZWQ1NWVkOWI5M2E4NmZjZDY1YmM1NTUyM2MyMGM0N2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8164364f56a84021c083c35ccb601028ab4ea4f1fa17489f71476a81b221e11c",
+     "credit": "Ouest-France"
     },
     {
      "label": "Présidentielle 2027",
@@ -3253,14 +3251,12 @@ const EDITION={
        "acc": 2
       },
       {
-       "title": "Le gouvernement annonce un gel des tarifs en 2027 pour les usagers des lignes POLT et Paris-Clermont-Ferrand",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/transports/sncf/le-gouvernement-annonce-un-gel-des-tarifs-en-2027-pour-les-usagers-des-lignes-polt-et-paris-clermont-ferrand_8348444.html#xtor=RSS-3-[lestitres]",
-       "at": 1798541168,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "La SNCF ne répercutera donc pas la hausse de l'inflation, estimée à 1,9%, sur les tarifs en 2027. Une décision est prise pour la deuxième année consécutive.",
-       "img": "https://www.franceinfo.fr/pictures/bXDtjs3eW3LznTOXuVx1g5Xm8bs/0x221:4252x2613/432x243/filters:format(jpg)/2026/12/29/6b338f3b14099500495646.jpg"
+       "title": "Pyrénées : neige, redoux et vent fort avant le retour de l’hiver ce week-end",
+       "media": "Météo Pyrénées",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVNEei1PZnB6YkpQZzlDcEdpdkF0TC1sMFV1SnFkS2JTbGZ2TmJwOGczMmZCRk1lY2pNRGp6dFhwdGtfMFF0T1RqWVRsTWtOM1J4azlYbGVJVkU1MFVhLUVvMGdnZXZ4eHE0LWNiM3A4c0hqY2wzVm0yT2l0SE85UDVrdkhTcjNDeGRndUtxaGJncy14V2VLNFZHX1RxTWV5RTlKVnU5bDRYbDhiN3ZNcEROcw?oc=5",
+       "at": 1798651457,
+       "site": "",
+       "acc": 0
       }
      ],
      "neuf": [
@@ -4067,6 +4063,14 @@ const EDITION={
      "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
      "arts": [
       {
+       "title": "« Il n’y a plus rien à Cuba » : le pays du bio fragilisé par l’offensive de Trump",
+       "media": "Reporterre, le média de l'écologie",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2poOXV4WkxlcjdFMjRQRmhLVXVYcHIyTWdhOHU4VUp4WExIalI3MERaY2ZSQndST24tcDdmcXdObENjRk9qSFczZnRTel9jQ2RQelppS2plN2FweEVGT3VETWlzd09rWnV0Y2VhVjBfX1RodUp0MEgzTUJ5OWo5bGljY1BVVlpNMzhodVNES2V4bm9qWVVQNnBUajlLa1E?oc=5",
+       "at": 1798798808,
+       "site": "",
+       "acc": 0
+      },
+      {
        "title": "Frappes américaines sur Cuba : Donald Trump réactive la loi de 1954 qui avait mis le Parti communiste hors la loi... des socialistes américains dans le viseur ?",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/frappes-americaines-sur-cuba-donald-trump-reactive-la-loi-de-1954-qui-avait-mis-le-parti-communiste-hors-la-loi-des-socialistes-americains-dans-le-13727116.php",
@@ -4085,16 +4089,6 @@ const EDITION={
        "acc": 1,
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-Z2WbPTpTMA7A8GvNh-q3s4-5RI=/0x60:768x492/800x0/images/Photo-de-l-Agence-cubaine-de-presse-ACN-de-l-ex-dirigeant-du-Parti-communiste-cubain-Raul-Castro-a-La-Havane-le-19-avril-2021-1010420.jpg",
        "desc": "L'ancien président cubain Raul Castro s'est exprimé pour la première fois depuis les frappes américaines. Il assure que son pays peut \"surmonter tous les obstacles.\""
-      },
-      {
-       "title": "REPORTAGE. \"Nous vivons dans une prison\" : une semaine après les frappes américaines sur Cuba, des habitants épuisés par leurs conditions de vie",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798787360,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "img": "https://www.franceinfo.fr/pictures/85WAuuec-Vx2BS9xSBMpjNaOZOE/0x213:5096x3079/432x243/filters:format(jpg)/2027/01/01/6b374b28b6a29652947870.jpg",
-       "desc": "À Cuba, le réveillon du 31 décembre a eu un goût amer après une année 2026 particulièrement difficile, marquée par les pénuries et les coupures d’électricité, conséquences du blocage pétrolier imposé par les Etats-Unis. Certains…"
       }
      ]
     }
@@ -4231,14 +4225,41 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Pour la nouvelle année, Cuba espère «un changement, oui, mais pas la guerre»",
+     "media": "Mediapart",
+     "url": "https://www.mediapart.fr/journal/international/010127/pour-la-nouvelle-annee-cuba-espere-un-changement-oui-mais-pas-la-guerre",
+     "at": 1798800040,
+     "site": "mediapart.fr",
+     "acc": 2,
+     "desc": "Quelques jours après les bombardements états-uniens sur La Havane, l’attente d’un avenir meilleur est sur toutes les lèvres. Fêtant modestement le Nouvel An, des habitants rencontrés dans la capitale cubaine et alentour…",
+     "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg"
+    },
+    {
+     "title": "Cuba peut «surmonter tous les obstacles», affirme Raúl Castro dans son premier message depuis la frappe américaine",
+     "media": "Libération",
+     "url": "https://www.liberation.fr/international/amerique/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-son-premier-message-depuis-la-frappe-americaine-20270101_ULX5WL6KTNDUXGY3DGSGUOHDDQ/",
+     "at": 1798799769,
+     "site": "liberation.fr",
+     "acc": 2,
+     "desc": "De son côté, Donald Trump a estimé que la famille Castro devait quitter l’île. Le président américain a déclaré que son pays menait des «discussions extrêmement bonnes» avec des dirigeants cubains. Ce que dément le gouvernement…"
+    },
+    {
      "title": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
      "media": "Le Monde",
      "url": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html",
      "at": 1798799615,
      "site": "lemonde.fr",
      "acc": 2,
-     "desc": "Dans son communiqué justifiant l’attaque, la Maison Blanche avait affirmé que Cuba était devenue une base pour les « adversaires étrangers » des Etats-Unis, tout près des côtes américaines.",
-     "img": "https://img.lemde.fr/2026/12/28/473/0/5679/2839/644/322/60/0/c625911_ftp-1-r9wkfz31cqdk-afp-e3h96nr.jpg"
+     "img": "https://img.lemde.fr/2026/12/28/473/0/5679/2839/644/322/60/0/c625911_ftp-1-r9wkfz31cqdk-afp-e3h96nr.jpg",
+     "desc": "Dans son communiqué justifiant l’attaque, la Maison Blanche avait affirmé que Cuba était devenue une base pour les « adversaires étrangers » des Etats-Unis, tout près des côtes américaines."
+    },
+    {
+     "title": "« Il n’y a plus rien à Cuba » : le pays du bio fragilisé par l’offensive de Trump",
+     "media": "Reporterre, le média de l'écologie",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2poOXV4WkxlcjdFMjRQRmhLVXVYcHIyTWdhOHU4VUp4WExIalI3MERaY2ZSQndST24tcDdmcXdObENjRk9qSFczZnRTel9jQ2RQelppS2plN2FweEVGT3VETWlzd09rWnV0Y2VhVjBfX1RodUp0MEgzTUJ5OWo5bGljY1BVVlpNMzhodVNES2V4bm9qWVVQNnBUajlLa1E?oc=5",
+     "at": 1798798808,
+     "site": "",
+     "acc": 0
     },
     {
      "title": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
@@ -4336,30 +4357,6 @@ const EDITION={
      "acc": 1,
      "img": "https://s.france24.com/media/display/3e21016a-05be-11f2-97bd-595a5dbdf734/w:1024/p:16x9/AFP-20260501-A9KK49B-v1-HighRes-CubaPoliticsSocialLabourMayDayDemo.jpg",
      "desc": "Dans un message de Nouvel An, l'ex-dirigeant cubain Raul Castro a affirmé que l'île communiste pouvait \"surmonter tous les obstacles\" alors que la pression américaine s'est accentuée après une attaque menée lundi sur le port de…"
-    },
-    {
-     "title": "« Je pense qu’ils vont partir » : Donald Trump affirme s’attendre à un départ de la famille Castro de Cuba",
-     "media": "Le Parisien",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOWNVcElVRU1WTHVwNldYLXZ0dG43ZXc2c2xKU25zaTZ6Rmo0ZHVYNUdPbDJ4cDRINHFmVVhvSWtyNlNqa1hHSmtRN3l3MWpyczVfdl9TS2UwdkdDYXBTNm1rdDRLN3Q0UXNiMkFod2ZtZ25DUUtncS1GVkN4Q0NhVHA3Q1hxbUo1RnhZRW82WmZSOEREa1NtNl9VSXpBdzFNTy0wRUplbFhKV09oMHRfODluTUhiMkRvd3ZOVjQwWWU0OWVEZ0Nhb2lLanJ0TVJ6TXBCTmNZRVV3ZkM5WGZucWF4VHZLR1kxblpCelUwSkdQZFNHQTFnVE1OSDE4LUJFSHdscXF3dFJabFdGM0JNUXZjZw?oc=5",
-     "at": 1798792291,
-     "site": "leparisien.fr",
-     "acc": 2
-    },
-    {
-     "title": "Live Attaque des Etats-Unis à Cuba: La Chine annonce renforcer son soutien à Cuba",
-     "media": "Le Vif",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0NMSE9hUkNlV3MtSEY1cVFLY0J4b1g0ZkIzVjF1NnU3NzJid1VuQ0JmNHIxZFNveS1pdmRHU3AxbnVtY0J2TmtPN1FaenVNMG9faTRRd3ByaHowSkloVW85NFhQQkNkaDI5d3lNMk05dTJLaFhUdHFFZHNSU1NFRTRFbW5fNHFIaWtSUlZsaFViLTVzRk5tUVdNNlpWSVJuS09jXzFjNnF5eTlNclUwbnI1WmR5UHFxa21GM0JiVjlqUQ?oc=5",
-     "at": 1798792096,
-     "site": "levif.be",
-     "acc": 0
-    },
-    {
-     "title": "«C'est une bonne chose qu'il nous ait attaqués.» Les Cubains réagissent aux frappes",
-     "media": "Blick",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbkk3YjM2b0p1YldLMG9LV2lXb1NkUmhWQmI0VVRUYk9DeGF4ZjVlVno2c1cxN2VqUHlDMVk0bG5BYXJNUjJPVFdzeXFxcmdLUk11WWZpMzQyNE1XT2pTV3RZNWlfa3NZdE41eEhZX2NZdHRfSnFRUjVNVEtvYVhaMjNWMUFKQXktZVVLOENaUG52RlZiSXdMaWJ3?oc=5",
-     "at": 1798790947,
-     "site": "blick.ch",
-     "acc": 0
     }
    ],
    "voisins": [
@@ -4464,8 +4461,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://img.lemde.fr/2026/12/28/473/0/5679/2839/644/322/60/0/c625911_ftp-1-r9wkfz31cqdk-afp-e3h96nr.jpg",
-   "credit": "Le Monde"
+   "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg",
+   "credit": "Mediapart"
   }
  },
  "audio": {
