@@ -4,7 +4,7 @@
   "titre": "Guerre en Iran : Donald Trump assure que de nouvelles frappes ne sont pas imminentes",
   "resume": "Les États-Unis et Israël sont en guerre contre l'Iran **depuis février**. Les principales opérations sont suspendues depuis plusieurs mois, mais la **médiation piétine** et des navires sont visés autour du **détroit d'Ormuz**. Le président américain a discuté mercredi d'une reprise des bombardements, puis assuré jeudi qu'il n'y avait « rien d'imminent ».",
   "decor": "mer",
-  "maj": 1798781882,
+  "maj": 1798799819,
   "motif": "frappes.*\\biran|\\biran.*frappes|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran)|(trump|guerre|médiation).*\\biran\\b",
   "requete": "Iran États-Unis Trump frappes OR Ormuz OR négociations",
   "faits": [
@@ -43,6 +43,10 @@
    [
     "2026-12-31",
     "Donald Trump déclare qu'il n'y a « rien d'imminent », mais que Téhéran « se comporte mal »"
+   ],
+   [
+    "2027-01-01",
+    "Téhéran dément avoir fourni des drones et des armes à Cuba, comme l'affirme Washington"
    ]
   ],
   "suite": [
@@ -94,8 +98,8 @@
    },
    {
     "question": "Qu'est-ce que ça change ailleurs ?",
-    "texte": "Les navires continuent de circuler, mais par des itinéraires alternatifs. La crainte d'une escalade a fait bondir le prix du pétrole jeudi.",
-    "source": "D'après Les Echos et Euronews"
+    "texte": "Les navires continuent de circuler, mais par des itinéraires alternatifs. La crainte de nouvelles frappes a fait bondir le prix du pétrole jeudi, et 2027 démarre sur une nouvelle hausse.",
+    "source": "D'après Les Echos, Euronews et franceinfo"
    }
   ],
   "positions": [
@@ -113,10 +117,10 @@
  },
  "Frappes sur Cuba": {
   "onglet": "I",
-  "titre": "Après les frappes sur La Havane, Donald Trump s'attend au départ de la famille Castro",
-  "resume": "Les États-Unis ont bombardé le **port de La Havane** dans la nuit du 27 au 28 décembre, leur première attaque directe contre Cuba **depuis 1961**. Donald Trump n'exclut pas une nouvelle intervention et dit s'attendre au départ de la **famille Castro**, toujours influente. Le président cubain, Miguel Díaz-Canel, juge possible un « dialogue respectueux ».",
+  "titre": "Cuba : Raul Castro sort de son silence, Donald Trump parie sur le départ de sa famille",
+  "resume": "Les États-Unis ont bombardé lundi 28 décembre le **port de La Havane**. Dans sa première déclaration depuis l'attaque, l'ancien président Raul Castro assure que l'île peut « surmonter tous les obstacles ». Donald Trump **n'exclut pas** de frapper encore et s'attend au départ de la **famille Castro**. Le président Miguel Díaz-Canel juge possible un « dialogue respectueux ».",
   "decor": "ville",
-  "maj": 1798781882,
+  "maj": 1798799819,
   "motif": "\\bcuba|cubain|la havane|díaz-canel|diaz-canel",
   "requete": "frappes américaines Cuba La Havane",
   "chiffres": [
@@ -160,10 +164,6 @@
    ],
    [
     "2026-12-30",
-    "Le pape Léon XIV appelle les deux pays à un « dialogue constructif »"
-   ],
-   [
-    "2026-12-30",
     "Miguel Díaz-Canel refuse de « s'agenouiller devant l'empire »"
    ],
    [
@@ -181,6 +181,10 @@
    [
     "2026-12-31",
     "Donald Trump dit s'attendre à ce que la famille Castro quitte l'île"
+   ],
+   [
+    "2026-12-31",
+    "Raul Castro, 95 ans, sort de son silence et promet que l'île « surmontera tous les obstacles »"
    ]
   ],
   "comprendre": [
@@ -196,8 +200,8 @@
    },
    {
     "question": "Quelle est la situation des habitants ?",
-    "texte": "L'île était déjà en crise avant l'attaque. Le blocus pétrolier américain ralentit l'économie, et la nourriture comme l'eau viennent à manquer. Les touristes ont déserté Cuba depuis plusieurs années.",
-    "source": "D'après BFM"
+    "texte": "L'île était déjà en crise avant l'attaque. Le blocus pétrolier américain provoque des pénuries et des coupures d'électricité. « Nous vivons dans une prison », témoignent des habitants, et certains regrettent que les frappes n'aient rien changé.",
+    "source": "D'après BFM et franceinfo"
    }
   ],
   "positions": [
@@ -215,6 +219,11 @@
     "nom": "Les élus démocrates américains",
     "texte": "Bientôt majoritaires au Congrès, ils préparent une résolution pour empêcher une nouvelle attaque de Cuba.",
     "source": "D'après Courrier international"
+   },
+   {
+    "nom": "Téhéran",
+    "texte": "L'Iran dénonce un « mensonge éhonté » et dément avoir livré des drones et des armes à Cuba, comme l'affirme Washington.",
+    "source": "D'après Le Figaro"
    }
   ],
   "suite": [
