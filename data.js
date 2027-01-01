@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798781882,
- "maj": 1798792298,
+ "maj": 1798797907,
  "tabs": [
   {
    "name": "International",
@@ -20,64 +20,63 @@ const EDITION={
      "reach": 28,
      "arts": [
       {
-       "title": "REPORTAGE. \"Nous vivons dans une prison\" : une semaine après les frappes américaines sur Cuba, des habitants épuisés par leurs conditions de vie",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798787360,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "À Cuba, le réveillon du 31 décembre a eu un goût amer après une année 2026 particulièrement difficile, marquée par les pénuries et les coupures d’électricité, conséquences du blocage pétrolier imposé par les Etats-Unis. Certains…",
-       "img": "https://www.franceinfo.fr/pictures/85WAuuec-Vx2BS9xSBMpjNaOZOE/0x213:5096x3079/432x243/filters:format(jpg)/2027/01/01/6b374b28b6a29652947870.jpg"
+       "title": "Frappes américaines sur Cuba : Donald Trump réactive la loi de 1954 qui avait mis le Parti communiste hors la loi... des socialistes américains dans le viseur ?",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/frappes-americaines-sur-cuba-donald-trump-reactive-la-loi-de-1954-qui-avait-mis-le-parti-communiste-hors-la-loi-des-socialistes-americains-dans-le-13727116.php",
+       "at": 1798796548,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Quatre jours après avoir ordonné un bombardement à Cuba, Donald Trump a demandé au ministère américain de la Justice d’appliquer un texte hérité du maccarthysme. Dans le viseur de la Maison-Blanche, des personnes et...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b375aade925dde80a06d772/standard/image.jpg?v=1"
       },
       {
-       "title": "Ce que la CIA savait sur les drones cubains avant que Donald Trump n’ordonne les frappes",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/ce-que-la-cia-savait-sur-les-drones-cubains-avant-que-donald-trump-n-ordonne-les-frappes_381647.html",
-       "at": 1798784690,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Selon CNN, les renseignements américains avaient établi que les drones de La Havane ne pouvaient pas atteindre le territoire continental des États-Unis.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/28/78/0/8133/4574/0/0/60/0/10786fd_upload-1-wwqkimw3i7zt-afp-20261228-e3jb9nm-v1-highres-cubausconflictdiplomacy-1.jpg"
-      },
-      {
-       "title": "Attaque contre Cuba : « Je pense qu’ils vont partir »… Trump parie sur l’exil des Castro",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149",
-       "at": 1798781705,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba",
-       "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312"
-      },
-      {
-       "title": "Frappes américaines à Cuba: Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-frappes-americaines-a-cuba-donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba_VN-202701010059.html",
-       "at": 1798781544,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Donald Trump a dit ce jeudi s'attendre à ce que la famille Castro, qui a dirigé Cuba pendant des décennies et dispose encore d'une grande influence, quitte l'île communiste, trois jours après l'attaque américaine sur La Havane.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IzqTEw8mamJea_0phB8puf9nRjs=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Donald-Trump-dit-s-attendre-a-ce-que-la-famille-Castro-quitte-Cuba-2409322.jpg"
-      },
-      {
-       "title": "Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+       "title": "«C’est un mensonge éhonté » : l'Iran dément toute aide militaire à Cuba comme l'ont soutenu les États-Unis",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
-       "at": 1798772541,
+       "url": "https://www.lefigaro.fr/international/c-est-un-mensonge-ehonte-l-iran-dement-toute-aide-militaire-a-cuba-comme-l-ont-soutenu-les-etats-unis-20270101",
+       "at": 1798795639,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "Trois jours après l’attaque américaine sur La Havane, le président des États-Unis a estimé que la famille Castro, toujours influente sur l’île communiste, allait quitter le pays. Il n’a pas exclu une nouvelle intervention…",
-       "img": "https://i.f1g.fr/media/cms/3000x2015_crop/2027/01/01/df2fa67bb305760cd2f0c3da1eafac5623997e5c58186fa65be6e89259f662d4.jpg"
+       "desc": "L’Iran dément l’accusation américaine selon laquelle la république islamique aurait fourni Cuba en drones et en armes.",
+       "img": "https://i.f1g.fr/media/cms/2500x1667_crop/2027/01/01/e4a4525107920fd4989886b1ed9eae8e27c1651c87f37666b6eb131fe0f9ed02.jpg"
       },
       {
-       "title": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
-       "at": 1798755894,
-       "site": "rfi.fr",
+       "title": "Raúl Castro assure que Cuba vaincra « tous les obstacles »",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2027/01/01/raul-castro-assure-que-cuba-vaincra-tous-les-obstacles",
+       "at": 1798794932,
+       "site": "fr.euronews.com",
        "acc": 1,
-       "desc": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une…",
-       "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg"
+       "desc": "Castro, qui a quitté la présidence en 2018, reste influent sur l'île que sa famille a dirigée pendant près de six décennies après la révolution de 1959, dont l'anniversaire est célébré chaque jour de l'An."
+      },
+      {
+       "title": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
+       "at": 1798793912,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Raul Castro, qui a quitté la présidence en 2018, reste influent dans une île que sa famille a dirigée pendant près de six décennies.",
+       "img": "https://img.lemde.fr/2026/12/30/239/0/5798/2899/644/322/60/0/cd69c86_ftp-1-zss5axj4gmvi-2026-12-30t165309z-1265412028-rc2y8ea0mdmv-rtrmadp-3-cuba-crisis-people.JPG"
+      },
+      {
+       "title": "Cuba peut \"surmonter tous les obstacles\", affirme Raúl Castro dans sa première déclaration depuis l'attaque américaine",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798793330,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Dans un message publié par les médias d'Etat jeudi, l'homme de 95 ans s'est dit \"convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles\".",
+       "img": "https://www.franceinfo.fr/pictures/orBnoMrgz3QAZhySxOnrNXgPsxI/0x0:3000x1687/432x243/filters:format(jpg)/2027/01/01/6b376846efa6d323269597.jpg"
+      },
+      {
+       "title": "Raul Castro s'exprime pour la première fois depuis les frappes américaines et assure que Cuba peut \"surmonter tous les obstacles\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-latine/raul-castro-s-exprime-pour-la-premiere-fois-depuis-les-frappes-americaines-et-assure-que-cuba-peut-surmonter-tous-les-obstacles_AD-202701010154.html",
+       "at": 1798792977,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "L'ancien président cubain Raul Castro s'est exprimé pour la première fois depuis les frappes américaines. Il assure que son pays peut \"surmonter tous les obstacles.\"",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-Z2WbPTpTMA7A8GvNh-q3s4-5RI=/0x60:768x492/800x0/images/Photo-de-l-Agence-cubaine-de-presse-ACN-de-l-ex-dirigeant-du-Parti-communiste-cubain-Raul-Castro-a-La-Havane-le-19-avril-2021-1010420.jpg"
       }
      ],
      "neuf": [
@@ -120,8 +119,8 @@ const EDITION={
        "Cuba libère l'opposant Manuel Cuesta, arrêté après les frappes américaines"
       ]
      ],
-     "img": "https://www.franceinfo.fr/pictures/85WAuuec-Vx2BS9xSBMpjNaOZOE/0x213:5096x3079/432x243/filters:format(jpg)/2027/01/01/6b374b28b6a29652947870.jpg",
-     "credit": "franceinfo"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b375aade925dde80a06d772/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Iran et États-Unis",
@@ -136,6 +135,26 @@ const EDITION={
      "fresh": 0,
      "reach": 68,
      "arts": [
+      {
+       "title": "En smoking pour le Nouvel An, Donald Trump balaie l’idée de frappes imminentes en Iran",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/video/en-smoking-pour-le-nouvel-an-donald-trump-balaie-l-idee-de-frappes-imminentes-en-iran_381779.html",
+       "at": 1798793744,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Le président américain organisait un réveillon payant jeudi soir dans sa résidence de Mar-a-Lago, en Floride. Non sans répondre à quelques questions de journalistes.",
+       "img": "https://focus.huffingtonpost.fr/2027/01/01/256/0/8256/4644/0/0/60/0/be81e60_upload-1-rkfgry4brxoo-afp-20270101-e3rc7wx-v1-highres-uspoliticstrump.jpg"
+      },
+      {
+       "title": "Les cours du pétrole repartent à la hausse face aux craintes de nouvelles frappes américaines sur l’Iran",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-[lestitres]",
+       "at": 1798789894,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "L'année 2027 démarre sur une nouvelle hausse des cours du brut sur le marché international.",
+       "img": "https://www.franceinfo.fr/pictures/V8o6-NQbPP4rXF1lJp7o3DFAsLU/0x31:7000x3968/432x243/filters:format(jpg)/2027/01/01/6b37594b9a3a9785765022.jpg"
+      },
       {
        "title": "Guerre au Moyen-Orient : Donald Trump met l’Iran en garde, les Houthistes posent des mines en mer Rouge… Les dernières infos",
        "media": "Ouest-France",
@@ -167,16 +186,6 @@ const EDITION={
        "img": "https://media.lesechos.com/api/v1/images/view/6b3672a015ee6d9786010d50/640x360/0220228739812-web-tete.jpg"
       },
       {
-       "title": "Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/selon-plusieurs-medias-donald-trump-envisage-de-nouvelles-frappes-sur-l-iran_8351297.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798724729,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Après avoir rencontré Gadi Eisenkot fin décembre, le président américain avait assuré ne pas avoir l'intention de reprendre la guerre contre l'Iran. Pourtant, il projetterait de nouvelles frappes.",
-       "img": "https://www.franceinfo.fr/pictures/_5pAsCEvGd_VtxNpIwC9pQGJE0c/0x252:4721x2907/432x243/filters:format(jpg)/2026/12/31/6b364b0a10666081449143.jpg"
-      },
-      {
        "title": "Trump préside une réunion consacrée à de nouvelles frappes en Iran, Téhéran réplique en prévenant que «toute la région doit faire attention»",
        "media": "Libération",
        "url": "https://www.liberation.fr/international/moyen-orient/trump-preside-une-reunion-consacree-a-de-nouvelles-frappes-en-iran-teheran-replique-en-prevenant-que-toute-la-region-doit-faire-attention-20261231_I4N3SJMAI5GDJDZJ6WKFRM4K7M/",
@@ -184,16 +193,6 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Le régime iranien se dit prêt à riposter à «toute nouvelle agression» américaine ou israélienne après la publication d’informations sur une réunion en Floride pour éventuellement préparer de nouvelles frappes."
-      },
-      {
-       "title": "Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias",
-       "at": 1798717617,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Le chef de la diplomatie iranienne, Abbas Araghchi, a affirmé jeudi que son pays était « prêt » à une reprise de la guerre avec les États-Unis, alors que Donald Trump envisagerait de nouvelles frappes contre l'Iran, selon…",
-       "img": "https://s.france24.com/media/display/ca7555e2-050c-11f2-9b00-dda51d11c6f2/w:1024/p:16x9/FR-20261231-120314-120623-CS.jpg"
       }
      ],
      "neuf": [
@@ -236,8 +235,8 @@ const EDITION={
        "L'Iran se dit « prêt » à la guerre, Donald Trump étudie de nouvelles frappes"
       ]
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNjlhMDk0NDk2NmY0YWEyMjNlNzZjY2RkNjIyMDI0YmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7538d5a469543afefc89e033255b2dd77dc26a8323b6a7101c1e6b1f2a8cf036",
-     "credit": "Ouest-France"
+     "img": "https://focus.huffingtonpost.fr/2027/01/01/256/0/8256/4644/0/0/60/0/be81e60_upload-1-rkfgry4brxoo-afp-20270101-e3rc7wx-v1-highres-uspoliticstrump.jpg",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Guerre en Ukraine",
@@ -253,7 +252,36 @@ const EDITION={
      "reach": 43,
      "arts": [
       {
-       "title": "Six civils ukrainiens tués par des frappes russes malgré la trêve du Nouvel An",
+       "title": "La Russie et l'Ukraine échangent 700 prisonniers de guerre pour le Nouvel An",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/video/2027/01/01/la-russie-et-lukraine-echangent-700-prisonniers-de-guerre-pour-le-nouvel-an",
+       "at": 1798795684,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "La Russie et l'Ukraine échangent 700 prisonniers dans le cadre d'un accord négocié par les États-Unis, alors qu'un cessez-le-feu de Nouvel An commence, avec des scènes émouvantes quand les soldats libérés rentrent chez eux."
+      },
+      {
+       "title": "En Ukraine, au moins trois personnes tuées lors de violations par Moscou de la trêve de Nouvel An, selon Kiev",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798794424,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "\"Depuis le début de la deuxième phase du cessez-le-feu, 5 726 violations commises par l'ennemi\", a déclaré vendredi l'état-major ukrainien sur les réseaux sociaux.",
+       "img": "https://www.franceinfo.fr/pictures/rZPFGq0fP7myTTteBWLEY-pOrOc/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/01/6b375630366cc673147484.jpg"
+      },
+      {
+       "title": "Guerre en Ukraine : six civils tués pendant la trêve ; le front figé en 2026",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1773-point-conflit-ukrainien-poutine-aujourdhui-20270101",
+       "at": 1798792406,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Les violations de Moscou lors du cessez-le-feu de Nouvel An ont fait six morts. Les Russes n’ont quasiment pas progressé en 2026 sur le territoire ukrainien. Retrouvez l’actualité de la guerre en Ukraine de ce vendredi 1er…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2625881-des-agents-municipaux-deblayent-les-debris-pres-d-.jpg"
+      },
+      {
+       "title": "Six civils ukrainiens tués par des frappes russes malgré la trêve du nouvel an",
        "media": "Libération",
        "url": "https://www.liberation.fr/international/europe/six-civils-ukrainiens-tues-par-des-frappes-russes-malgre-la-treve-du-nouvel-an-20270101_W3Y56554PRC4PNXUOOIH4KHMQI/",
        "at": 1798791977,
@@ -272,25 +300,6 @@ const EDITION={
        "img": "https://s.france24.com/media/display/13c9b21a-05b7-11f2-9124-595a5dbdf734/w:1024/p:16x9/AFP-20261231-E3R66ZQ-v1-HighRes-UkraineRussiaConflictWarCeasefire.jpg"
       },
       {
-       "title": "Guerre en Ukraine : l'offensive russe en panne, Kyiv reprend du terrain",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/01/guerre-en-ukraine-loffensive-russe-en-panne-kyiv-reprend-du-terrain",
-       "at": 1798789471,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Les forces ukrainiennes ont aussi repris environ 150 kilomètres carrés aux Russes depuis début septembre, dont 60 en décembre, après quelques gains de Moscou durant l'été."
-      },
-      {
-       "title": "Au moins trois personnes tuées lors de violations par Moscou de la trêve de Nouvel An, selon Kiev",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798788688,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "L'Etat-major ukrainien a cependant précisé que la Russie n'a pas lancé de missiles, de bombes aériennes, ni mené \"d'attaques massives de drones\" durant la trêve.",
-       "img": "https://www.franceinfo.fr/pictures/rZPFGq0fP7myTTteBWLEY-pOrOc/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/01/6b375630366cc673147484.jpg"
-      },
-      {
        "title": "DIRECT. Guerre en Ukraine : \"Le pays tient la ligne de front, libère son territoire et deviendra un pays membre de l'Union européenne\", affirme Volodymyr Zelensky",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/direct-guerre-en-ukraine-le-pays-tient-la-ligne-de-front-libere-son-territoire-et-deviendra-un-pays-membre-de-lunion-europeenne-affirme-volodymyr-13727103.php",
@@ -299,16 +308,6 @@ const EDITION={
        "acc": 2,
        "desc": "Retrouvez en direct l'actualité de la guerre en Ukraine de ce vendredi 1er janvier 2026 sur La depeche.fr",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b374f6f446ebf33d40b961c/standard/image.jpg?v=1"
-      },
-      {
-       "title": "\"C'est l'atmosphère dont on a besoin en ce moment\": à Kiev, la soirée du Nouvel An offre une parenthèse festive malgré la guerre",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-c-est-l-atmosphere-dont-on-a-besoin-en-ce-moment-a-kiev-la-soiree-du-nouvel-an-offre-une-parenthese-festive-malgre-la-guerre_VN-202701010085.html",
-       "at": 1798784056,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "La trêve du Nouvel An entre l'Ukraine et la Russie a permis une accalmie relative selon les deux camps, le président ukrainien Volodymyr Zelensky plaçant le passage à 2027 sous le signe de la résistance en comparant son pays à…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qQoOvzL1JjL4wampRRSPPaSDIMo=/0x0:1280x720/800x0/images/C-est-l-atmosphere-dont-on-a-besoin-en-ce-moment-a-Kiev-la-soiree-du-Nouvel-An-offre-une-parenthese-festive-malgre-la-guerre-2409340.jpg"
       }
      ],
      "neuf": [
@@ -351,8 +350,8 @@ const EDITION={
        "Un enfant tué à Kharkiv en pleine trêve, Kiev et Moscou s'accusent de la violer"
       ]
      ],
-     "img": "https://s.france24.com/media/display/13c9b21a-05b7-11f2-9124-595a5dbdf734/w:1024/p:16x9/AFP-20261231-E3R66ZQ-v1-HighRes-UkraineRussiaConflictWarCeasefire.jpg",
-     "credit": "France 24"
+     "img": "https://www.franceinfo.fr/pictures/rZPFGq0fP7myTTteBWLEY-pOrOc/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/01/6b375630366cc673147484.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Guerre à Gaza",
@@ -374,7 +373,7 @@ const EDITION={
        "at": 1798791262,
        "site": "liberation.fr",
        "acc": 2,
-       "desc": "Plus de 1 800 Gazaouis ont été tués depuis la trève entre Israël et le Hamas conclue en octobre 2025."
+       "desc": "Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025."
       },
       {
        "title": "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
@@ -577,7 +576,7 @@ const EDITION={
        "title": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
-       "at": 1798757696,
+       "at": 1798757692,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs ».",
@@ -740,6 +739,15 @@ const EDITION={
      "reach": 21,
      "arts": [
       {
+       "title": "Avalanche dans le Cachemire indien : 31 morts et 26 disparus",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/",
+       "at": 1798793882,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "La région connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-siècle, avec des chutes de neige et des précipitations record. En raison d’une coupure des moyens de communication, les autorités ont été…"
+      },
+      {
        "title": "Cachemire indien : le bilan passe à 31 morts et 26 disparus dans une avalanche",
        "media": "La Croix",
        "url": "https://www.la-croix.com/international/cachemire-indien-28-morts-et-plus-de-60-disparus-dans-une-avalanche-20261231",
@@ -788,15 +796,6 @@ const EDITION={
        "acc": 2,
        "desc": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30…",
        "img": "https://img.lemde.fr/2026/12/31/223/0/3578/1789/644/322/60/0/c2ab86a_ftp-1-cuj5bc1cpoqt-2026-12-31t095947z-1581180658-rc2xipauudlf-rtrmadp-3-asia-weather-india.JPG"
-      },
-      {
-       "title": "Cachemire indien : au moins 65 morts dans une avalanche, selon les autorités",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2026/12/31/au-moins-60-morts-redoutes-apres-une-avalanche-au-cachemire-indien-selon-les-autorites",
-       "at": 1798706861,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "De fortes chutes de neige et des pluies ont paralysé une grande partie du Cachemire, bloquant des dizaines de milliers de touristes et d'habitants, privant des foyers d'électricité et coupant les principaux axes routiers."
       }
      ],
      "neuf": [
@@ -823,14 +822,44 @@ const EDITION={
      "reach": 52,
      "arts": [
       {
-       "title": "Hommage aux victimes de Crans-Montana : une cérémonie de commémoration débute à 10 heures à Grône, en Suisse",
+       "title": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
-       "at": 1798791470,
+       "at": 1798796935,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "A l'occasion du premier anniversaire du tragique incendie qui a fait 41 morts et 115 blessés, Crans-Montana a vécu le passage à la nouvelle année dans le recueillement.",
-       "img": "https://www.franceinfo.fr/pictures/ePu81J8xKtkBtunadbJugQyxPXY/0x213:5510x3312/432x243/filters:format(jpg)/2027/01/01/6b3760470a255494830012.jpg"
+       "desc": "A l'occasion du premier anniversaire du tragique incendie qui a fait 41 morts et 115 blessés en Suisse, une cérémonie officielle de commémoration se tient vendredi à Grône, à une quinzaine de kilomètres de la station endeuillée.",
+       "img": "https://www.franceinfo.fr/pictures/OKabyI4fIvIPTwdzHlkpnwEEE7I/0x0:7520x4230/432x243/filters:format(jpg)/2027/01/01/6b3775ba4c13c721719922.jpg"
+      },
+      {
+       "title": "Hommage aux victimes de Crans-Montana: \"Que plus jamais qui que ce soit n'ait à vivre cela\", déclare la mère de Cyane, qui a perdu la vie dans l'incendie",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/europe/suisse/video-hommage-aux-victimes-de-crans-montana-que-plus-jamais-qui-que-ce-soit-n-ait-a-vivre-cela-declare-la-mere-de-cyane-qui-a-perdu-la-vie-dans-l-incendie_VN-202701010177.html",
+       "at": 1798796868,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Un an jour pour jour après l'incendie qui s'est déclaré au sous-sol du bar Le Constellation à Crans-Montana en Suisse, dans lequel 41 personnes ont perdu la vie et 115 autres ont été blessées, familles des victimes, rescapés et…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5_ggqe5CJ6d8Q8zYLpy8n9GHdc8=/0x0:1280x720/800x0/images/Hommage-aux-victimes-de-Crans-Montana-Que-plus-jamais-qui-que-ce-soit-n-ait-a-vivre-cela-declare-la-mere-de-Cyane-qui-a-perdu-la-vie-dans-l-incendie-2409425.jpg"
+      },
+      {
+       "title": "À Crans-Montana, un an après l’incendie mortel, les habitants se recueillent en pleine nuit et en lumière",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/video/a-crans-montana-un-an-apres-l-incendie-mortel-les-habitants-se-recueillent-en-pleine-nuit-et-en-lumiere_381746.html",
+       "at": 1798795489,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "La station de ski suisse a rendu un hommage lumineux et silencieux aux victimes. À 1 h 26, heure de départ de l’incendie, l’émotion était forte devant le bar Le Constellation.",
+       "img": "https://focus.huffingtonpost.fr/2027/01/01/0/0/1920/1080/0/0/60/0/390c667_upload-1-jojfhurrh9en-crans-montana.jpg"
+      },
+      {
+       "title": "«On est tous unis par le même drame» : un an après l’incendie du bar Le Constellation, proches et blessés se sont recueillis dans la nuit à Crans-Montana",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/on-est-tous-unis-par-le-meme-drame-un-an-apres-l-incendie-du-bar-le-constellation-proches-et-blesses-se-sont-recueillis-dans-la-nuit-a-crans-montana-20270101",
+       "at": 1798794916,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "VIDÉO - Loin des festivités habituelles, la station suisse de Crans-Montana a vécu le passage à la nouvelle année dans le recueillement et l’émotion, un an après l’incendie du bar Le Constellation, qui a fait 41 morts et 115…",
+       "img": "https://i.f1g.fr/media/cms/orig/2027/01/01/6ae03fe6e9a2cae1261fc489f7bfca65f7d3e197a575886d0165216c75fa6104.jpg"
       },
       {
        "title": "\"Tous unis par le même drame\" : un an après l'incendie, Crans-Montana entre larmes et recueillement",
@@ -839,18 +868,8 @@ const EDITION={
        "at": 1798787193,
        "site": "france24.com",
        "acc": 1,
-       "desc": "Un an après le tragique incendie du bar Le Constellation à Crans-Montana, familles endeuillées, proches des victimes et habitants de la station de ski suisse ont vécu une Saint-Sylvestre particulière, entre recueillement et…",
+       "desc": "Un an après le tragique incendie du bar Le Constellation à Crans-Montana, une cérémonie officielle rend hommage aux victimes vendredi. La veille, familles endeuillées, proches des victimes et habitants de la station de ski suisse…",
        "img": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg"
-      },
-      {
-       "title": "Crans-Montana: un an après l'incendie, le traumatisme et l'attente de vérité",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/video-crans-montana-un-an-apres-l-incendie-le-traumatisme-et-l-attente-de-verite_VN-202701010112.html",
-       "at": 1798786806,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Dans la nuit du 31 décembre 2025 au 1er janvier 2026, un incendie ravageait le bar Le Constellation à Crans-Montana en pleine soirée du Nouvel An: 41 morts et 115 blessés, pour la plupart de jeunes fêtards. Sur place, les…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/nLojDSuOfC88fY4Nko5mtQcm-_A=/0x0:1280x720/800x0/images/Crans-Montana-un-an-apres-l-incendie-le-traumatisme-et-l-attente-de-verite-2409362.jpg"
       },
       {
        "title": "A Crans-Montana, un an après le drame, les proches des victimes se sont recueillis durant la nuit, avant une cérémonie officielle vendredi",
@@ -861,26 +880,6 @@ const EDITION={
        "acc": 2,
        "desc": "Des proches de victimes et personnes blessées ont souhaité se réunir, un an après l’incendie qui a fait 41 morts et 115 blessés, devant le bar, dont la façade a été transformée en mémorial provisoire.",
        "img": "https://img.lemde.fr/2027/01/01/415/0/5000/2500/644/322/60/0/c2f7da3_ftp-1-ujrkex3ilr1l-0fbcbc66e5e44d9c942d9afa64561c52-0-3e596e358deb4ff38ee2472e033e6f1e.jpg"
-      },
-      {
-       "title": "Incendie du Nouvel an à Crans-Montana : greffes, traumatismes, reconstruction… Que sont devenues les personnes blessées au Constellation ?",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/faits-divers/incendie/incendie-du-nouvel-an-a-crans-montana-greffes-traumatismes-reconstruction-que-sont-devenues-les-personnes-blessees-au-constellation-b2d2dd52-fe08-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798781411,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "L’incendie du bar le Constellation, à Crans-Montana en Suisse, a coûté la vie à 41 personnes le soir du Nouvel an 2026. Cent quinze autres ont été blessées. Après des greffes de peau et des opérations pour certaines, elles…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzI0MTY5ZmMxZmMwNDU1ZDA0ZDlhYzBlMGUzZmU1Y2Q?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=33b16ab4cc876aa70253e8497a289b33809cc1c27b4ef76b0035baa372988c75"
-      },
-      {
-       "title": "Un an après Crans-Montana, les cicatrices à vif des survivants de l’incendie",
-       "media": "Courrier international",
-       "url": "https://www.courrierinternational.com/article/suisse-un-an-apres-crans-montana-les-cicatrices-a-vif-des-survivants-de-l-incendie_298752",
-       "at": 1798777866,
-       "site": "courrierinternational.com",
-       "acc": 2,
-       "desc": "Déclenché par des bougies incandescentes, l’incendie fulgurant du bar Le Constellation, dans la station de ski valaisane de Crans-Montana, a fait 41 morts et 115 blessés graves le 1er janvier 2026. Un an après la tragédie, la…",
-       "img": "https://focus.courrierinternational.com/2026/12/29/0/0/5000/3333/644/0/60/0/d8cfaf4_ftp-1-j3e1cewwsu8w-afp-e3kj6t3.jpg"
       }
      ],
      "neuf": [
@@ -911,7 +910,7 @@ const EDITION={
        "Un an après l'incendie, Crans-Montana se recueille cette nuit pour ses 41 morts"
       ]
      ],
-     "img": "https://www.franceinfo.fr/pictures/ePu81J8xKtkBtunadbJugQyxPXY/0x213:5510x3312/432x243/filters:format(jpg)/2027/01/01/6b3760470a255494830012.jpg",
+     "img": "https://www.franceinfo.fr/pictures/OKabyI4fIvIPTwdzHlkpnwEEE7I/0x0:7520x4230/432x243/filters:format(jpg)/2027/01/01/6b3775ba4c13c721719922.jpg",
      "credit": "franceinfo"
     },
     {
@@ -965,10 +964,10 @@ const EDITION={
        "img": "https://focus.courrierinternational.com/2027/01/01/0/0/4032/2688/644/0/60/0/370ca55_ftp-1-sjuczj9tz48u-afp-e3rf3nq.jpg"
       },
       {
-       "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+       "title": "Washington augmente les droits de douane sur les véhicules provenant du Canada ; Ottawa dénonce des mesures « injustifiées »",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
-       "at": 1798768616,
+       "at": 1798768614,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
@@ -1191,10 +1190,12 @@ const EDITION={
       {
        "title": "Pékin prévoit une \"riposte\" après l'interdiction de la vente de voitures chinoises aux États-Unis",
        "media": "France 24",
-       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVkM5WTdidjdnbzdfSEE1MEJQRTJBbld6eGlkWTd0eHotdWxEZ21QNGpfMEVCTTZ3Z3lQOHFaMkdweGZPNTBtLVEzOUZ2YUUtQTg1VUJ2SjFGYmljVUlDRlQ1Z2VYOGFMb2hab1dQWjBxa19CQTFPSndIeVZFSVRQZ2N0dWJqLVlNNm1jaFB1OHNCOWY1eTRvb05Vb0pSRkJxNzNCaDhDbWVmdHFxYVBNVm1pVkgyX3A1TlVJZnpVSm1HbTNkVFV4NGRxcHZpV0tkcFFHdWxrdnozRkE3NE9EdFUxZDlEenFzTWZDLXlnUGUzQlJTNTlTNm1lM1o?oc=5",
+       "url": "https://www.france24.com/fr/info-en-continu/20270101-p%C3%A9kin-pr%C3%A9voit-une-riposte-apr%C3%A8s-l-interdiction-de-la-vente-de-voitures-chinoises-aux-%C3%A9tats-unis",
        "at": 1798782254,
        "site": "france24.com",
-       "acc": 1
+       "acc": 1,
+       "desc": "La Chine a annoncé vendredi prévoir \"une riposte\" contre les États-Unis, après l'interdiction par Washington de la vente de voitures chinoises pour au moins 15 ans.",
+       "img": "https://s.france24.com/media/display/604468f8-05a6-11f2-a3f5-595a5dbdf734/w:1024/p:16x9/0403b2f15df3c8ec0ff42b6626e8174b78339148.jpg"
       },
       {
        "title": "Etats-Unis : Trump signe une loi interdisant la vente de voitures chinoises pendant 15 ans",
@@ -1429,63 +1430,63 @@ const EDITION={
      "reach": 56,
      "arts": [
       {
-       "title": "Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
-       "at": 1798792018,
-       "site": "lefigaro.fr",
+       "title": "EN DIRECT – Tempête Eric : 68 départements placés en vigilance orange, jusqu’à 134 km/h relevés en Bretagne",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
+       "at": 1798796837,
+       "site": "liberation.fr",
        "acc": 2,
-       "desc": "Dans plusieurs régions, la SNCF a choisi d’interrompre totalement la circulation des trains ce vendredi, tandis que d’importantes perturbations sont attendues sur le reste du réseau ferroviaire. Le ministre des Transports appelle…",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/b93f92a11f2248f56251930eeb6dfe8c761ffb551cbecf359e9b58231f933eb9.JPG"
+       "desc": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements."
       },
       {
-       "title": "La tempête Éric a commencé à balayer la France, 64 départements en vigilance orange",
+       "title": "Tempête Eric : l'Ain, les Alpes-Maritimes, l'Allier et le Puy-de-Dôme passent en vigilance orange, 68 départements concernés au total",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
+       "at": 1798796643,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Au total, 68 départements sont concernés vendredi par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
+       "img": "https://www.franceinfo.fr/pictures/_n-XnIThwqe6gf7QI1EOpiOild0/0x342:5240x3290/432x243/filters:format(jpg)/2027/01/01/6b3748aa1b473846976815.jpg"
+      },
+      {
+       "title": "La tempête Éric a commencé à balayer la France, 68 départements en vigilance orange",
        "media": "Le HuffPost",
        "url": "https://www.huffingtonpost.fr/france/article/la-tempete-eric-a-commence-a-balayer-la-france-64-departements-en-vigilance-orange_381714.html",
-       "at": 1798791707,
+       "at": 1798796546,
        "site": "huffingtonpost.fr",
        "acc": 1,
        "desc": "Au programme ce vendredi, des vents violents pouvant aller jusqu’à 130 km/h, des fortes précipitations et des chutes de neige.",
        "img": "https://focus.huffingtonpost.fr/2027/01/01/625/0/6000/3375/0/0/60/0/49ef316_upload-1-ts7v5inphtxo-afp-20261231-e3q727l-v8-highres-correctionfranceweather.jpg"
       },
       {
-       "title": "Tempête Éric : suppressions de trains, retards… De nombreuses perturbations en gare du Mans ce vendredi matin",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/economie/transports/train/tempete-eric-suppressions-de-trains-retards-de-nombreuses-perturbations-en-gare-du-mans-ce-vendredi-matin-470d9cc4-05ba-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798791651,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "La tempête Éric perturbe la circulation des trains ce vendredi 1er janvier 2027 au matin. Plusieurs TGV te Ouigo sont supprimés en gare du Mans, au niveau des départs comme des arrivées. Le Maine Libre fait le point à 9 h.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNTM3ODJhZWYwZWMzODA4N2Y2N2Y1YjFjNjM2NzE1OTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9de7de13ebee810f622b72913999a769903405cb3ed98dd8eaa8e3c10c70e44b"
-      },
-      {
-       "title": "EN DIRECT – Tempête Eric : la France balayée par des vents violents, 64 départements en vigilance orange",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
-       "at": 1798790649,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Des rafales pouvant atteindre 130 km/h sur les côtes bretonnes et normandes sont attendues ce vendredi 1er janvier. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les…"
-      },
-      {
-       "title": "Tempête Éric : des vents violents balaient la France ; 64 départements en vigilance orange",
+       "title": "Tempête Éric : des vents violents balaient la France ; 68 départements en vigilance orange",
        "media": "La Croix",
        "url": "https://www.la-croix.com/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-l-an-20261231",
-       "at": 1798789772,
+       "at": 1798796498,
        "site": "la-croix.com",
        "acc": 2,
-       "desc": "La tempête Éric balaie la France ce vendredi 1er janvier avec des rafales atteignant 130 km/h sur les côtes bretonnes et normandes, perturbant les transports. Météo France a placé 64 départements en vigilance orange.",
+       "desc": "La tempête Éric balaie la France ce vendredi 1er janvier avec des rafales atteignant 130 km/h sur les côtes bretonnes et normandes, perturbant les transports. Météo France a placé 68 départements en vigilance orange.",
        "img": "https://i.la-croix.com/x/2026/12/31/2625576-des-passants-devant-une-mer-agitee-a-l-arrivee-de-.jpg"
       },
       {
-       "title": "Vents violents, fortes pluies, neige… La tempête Eric s’abat sur la France",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/societe/4273008-20270101-vents-violents-fortes-pluies-neige-tempete-eric-abat-france?at_medium=display&at_campaign=149",
-       "at": 1798789164,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "La tempête Eric a commencé à balayer la France ce vendredi matin. Météo-France a placé 64 départements en vigilance orange",
-       "img": "https://img.20mn.fr/InQl4SBMTJC5CteU_7VKTik/1200x768_un-pieton-tente-de-securiser-un-parapluie-alors-qu-il-marche-sous-la-pluie-et-le-vent-alors-qu-une-tempete-du-nord-est-arrive-le-lundi-28-decembre-2026-a-new-york-le-nord-est-frappe-les-trois-etats-avec-de-fortes-pluies-des-vents-violents-et-des-inondations-cotieres-les-pluies-s-intensifieront-et-resteront-fortes-jusqu-a-midi-et-jusque-tard-dans-l-apres-midi-photo-de-john-angelillo-upi-photo-via-newscom-upi-photos-three187083-upi-newscom-sipa-2612281628"
+       "title": "EN DIRECT, tempête Eric : 68 départements placés en vigilance orange, de forts vents commencent à balayer le pays",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
+       "at": 1798796201,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Cette tempête, qui concerne 68 départements placés en vigilance orange par Météo-France, causera des rafales de vent jusqu’à 130 kilomètres/heure (km/h) à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100…",
+       "img": "https://img.lemde.fr/2026/12/31/548/0/5108/2554/644/322/60/0/ff9fd91_ftp-1-3ujrw0sviv73-afp-e3q727j.jpg"
+      },
+      {
+       "title": "DIRECT. Tempête Éric : des rafales à plus de 130 km/h enregistrées, 63 départements en vigilance orange...",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/direct-tempete-eric-des-rafales-a-plus-de-130-kmh-enregistrees-63-departements-en-vigilance-orange-13727147.php",
+       "at": 1798795980,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Retrouvez en direct les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDépêche.fr.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b377141984accdeca021298/standard/image.png?v=1"
       }
      ],
      "neuf": [
@@ -1528,8 +1529,8 @@ const EDITION={
        "Tempête Éric : 63 départements en vigilance orange vendredi, des trains à l'arrêt"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/b93f92a11f2248f56251930eeb6dfe8c761ffb551cbecf359e9b58231f933eb9.JPG",
-     "credit": "Le Figaro"
+     "img": "https://www.franceinfo.fr/pictures/_n-XnIThwqe6gf7QI1EOpiOild0/0x342:5240x3290/432x243/filters:format(jpg)/2027/01/01/6b3748aa1b473846976815.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Feu de joie dans l'Oise",
@@ -1544,6 +1545,35 @@ const EDITION={
      "reach": 25,
      "arts": [
       {
+       "title": "Blessés graves, fenêtres soufflées... Ce que l'on sait de l'explosion lors d'un feu de joie allumé pour le Nouvel An dans l'Oise",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/blesses-graves-fenetres-soufflees-ce-que-l-on-sait-de-l-explosion-lors-d-un-feu-de-joie-allume-pour-le-nouvel-an-dans-l-oise_AV-202701010174.html",
+       "at": 1798796368,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Peu avant minuit, une violente explosion a retenti à Montataire, près de Creil (Oise), lors de l'allumage d'un feu de joie. Une vingtaine de personnes ont été blessées.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8QoH2ZXU-pXCkdkTzGRCisSvEv8=/0x0:1600x900/800x0/images/Plusieurs-personnes-ont-ete-blessees-dans-une-explosion-lors-d-un-feu-de-joie-dans-la-nuit-de-la-Saint-Sylvestre-dans-l-Oise-2409402.jpg"
+      },
+      {
+       "title": "Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/plus-de-vingt-personnes-blessees-dont-six-grievement-dans-une-explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise_8352194.html#xtor=RSS-3-[lestitres]",
+       "at": 1798796148,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Selon la préfecture, six personnes sont en \"urgence absolue\" et souffrent de \"brûlures ou de traumas\".",
+       "img": "https://www.franceinfo.fr/pictures/hyBmwt7AkobqjEWUmWTNKnYn6SY/0x93:5000x2906/432x243/filters:format(jpg)/2027/01/01/6b37452bcf248768666122.jpg"
+      },
+      {
+       "title": "23 blessés, dont six grièvement dans un feu de joie du Nouvel An au nord de Paris",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2027/01/01/23-blesses-dont-six-grievement-dans-un-feu-de-joie-du-nouvel-an-au-nord-de-paris",
+       "at": 1798792560,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "Six personnes ont été grièvement blessées dans l'explosion survenue peu avant minuit à Montataire, une commune de l'Oise située à environ 70 kilomètres au nord de Paris. Leur pronostic vital n'est pas engagé."
+      },
+      {
        "title": "Dans l’Oise à Montataire, ce que l’on sait de cette violente explosion lors d’un feu de Nouvel An",
        "media": "Le HuffPost",
        "url": "https://www.huffingtonpost.fr/france/article/dans-l-oise-a-montataire-ce-que-l-on-sait-de-cette-violente-explosion-lors-d-un-feu-de-nouvel-an_381713.html",
@@ -1554,23 +1584,13 @@ const EDITION={
        "img": "https://focus.huffingtonpost.fr/2027/01/01/209/0/6000/3375/0/0/60/0/8e9cfe6_upload-1-7dkymnml6bgg-afp-20260811-hl-jmdelage-3253394-v1-highres-fireandrescueservicesandemergencynu.jpg"
       },
       {
-       "title": "Plus de 20 personnes blessées après une explosion lors d’un feu de joie allumé dans l'Oise",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/video-plus-de-20-personnes-blessees-apres-une-explosion-lors-d-un-feu-de-joie-allume-dans-l-oise_VN-202701010131.html",
-       "at": 1798789485,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Plus de 20 personnes ont été blessées, dont six grièvement dans une explosion survenue au moment où un feu de joie était allumé pour le Nouvel An à Montataire, près de Creil (Oise), pulvérisant \"dans un effet de blast\" les…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/uVHaHgqcc8iZzoT0jdu-qJVl2Bk=/0x0:1280x720/800x0/images/Plus-de-20-personnes-blessees-apres-une-explosion-lors-d-un-feu-de-joie-allume-dans-l-Oise-2409382.jpg"
-      },
-      {
-       "title": "Oise : un feu de Nouvel An explose, six blessés graves, des immeubles endommagés",
+       "title": "Oise : un feu de nouvel an explose, six blessés graves, des immeubles endommagés",
        "media": "Libération",
        "url": "https://www.liberation.fr/societe/ville/oise-un-feu-de-nouvel-an-explose-six-blesses-graves-des-immeubles-endommages-20270101_2QYL5OVVIJF4NJPTULHLBYOCWY/",
        "at": 1798789104,
        "site": "liberation.fr",
        "acc": 2,
-       "desc": "Sans reconnaissance officielle, le «feu de joie» est une tradition depuis une quarantaine d’années dans la commune. Des palettes de bois, meubles, détritus sont allumés."
+       "desc": "Sans reconnaissance officielle, le «feu de joie» est une tradition depuis une quarantaine d’années dans la commune de Montataire, près de Creil. L’explosion survenue dans la nuit du 31 décembre au 1er janvier a eu lieu au milieu…"
       },
       {
        "title": "A Montataire, dans l’Oise, plus de 20 blessés dont six graves après l’explosion d’un feu de joie pour le réveillon du Nouvel An",
@@ -1581,26 +1601,6 @@ const EDITION={
        "acc": 2,
        "desc": "D’importants moyens de secours ont été déployés : plus d’une centaine de pompiers, une centaine de policiers, dont une compagnie de CRS, ainsi que deux hélicoptères médicalisés du Samu.",
        "img": "https://img.lemde.fr/2026/09/07/82/0/3000/1500/644/322/60/0/d3f36fe_upload-1-73up2uafo9ku-frame-1256.jpg"
-      },
-      {
-       "title": "Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/plus-de-vingt-personnes-blessees-dont-six-grievement-dans-une-explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise_8352194.html#xtor=RSS-3-[lestitres]",
-       "at": 1798784307,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Selon la préfecture, six personnes sont en \"urgence absolue\" et souffrent de \"brûlures ou de traumas\".",
-       "img": "https://www.franceinfo.fr/pictures/hyBmwt7AkobqjEWUmWTNKnYn6SY/0x93:5000x2906/432x243/filters:format(jpg)/2027/01/01/6b37452bcf248768666122.jpg"
-      },
-      {
-       "title": "Au moins 20 blessés, dont six graves et des bâtiments endommagés, après l’explosion d’un feu de Nouvel an dans l’Oise",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798782158,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Des festivités du Nouvel an ont dégénéré dans l’Oise avec l’allumage incontrôlé d’un feu de joie qui a blessé une vingtaine de personnes, dont six dans un état grave, et nécessité l’intervention de plus d’une centaine de pompiers…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzg1MjZlNGY4NTVkNThmMjBhOGRkYzNiNGNlMDBiZTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=889f863b9ff5f44aa934d60e26d37914d293bf6b8911f05d8fe9319221a34ce0"
       }
      ],
      "neuf": [
@@ -1610,8 +1610,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://focus.huffingtonpost.fr/2027/01/01/209/0/6000/3375/0/0/60/0/8e9cfe6_upload-1-7dkymnml6bgg-afp-20260811-hl-jmdelage-3253394-v1-highres-fireandrescueservicesandemergencynu.jpg",
-     "credit": "Le HuffPost"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8QoH2ZXU-pXCkdkTzGRCisSvEv8=/0x0:1600x900/800x0/images/Plusieurs-personnes-ont-ete-blessees-dans-une-explosion-lors-d-un-feu-de-joie-dans-la-nuit-de-la-Saint-Sylvestre-dans-l-Oise-2409402.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Vœux du président",
@@ -1627,24 +1627,24 @@ const EDITION={
      "reach": 54,
      "arts": [
       {
-       "title": "«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron",
+       "title": "Les derniers vœux d’Emmanuel Macron ont été suivis par 9,5 millions de téléspectateurs",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231",
-       "at": 1798792212,
-       "site": "lefigaro.fr",
+       "url": "https://tvmag.lefigaro.fr/programme-tv/audiences-tv/les-derniers-voeux-d-emmanuel-macron-ont-ete-suivis-par-9-5-millions-de-telespectateurs-20270101",
+       "at": 1798796938,
+       "site": "tvmag.lefigaro.fr",
        "acc": 2,
-       "desc": "Pour sa dernière allocution du Nouvel An, le chef de l’État a dressé un bilan de ses dix années passées au pouvoir. Pas de quoi attendrir ses opposants qui ont fait feu de tout bois.",
-       "img": "https://i.f1g.fr/media/cms/1770x995_crop/2026/12/31/e67c1efe3f6bf3f8d1c487fddf41e2fba1b04eec380dd3e997090a5c56cf975e.jpg"
+       "desc": "Selon des chiffres de Médiamétrie publiés vendredi, l’allocution télévisée d’Emmanuel Macron pour ses derniers vœux en tant que président, a été suivie par près de 9, 5 millions de téléspectateurs.",
+       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/3f2db2caba591609d2752e7ef34821dce835bcfefab8e7dd84ff32f0323c8ac3.jpg"
       },
       {
-       "title": "Vœux d'Emmanuel Macron: \"Il aura été celui qui aura maintenu l'importance de la place de la France dans l'Europe\", affirme Thierry Breton, ancien Commissaire européen",
+       "title": "\"Marre avant même qu'il commence\", \"merci\", \"trop comédien\"... Les réactions du monde politique aux derniers vœux d'Emmanuel Macron",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/video-v-ux-d-emmanuel-macron-il-aura-ete-celui-qui-aura-maintenu-l-importance-de-la-place-de-la-france-dans-l-europe-affirme-thierry-breton-ancien-commissaire-europeen_VN-202701010149.html",
-       "at": 1798791390,
+       "url": "https://www.bfmtv.com/politique/elysee/marre-avant-meme-qu-il-commence-merci-trop-comedien-les-reactions-du-monde-politique-aux-derniers-v-ux-d-emmanuel-macron_AV-202701010159.html",
+       "at": 1798793904,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Thierry Breton, ancien Commissaire européen, ancien ministre de l'Économie, était l’invité du Face-à-Face de ce vendredi 1er janvier sur BFMTV et RMC.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/loIAZzhB7qRxvmZDpUnMzWz-1rw=/0x0:1280x720/800x0/images/Voeux-d-Emmanuel-Macron-Il-aura-ete-celui-qui-aura-maintenu-l-importance-de-la-place-de-la-France-dans-l-Europe-affirme-Thierry-Breton-ancien-Commissaire-europeen-2409391.jpg"
+       "desc": "À l'occasion du passage à la nouvelle année, le chef de l'État a prononcé ce jeudi 31 décembre ses derniers vœux aux Français après dix ans à l'Élysée. Si l'ex-bloc central salue son action, le reste de l'échiquier politique y va…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/MuFpRdWH9LIQwAhR26dZlHzKJvc=/0x64:2032x1207/800x0/images/Emmanuel-Macron-2409277.jpg"
       },
       {
        "title": "Emmanuel Macron : ses derniers vœux aux Français",
@@ -1670,7 +1670,7 @@ const EDITION={
        "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
-       "at": 1798760477,
+       "at": 1798760473,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux…",
@@ -1711,7 +1711,7 @@ const EDITION={
        "Emmanuel Macron prononce à 20 heures ses derniers vœux de président"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/1770x995_crop/2026/12/31/e67c1efe3f6bf3f8d1c487fddf41e2fba1b04eec380dd3e997090a5c56cf975e.jpg",
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/3f2db2caba591609d2752e7ef34821dce835bcfefab8e7dd84ff32f0323c8ac3.jpg",
      "credit": "Le Figaro"
     },
     {
@@ -1728,24 +1728,34 @@ const EDITION={
      "reach": 49,
      "arts": [
       {
-       "title": "Cyberattaques : Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/societe/cyberattaques-lecornu-annonce-qu-il-presidera-lundi-matin-une-cellule-interministerielle-de-crise-20270101",
-       "at": 1798790393,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Une vague de cyberattaques sans précédent a frappé les services publics français jeudi 31 décembre. Le premier ministre Sébastien Lecornu présidera lundi une cellule interministérielle de crise, tandis que plusieurs sites…",
-       "img": "https://i.la-croix.com/x/2027/01/01/2625865-une-vague-de-cyberattaques-sans-precedent-a-frappe.jpg"
+       "title": "Cyberattaques: Sébastien Lecornu présidera une cellule interministérielle de crise lundi matin",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/cyberattaques-sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-lundi-matin_AD-202701010179.html",
+       "at": 1798797591,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Le pirate informatique 0xRuby a revendiqué plusieurs cyberattaques visant notamment l’Assemblée nationale, le cadastre et Parcoursup, Sébastien Lecornu déplorant \"une vague de cyberattaques d'une ampleur et d'une intensité sans…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/NTTKkp_mwJ_hxqObOLNZ82hiU_U=/0x4:2048x1156/800x0/images/Sebastien-Lecornu-le-10-septembre-2026-a-l-Elysee-2351827.jpg"
       },
       {
        "title": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
-       "at": 1798786264,
+       "at": 1798797007,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Le Premier ministre a également annoncé jeudi avoir demandé à l'Agence nationale de la sécurité des systèmes d'information de réévaluer \"dans les meilleurs délais\", \"son appréciation\" sur la sécurité du vote électronique avant la…",
+       "desc": "Le Premier ministre a également annoncé jeudi avoir demandé à l'Agence nationale de la sécurité des systèmes d'information de réévaluer \"dans les meilleurs délais (…) son appréciation\" sur la sécurité du vote électronique avant…",
        "img": "https://www.franceinfo.fr/pictures/dVg1FyYdP6tdUvvxc3H4DnXB90g/0x0:8192x4608/432x243/filters:format(jpg)/2027/01/01/6b374cbcbc14b369399545.jpg"
+      },
+      {
+       "title": "Les cyberattaques, une manne financière pour la Corée du Nord",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/les-cyberattaques-une-manne-financiere-pour-la-coree-du-nord-20270101",
+       "at": 1798793840,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "La Corée du Nord aurait dérobé un montant record de 6,6 milliards d’euros de cryptomonnaie en 2026, selon les services de renseignement sud-coréens. Les cyberattaques représenteraient, avec les ventes d’armes à la Russie, l’une…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2625574-un-journal-televise-evoquant-le-hack-de-la-platefo.jpg"
       },
       {
        "title": "Cyberattaques : des hackeurs provoquent le ministre de l’intérieur, Laurent Nuñez, en piratant le site de la ville de Bourges",
@@ -1775,16 +1785,6 @@ const EDITION={
        "acc": 1,
        "desc": "Le hacker « 0xRuby » a revendiqué jeudi soir une cyberattaque contre le site de la ville de Bourges, où il s’est directement adressé au ministre de l’Intérieur Laurent Nuñez",
        "img": "https://img.20mn.fr/FhXse0TQS1ywIZrvB2qtfyk/1200x768_le-ministre-de-l-interieur-laurent-nunez-et-sa-ministre-deleguee-marie-pierre-vedrenne-tiennent-une-conference-de-presse-en-fin-de-journee-a-l-issue-de-la-reunion-annuelle-des-ministres-de-l-interieur-du-g7-organisee-dans-le-cadre-de-la-presidence-francaise-cette-rencontre-rassemble-les-etats-unis-le-royaume-uni-le-canada-l-allemagne-l-italie-le-japon-et-la-france-avec-l-association-de-l-union-europeenne-afin-de-renforcer-la-coordination-face-a-la-criminalite-organisee-au-terrorisme-a-la-cybercriminalite-et-a-l-exploitation-sexuelle-des-mineurs-en-ligne-a-l-hotel-de-beauvau-paris-8e-a-paris-en-france-le-18-decembre-2026-interior-minister-laurent-nunez-and-his-minister-delegate-marie-pierre-vedrenne-hold-an-end-of-day-press-conference-following-the-annual-g7-interior-ministers-meeting-organized-under-the-french-presidency-the-gathering-brings-together-the-united-states-the-united-kingdom-canada-germany-italy-japan-and-france-alongside-the-european-union-to-strengthen-coordination-against-organized-crime-terrorism-cybercrime-and-the-online-sexual-exploitation-of-children-at-hotel-de-beauvau-paris-8th-district-paris-france-on-december-18-2026-nicolasmessyasz-2026-12-18b-105a-credit-nicolas-messyasz-sipa-2612182140"
-      },
-      {
-       "title": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
-       "at": 1798761186,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Le parquet de Paris a indiqué jeudi 31 décembre 2026 soupçonner un « même acteur malveillant » derrière les récentes cyberattaques ayant visé des sites de l'État, dont l'Assemblée nationale, le cadastre ou le service des permis…",
-       "img": "https://s.rfi.fr/media/display/5f48beda-056b-11f2-8586-dda51d11c6f2/w:1024/p:16x9/AP26364311227898.jpg"
       }
      ],
      "neuf": [
@@ -1823,8 +1823,8 @@ const EDITION={
        "Cyberattaques : un même pirate serait à l'origine de quatre attaques contre l'État"
       ]
      ],
-     "img": "https://i.la-croix.com/x/2027/01/01/2625865-une-vague-de-cyberattaques-sans-precedent-a-frappe.jpg",
-     "credit": "La Croix"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/NTTKkp_mwJ_hxqObOLNZ82hiU_U=/0x4:2048x1156/800x0/images/Sebastien-Lecornu-le-10-septembre-2026-a-l-Elysee-2351827.jpg",
+     "credit": "BFM"
     },
     {
      "label": "1er janvier 2027",
@@ -1891,8 +1891,8 @@ const EDITION={
        "at": 1798767955,
        "site": "humanite.fr",
        "acc": 2,
-       "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200"
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200",
+       "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…"
       }
      ],
      "neuf": [
@@ -2044,8 +2044,8 @@ const EDITION={
        "at": 1798741680,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Un double carambolage a eu lieu jeudi 31 décembre sur l'autoroute A64 à Lahontan, dans les Pyrénées-Atlantiques, causant une trentaine de blessés, dont 10 graves. Les mauvaises conditions météorologiques, notamment la...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b369d1bc6d10225f103b568/standard/image.jpg?v=1"
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b369d1bc6d10225f103b568/standard/image.jpg?v=1",
+       "desc": "Un double carambolage a eu lieu jeudi 31 décembre sur l'autoroute A64 à Lahontan, dans les Pyrénées-Atlantiques, causant une trentaine de blessés, dont 10 graves. Les mauvaises conditions météorologiques, notamment la..."
       },
       {
        "title": "Accident sur l’A64 : une vingtaine de véhicules impliqués, une trentaine de blessés, l’autoroute est coupée entre Béarn et Landes",
@@ -2826,8 +2826,26 @@ const EDITION={
      ],
      "scene": "bougie",
      "fresh": 0,
-     "reach": 3,
+     "reach": 4,
      "arts": [
+      {
+       "title": "Nuit du réveillon à Toulouse : un important incendie ravage un immeuble du centre-ville, deux personnes hospitalisées",
+       "media": "Actu.fr",
+       "url": "https://actu.fr/occitanie/toulouse_31555/nuit-du-reveillon-a-toulouse-un-important-incendie-ravage-un-immeuble-du-centre-ville-deux-personnes-hospitalisees_65239557.html",
+       "at": 1798792336,
+       "site": "actu.fr",
+       "acc": 0,
+       "desc": "Un important incendie a ravagé une 200 m² de surface dans un immeuble, à Toulouse, ce jeudi 31 décembre vers 20h. Deux personnes ont été transportées au CHU de Purpan.",
+       "img": "https://static.actu.fr/uploads/2026/12/7b4f9c9cb5986df4f9c9cb598045f9v-1-1024x557.jpg"
+      },
+      {
+       "title": "Un incendie ravage deux étages d'un immeuble à Toulouse : deux personnes hospitalisées le soir du réveillon",
+       "media": "ICI",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaTROZDdzcEducGMxbG1tSklUNGpELXpWNXIyTkM0RmVfOThiMXFqd2t5LVBpeVRvMkZ3d21zUEFXWWJDaWlJcjgwcWkxY3Z5cjVSZ1VzQm9XU0pkb05iLUYzXzdhRFkxXzZmZ0VJZFZKNXBhYmV5WXBLSFRnMFNzaVZvSjBIdmtNTzJrN09HYkFvOHBfbGY2MFBCeFdYUllDZmZLNjJ3bUd0N0ZWN1pja1hhUXFsY2JQYWRHdi1ueVdWN3lsWS10dWpDRHJuLXo3QWpKMDVrcXhOZ1R2cnZKNDBTY1dXbjVacFpwZnNNaVBJOVJ5NUk0UkltMmk?oc=5",
+       "at": 1798796815,
+       "site": "ici.fr",
+       "acc": 1
+      },
       {
        "title": "Un violent incendie ravage un immeuble dans le centre-ville de Toulouse la nuit du réveillon : deux hommes de 40 et 60 ans évacués à l'hôpital",
        "media": "La Dépêche",
@@ -2843,16 +2861,6 @@ const EDITION={
        "at": 1798768385,
        "site": "horticulture-abadie-pyrenees.com",
        "acc": 0
-      },
-      {
-       "title": "Un incendie se déclare dans un immeuble au nord de Toulouse : une personne hospitalisée en urgence",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/un-incendie-se-declare-dans-un-immeuble-au-nord-de-toulouse-une-personne-hospitalisee-en-urgence_65233191.html",
-       "at": 1798631610,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Ce mercredi 30 décembre 2026 à 11h, un feu d'appartement a eu lieu au nord de Toulouse et a fait une blessée grave, évacuée par les pompiers. Voici ce qu'il s'est passé.",
-       "img": "https://static.actu.fr/uploads/2026/12/587c6c01a12a6cc7c6c01a12aa08c6v-1-1024x557.jpg"
       }
      ],
      "neuf": [
@@ -2862,7 +2870,7 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://static.actu.fr/uploads/2026/12/587c6c01a12a6cc7c6c01a12aa08c6v-1-1024x557.jpg",
+     "img": "https://static.actu.fr/uploads/2026/12/7b4f9c9cb5986df4f9c9cb598045f9v-1-1024x557.jpg",
      "credit": "Actu.fr"
     },
     {
@@ -2922,14 +2930,12 @@ const EDITION={
        "acc": 0
       },
       {
-       "title": "Météo : \"Air polaire\", neige sur les Pyrénées, pluie… Le jour de l'An sera hivernal",
-       "media": "France 3 Régions",
-       "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/meteo-air-polaire-neige-sur-les-pyrenees-pluie-le-jour-de-l-an-sera-hivernal-3472673.html",
-       "at": 1798534804,
-       "site": "france3-regions.franceinfo.fr",
-       "acc": 1,
-       "desc": "Finies les températures douces et les journées ensoleillées, le froid arrive. Et avec lui, pluie, neige en altitude et températures au-dessous de zéro.",
-       "img": "https://france3-regions.franceinfo.fr/image/i3lg2IMEASjfmNlGi0Cbq4mJgR4/930x620/filters:format(webp)/regions/2026/12/29/6b337304123e0968879283.jpg"
+       "title": "Marchés de plein vent à Toulouse : la date limite approche pour décrocher un emplacement",
+       "media": "L'Opinion Indépendante",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWWIyUVhaZ2d3MUJnV2U4dWQtSGN4NDBMVUlYaVU3Z2REWWgyRnBrTncwTmsyRGNvTEV2eGNsN1B3OVZFSHhhMi1XcUM3eVNzWl9sWGJDcDd1MDExbTZtOGdRaThQQWZEbzQzemxnRWd5b1RfYWhneGRGSVR5ZnlnRUM5NzJwdXZPamh4ZTN5Y2N1eFhsT3ZFcENUdm5IYUYxcDExRzgzRjhzeC02TnpCVjF4Y2lBdzJWZTBBS0N5cnJhbHFkTnBDUUVGLWnSAdIBQVVfeXFMUE1yY05OY1N5RDNISUZkdjJqT0RYcG84LUgyTk9UOFBJNzE4UHMzVXJaaUdXU3lHVkdtQmNJcS1iX29yX05iWG9Sck5ObEZZMUNkaW01TUlINTl0aERkY3BuX21McVBIdjE4OG84c1czMEZ6cTNZaXZXVC1yY2VVTEVxcDk5eVZLSXREUzNZdVdUSnpaOHJKSHBrS2lQbzlRTkQ0UkM2YlpTSjhFemNpM2VqNjJlcHpiam8zRTZ0VXB6aWFrc3JlM2RMQmJDQTllY1NB?oc=5",
+       "at": 1798575300,
+       "site": "lopinion.com",
+       "acc": 1
       }
      ],
      "neuf": [
@@ -3714,6 +3720,36 @@ const EDITION={
    ],
    "arts": [
     {
+     "title": "«C’est un mensonge éhonté » : l'Iran dément toute aide militaire à Cuba comme l'ont soutenu les États-Unis",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/c-est-un-mensonge-ehonte-l-iran-dement-toute-aide-militaire-a-cuba-comme-l-ont-soutenu-les-etats-unis-20270101",
+     "at": 1798795639,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "L’Iran dément l’accusation américaine selon laquelle la république islamique aurait fourni Cuba en drones et en armes.",
+     "img": "https://i.f1g.fr/media/cms/2500x1667_crop/2027/01/01/e4a4525107920fd4989886b1ed9eae8e27c1651c87f37666b6eb131fe0f9ed02.jpg"
+    },
+    {
+     "title": "En smoking pour le Nouvel An, Donald Trump balaie l’idée de frappes imminentes en Iran",
+     "media": "Le HuffPost",
+     "url": "https://www.huffingtonpost.fr/international/video/en-smoking-pour-le-nouvel-an-donald-trump-balaie-l-idee-de-frappes-imminentes-en-iran_381779.html",
+     "at": 1798793744,
+     "site": "huffingtonpost.fr",
+     "acc": 1,
+     "desc": "Le président américain organisait un réveillon payant jeudi soir dans sa résidence de Mar-a-Lago, en Floride. Non sans répondre à quelques questions de journalistes.",
+     "img": "https://focus.huffingtonpost.fr/2027/01/01/256/0/8256/4644/0/0/60/0/be81e60_upload-1-rkfgry4brxoo-afp-20270101-e3rc7wx-v1-highres-uspoliticstrump.jpg"
+    },
+    {
+     "title": "Les cours du pétrole repartent à la hausse face aux craintes de nouvelles frappes américaines sur l’Iran",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-[lestitres]",
+     "at": 1798789894,
+     "site": "franceinfo.fr",
+     "acc": 1,
+     "desc": "L'année 2027 démarre sur une nouvelle hausse des cours du brut sur le marché international.",
+     "img": "https://www.franceinfo.fr/pictures/V8o6-NQbPP4rXF1lJp7o3DFAsLU/0x31:7000x3968/432x243/filters:format(jpg)/2027/01/01/6b37594b9a3a9785765022.jpg"
+    },
+    {
      "title": "Guerre au Moyen-Orient: Trump affirme qu'il n'y a \"rien d'imminent\" concernant de nouvelles frappes contre l'Iran",
      "media": "La Libre.be",
      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOR2stZ0F1R2dGQmtVOXk2ckJvUE00RmE0TEUzNE5hem02aWg2cG9jVFlnRTdreHlJVVNWakZ6QS1iZ1h5MWdIaTczNldNVEpWVDJQYURUTVdiMHJXME11WWhXRGFxWHowRnViTlRVMHF4MnpaTW5MUUs3Y2dHMDNzRXZjeGlWaFR1bUpLUHBqWVBYNHdrR3pKR0I3ajh3c21mLWZMZ2ZjdjhwcjFkWEsxdEJKTnY2LXdHODJDODV4RjFmZGJoSHF5QllYeUNPWnlQc2pXWkpGT1dSanNYS1NjZkZza2c3VEtUUlBKU2VpaS1RVm5HQ0h0RENKejJrdm9RTXZwaFlub2swamxNYTViMWdYUTVLRGV5aUJSSEpKUk8?oc=5",
@@ -3776,16 +3812,6 @@ const EDITION={
      "desc": "Le président américain avait réuni mercredi de hauts responsables de son administration pour discuter d’une reprise des opérations militaires."
     },
     {
-     "title": "Guerre en Iran : l’émir du Qatar et Trump ont échangé sur les efforts à mener pour éviter une extension du conflit régional",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/guerre-en-iran-l-emir-du-qatar-et-trump-ont-echange-sur-les-efforts-a-mener-pour-eviter-une-extension-du-conflit-regional-20261231",
-     "at": 1798753125,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "img": "https://i.f1g.fr/media/cms/2051x1388_crop/2026/12/31/526ab3742e7d51f3bc831fce89491ea7a8ebaab1e7f012b61fbec9438d50cc1a.jpg",
-     "desc": "Les principaux responsables de la sécurité du président américain Donald Trump se sont réunis mercredi pour discuter des prochaines étapes d’un conflit qui a embrasé la région, dont une éventuelle reprise de l’action militaire."
-    },
-    {
      "title": "L’Iran met en garde contre des représailles alors que de nouvelles frappes américaines se profilent",
      "media": "FinanceFeeds",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HVVVXRW5neENnSnZ6bGpUOTMwOHJ1dHROVTBaTmNmUm5zLWthNUVQbk5sZDE5WjVoMFQxRDh5eGhRWTRBYTA3NXVLLTl1VWJYZ1Y4NmJ0cHUyM0tXMGVGRmJkd1VjVjRiYkxXa1NCTVJlVmc5QTFMaVo5YjM?oc=5",
@@ -3820,22 +3846,6 @@ const EDITION={
      "at": 1798732800,
      "site": "lepoint.fr",
      "acc": 2
-    },
-    {
-     "title": "Le pétrole bondit de plus de 5% après l'annonce par l'Iran d'attaques à la mine contre des pétroliers et face à l'hypothèse de nouvelles frappes de Trump",
-     "media": "CEO Economy",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkdlUlA3WU9EU3l6eWw4dV82dDRTcUtXWlpwOW9ONWxKaTVneWxlWVhUNi1FSUF2a1JJSDc3MjJQNWthRDI4U25TZ0Q2VkpCU2xhSVJ2NGRqODBFVnJCX3ZQVS1vX09CR1N6eDlyNG9kT1JtcmVoZkNhUXczcGRqRXRVYkVmUWVvVVV4bUhxVFlfa2M1LUVNWkQwS2VTNXM5UUhBcVJMWQ?oc=5",
-     "at": 1798732664,
-     "site": "ceoeconomy.com",
-     "acc": 0
-    },
-    {
-     "title": "Etats-unis : Donald Trump songe à frapper de nouveau l’Iran",
-     "media": "El Watan",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE1FanMzclcyWEJFX0J0enNvY3RYRUNHSHZpY3U5aEtZYTNNQjZoOWpCcFpxNDB2TFFVNHFRZy05aE1KQVBXeXg2bGR0RUNGN3NwMFdab2NYa3FyR2d5dmNiUnB2c2JkVjNfZ2kzU3Vldm9iX0VuQXMwZG93TkZMRWh3?oc=5",
-     "at": 1798729298,
-     "site": "elwatan.dz",
-     "acc": 0
     }
    ],
    "voisins": [
@@ -3912,40 +3922,40 @@ const EDITION={
      "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
      "arts": [
       {
+       "title": "Frappes américaines sur Cuba : Donald Trump réactive la loi de 1954 qui avait mis le Parti communiste hors la loi... des socialistes américains dans le viseur ?",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/frappes-americaines-sur-cuba-donald-trump-reactive-la-loi-de-1954-qui-avait-mis-le-parti-communiste-hors-la-loi-des-socialistes-americains-dans-le-13727116.php",
+       "at": 1798796548,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Quatre jours après avoir ordonné un bombardement à Cuba, Donald Trump a demandé au ministère américain de la Justice d’appliquer un texte hérité du maccarthysme. Dans le viseur de la Maison-Blanche, des personnes et...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b375aade925dde80a06d772/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Raul Castro s'exprime pour la première fois depuis les frappes américaines et assure que Cuba peut \"surmonter tous les obstacles\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-latine/raul-castro-s-exprime-pour-la-premiere-fois-depuis-les-frappes-americaines-et-assure-que-cuba-peut-surmonter-tous-les-obstacles_AD-202701010154.html",
+       "at": 1798792977,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "L'ancien président cubain Raul Castro s'est exprimé pour la première fois depuis les frappes américaines. Il assure que son pays peut \"surmonter tous les obstacles.\"",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-Z2WbPTpTMA7A8GvNh-q3s4-5RI=/0x60:768x492/800x0/images/Photo-de-l-Agence-cubaine-de-presse-ACN-de-l-ex-dirigeant-du-Parti-communiste-cubain-Raul-Castro-a-La-Havane-le-19-avril-2021-1010420.jpg"
+      },
+      {
        "title": "REPORTAGE. \"Nous vivons dans une prison\" : une semaine après les frappes américaines sur Cuba, des habitants épuisés par leurs conditions de vie",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html#xtor=RSS-3-%5Bmonde%5D",
        "at": 1798787360,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "À Cuba, le réveillon du 31 décembre a eu un goût amer après une année 2026 particulièrement difficile, marquée par les pénuries et les coupures d’électricité, conséquences du blocage pétrolier imposé par les Etats-Unis. Certains…",
-       "img": "https://www.franceinfo.fr/pictures/85WAuuec-Vx2BS9xSBMpjNaOZOE/0x213:5096x3079/432x243/filters:format(jpg)/2027/01/01/6b374b28b6a29652947870.jpg"
-      },
-      {
-       "title": "Ce que la CIA savait sur les drones cubains avant que Donald Trump n’ordonne les frappes",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/ce-que-la-cia-savait-sur-les-drones-cubains-avant-que-donald-trump-n-ordonne-les-frappes_381647.html",
-       "at": 1798784690,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Selon CNN, les renseignements américains avaient établi que les drones de La Havane ne pouvaient pas atteindre le territoire continental des États-Unis.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/28/78/0/8133/4574/0/0/60/0/10786fd_upload-1-wwqkimw3i7zt-afp-20261228-e3jb9nm-v1-highres-cubausconflictdiplomacy-1.jpg"
-      },
-      {
-       "title": "Attaque contre Cuba : « Je pense qu’ils vont partir »… Trump parie sur l’exil des Castro",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149",
-       "at": 1798781705,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312",
-       "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba"
+       "img": "https://www.franceinfo.fr/pictures/85WAuuec-Vx2BS9xSBMpjNaOZOE/0x213:5096x3079/432x243/filters:format(jpg)/2027/01/01/6b374b28b6a29652947870.jpg",
+       "desc": "À Cuba, le réveillon du 31 décembre a eu un goût amer après une année 2026 particulièrement difficile, marquée par les pénuries et les coupures d’électricité, conséquences du blocage pétrolier imposé par les Etats-Unis. Certains…"
       }
      ]
     }
    ],
-   "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNjlhMDk0NDk2NmY0YWEyMjNlNzZjY2RkNjIyMDI0YmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7538d5a469543afefc89e033255b2dd77dc26a8323b6a7101c1e6b1f2a8cf036",
-   "credit": "Ouest-France"
+   "img": "https://i.f1g.fr/media/cms/2500x1667_crop/2027/01/01/e4a4525107920fd4989886b1ed9eae8e27c1651c87f37666b6eb131fe0f9ed02.jpg",
+   "credit": "Le Figaro"
   },
   "Frappes sur Cuba": {
    "onglet": "I",
@@ -4058,6 +4068,103 @@ const EDITION={
    ],
    "arts": [
     {
+     "title": "Frappes américaines sur Cuba : Donald Trump réactive la loi de 1954 qui avait mis le Parti communiste hors la loi... des socialistes américains dans le viseur ?",
+     "media": "La Dépêche",
+     "url": "https://www.ladepeche.fr/2027/01/01/frappes-americaines-sur-cuba-donald-trump-reactive-la-loi-de-1954-qui-avait-mis-le-parti-communiste-hors-la-loi-des-socialistes-americains-dans-le-13727116.php",
+     "at": 1798796548,
+     "site": "ladepeche.fr",
+     "acc": 2,
+     "desc": "Quatre jours après avoir ordonné un bombardement à Cuba, Donald Trump a demandé au ministère américain de la Justice d’appliquer un texte hérité du maccarthysme. Dans le viseur de la Maison-Blanche, des personnes et...",
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b375aade925dde80a06d772/standard/image.jpg?v=1"
+    },
+    {
+     "title": "«C’est un mensonge éhonté » : l'Iran dément toute aide militaire à Cuba comme l'ont soutenu les États-Unis",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/c-est-un-mensonge-ehonte-l-iran-dement-toute-aide-militaire-a-cuba-comme-l-ont-soutenu-les-etats-unis-20270101",
+     "at": 1798795639,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "L’Iran dément l’accusation américaine selon laquelle la république islamique aurait fourni Cuba en drones et en armes.",
+     "img": "https://i.f1g.fr/media/cms/2500x1667_crop/2027/01/01/e4a4525107920fd4989886b1ed9eae8e27c1651c87f37666b6eb131fe0f9ed02.jpg"
+    },
+    {
+     "title": "Raúl Castro assure que Cuba vaincra « tous les obstacles »",
+     "media": "Euronews",
+     "url": "https://fr.euronews.com/2027/01/01/raul-castro-assure-que-cuba-vaincra-tous-les-obstacles",
+     "at": 1798794932,
+     "site": "fr.euronews.com",
+     "acc": 1,
+     "desc": "Castro, qui a quitté la présidence en 2018, reste influent sur l'île que sa famille a dirigée pendant près de six décennies après la révolution de 1959, dont l'anniversaire est célébré chaque jour de l'An."
+    },
+    {
+     "title": "PODCAST. Pour ou contre le vote des enfants, attaque contre Cuba et des cartes Pokémon chez le dentiste",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/replay-radio/salut-l-info/podcast-pour-ou-contre-le-vote-des-enfants-attaque-contre-cuba-et-des-cartes-pokemon-chez-le-dentiste_8344697.html#xtor=RSS-3-%5Bmonde%5D",
+     "at": 1798794001,
+     "site": "franceinfo.fr",
+     "acc": 1,
+     "desc": "Un débat entre élèves sur le droit de vote des enfants, l’armée américaine qui attaque Cuba et un dentiste qui adore les cartes Pokémon : c’est le menu du nouvel épisode de Salut l’info !, le podcast d’actualités des 7-11 ans.",
+     "img": "https://www.franceinfo.fr/pictures/PDDlArCMJghWgGNWxj9G-H75AAk/0x1:1594x898/432x243/filters:format(jpg)/2026/12/31/6b3609bb90dee777759260.jpg"
+    },
+    {
+     "title": "Pour ou contre le vote des enfants, attaque contre Cuba et des cartes Pokémon chez le dentiste",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/replay-radio/salut-l-info/podcast-pour-ou-contre-le-vote-des-enfants-attaque-contre-cuba-et-des-cartes-pokemon-chez-le-dentiste_8344697.html#xtor=RSS-3-[lestitres]",
+     "at": 1798794001,
+     "site": "franceinfo.fr",
+     "acc": 1,
+     "desc": "Un débat entre élèves sur le droit de vote des enfants, l’armée américaine qui attaque Cuba et un dentiste qui adore les cartes Pokémon : c’est le menu du nouvel épisode de Salut l’info !, le podcast d’actualités des 7-11 ans.",
+     "img": "https://www.franceinfo.fr/pictures/PDDlArCMJghWgGNWxj9G-H75AAk/0x1:1594x898/432x243/filters:format(jpg)/2026/12/31/6b3609bb90dee777759260.jpg"
+    },
+    {
+     "title": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+     "media": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
+     "at": 1798793912,
+     "site": "lemonde.fr",
+     "acc": 2,
+     "desc": "Raul Castro, qui a quitté la présidence en 2018, reste influent dans une île que sa famille a dirigée pendant près de six décennies.",
+     "img": "https://img.lemde.fr/2026/12/30/239/0/5798/2899/644/322/60/0/cd69c86_ftp-1-zss5axj4gmvi-2026-12-30t165309z-1265412028-rc2y8ea0mdmv-rtrmadp-3-cuba-crisis-people.JPG"
+    },
+    {
+     "title": "Cuba peut «surmonter tous les obstacles», affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine-20270101",
+     "at": 1798793739,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "L’ancien président cubain s’est adressé pour la première fois à la population cubaine depuis l’attaque américaine du 28 décembre 2026.",
+     "img": "https://i.f1g.fr/media/cms/3000x2126_crop/2027/01/01/fd95d5a9cf9d014861120dc62f09c859e67b5c892336bdca34c3296046f0c928.jpg"
+    },
+    {
+     "title": "Raul Castro s'exprime pour la première fois depuis les frappes américaines et assure que Cuba peut \"surmonter tous les obstacles\"",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/amerique-latine/raul-castro-s-exprime-pour-la-premiere-fois-depuis-les-frappes-americaines-et-assure-que-cuba-peut-surmonter-tous-les-obstacles_AD-202701010154.html",
+     "at": 1798792977,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "L'ancien président cubain Raul Castro s'est exprimé pour la première fois depuis les frappes américaines. Il assure que son pays peut \"surmonter tous les obstacles.\"",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-Z2WbPTpTMA7A8GvNh-q3s4-5RI=/0x60:768x492/800x0/images/Photo-de-l-Agence-cubaine-de-presse-ACN-de-l-ex-dirigeant-du-Parti-communiste-cubain-Raul-Castro-a-La-Havane-le-19-avril-2021-1010420.jpg"
+    },
+    {
+     "title": "Cuba \"surmontera tous les obstacles\" : Raul Castro sort de son silence après l'attaque américaine",
+     "media": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
+     "at": 1798792543,
+     "site": "france24.com",
+     "acc": 1,
+     "desc": "Dans un message de Nouvel An, l'ex-dirigeant cubain Raul Castro a affirmé que l'île communiste pouvait \"surmonter tous les obstacles\" alors que la pression américaine s'est accentuée après une attaque menée lundi sur le port de…",
+     "img": "https://s.france24.com/media/display/3e21016a-05be-11f2-97bd-595a5dbdf734/w:1024/p:16x9/AFP-20260501-A9KK49B-v1-HighRes-CubaPoliticsSocialLabourMayDayDemo.jpg"
+    },
+    {
+     "title": "« Je pense qu’ils vont partir » : Donald Trump affirme s’attendre à un départ de la famille Castro de Cuba",
+     "media": "Le Parisien",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOWNVcElVRU1WTHVwNldYLXZ0dG43ZXc2c2xKU25zaTZ6Rmo0ZHVYNUdPbDJ4cDRINHFmVVhvSWtyNlNqa1hHSmtRN3l3MWpyczVfdl9TS2UwdkdDYXBTNm1rdDRLN3Q0UXNiMkFod2ZtZ25DUUtncS1GVkN4Q0NhVHA3Q1hxbUo1RnhZRW82WmZSOEREa1NtNl9VSXpBdzFNTy0wRUplbFhKV09oMHRfODluTUhiMkRvd3ZOVjQwWWU0OWVEZ0Nhb2lLanJ0TVJ6TXBCTmNZRVV3ZkM5WGZucWF4VHZLR1kxblpCelUwSkdQZFNHQTFnVE1OSDE4LUJFSHdscXF3dFJabFdGM0JNUXZjZw?oc=5",
+     "at": 1798792291,
+     "site": "leparisien.fr",
+     "acc": 2
+    },
+    {
      "title": "«C'est une bonne chose qu'il nous ait attaqués.» Les Cubains réagissent aux frappes",
      "media": "Blick",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbkk3YjM2b0p1YldLMG9LV2lXb1NkUmhWQmI0VVRUYk9DeGF4ZjVlVno2c1cxN2VqUHlDMVk0bG5BYXJNUjJPVFdzeXFxcmdLUk11WWZpMzQyNE1XT2pTV3RZNWlfa3NZdE41eEhZX2NZdHRfSnFRUjVNVEtvYVhaMjNWMUFKQXktZVVLOENaUG52RlZiSXdMaWJ3?oc=5",
@@ -4066,24 +4173,14 @@ const EDITION={
      "acc": 0
     },
     {
-     "title": "REPORTAGE. \"Nous vivons dans une prison\" : une semaine après les frappes américaines sur Cuba, des habitants épuisés par leurs conditions de vie",
-     "media": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html#xtor=RSS-3-%5Bmonde%5D",
-     "at": 1798787360,
-     "site": "franceinfo.fr",
-     "acc": 1,
-     "desc": "À Cuba, le réveillon du 31 décembre a eu un goût amer après une année 2026 particulièrement difficile, marquée par les pénuries et les coupures d’électricité, conséquences du blocage pétrolier imposé par les Etats-Unis. Certains…",
-     "img": "https://www.franceinfo.fr/pictures/85WAuuec-Vx2BS9xSBMpjNaOZOE/0x213:5096x3079/432x243/filters:format(jpg)/2027/01/01/6b374b28b6a29652947870.jpg"
-    },
-    {
      "title": "Ce que la CIA savait sur les drones cubains avant que Donald Trump n’ordonne les frappes",
      "media": "Le HuffPost",
      "url": "https://www.huffingtonpost.fr/international/article/ce-que-la-cia-savait-sur-les-drones-cubains-avant-que-donald-trump-n-ordonne-les-frappes_381647.html",
      "at": 1798784690,
      "site": "huffingtonpost.fr",
      "acc": 1,
-     "desc": "Selon CNN, les renseignements américains avaient établi que les drones de La Havane ne pouvaient pas atteindre le territoire continental des États-Unis.",
-     "img": "https://focus.huffingtonpost.fr/2026/12/28/78/0/8133/4574/0/0/60/0/10786fd_upload-1-wwqkimw3i7zt-afp-20261228-e3jb9nm-v1-highres-cubausconflictdiplomacy-1.jpg"
+     "img": "https://focus.huffingtonpost.fr/2026/12/28/78/0/8133/4574/0/0/60/0/10786fd_upload-1-wwqkimw3i7zt-afp-20261228-e3jb9nm-v1-highres-cubausconflictdiplomacy-1.jpg",
+     "desc": "Selon CNN, les renseignements américains avaient établi que les drones de La Havane ne pouvaient pas atteindre le territoire continental des États-Unis."
     },
     {
      "title": "Attaque contre Cuba : « Je pense qu’ils vont partir »… Trump parie sur l’exil des Castro",
@@ -4102,94 +4199,8 @@ const EDITION={
      "at": 1798781700,
      "site": "20minutes.fr",
      "acc": 1,
-     "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba",
-     "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312"
-    },
-    {
-     "title": "Frappes américaines à Cuba: Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-frappes-americaines-a-cuba-donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba_VN-202701010059.html",
-     "at": 1798781544,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IzqTEw8mamJea_0phB8puf9nRjs=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Donald-Trump-dit-s-attendre-a-ce-que-la-famille-Castro-quitte-Cuba-2409322.jpg",
-     "desc": "Donald Trump a dit ce jeudi s'attendre à ce que la famille Castro, qui a dirigé Cuba pendant des décennies et dispose encore d'une grande influence, quitte l'île communiste, trois jours après l'attaque américaine sur La Havane."
-    },
-    {
-     "title": "Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
-     "at": 1798772541,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "img": "https://i.f1g.fr/media/cms/3000x2015_crop/2027/01/01/df2fa67bb305760cd2f0c3da1eafac5623997e5c58186fa65be6e89259f662d4.jpg",
-     "desc": "Trois jours après l’attaque américaine sur La Havane, le président des États-Unis a estimé que la famille Castro, toujours influente sur l’île communiste, allait quitter le pays. Il n’a pas exclu une nouvelle intervention…"
-    },
-    {
-     "title": "Cuba : tous les articles page 2",
-     "media": "Le Parisien",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FYzdoUmZLNUJiSk1CYk1XZl95RWhSZTNZUjQ1NnE0NjNJWnZMY0xBbVZsdndDaEEzTDIwc3FwR3lLN2VibmVKWXgzUWpoSnp5eEFiX0pJRWZaU2c?oc=5",
-     "at": 1798771960,
-     "site": "leparisien.fr",
-     "acc": 2
-    },
-    {
-     "title": "Après sa frappe à Cuba, Donald Trump exhume une loi anticommuniste de la Guerre froide",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/apres-sa-frappe-a-cuba-donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-20270101",
-     "at": 1798763294,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/ba75ec6cd52fef772a67c88e8fbb8112effe5c82d6c2e1ae4337a1cd812a07e0.jpg",
-     "desc": "Cette initiative intervient alors que la gauche du Parti démocrate a vivement condamné l’intervention militaire américaine."
-    },
-    {
-     "title": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
-     "media": "RFI",
-     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
-     "at": 1798755894,
-     "site": "rfi.fr",
-     "acc": 1,
-     "img": "https://s.rfi.fr/media/display/d9525a38-0291-11f2-84b2-dda51d11c6f2/w:1024/p:16x9/AFP-20261227-E3FP3G3-v2-HighRes-ComboUsCubaDiplomacy.jpg",
-     "desc": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une…"
-    },
-    {
-     "title": "Trump : patienter pour mieux frapper Cuba ? - 31/12",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-trump-patienter-pour-mieux-frapper-cuba-31-12_VN-202612310500.html",
-     "at": 1798752591,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CfWz7MMrNc3U0gehkot6C9snzIA=/0x0:1280x720/800x0/images/Trump-patienter-pour-mieux-frapper-Cuba-31-12-2409294.jpg",
-     "desc": "Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir."
-    },
-    {
-     "title": "\"On se sent menacé, personne ne dort plus\" : un 31 décembre aux côtés des Cubains inquiets",
-     "media": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/on-se-sent-menace-personne-ne-dort-plus-un-31-decembre-aux-cotes-des-cubains-inquiets_8351819.html#xtor=RSS-3-%5Bmonde%5D",
-     "at": 1798752386,
-     "site": "franceinfo.fr",
-     "acc": 1,
-     "img": "https://www.franceinfo.fr/pictures/g__bVh9-ozVKp-ylIAcF8cV02R0/0x94:1140x735/432x243/filters:format(jpg)/2026/12/31/6b36b26272e6e537515797.png",
-     "desc": "Une équipe de France Télévisons est arrivée à Cuba ce jeudi 31 décembre, à la veille du 68e anniversaire de la révolution. L’île est toujours sous pression américaine."
-    },
-    {
-     "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
-     "media": "France 24",
-     "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
-     "at": 1798751532,
-     "site": "france24.com",
-     "acc": 1,
-     "img": "https://s.france24.com/media/display/d4ee6d86-031f-11f2-9798-dda51d11c6f2/w:1024/p:16x9/2026-12-28T202629Z-1543403937-RC28HPAABFUE-RTRMADP-3-CUBA-CRISIS-USA-DIAZCANEL.jpg",
-     "desc": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi."
-    },
-    {
-     "title": "Cuba laisse entrevoir une possibilité de dialogue après les frappes américaines",
-     "media": "Noovo Info",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcDFXVXdpV2dLWjN4ZW9Fb1JId3ZaZVlTZEhydjdXWjNPMHhHQjRzVHdoRklJaklsb0ZoS1FMMGV5VEw0NVpUT25ZWlZaVG1ZUXFmWGJCVDFoOWpWLWVqaFVfbkxlbGl2eXZCR3lkRUxwWGw1ZDZuZFBlNG44YjFBSWNUeUJScDFxY2FTS3ZseHlWWC12VWdVUThJc3RuNV9SY1hESEN6STZJRkVGalR5OUlHdE9PQkR6OVNCVy1kdFhYMFBLOVR6SzNyTnMwa2s3?oc=5",
-     "at": 1798749840,
-     "site": "noovo.info",
-     "acc": 0
+     "img": "https://img.20mn.fr/3UU0LtjXQy-o_CFwqcdtZCk/1200x768_le-president-donald-trump-s-entretient-avec-des-journalistes-alors-qu-il-arrive-pour-la-fete-du-nouvel-an-dans-son-club-de-mar-a-lago-le-jeudi-31-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab117-27001078310663-2701010312",
+     "desc": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba"
     }
    ],
    "voisins": [
@@ -4294,8 +4305,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://www.franceinfo.fr/pictures/85WAuuec-Vx2BS9xSBMpjNaOZOE/0x213:5096x3079/432x243/filters:format(jpg)/2027/01/01/6b374b28b6a29652947870.jpg",
-   "credit": "franceinfo"
+   "img": "https://images.ladepeche.fr/api/v1/images/view/6b375aade925dde80a06d772/standard/image.jpg?v=1",
+   "credit": "La Dépêche"
   }
  },
  "audio": {

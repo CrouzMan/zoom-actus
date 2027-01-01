@@ -184,6 +184,10 @@ const SOURCES=[
 "lefigaro.fr"
 ],
 [
+"Le Figaro",
+"tvmag.lefigaro.fr"
+],
+[
 "FinanceFeeds",
 "financefeeds.com"
 ],

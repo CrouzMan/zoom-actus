@@ -1,5 +1,5 @@
 {
- "date": 1798792294,
+ "date": 1798797902,
  "flux": [
   {
    "media": "franceinfo",
@@ -12,8 +12,8 @@
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/titres.rss",
    "resultat": "ok",
-   "articles": 26,
-   "photos": 26
+   "articles": 28,
+   "photos": 28
   },
   {
    "media": "franceinfo",
@@ -26,8 +26,8 @@
    "media": "Le Monde",
    "flux": "https://www.lemonde.fr/rss/une.xml",
    "resultat": "ok",
-   "articles": 15,
-   "photos": 15
+   "articles": 16,
+   "photos": 16
   },
   {
    "media": "Le Monde",
@@ -159,7 +159,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alepoint.fr%20when%3A1d",
    "resultat": "ok",
-   "articles": 48,
+   "articles": 43,
    "photos": 0
   },
   {
@@ -214,22 +214,22 @@
   {
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=intitle%3A%22Toulouse%22%20when%3A2d",
-   "resultat": "ok",
-   "articles": 100,
-   "photos": 0
-  },
-  {
-   "media": "Google Actualités",
-   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aici.fr%20%22Toulouse%22%20when%3A2d",
    "resultat": "HTTP 429",
    "articles": 0,
    "photos": 0
   },
   {
    "media": "Google Actualités",
-   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=intitle%3A%22Haute-Garonne%22%20when%3A2d",
+   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aici.fr%20%22Toulouse%22%20when%3A2d",
    "resultat": "ok",
-   "articles": 6,
+   "articles": 86,
+   "photos": 0
+  },
+  {
+   "media": "Google Actualités",
+   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=intitle%3A%22Haute-Garonne%22%20when%3A2d",
+   "resultat": "HTTP 429",
+   "articles": 0,
    "photos": 0
   },
   {
@@ -243,8 +243,8 @@
    "media": "France 3 Régions",
    "flux": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/rss",
    "resultat": "ok",
-   "articles": 19,
-   "photos": 19
+   "articles": 17,
+   "photos": 17
   },
   {
    "media": "Le Journal Toulousain",
@@ -257,7 +257,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alopinion.com%20when%3A3d",
    "resultat": "ok",
-   "articles": 39,
+   "articles": 38,
    "photos": 0
   }
  ]
