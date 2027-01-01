@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798799819,
- "maj": 1798800394,
+ "maj": 1798802967,
  "tabs": [
   {
    "name": "International",
@@ -20,13 +20,33 @@ const EDITION={
      "reach": 39,
      "arts": [
       {
+       "title": "Pourquoi les États-Unis sont-ils obsédés par Cuba ?",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/explainer/tout-s-explique-pourquoi-les-etats-unis-sont-ils-obsedes-par-cuba_298959",
+       "at": 1798802587,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "Une longue histoire commune explique l’importance symbolique de l’île aux yeux des Américains et de leurs dirigeants, ainsi que la présence d’une communauté cubaine largement anticastriste, même si cette dernière n’est pas si…",
+       "img": "https://focus.courrierinternational.com/2026/12/28/0/0/5000/3333/644/0/60/0/8a9c058_ftp-1-zebem44tcz0d-us-cuba-29.JPG"
+      },
+      {
+       "title": "« Quelque chose de grand va se produire à Cuba » : à Miami, la diaspora cubaine entre espoir et crainte",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/quelque-chose-de-grand-va-se-produire-a-cuba-a-miami-la-diaspora-cubaine-entre-espoir-et-crainte-20270101",
+       "at": 1798801820,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Si une partie des exilés applaudit l’offensive de Donald Trump contre La Havane, survenue le 28 décembre 2026, avec l’espoir de voir un changement sur l’île, d’autres s’inquiètent des prochaines étapes et défendent une issue…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2625928-lors-d-un-rassemblement-dans-le-quartier-de-little.jpg"
+      },
+      {
        "title": "Pour la nouvelle année, Cuba espère «un changement, oui, mais pas la guerre»",
        "media": "Mediapart",
        "url": "https://www.mediapart.fr/journal/international/010127/pour-la-nouvelle-annee-cuba-espere-un-changement-oui-mais-pas-la-guerre",
        "at": 1798800040,
        "site": "mediapart.fr",
        "acc": 2,
-       "desc": "Quelques jours après les bombardements états-uniens sur La Havane, l’attente d’un avenir meilleur est sur toutes les lèvres. Fêtant modestement le Nouvel An, des habitants rencontrés dans la capitale cubaine et alentour…",
+       "desc": "Quelques jours après les bombardements états-uniens sur La Havane, l’attente d’un avenir meilleur est sur toutes les lèvres. Fêtant modestement la nouvelle année, des habitants rencontrés dans la capitale cubaine et alentour…",
        "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg"
       },
       {
@@ -57,26 +77,6 @@ const EDITION={
        "acc": 1,
        "desc": "Dans un message publié par les médias d'Etat jeudi, l'ancien dirigeant de 95 ans s'est dit \"convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles\".",
        "img": "https://www.franceinfo.fr/pictures/orBnoMrgz3QAZhySxOnrNXgPsxI/0x0:3000x1687/432x243/filters:format(jpg)/2027/01/01/6b376846efa6d323269597.jpg"
-      },
-      {
-       "title": "Frappes américaines sur Cuba : Donald Trump réactive la loi de 1954 qui avait mis le Parti communiste hors la loi... des socialistes américains dans le viseur ?",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/frappes-americaines-sur-cuba-donald-trump-reactive-la-loi-de-1954-qui-avait-mis-le-parti-communiste-hors-la-loi-des-socialistes-americains-dans-le-13727116.php",
-       "at": 1798796548,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Quatre jours après avoir ordonné un bombardement à Cuba, Donald Trump a demandé au ministère américain de la Justice d’appliquer un texte hérité du maccarthysme. Dans le viseur de la Maison-Blanche, des personnes et...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b375aade925dde80a06d772/standard/image.jpg?v=1"
-      },
-      {
-       "title": "«C’est un mensonge éhonté » : l'Iran dément toute aide militaire à Cuba comme l'ont soutenu les États-Unis",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/c-est-un-mensonge-ehonte-l-iran-dement-toute-aide-militaire-a-cuba-comme-l-ont-soutenu-les-etats-unis-20270101",
-       "at": 1798795639,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "L’Iran dément l’accusation américaine selon laquelle la république islamique aurait fourni Cuba en drones et en armes.",
-       "img": "https://i.f1g.fr/media/cms/2500x1667_crop/2027/01/01/e4a4525107920fd4989886b1ed9eae8e27c1651c87f37666b6eb131fe0f9ed02.jpg"
       }
      ],
      "carte": {
@@ -132,8 +132,8 @@ const EDITION={
        "Cuba libère l'opposant Manuel Cuesta, arrêté après les frappes américaines"
       ]
      ],
-     "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg",
-     "credit": "Mediapart"
+     "img": "https://focus.courrierinternational.com/2026/12/28/0/0/5000/3333/644/0/60/0/8a9c058_ftp-1-zebem44tcz0d-us-cuba-29.JPG",
+     "credit": "Courrier international"
     },
     {
      "label": "Guerre en Ukraine",
@@ -902,6 +902,56 @@ const EDITION={
      "reach": 50,
      "arts": [
       {
+       "title": "Crans-Montana: \"Nous sommes arrivés à 12, nous sommes ressortis à 6\", témoigne Charlotte, rescapée",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/video-crans-montana-nous-sommes-arrives-a-12-nous-sommes-ressortis-a-6-temoigne-charlotte-rescapee_VN-202701010201.html",
+       "at": 1798801761,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Un an jour pour jour après l'incendie qui s'est déclaré au sous-sol du bar Le Constellation à Crans-Montana en Suisse, dans lequel 41 personnes ont perdu la vie et 115 autres ont été blessées, familles des victimes, rescapés et…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6DIat81Zj0t2Rs0Q51_qmcXlp_g=/0x0:1280x720/800x0/images/Crans-Montana-Nous-sommes-arrives-a-12-nous-sommes-ressortis-a-6-temoigne-Charlotte-rescapee-2409443.jpg"
+      },
+      {
+       "title": "À Crans-Montana, un an après l’incendie mortel, les habitants se recueillent en pleine nuit et en lumière",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/video/a-crans-montana-un-an-apres-l-incendie-mortel-les-habitants-se-recueillent-en-pleine-nuit-et-en-lumiere_381746.html",
+       "at": 1798801246,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "La station de ski suisse a rendu un hommage lumineux et silencieux aux victimes. À 1 h 26, heure de départ de l’incendie, l’émotion était forte devant le bar Le Constellation.",
+       "img": "https://focus.huffingtonpost.fr/2027/01/01/0/0/1920/1080/0/0/60/0/390c667_upload-1-jojfhurrh9en-crans-montana.jpg"
+      },
+      {
+       "title": "Incendie de Crans-Montana : « Vous avez droit à la justice », assure le président suisse aux proches des victimes",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes?at_medium=display&at_campaign=149",
+       "at": 1798801096,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Une cérémonie officielle d’hommage aux 41 morts et 115 blessés s’est tenu à Grône, commune voisine de la station de ski suisse.",
+       "img": "https://img.20mn.fr/KrtTNzsBSXKw6ZEzNv3BOCk/1200x768_des-personnes-se-rassemblent-pour-rendre-hommage-devant-un-memorial-temporaire-devant-le-bar-le-constellation-a-crans-montana-pour-commemorer-les-victimes-d-un-incendie-meurtrier-a-crans-montana-en-suisse-le-vendredi-1er-janvier-2027-jean-christophe-bott-keystone-via-ap-keym803-27001093260093-credit-obligatoire-2701010343"
+      },
+      {
+       "title": "«Vous avez droit à la vérité, vous avez droit à la justice», assure le président suisse aux proches des victimes de Crans-Montana",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/vous-avez-droit-a-la-verite-vous-avez-droit-a-la-justice-assure-le-president-suisse-aux-proches-des-victimes-de-crans-montana-20270101",
+       "at": 1798800744,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Après une nuit chargée d’émotion à Crans-Montana, où familles et victimes de l’incendie meurtrier du bar Le Constellation se sont rassemblées sous la neige un an après le drame, un hommage officiel s’est tenu à Grône, commune…",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/0cec7a70083ed1decbb494de5f6740e63cfdf35d1bc3b6fedb5f44075dc50695.JPG"
+      },
+      {
+       "title": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
+       "at": 1798800488,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "A l'occasion du premier anniversaire du tragique incendie qui a fait 41 morts et 115 blessés en Suisse, une cérémonie officielle de commémoration se tient vendredi à Grône, à une quinzaine de kilomètres de la station endeuillée.",
+       "img": "https://www.franceinfo.fr/pictures/OKabyI4fIvIPTwdzHlkpnwEEE7I/0x0:7520x4230/432x243/filters:format(jpg)/2027/01/01/6b3775ba4c13c721719922.jpg"
+      },
+      {
        "title": "Incendie de Crans-Montana : « Vous avez droit à la justice », assure le président suisse aux proches des victimes",
        "media": "La Croix",
        "url": "https://www.la-croix.com/international/incendie-de-crans-montana-vous-avez-droit-a-la-justice-assure-le-president-suisse-aux-proches-des-victimes-20270101",
@@ -910,56 +960,6 @@ const EDITION={
        "acc": 2,
        "desc": "Un an après le drame du Constellation à Crans-Montana, le président suisse Ignazio Cassis s’est exprimé vendredi 1er janvier devant les familles des victimes, lors d’une cérémonie officielle d’hommage aux 41 morts et 115 blessés.",
        "img": "https://i.la-croix.com/x/2027/01/01/2625948-le-president-suisse-ignazio-cassis-lors-d-une-cere.jpg"
-      },
-      {
-       "title": "«Vous avez droit à la vérité, vous avez droit à la justice», assure le président suisse aux proches des victimes de Crans-Montana",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/vous-avez-droit-a-la-verite-vous-avez-droit-a-la-justice-assure-le-president-suisse-aux-proches-des-victimes-de-crans-montana-20270101",
-       "at": 1798799771,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Après une nuit chargée d’émotion à Crans-Montana, où familles et victimes de l’incendie meurtrier du bar Le Constellation se sont rassemblées sous la neige un an après le drame, un hommage officiel s’est tenu à Grône, commune…",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/3996ac0bf17586a364d16e43e8f1b652b3f8e6cd866c8b58b53161a9632d79ef.jpg"
-      },
-      {
-       "title": "Hommage aux victimes de Crans-Montana: \"Nous sommes arrivés à 12, nous sommes ressortis à six\", témoigne Charlotte, rescapée de l'incendie",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/suisse/video-hommage-aux-victimes-de-crans-montana-nous-sommes-arrives-a-12-nous-sommes-ressortis-a-six-temoigne-charlotte-rescapee-de-l-incendie_VN-202701010185.html",
-       "at": 1798798380,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Un an jour pour jour après l'incendie qui s'est déclaré au sous-sol du bar Le Constellation à Crans-Montana en Suisse, dans lequel 41 personnes ont perdu la vie et 115 autres ont été blessées, familles des victimes, rescapés et…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/tMr06vYDkbBq-zndcKdHRaYFCdk=/0x0:1280x720/800x0/images/Hommage-aux-victimes-de-Crans-Montana-Nous-sommes-arrives-a-12-nous-sommes-ressortis-a-six-temoigne-Charlotte-rescapee-de-l-incendie-2409433.jpg"
-      },
-      {
-       "title": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
-       "at": 1798796935,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "A l'occasion du premier anniversaire du tragique incendie qui a fait 41 morts et 115 blessés en Suisse, une cérémonie officielle de commémoration se tient vendredi à Grône, à une quinzaine de kilomètres de la station endeuillée.",
-       "img": "https://www.franceinfo.fr/pictures/OKabyI4fIvIPTwdzHlkpnwEEE7I/0x0:7520x4230/432x243/filters:format(jpg)/2027/01/01/6b3775ba4c13c721719922.jpg"
-      },
-      {
-       "title": "À Crans-Montana, un an après l’incendie mortel, les habitants se recueillent en pleine nuit et en lumière",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/video/a-crans-montana-un-an-apres-l-incendie-mortel-les-habitants-se-recueillent-en-pleine-nuit-et-en-lumiere_381746.html",
-       "at": 1798795489,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "La station de ski suisse a rendu un hommage lumineux et silencieux aux victimes. À 1 h 26, heure de départ de l’incendie, l’émotion était forte devant le bar Le Constellation.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/01/0/0/1920/1080/0/0/60/0/390c667_upload-1-jojfhurrh9en-crans-montana.jpg"
-      },
-      {
-       "title": "\"Tous unis par le même drame\" : un an après l'incendie, Crans-Montana entre larmes et recueillement",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/europe/20270101-tous-unis-par-le-m%C3%AAme-drame-un-an-apr%C3%A8s-l-incendie-crans-montana-entre-larmes-et-recueillement",
-       "at": 1798787193,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Un an après le tragique incendie du bar Le Constellation à Crans-Montana, une cérémonie officielle rend hommage aux victimes vendredi. La veille, familles endeuillées, proches des victimes et habitants de la station de ski suisse…",
-       "img": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg"
       }
      ],
      "carte": {
@@ -1006,8 +1006,8 @@ const EDITION={
        "Un an après l'incendie, Crans-Montana se recueille cette nuit pour ses 41 morts"
       ]
      ],
-     "img": "https://i.la-croix.com/x/2027/01/01/2625948-le-president-suisse-ignazio-cassis-lors-d-une-cere.jpg",
-     "credit": "La Croix"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6DIat81Zj0t2Rs0Q51_qmcXlp_g=/0x0:1280x720/800x0/images/Crans-Montana-Nous-sommes-arrives-a-12-nous-sommes-ressortis-a-6-temoigne-Charlotte-rescapee-2409443.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Soudan",
@@ -1023,6 +1023,15 @@ const EDITION={
      "reach": 17,
      "arts": [
       {
+       "title": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
+       "at": 1798802335,
+       "site": "france24.com",
+       "acc": 1,
+       "img": "https://s.france24.com/media/display/e94be21e-02dd-11f2-a509-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZE364-v1-MidRes-SudanEthiopiaConflict.jpg"
+      },
+      {
        "title": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher",
@@ -1031,16 +1040,6 @@ const EDITION={
        "acc": 1,
        "desc": "Une enquête du quotidien américain The Wall Street Journal, publiée mercredi 30 décembre 2026, révèle la présence d'une mission secrète des forces spéciales ukrainiennes au Darfour, dans l'ouest du Soudan. Ces soldats, issus de…",
        "img": "https://s.rfi.fr/media/display/95be4f7a-3749-11f1-8beb-005056a97e36/w:1024/p:16x9/000-824J3ZR-1.jpg"
-      },
-      {
-       "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
-       "at": 1798742879,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "🇸🇩 Les tensions montent entre le Soudan et l’Éthiopie. Khartoum accuse Addis-Abeba de faciliter les incursions des paramilitaires des Forces de soutien rapide sur son territoire. Une escalade qui fait craindre une extension…",
-       "img": "https://s.france24.com/media/display/e2829a42-0542-11f2-98f1-595a5dbdf734/w:1024/p:16x9/Couv-SOUDAN-ETHIOPIE.jpg"
       },
       {
        "title": "Un caméraman d’Al-Jazeera tué par un drone au Soudan, en pleine escalade guerrière avec l’Ethiopie",
@@ -1122,8 +1121,8 @@ const EDITION={
        "La Ligue arabe condamne à l'unanimité l'« agression » éthiopienne au Soudan"
       ]
      ],
-     "img": "https://s.rfi.fr/media/display/95be4f7a-3749-11f1-8beb-005056a97e36/w:1024/p:16x9/000-824J3ZR-1.jpg",
-     "credit": "RFI"
+     "img": "https://s.france24.com/media/display/e94be21e-02dd-11f2-a509-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZE364-v1-MidRes-SudanEthiopiaConflict.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Casques bleus au Liban",
@@ -1403,14 +1402,24 @@ const EDITION={
      "reach": 11,
      "arts": [
       {
-       "title": "Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
+       "title": "Tornade et coulées de boue : une tempête alimentée par El Niño balaie la Californie",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/video/video-tornade-et-coulees-de-boue-une-tempete-alimentee-par-el-nino-balaie-la-californie_299181",
+       "at": 1798801498,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "L’équivalent de plus d’un mois de précipitations est tombé dans certaines régions de Californie jeudi 31 décembre, alors qu’une nouvelle dégradation était attendue dans la nuit. Des festivités, dont la célèbre Parade des roses…",
+       "img": "https://focus.courrierinternational.com/2027/01/01/0/0/2716/1446/644/0/60/0/3e0b281_upload-1-jxosvkctvsep-capture-d-e-cran-2027-01-01-a-12-03-44.png"
+      },
+      {
+       "title": "Pluies, inondations et glissements de terrain : chaos en Californie",
        "media": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-pluies-inondations-et-glissements-de-terrain-la-m%C3%A9t%C3%A9o-s%C3%A8me-le-chaos-en-californie",
-       "at": 1798793779,
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
+       "at": 1798801465,
        "site": "france24.com",
        "acc": 1,
        "desc": "Des tempêtes alimentées par El Niño ont déjà déversé jeudi plus d'un mois de précipitations dans certaines régions de Californie, avant une nouvelle dégradation attendue dans la nuit du Nouvel An.",
-       "img": "https://s.france24.com/media/display/35bf1a54-05c1-11f2-b7d5-59ec80bf33d0/w:1024/p:16x9/e0a61ffbef54c9433e5a5577be58882b30780479.jpg"
+       "img": "https://s.france24.com/media/display/e155ebac-05cd-11f2-9f1c-595a5dbdf734/w:1024/p:16x9/FR-20270101-101106-101218-CS.jpg"
       },
       {
        "title": "Pluies, neige, tempêtes... En Californie, les intempéries perturbent le Nouvel An",
@@ -1448,14 +1457,6 @@ const EDITION={
        "at": 1798704334,
        "site": "ouest-france.fr",
        "acc": 2
-      },
-      {
-       "title": "Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
-       "media": "Orange Actualités",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQVlDcWQ0U2FFSjRWMnJhV3g4c21GS1N2QWNPeDNQSVJHc1E5QlRyZGtBZTlGMjZNbms1T2Z6SWdxS3AyVjVsZllqNW1mdDl2R3Y5eVhCY1VOLUtfUk1GRGZOVkRnRjVvUWhQaklXSzRIRW9BR3pUbkJyMEtLMWRmVDJGOEM0RlZhZmw4RVZ3elhEMUUwLUFMeDR0cHA1MkZDVTVpdHI5MVVVb0FPazZ1Qml0VkFUX3lRQlZXLTlsS0pOZkkwY0JSUHRnZERxRTVIdE9TclJMR2dsRk1zd3o4?oc=5",
-       "at": 1798793595,
-       "site": "",
-       "acc": 1
       }
      ],
      "carte": {
@@ -1498,8 +1499,8 @@ const EDITION={
        "La Californie sous les inondations, le Nouvel An menacé"
       ]
      ],
-     "img": "https://s.france24.com/media/display/35bf1a54-05c1-11f2-b7d5-59ec80bf33d0/w:1024/p:16x9/e0a61ffbef54c9433e5a5577be58882b30780479.jpg",
-     "credit": "France 24"
+     "img": "https://focus.courrierinternational.com/2027/01/01/0/0/2716/1446/644/0/60/0/3e0b281_upload-1-jxosvkctvsep-capture-d-e-cran-2027-01-01-a-12-03-44.png",
+     "credit": "Courrier international"
     },
     {
      "label": "Fillette tuée en Hongrie",
@@ -1607,63 +1608,63 @@ const EDITION={
      "reach": 62,
      "arts": [
       {
-       "title": "La tempête Éric a commencé à balayer la France, la Gironde et les Landes en vigilance rouge",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/la-tempete-eric-a-commence-a-balayer-la-france-64-departements-en-vigilance-orange_381714.html",
-       "at": 1798800301,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Au programme ce vendredi, des vents violents pouvant aller jusqu’à 130 km/h, des fortes précipitations et des chutes de neige.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/01/625/0/6000/3375/0/0/60/0/49ef316_upload-1-ts7v5inphtxo-afp-20261231-e3q727l-v8-highres-correctionfranceweather.jpg"
+       "title": "EN DIRECT - Tempête Eric : des rafales à plus de 130 km/h à Belle-Île, les Landes et la Gironde basculent en vigilance rouge pluie-inondation",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
+       "at": 1798802822,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Cette tempête, qui devrait concerner plus de 60 départements placés en «vigilance orange», verra des rafales de vent jusqu’à 130 km/h s’abattre à partir de vendredi matin, avec des cumuls de pluie jusqu’à 150 millimètres par…",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/b01e4ba154fb7752a67a18f2e79e1f067fa64ccfa93ab762d02411827d38a062.jpg"
       },
       {
-       "title": "EN DIRECT – Tempête Eric : la Gironde et les Landes placées en vigilance rouge pluie-inondations à partir de 18 heures",
+       "title": "Tempête Éric: la commune de Saint-Malo exposée à de fortes rafales de vent",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/meteo/video-tempete-eric-la-commune-de-saint-malo-exposee-a-de-fortes-rafales-de-vent_VN-202701010208.html",
+       "at": 1798802780,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "La tempête Éric a commencé à balayer la France vendredi matin accompagnée de vents violents avec des rafales atteignant jusqu'à 130 km/h sur les côtes Ouest, de fortes précipitations et de neige, 68 départements étant placés en…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bF3uqRedyBHir058BD3gmOkbBNs=/0x0:1280x720/800x0/images/Tempete-Eric-la-commune-de-Saint-Malo-exposee-a-de-fortes-rafales-de-vent-2409447.jpg"
+      },
+      {
+       "title": "EN DIRECT – Tempête Eric : 52 000 foyers privés d’électricité en France, signale Enedis",
        "media": "Libération",
        "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
-       "at": 1798800148,
+       "at": 1798802526,
        "site": "liberation.fr",
        "acc": 2,
        "desc": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements."
       },
       {
-       "title": "EN DIRECT - Tempête Eric : des rafales à plus de 130 km/h enregistrées, les Landes et la Gironde basculent en vigilance rouge pluie-inondation",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
-       "at": 1798799904,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Cette tempête, qui devrait concerner plus de 60 départements placés en «vigilance orange», verra des rafales de vent jusqu’à 130 km/h s’abattre à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 mm par endroits.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/62ef20aa79f4666ad9bad63bfc9df0d79e97901b4d226b2031a4d32195b98a34.jpg"
+       "title": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
+       "at": 1798802445,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "La Gironde et les Landes seront en vigilance rouge vendredi soir et 66 départements sont d’ores et déjà concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\"…",
+       "img": "https://www.franceinfo.fr/pictures/_n-XnIThwqe6gf7QI1EOpiOild0/0x342:5240x3290/432x243/filters:format(jpg)/2027/01/01/6b3748aa1b473846976815.jpg"
       },
       {
-       "title": "Tempête Éric : des vents violents balaient la France ; 68 départements en vigilance orange",
+       "title": "Tornade et coulées de boue : une tempête alimentée par El Niño balaie la Californie",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/video/video-tornade-et-coulees-de-boue-une-tempete-alimentee-par-el-nino-balaie-la-californie_299181",
+       "at": 1798801498,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "desc": "L’équivalent de plus d’un mois de précipitations est tombé dans certaines régions de Californie jeudi 31 décembre, alors qu’une nouvelle dégradation était attendue dans la nuit. Des festivités, dont la célèbre Parade des roses…",
+       "img": "https://focus.courrierinternational.com/2027/01/01/0/0/2716/1446/644/0/60/0/3e0b281_upload-1-jxosvkctvsep-capture-d-e-cran-2027-01-01-a-12-03-44.png"
+      },
+      {
+       "title": "Tempête Éric : la Gironde et les Landes passent en vigilance rouge pluie-inondation",
        "media": "La Croix",
        "url": "https://www.la-croix.com/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-l-an-20261231",
-       "at": 1798799419,
+       "at": 1798801182,
        "site": "la-croix.com",
        "acc": 2,
-       "desc": "La tempête Éric balaie la France ce vendredi 1er janvier avec des rafales atteignant 130 km/h sur les côtes bretonnes et normandes, perturbant les transports. Météo France a placé 68 départements en vigilance orange.",
+       "desc": "La tempête Éric balaie la France ce vendredi 1er janvier avec des rafales, perturbant les transports. Météo France a placé 68 départements en vigilance orange. Les départements du sud-ouest de la Gironde et des Landes ont été…",
        "img": "https://i.la-croix.com/x/2026/12/31/2625576-des-passants-devant-une-mer-agitee-a-l-arrivee-de-.jpg"
-      },
-      {
-       "title": "Routes fermées, déneigement en cours… Quelles conditions de circulation en Occitanie ce 1er janvier 2027 ?",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/societe/routes-fermees-deneigement-en-cours-quelles-conditions-de-circulation-en-occitanie-ce-1er-janvier-2027_65239626.html",
-       "at": 1798798033,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Ce vendredi 1er janvier 2027, entre les chutes de neige et le fort vent, les conditions de circulation peuvent être difficiles sur certains axes de la région Occitanie.",
-       "img": "https://static.actu.fr/uploads/2027/01/pxl-20261222-125857315mp-1-censored-1024x557.jpg"
-      },
-      {
-       "title": "DIRECT. Tempête Éric : des rafales à plus de 130 km/h enregistrées, 63 départements en vigilance orange...",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/direct-tempete-eric-des-rafales-a-plus-de-130-kmh-enregistrees-63-departements-en-vigilance-orange-13727147.php",
-       "at": 1798797973,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Retrouvez en direct les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDépêche.fr.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b377141984accdeca021298/standard/image.png?v=1"
       }
      ],
      "neuf": [
@@ -1706,8 +1707,8 @@ const EDITION={
        "Tempête Éric : 63 départements en vigilance orange vendredi, des trains à l'arrêt"
       ]
      ],
-     "img": "https://focus.huffingtonpost.fr/2027/01/01/625/0/6000/3375/0/0/60/0/49ef316_upload-1-ts7v5inphtxo-afp-20261231-e3q727l-v8-highres-correctionfranceweather.jpg",
-     "credit": "Le HuffPost"
+     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/b01e4ba154fb7752a67a18f2e79e1f067fa64ccfa93ab762d02411827d38a062.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Feu de joie dans l'Oise",
@@ -1722,6 +1723,16 @@ const EDITION={
      "fresh": 0,
      "reach": 31,
      "arts": [
+      {
+       "title": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
+       "at": 1798802056,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "L’origine de l’explosion demeure à ce stade inconnue, selon la préfecture de l’Oise. Une enquête a été ouverte par le parquet de Senlis et «aucune piste n’est écartée».",
+       "img": "https://i.f1g.fr/media/cms/1936x1494_crop/2027/01/01/80cee4780007b2c03b405bc8de34ef62caf5f4c2a3e496070449ec5b4a85594a.jpg"
+      },
       {
        "title": "Blessés, immeubles endommagés… Ce que l’on sait après l’explosion d’un feu de joie pour le Nouvel an dans l’Oise",
        "media": "Ouest-France",
@@ -1770,15 +1781,6 @@ const EDITION={
        "acc": 1,
        "desc": "Plus d’une vingtaine de personnes ont été blessées, dont six grièvement. D’importants moyens de secours ont été déployés.",
        "img": "https://focus.huffingtonpost.fr/2027/01/01/209/0/6000/3375/0/0/60/0/8e9cfe6_upload-1-7dkymnml6bgg-afp-20260811-hl-jmdelage-3253394-v1-highres-fireandrescueservicesandemergencynu.jpg"
-      },
-      {
-       "title": "Oise : un feu de nouvel an explose, six blessés graves, des immeubles endommagés",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/societe/ville/oise-un-feu-de-nouvel-an-explose-six-blesses-graves-des-immeubles-endommages-20270101_2QYL5OVVIJF4NJPTULHLBYOCWY/",
-       "at": 1798789104,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Sans reconnaissance officielle, le «feu de joie» est une tradition depuis une quarantaine d’années dans la commune de Montataire, près de Creil. L’explosion survenue dans la nuit du 31 décembre au 1er janvier a eu lieu au milieu…"
       }
      ],
      "carte": {
@@ -1804,8 +1806,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNTQ4Mjg2MzQyYmE4ZjE3M2I5NDM5Y2ZmOWJhNGIxYzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0516b602e95472889db226f4a79944439af4a6d3e39f76970b4c27a11e6ae77a",
-     "credit": "Ouest-France"
+     "img": "https://i.f1g.fr/media/cms/1936x1494_crop/2027/01/01/80cee4780007b2c03b405bc8de34ef62caf5f4c2a3e496070449ec5b4a85594a.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Piratage de l'Assemblée",
@@ -1820,6 +1822,16 @@ const EDITION={
      "fresh": 0,
      "reach": 47,
      "arts": [
+      {
+       "title": "Cyberattaques en série en France : que deviennent nos données volées ?",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cyberattaques-en-s%C3%A9rie-en-france-que-deviennent-nos-donn%C3%A9es-vol%C3%A9es",
+       "at": 1798800401,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Face à l'ampleur de la vague de cyberattaques subies par les services publics, les autorités ont suspendu par précaution plusieurs services en ligne, comme celui des impôts, le gouvernement prévoyant la tenue d'une réunion de…",
+       "img": "https://s.france24.com/media/display/43dad880-05d0-11f2-8d8e-b345180e84f4/w:1024/p:16x9/capture-25ac1c51.jpg"
+      },
       {
        "title": "Cyberattaques: Sébastien Lecornu présidera une cellule interministérielle de crise lundi matin",
        "media": "BFM",
@@ -1868,16 +1880,6 @@ const EDITION={
        "site": "fr.euronews.com",
        "acc": 1,
        "desc": "De la robotique à la cybersécurité et à la régulation, voici ce que l'on peut attendre de l'IA en 2027."
-      },
-      {
-       "title": "Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez?at_medium=display&at_campaign=149",
-       "at": 1798764628,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Le hacker « 0xRuby » a revendiqué jeudi soir une cyberattaque contre le site de la ville de Bourges, où il s’est directement adressé au ministre de l’Intérieur Laurent Nuñez",
-       "img": "https://img.20mn.fr/FhXse0TQS1ywIZrvB2qtfyk/1200x768_le-ministre-de-l-interieur-laurent-nunez-et-sa-ministre-deleguee-marie-pierre-vedrenne-tiennent-une-conference-de-presse-en-fin-de-journee-a-l-issue-de-la-reunion-annuelle-des-ministres-de-l-interieur-du-g7-organisee-dans-le-cadre-de-la-presidence-francaise-cette-rencontre-rassemble-les-etats-unis-le-royaume-uni-le-canada-l-allemagne-l-italie-le-japon-et-la-france-avec-l-association-de-l-union-europeenne-afin-de-renforcer-la-coordination-face-a-la-criminalite-organisee-au-terrorisme-a-la-cybercriminalite-et-a-l-exploitation-sexuelle-des-mineurs-en-ligne-a-l-hotel-de-beauvau-paris-8e-a-paris-en-france-le-18-decembre-2026-interior-minister-laurent-nunez-and-his-minister-delegate-marie-pierre-vedrenne-hold-an-end-of-day-press-conference-following-the-annual-g7-interior-ministers-meeting-organized-under-the-french-presidency-the-gathering-brings-together-the-united-states-the-united-kingdom-canada-germany-italy-japan-and-france-alongside-the-european-union-to-strengthen-coordination-against-organized-crime-terrorism-cybercrime-and-the-online-sexual-exploitation-of-children-at-hotel-de-beauvau-paris-8th-district-paris-france-on-december-18-2026-nicolasmessyasz-2026-12-18b-105a-credit-nicolas-messyasz-sipa-2612182140"
       }
      ],
      "neuf": [
@@ -1916,8 +1918,8 @@ const EDITION={
        "Cyberattaques : un même pirate serait à l'origine de quatre attaques contre l'État"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/NTTKkp_mwJ_hxqObOLNZ82hiU_U=/0x4:2048x1156/800x0/images/Sebastien-Lecornu-le-10-septembre-2026-a-l-Elysee-2351827.jpg",
-     "credit": "BFM"
+     "img": "https://s.france24.com/media/display/43dad880-05d0-11f2-8d8e-b345180e84f4/w:1024/p:16x9/capture-25ac1c51.jpg",
+     "credit": "France 24"
     },
     {
      "label": "1er janvier 2027",
@@ -2142,6 +2144,16 @@ const EDITION={
      "reach": 11,
      "arts": [
       {
+       "title": "« Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu?at_medium=display&at_campaign=149",
+       "at": 1798802358,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "En visite éclair en Guyane pour le réveillon, le Premier ministre Sébastien Lecornu a défendu le bilan d’Emmanuel Macron, à quatre mois de la présidentielle",
+       "img": "https://img.20mn.fr/sFDs5HmJSfylqX9zUR50dCk/1200x768_le-premier-ministre-francais-sebastien-lecornu-prend-la-parole-lors-d-une-reunion-avec-des-membres-du-9e-regiment-d-infanterie-de-marine-au-camp-lunier-a-maripasoula-en-guyane-francaise-le-jeudi-31-decembre-2026-ronan-lietar-piscine-via-ap-nms812-27001110552820-photo-de-piscine-2701010434"
+      },
+      {
        "title": "DIRECT. Présidentielle 2027 : \"Il est possible que le pire quinquennat de la Ve République soit le prochain\", avertit Sébastien Lecornu",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/direct-presidentielle-2027-presidentielle-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-avertit-sebastien-lecornu-13727098.php",
@@ -2176,16 +2188,6 @@ const EDITION={
        "at": 1798784457,
        "site": "rtl.fr",
        "acc": 1
-      },
-      {
-       "title": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen?at_medium=display&at_campaign=149",
-       "at": 1798731103,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Le Rassemblement national a lancé un appel aux banques françaises pour financer la campagne de Marine Le Pen, à moins de quatre mois de l’élection présidentielle, selon « Le Monde »",
-       "img": "https://img.20mn.fr/7yC2Clc2QGaug4mgPsOylik/1200x768_la-politicienne-d-extreme-droite-francaise-marine-le-pen-assiste-a-un-banquet-de-noel-a-colmar-dans-l-est-de-la-france-le-18-decembre-2026-utz-antonin-utz0131-credit-antonin-utz-sipa-2612182320"
       },
       {
        "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
@@ -2238,8 +2240,8 @@ const EDITION={
        "Présidentielle : Marine Le Pen cherche toujours une banque pour sa campagne"
       ]
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3749cbf3888e26e2088880/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://img.20mn.fr/sFDs5HmJSfylqX9zUR50dCk/1200x768_le-premier-ministre-francais-sebastien-lecornu-prend-la-parole-lors-d-une-reunion-avec-des-membres-du-9e-regiment-d-infanterie-de-marine-au-camp-lunier-a-maripasoula-en-guyane-francaise-le-jeudi-31-decembre-2026-ronan-lietar-piscine-via-ap-nms812-27001110552820-photo-de-piscine-2701010434",
+     "credit": "20 Minutes"
     },
     {
      "label": "Interpellation à Nice",
@@ -3148,14 +3150,14 @@ const EDITION={
      "reach": 3,
      "arts": [
       {
-       "title": "Immeuble en feu en centre-ville : un mort dans un incendie à Mazamet",
+       "title": "Que s'est-il passé à Mazamet ce 1er janvier ? Une femme de 47 ans meurt dans l'incendie d'un immeuble, plusieurs personnes évacuées",
        "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/immeuble-en-feu-en-centre-ville-un-mort-dans-un-incendie-a-mazamet-13727135.php",
-       "at": 1798792762,
+       "url": "https://www.ladepeche.fr/2027/01/01/que-sest-il-passe-a-mazamet-ce-premier-janvier-une-femme-de-47-ans-meurt-dans-lincendie-dun-immeuble-plusieurs-personnes-evacuees-13727208.php",
+       "at": 1798802774,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Un incendie s'est déclaré ce vendredi 1er janvier 2027 à sept heures dans un immeuble de trois étages situé place Olombel à Mazamet. Le sinistre a coûté la vie à une personne. Les secours sont toujours sur place et...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37662308281ba739042c9c/standard/image.jpg?v=1"
+       "desc": "L'année 2027 commence d'une manière dramatique à Mazamet. Au petit jour, ce vendredi, un incendie s'est déclaré dans un appartement du centre-ville. L'occupante, une femme de 47 ans, a perdu la vie. Les circonstances...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b378773595bf0750f08ea03/standard/image.jpg?v=1"
       },
       {
        "title": "Une femme de 47 ans meurt dans un incendie à Mazamet",
@@ -3193,7 +3195,7 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b37662308281ba739042c9c/standard/image.jpg?v=1",
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b378773595bf0750f08ea03/standard/image.jpg?v=1",
      "credit": "La Dépêche"
     },
     {
@@ -4225,14 +4227,34 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Pourquoi les États-Unis sont-ils obsédés par Cuba ?",
+     "media": "Courrier international",
+     "url": "https://www.courrierinternational.com/explainer/tout-s-explique-pourquoi-les-etats-unis-sont-ils-obsedes-par-cuba_298959",
+     "at": 1798802587,
+     "site": "courrierinternational.com",
+     "acc": 2,
+     "desc": "Une longue histoire commune explique l’importance symbolique de l’île aux yeux des Américains et de leurs dirigeants, ainsi que la présence d’une communauté cubaine largement anticastriste, même si cette dernière n’est pas si…",
+     "img": "https://focus.courrierinternational.com/2026/12/28/0/0/5000/3333/644/0/60/0/8a9c058_ftp-1-zebem44tcz0d-us-cuba-29.JPG"
+    },
+    {
+     "title": "« Quelque chose de grand va se produire à Cuba » : à Miami, la diaspora cubaine entre espoir et crainte",
+     "media": "La Croix",
+     "url": "https://www.la-croix.com/international/quelque-chose-de-grand-va-se-produire-a-cuba-a-miami-la-diaspora-cubaine-entre-espoir-et-crainte-20270101",
+     "at": 1798801820,
+     "site": "la-croix.com",
+     "acc": 2,
+     "desc": "Si une partie des exilés applaudit l’offensive de Donald Trump contre La Havane, survenue le 28 décembre 2026, avec l’espoir de voir un changement sur l’île, d’autres s’inquiètent des prochaines étapes et défendent une issue…",
+     "img": "https://i.la-croix.com/x/2027/01/01/2625928-lors-d-un-rassemblement-dans-le-quartier-de-little.jpg"
+    },
+    {
      "title": "Pour la nouvelle année, Cuba espère «un changement, oui, mais pas la guerre»",
      "media": "Mediapart",
      "url": "https://www.mediapart.fr/journal/international/010127/pour-la-nouvelle-annee-cuba-espere-un-changement-oui-mais-pas-la-guerre",
      "at": 1798800040,
      "site": "mediapart.fr",
      "acc": 2,
-     "desc": "Quelques jours après les bombardements états-uniens sur La Havane, l’attente d’un avenir meilleur est sur toutes les lèvres. Fêtant modestement le Nouvel An, des habitants rencontrés dans la capitale cubaine et alentour…",
-     "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg"
+     "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg",
+     "desc": "Quelques jours après les bombardements états-uniens sur La Havane, l’attente d’un avenir meilleur est sur toutes les lèvres. Fêtant modestement la nouvelle année, des habitants rencontrés dans la capitale cubaine et alentour…"
     },
     {
      "title": "Cuba peut «surmonter tous les obstacles», affirme Raúl Castro dans son premier message depuis la frappe américaine",
@@ -4337,26 +4359,6 @@ const EDITION={
      "acc": 2,
      "img": "https://i.f1g.fr/media/cms/3000x2126_crop/2027/01/01/fd95d5a9cf9d014861120dc62f09c859e67b5c892336bdca34c3296046f0c928.jpg",
      "desc": "L’ancien président cubain s’est adressé pour la première fois à la population cubaine depuis l’attaque américaine du 28 décembre 2026."
-    },
-    {
-     "title": "Raul Castro s'exprime pour la première fois depuis les frappes américaines et assure que Cuba peut \"surmonter tous les obstacles\"",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/international/amerique-latine/raul-castro-s-exprime-pour-la-premiere-fois-depuis-les-frappes-americaines-et-assure-que-cuba-peut-surmonter-tous-les-obstacles_AD-202701010154.html",
-     "at": 1798792977,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-Z2WbPTpTMA7A8GvNh-q3s4-5RI=/0x60:768x492/800x0/images/Photo-de-l-Agence-cubaine-de-presse-ACN-de-l-ex-dirigeant-du-Parti-communiste-cubain-Raul-Castro-a-La-Havane-le-19-avril-2021-1010420.jpg",
-     "desc": "L'ancien président cubain Raul Castro s'est exprimé pour la première fois depuis les frappes américaines. Il assure que son pays peut \"surmonter tous les obstacles.\""
-    },
-    {
-     "title": "Cuba \"surmontera tous les obstacles\" : Raul Castro sort de son silence après l'attaque américaine",
-     "media": "France 24",
-     "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
-     "at": 1798792543,
-     "site": "france24.com",
-     "acc": 1,
-     "img": "https://s.france24.com/media/display/3e21016a-05be-11f2-97bd-595a5dbdf734/w:1024/p:16x9/AFP-20260501-A9KK49B-v1-HighRes-CubaPoliticsSocialLabourMayDayDemo.jpg",
-     "desc": "Dans un message de Nouvel An, l'ex-dirigeant cubain Raul Castro a affirmé que l'île communiste pouvait \"surmonter tous les obstacles\" alors que la pression américaine s'est accentuée après une attaque menée lundi sur le port de…"
     }
    ],
    "voisins": [
@@ -4398,6 +4400,16 @@ const EDITION={
      "texte": "Une partie de la diaspora salue les frappes, mais les nouvelles générations privilégient une solution négociée, selon Le Monde.",
      "arts": [
       {
+       "title": "« Quelque chose de grand va se produire à Cuba » : à Miami, la diaspora cubaine entre espoir et crainte",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/international/quelque-chose-de-grand-va-se-produire-a-cuba-a-miami-la-diaspora-cubaine-entre-espoir-et-crainte-20270101",
+       "at": 1798801820,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Si une partie des exilés applaudit l’offensive de Donald Trump contre La Havane, survenue le 28 décembre 2026, avec l’espoir de voir un changement sur l’île, d’autres s’inquiètent des prochaines étapes et défendent une issue…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2625928-lors-d-un-rassemblement-dans-le-quartier-de-little.jpg"
+      },
+      {
        "title": "\"J'espère que les choses vont changer\": le Nouvel an célébré à Miami en dépit des inquiétudes sur les prochaines actions de Donald Trump",
        "media": "BFM",
        "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-j-espere-que-les-choses-vont-changer-le-nouvel-an-celebre-a-miami-en-depit-des-inquietudes-sur-les-prochaines-actions-de-donald-trump_VN-202701010079.html",
@@ -4416,16 +4428,6 @@ const EDITION={
        "acc": 1,
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3_WumC-YosGvx4QR5QXGOiGahFc=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-un-reveillon-dans-le-flou-a-Miami-2409290.jpg",
        "desc": "Selon trois sources proches du dossier citées par CNN, une évaluation de la CIA a révélé que les drones artisanaux cubains ne pouvaient pas atteindre le territoire continental américain. Des renseignements qui remettent en…"
-      },
-      {
-       "title": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/31/chez-les-cubains-de-miami-l-espoir-tenace-d-une-chute-du-castrisme-j-ai-vote-pour-trump-parce-qu-il-combat-les-communistes_6826989_3210.html",
-       "at": 1798725606,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "img": "https://img.lemde.fr/2026/12/31/690/0/2400/1200/644/322/60/0/097c148_upload-1-jsa50q5yisfp-12302026-lemonde-0025.jpg",
-       "desc": "Une partie de la diaspora cubaine a salué les frappes américaines sur le port de La Havane du 28 décembre, fidèle à son anticommunisme né du rejet de la révolution castriste. Mais derrière l’euphorie de ces exilés qui ne rêvent…"
       }
      ]
     },
@@ -4461,8 +4463,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg",
-   "credit": "Mediapart"
+   "img": "https://focus.courrierinternational.com/2026/12/28/0/0/5000/3333/644/0/60/0/8a9c058_ftp-1-zebem44tcz0d-us-cuba-29.JPG",
+   "credit": "Courrier international"
   }
  },
  "audio": {
