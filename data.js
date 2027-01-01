@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798821497,
- "maj": 1798821535,
+ "maj": 1798821991,
  "tabs": [
   {
    "name": "International",
@@ -20,6 +20,16 @@ const EDITION={
      "reach": 31,
      "arts": [
       {
+       "title": "Trump justifie la frappe à Cuba… grâce à une loi de 1954 contre les communistes",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/article/trump-justifie-la-frappe-a-cuba-grace-a-une-loi-de-1954-contre-les-communistes_381946.html",
+       "at": 1798821552,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "L’utilisation de ce texte qui remonte aux débuts de la Guerre froide a notamment indigné Fabien Roussel et Jean-Luc Mélenchon en France.",
+       "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg"
+      },
+      {
        "title": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
@@ -30,23 +40,13 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg"
       },
       {
-       "title": "Ce que la CIA savait sur les drones cubains avant que Donald Trump n’ordonne les frappes",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/ce-que-la-cia-savait-sur-les-drones-cubains-avant-que-donald-trump-n-ordonne-les-frappes_381647.html",
-       "at": 1798820219,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Selon CNN, les renseignements américains avaient établi que les drones de La Havane ne pouvaient pas atteindre le territoire continental des États-Unis.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/28/78/0/8133/4574/0/0/60/0/10786fd_upload-1-wwqkimw3i7zt-afp-20261228-e3jb9nm-v1-highres-cubausconflictdiplomacy-1.jpg"
-      },
-      {
-       "title": "Donald Trump exhume une loi de la guerre froide pour punir les communistes après sa frappe à Cuba, Fabien Roussel répond au président américain",
+       "title": "Donald Trump exhume une loi anticommuniste de la guerre froide après sa frappe à Cuba, Fabien Roussel et Jean-Luc Mélenchon lui répondent",
        "media": "BFM",
        "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-exhume-une-loi-de-la-guerre-froide-pour-punir-les-communistes-apres-sa-frappe-a-cuba-fabien-roussel-repond-au-president-americain_AD-202701010273.html",
        "at": 1798818443,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre Froide de criminaliser les personnes adhérentes à des organisations communistes. Le maire de New-York…",
+       "desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre froide de criminaliser les personnes adhérentes à des organisations communistes. Fabien Roussel et…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
       },
       {
@@ -132,8 +132,8 @@ const EDITION={
        "Cuba libère l'opposant Manuel Cuesta, arrêté après les frappes américaines"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg",
-     "credit": "Le Figaro"
+     "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Iran et États-Unis",
@@ -571,7 +571,7 @@ const EDITION={
        "at": 1798787432,
        "site": "fr.euronews.com",
        "acc": 1,
-       "desc": "L'interdiction de l'Union européenne (UE) des importations de gaz naturel liquéfié russe prend pleinement effet ce 1er janvier, mettant fin à un commerce lucratif malgré la guerre contre l'Ukraine. Les consommateurs européens ne…"
+       "desc": "L'interdiction de l'Union européenne (UE) des importations de gaz naturel liquéfié russe prendra pleinement effet le 1er janvier, mettant fin à un commerce lucratif malgré la guerre contre l'Ukraine. Les consommateurs européens…"
       },
       {
        "title": "L'Europe ferme ses ports au GNL russe: à partir de ce 1er janvier, l'UE interdit officiellement les importations de gaz naturel liquifié depuis la Russie (mais les approvisionnements par gazoduc pourront continuer jusqu’à la fin de l'année)",
@@ -1618,14 +1618,14 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
-       "title": "Tempête Éric: \"Nous sommes un peu inquiets du risque d'inondations\", affirme le maire de Lège-Cap-Ferret en Gironde",
+       "title": "Tempête Éric: près de 40 records de rafales de vent battus",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/meteo/neige/video-tempete-eric-nous-sommes-un-peu-inquiets-du-risque-d-inondations-affirme-le-maire-de-lege-cap-ferret-en-gironde_VN-202701010282.html",
-       "at": 1798820736,
+       "url": "https://www.bfmtv.com/meteo/neige/video-tempete-eric-pres-de-40-records-de-rafales-de-vent-battus_VN-202701010288.html",
+       "at": 1798821741,
        "site": "bfmtv.com",
        "acc": 1,
        "desc": "La tempête Éric arrive en France ce vendredi 1er janvier, obligeant Météo-France à placer 66 départements en vigilance orange vent, pluie-inondation et neige-verglas dans la journée. Les Landes et la Gironde seront en vigilance…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lC0uBsX5oZDnrzyJyXPaHSpQPmg=/0x0:1280x720/800x0/images/Tempete-Eric-Nous-sommes-un-peu-inquiets-du-risque-d-inondations-affirme-le-maire-de-Lege-Cap-Ferret-en-Gironde-2409505.jpg"
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KZEN3Dp-dTs0ciQo60qmTEi2pGs=/0x0:1280x720/800x0/images/Tempete-Eric-pres-de-40-records-de-rafales-de-vent-battus-2409510.jpg"
       },
       {
        "title": "Tempête Éric : 57 départements en vigilance orange ; 400 000 foyers privés d’électricité",
@@ -1735,7 +1735,7 @@ const EDITION={
        "Tempête Éric : 63 départements en vigilance orange vendredi, des trains à l'arrêt"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lC0uBsX5oZDnrzyJyXPaHSpQPmg=/0x0:1280x720/800x0/images/Tempete-Eric-Nous-sommes-un-peu-inquiets-du-risque-d-inondations-affirme-le-maire-de-Lege-Cap-Ferret-en-Gironde-2409505.jpg",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KZEN3Dp-dTs0ciQo60qmTEi2pGs=/0x0:1280x720/800x0/images/Tempete-Eric-pres-de-40-records-de-rafales-de-vent-battus-2409510.jpg",
      "credit": "BFM"
     },
     {
@@ -4393,14 +4393,24 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Trump justifie la frappe à Cuba… grâce à une loi de 1954 contre les communistes",
+     "media": "Le HuffPost",
+     "url": "https://www.huffingtonpost.fr/international/article/trump-justifie-la-frappe-a-cuba-grace-a-une-loi-de-1954-contre-les-communistes_381946.html",
+     "at": 1798821552,
+     "site": "huffingtonpost.fr",
+     "acc": 1,
+     "desc": "L’utilisation de ce texte qui remonte aux débuts de la Guerre froide a notamment indigné Fabien Roussel et Jean-Luc Mélenchon en France.",
+     "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg"
+    },
+    {
      "title": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
      "media": "Le Figaro",
      "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
      "at": 1798821106,
      "site": "lefigaro.fr",
      "acc": 2,
-     "desc": "Le directeur du complexe militaro-industriel Granma a confirmé l’authenticité des photos de drones diffusées par le gouvernement américain, tout en affirmant qu’ils étaient purement défensifs.",
-     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg"
+     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg",
+     "desc": "Le directeur du complexe militaro-industriel Granma a confirmé l’authenticité des photos de drones diffusées par le gouvernement américain, tout en affirmant qu’ils étaient purement défensifs."
     },
     {
      "title": "Ce que la CIA savait sur les drones cubains avant que Donald Trump n’ordonne les frappes",
@@ -4411,16 +4421,6 @@ const EDITION={
      "acc": 1,
      "img": "https://focus.huffingtonpost.fr/2026/12/28/78/0/8133/4574/0/0/60/0/10786fd_upload-1-wwqkimw3i7zt-afp-20261228-e3jb9nm-v1-highres-cubausconflictdiplomacy-1.jpg",
      "desc": "Selon CNN, les renseignements américains avaient établi que les drones de La Havane ne pouvaient pas atteindre le territoire continental des États-Unis."
-    },
-    {
-     "title": "Trump justifie la frappe à Cuba… Grâce à une loi de 1954 contre les communistes",
-     "media": "Le HuffPost",
-     "url": "https://www.huffingtonpost.fr/international/article/trump-justifie-la-frappe-a-cuba-grace-a-une-loi-de-1954-contre-les-communistes_381946.html",
-     "at": 1798819762,
-     "site": "huffingtonpost.fr",
-     "acc": 1,
-     "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg",
-     "desc": "Le président américain a signé un décret pour mettre en application le « Communist Control Act », un texte qui remonte aux débuts de la Guerre froide."
     },
     {
      "title": "Cuba : Diaz-Canel et Raul Castro appellent à l'unité dans leur message de Nouvel An",
@@ -4437,8 +4437,17 @@ const EDITION={
      "at": 1798818443,
      "site": "bfmtv.com",
      "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg",
-     "desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre Froide de criminaliser les personnes adhérentes à des organisations communistes. Le maire de New-York…"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
+    },
+    {
+     "title": "Donald Trump exhume une loi anticommuniste de la guerre froide après sa frappe à Cuba, Fabien Roussel et Jean-Luc Mélenchon lui répondent",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-exhume-une-loi-de-la-guerre-froide-pour-punir-les-communistes-apres-sa-frappe-a-cuba-fabien-roussel-repond-au-president-americain_AD-202701010273.html",
+     "at": 1798818443,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre froide de criminaliser les personnes adhérentes à des organisations communistes. Fabien Roussel et…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
     },
     {
      "title": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
@@ -4479,10 +4488,12 @@ const EDITION={
     {
      "title": "Qu’est-ce que le Communist Control Act, texte datant de la Guerre froide et exhumé par Trump pour cibler des «personnes liées au régime cubain» ?",
      "media": "Le Figaro",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOVkxeW5CUlBSRlBBVVU1WDJKSC10U0lGeHpUTFl3b1phZHdlX21iMnZqakRvbkNTcjhTeC1tWE4yY09aZ002d2ljYmRhVlhDMUtEUjNZbnhuSU12SjYwVkdXS2lmTjhFWWZqMFdTSXotRmJqVkhwdHdoVm53MjNYNnZrVldwWUlPSmRjUG1pM3JtTXVRMWR5SFAyaE1xSFprS2pLY0pQZjBBSHdHbTVHTlV0b2Uxd1RvdkRmVU1uSEZvWTJYbXp1NWtCem5FZXFyell6enRuNzR6bWNDR2s2anhaV3dSSl9kTnBzMnk5bnk2SG1iX1ZZc0V3Z1BhcG0xQW8zUk1lLVU2TVBwNl93LW1SMUJlZw?oc=5",
-     "at": 1798812141,
+     "url": "https://www.lefigaro.fr/international/qu-est-ce-que-le-communist-control-act-texte-datant-de-la-guerre-froide-et-exhume-par-trump-pour-cibler-des-personnes-liees-au-regime-cubain-20270101",
+     "at": 1798812142,
      "site": "lefigaro.fr",
-     "acc": 2
+     "acc": 2,
+     "desc": "DÉCRYPTAGE - Un mémorandum publié jeudi réactive une loi promulguée en 1954 à la fin du maccarthysme. La Maison-Blanche entend resserrer l’étau sur les organisations soupçonnées de «conspirer» avec Cuba, bombardée le 28 décembre…",
+     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/192be108d2c04f66de23c7a93c3a5f72b31f3ead3dcd4c70b35d30419c44339d.jpg"
     },
     {
      "title": "Des chamans péruviens à Lima accueillent 2027 et prédisent un dialogue entre Washington et La Havane",
@@ -4512,14 +4523,6 @@ const EDITION={
      "acc": 2,
      "img": "https://media.lesechos.com/api/v1/images/view/6b379c5b335a985fae0cd330/640x360/0220234097864-web-tete.jpg",
      "desc": "Marco Rubio s'est imposé comme la figure de proue de l'administration Trump sur Cuba alors que le vice-président J.D. Vance se fait discret. L'avenir de l'île et du régime castriste risque de peser sur leurs ambitions…"
-    },
-    {
-     "title": "« Nous surmonterons tous les obstacles » : la première déclaration de Raul Castro depuis la frappe américaine sur Cuba",
-     "media": "Le Point",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeWYwTWZHYjNfbXcwQXhId3ZPWU9LdG1mVmtuYXlCSHJFbmU3WjVoaVl1anpaV0xVUko3Y2VLcmRHZ1M1NE1aUjZMVnR2TTNReEhpTHc0RVNJa21vN3VXQTZhNW5KZWJGb3lBbU9kYTV2RnNZNE5jT0pqeTl2SWJWa2NfanJxdzhfaEsxUmFUY0ZHNTVJYUx3ZG15SkhRanBXRnI0d2M4NjFCNVRkSUFBTG5fX01saDJ2enAwOGlQbGtGR3hrZ21taVhKZ3hibWVvMUI3cUtwTnRzc2RYYUJyUWwxdw?oc=5",
-     "at": 1798805432,
-     "site": "",
-     "acc": 2
     }
    ],
    "voisins": [
@@ -4597,6 +4600,15 @@ const EDITION={
      "texte": "Les frappes offrent à la Chine un précédent pour justifier une éventuelle attaque contre l'île, craint-on à Taïwan, selon Libération.",
      "arts": [
       {
+       "title": "A l’aube d’une année cruciale, le président taïwanais tente une mise au point et des rappels à Donald Trump et Xi Jinping",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/asie-pacifique/a-laube-dune-annee-cruciale-le-president-taiwanais-tente-une-mise-au-point-et-des-rappels-a-donald-trump-et-xi-jinping-20270101_44HQOPVWJFF4XLJWCTOWZZAC44/",
+       "at": 1798821624,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Lors de son discours du nouvel an, ce vendredi 1er janvier, William Lai a souligné pourquoi la démocratie taïwanaise ne pouvait être assimilée à la Chine populaire et rappelé combien 2027 sera déterminante pour l’avenir de la…"
+      },
+      {
        "title": "Après les frappes sur Cuba, Taiwan s’inquiète",
        "media": "Libération",
        "url": "https://www.liberation.fr/international/asie-pacifique/apres-les-frappes-sur-cuba-taiwan-sinquiete-20261231_UQSGJRRXJFDZ5IT7NOS7S6ZFTQ/",
@@ -4612,20 +4624,12 @@ const EDITION={
        "at": 1798704444,
        "site": "rollingstone.fr",
        "acc": 0
-      },
-      {
-       "title": "Cuba Taïwan : Trump a-t-il passé un marché avec Xi ?",
-       "media": "Rolling Stone Magazine",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00cm85OUdMZW9TT0pLVjNUZTMyYWh0OHRBaW1FZzFwdmd6ejNSZzF2NlM1cS1CUmJjOWM5U2xwRXpMRnQ5Y1hlOWVCSGQxZC1GZ1J1MldQU211dGtPWnZIcG1fM0l6UnJaMnlLOG9lbVZhMzRlVTBkbg?oc=5",
-       "at": 1798704444,
-       "site": "",
-       "acc": 0
       }
      ]
     }
    ],
-   "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg",
-   "credit": "Le Figaro"
+   "img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg",
+   "credit": "Le HuffPost"
   }
  },
  "audio": {

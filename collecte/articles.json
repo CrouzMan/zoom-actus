@@ -1,16 +1,140 @@
 {
-"date": 1798821531,
+"date": 1798821987,
 "ville": "31555",
 "articles": [
 {
-"titre": "Les abonnements Ligue 1 + vont augmenter dès le 1er février pour la fin de saison",
+"titre": "Trois enfants sautent d’un immeuble pour échapper à un incendie à Nanterre, ils ont été récupérés sains et saufs",
 "media": "Ouest-France",
 "zone": "F",
-"date": 1798821502,
+"date": 1798821853,
+"lien": "https://www.ouest-france.fr/societe/faits-divers/trois-enfants-sautent-dun-immeuble-pour-echapper-a-un-incendie-a-nanterre-ils-ont-ete-recuperes-sains-et-saufs-39c43e2e-0600-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+"google": false,
+"desc": "Pour échapper à un incendie qui s’est déclaré dans un immeuble de Nanterre, trois enfants ont sauté du quatrième étage, jeudi 31 décembre. Ils ont été récupérés sains et saufs par des agents municipaux.",
+"img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNTRkYWM2NmZlZGU2ZTVlNzA1ZmUyYTA3OGExNjcyZTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=46449afad63cf8d343e0ea7ceea131eae4b199963700c48e18a64519b81b2c33"
+},
+{
+"titre": "Tempête Éric: près de 40 records de rafales de vent battus",
+"media": "BFM",
+"zone": "",
+"date": 1798821741,
+"lien": "https://www.bfmtv.com/meteo/neige/video-tempete-eric-pres-de-40-records-de-rafales-de-vent-battus_VN-202701010288.html",
+"google": false,
+"desc": "La tempête Éric arrive en France ce vendredi 1er janvier, obligeant Météo-France à placer 66 départements en vigilance orange vent, pluie-inondation et neige-verglas dans la journée. Les Landes et la Gironde seront en vigilance rouge pluie à 18h. Les forts cumuls de neige aggravent également le risque d'avalanche en montagne.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KZEN3Dp-dTs0ciQo60qmTEi2pGs=/0x0:1280x720/800x0/images/Tempete-Eric-pres-de-40-records-de-rafales-de-vent-battus-2409510.jpg"
+},
+{
+"titre": "«Trous dans les murs», invités volés, «porte arrachée»… Dans les Yvelines, une maison louée pour le réveillon est retrouvée saccagée",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798821710,
+"lien": "https://www.lefigaro.fr/faits-divers/trous-dans-les-murs-invites-voles-porte-arrachee-dans-les-yvelines-une-maison-louee-pour-le-reveillon-est-retrouvee-saccagee-20270101",
+"google": false,
+"desc": "Environ 150 personnes auraient participé à une soirée, à 20 euros l’entrée, organisée par le locataire, qui avait réservé la maison sur une plateforme en ligne. Alertés par la propriétaire, les policiers auraient découvert «de nombreuses dégradations».",
+"img": "https://i.f1g.fr/media/cms/orig/2027/01/01/04dc4aaf0fbb930dd9126cc248415467337610d2557e8f498f6fe76da8a0ef99.JPG"
+},
+{
+"titre": "Musique : Pete Townshend, guitariste de The Who, annonce la sortie d'un album en 2027",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798821710,
+"lien": "https://www.lefigaro.fr/musique/musique-pete-townshend-guitariste-de-the-who-annonce-la-sortie-d-un-album-en-2027-20270101",
+"google": false,
+"desc": "Le dernier disque du groupe britannique emblématique des années 1960 remonte à 2019. The Who a signé un contrat avec Vertigo Records pour sortir un album «à la fin du printemps 2027».",
+"img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/2c019c042e75d51943c7ff05041138bc8cc5247cb472a593e72e9d26cd9116bb.jpg"
+},
+{
+"titre": "A l’aube d’une année cruciale, le président taïwanais tente une mise au point et des rappels à Donald Trump et Xi Jinping",
+"media": "Libération",
+"zone": "",
+"date": 1798821624,
+"lien": "https://www.liberation.fr/international/asie-pacifique/a-laube-dune-annee-cruciale-le-president-taiwanais-tente-une-mise-au-point-et-des-rappels-a-donald-trump-et-xi-jinping-20270101_44HQOPVWJFF4XLJWCTOWZZAC44/",
+"google": false,
+"desc": "Lors de son discours du nouvel an, ce vendredi 1er janvier, William Lai a souligné pourquoi la démocratie taïwanaise ne pouvait être assimilée à la Chine populaire et rappelé combien 2027 sera déterminante pour l’avenir de la région."
+},
+{
+"titre": "LES ÉCLAIREURS - Tempête Éric: point sur le trafic ferroviaire dans l'Hexagone",
+"media": "BFM",
+"zone": "",
+"date": 1798821610,
+"lien": "https://www.bfmtv.com/meteo/neige/video-les-eclaireurs-tempete-eric-point-sur-le-trafic-ferroviaire-dans-l-hexagone_VN-202701010287.html",
+"google": false,
+"desc": "La tempête Éric arrive en France ce vendredi 1er janvier, obligeant Météo-France à placer 66 départements en vigilance orange vent, pluie-inondation et neige-verglas dans la journée. Les Landes et la Gironde seront en vigilance rouge pluie à 18h. Les forts cumuls de neige aggravent également le risque d'avalanche en montagne.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yKs7s7KweoEl6hVDtiJu1Ufo3yo=/0x0:1280x720/800x0/images/LES-ECLAIREURS-Tempete-Eric-point-sur-le-trafic-ferroviaire-dans-l-Hexagone-2409509.jpg"
+},
+{
+"titre": "Ligue 1. Le prix des abonnements Ligue 1 + va augmenter dès le 1er février, jusqu’à la fin de la saison",
+"media": "Ouest-France",
+"zone": "F",
+"date": 1798821593,
 "lien": "https://www.ouest-france.fr/sport/football/ligue-1/les-abonnements-ligue-1-vont-augmenter-des-le-1er-fevrier-pour-la-fin-de-saison-00f221ee-05fe-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
 "google": false,
 "desc": "Ligue 1 + a annoncé, jeudi 31 décembre, une hausse du prix de l’ensemble de ses abonnements à compter du 1er février 2027. Une augmentation que la plateforme justifie par le doublement de la TVA sur les offres de télévision payante.",
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNjcwZTI5MzNmYjA4NDUyMmFkNzY4MzBjMGQ5MTNiZWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9a5d9ab57d37e3e748a3029fb29f04bf6e6fd45dc5ef4c8771529b3a9a08eea1"
+},
+{
+"titre": "Trump justifie la frappe à Cuba… grâce à une loi de 1954 contre les communistes",
+"media": "Le HuffPost",
+"zone": "",
+"date": 1798821552,
+"lien": "https://www.huffingtonpost.fr/international/article/trump-justifie-la-frappe-a-cuba-grace-a-une-loi-de-1954-contre-les-communistes_381946.html",
+"google": false,
+"desc": "L’utilisation de ce texte qui remonte aux débuts de la Guerre froide a notamment indigné Fabien Roussel et Jean-Luc Mélenchon en France.",
+"img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg"
+},
+{
+"titre": "Donald Trump exhume une loi anticommuniste de la guerre froide, un message envoyé à la formation de Zohran Mamdani et Alexandria Ocasio-Cortez",
+"media": "Le Monde",
+"zone": "I",
+"date": 1798821547,
+"lien": "https://www.lemonde.fr/international/article/2027/01/01/donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-un-message-envoye-a-la-formation-de-zohran-mamdani-et-alexandria-ocasio-cortez_6827326_3210.html",
+"google": false,
+"desc": "Le Communist Control Act, un texte ayant interdit le Parti communiste aux Etats-Unis et criminalisé l’appartenance à des organisations menant des « actions communistes », a été relayé dans un mémo du président américain.",
+"img": "https://img.lemde.fr/2026/12/28/458/0/5500/2750/644/322/60/0/73339e0_ftp-1-fov33padxtsb-2026-12-28t155502z-955804671-rc23hpaz5k3e-rtrmadp-3-usa-trump.JPG"
+},
+{
+"titre": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; la tempête quitte la Bretagne et se dirige vers l’Est",
+"media": "Le Monde.fr",
+"zone": "F",
+"date": 1798821502,
+"lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPM0l4cHp3V29IVkFuOFZGaUtKY1NkNEVkOG9BR3BTci03QWhFSjNaemN0WXRJekpqZ0J1dUE4X1pnY3ZJdU9vSnFYTjFucDZpNXl3X01XSVNaa3NPS3VOSGlhNEtjY2dXTjN0blp3Zm9oUVJBaDBja3A1TXF3MjdhOEZZVHBwMXNQQjdCYlNCblMwTUZwZHY1YWhGSGxJRjMxX2tOVGxwc3EtSEI0blFYRnc2NFV6MWwtUUVCYkRZWW1RczY5TG84aHI4X09SYXJvN3BHUU5VY2ZoVXBfR1JTaG1ua3FtTi1DT21uaThhQzJ2bkkzQU9iZDAwRlowSXA3RzZrUlJlWUVHRjlpRi1rUEhDSzFOakN4ZUdZdnJpamN2ZEExNkNoQXBGLV9PT3J6MVp4Wm9CN3BlNjFGLXpMV2xtUmtfaEZMTnNfSlExT0E5cjVrWW1vUQ?oc=5",
+"google": true,
+"groupe": [
+[
+"DIRECT. Tempête Éric : 400 000 foyers privés d’électricité, les Landes et de la Gironde en vigilance rouge à partir de 18 h",
+"Ouest-France"
+],
+[
+"Tempête Éric : alerte rouge fortes pluies, vents violents, et tempête de neige en montagne",
+"La Chaîne Météo"
+],
+[
+"En direct Météo. Tempête Eric en Pays de Savoie : 3 heures pour faire Bourg-Saint-Maurice/Moûtiers, des premières coupures d'électricité",
+"Le Dauphiné Libéré"
+],
+[
+"Jura. Tempête Eric : des rafales à 99 km/h déjà relevées et des foyers privés de courant",
+"Le Progrès"
+]
+]
+},
+{
+"titre": "Au Congrès, Donald Trump va devoir apprendre à vivre avec ses opposants",
+"media": "Libération",
+"zone": "",
+"date": 1798821492,
+"lien": "https://www.liberation.fr/international/amerique/au-congres-donald-trump-va-devoir-apprendre-a-vivre-avec-ses-opposants-20270101_TVBPCYSCHRAMNJJ3SABMXDMZLA/",
+"google": false,
+"desc": "Forts de leur victoire aux élections de mi-mandat, les démocrates prennent ce dimanche 3 janvier le contrôle du Sénat et de la Chambre des représentants. Les frappes contre Cuba leur offrent une première occasion d’exercer leurs nouveaux pouvoirs."
+},
+{
+"titre": "Tempête Éric: une impressionnante tempête d'écume dans le Finistère",
+"media": "BFM",
+"zone": "",
+"date": 1798821487,
+"lien": "https://www.bfmtv.com/meteo/video-tempete-eric-une-impressionnante-tempete-d-ecume-dans-le-finistere_VN-202701010286.html",
+"google": false,
+"desc": "Provoquée par les vents violents qui frappent la France, une tempête d'écume s'est abattue sur la ville de Saint-Guénolé. Dans le département du Finistère, certaines rafales ont dépassé la barre des 140 km/h.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/raG7URg3F3WdDfJ5_4pzxKZ0xa8=/0x0:1280x720/800x0/images/Tempete-Eric-une-impressionnante-tempete-d-ecume-dans-le-Finistere-2409507.jpg"
 },
 {
 "titre": "Une nouvelle étape dans la chute d'Evergrande: \"incapable de régler ses dettes\", la principale filiale du groupe immobilier chinois déclarée en faillite par la justice",
@@ -110,11 +234,11 @@
 "titre": "Les échecs du double quinquennat d’Emmanuel Macron",
 "media": "Le Monde",
 "zone": "F",
-"date": 1798821077,
+"date": 1798821074,
 "lien": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html",
 "google": false,
 "desc": "Lors de ses derniers vœux depuis l’Elysée, jeudi, le chef de l’Etat a défendu son bilan. Mais ses réponses volontaristes à la pandémie de Covid-19 et à la guerre en Ukraine ne sauraient masquer ses nombreuses défaites, telles que la dégradation des comptes publics, son renoncement sur l’environnement ou la montée de l’extrême droite.",
-"img": "https://img.lemde.fr/2026/12/29/94/0/6303/3151/644/322/60/0/7ac61e6_ftp-1-9b8ayrb9mixp-afp-e3km6wf.jpg"
+"img": "https://img.lemde.fr/2026/05/27/286/0/6475/3237/644/322/60/0/dfd651c_ftp-1-zawq2imzmvws-5154209-01-06.jpg"
 },
 {
 "titre": "Licencié pour avoir trop travaillé, un salarié lorrain obtient près de 29 000 euros aux prud'hommes",
@@ -135,6 +259,16 @@
 "google": false,
 "desc": "Cette nouvelle mesure a été votée en 2019 dans la loi d’orientation des mobilités. Elle impose aux municipalités de supprimer l’ensemble des emplacements de stationnement situés à moins de cinq mètres d’un passage piétons. En cas de non-respect, l’automobiliste s’expose à une amende de 135 euros. Le but : réduire les angles morts et rendre la circulation plus sécurisée pour les piétons. Le problèm",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IRMCQcLY3gCK2tN2bQVqTwxqEHo=/0x0:1280x720/800x0/images/Stationnement-a-partir-du-1er-janvier-fini-les-places-pres-des-passages-pietons-2409506.jpg"
+},
+{
+"titre": "En Italie, le souverainisme modéré de Giorgia Meloni à l’épreuve des urnes en 2027",
+"media": "Le Figaro",
+"zone": "I",
+"date": 1798821000,
+"lien": "https://www.lefigaro.fr/international/en-italie-le-souverainisme-modere-de-giorgia-meloni-a-l-epreuve-des-urnes-en-2027-20270101",
+"google": false,
+"desc": "DÉCRYPTAGE - Créditée de 27 % dans les sondages, la présidente du Conseil est concurrencée sur sa droite et au centre, pour les élections législatives qui doivent se tenir cette année.",
+"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/faceb67b6ee7b6ddd11d1e92b837ef7ba555c2396c7030a05796ade7e8296494.jpg"
 },
 {
 "titre": "« Salut Laurent Nuñez » : le hacker 0xRuby frappe dans le fief natal du ministre",
@@ -323,42 +457,6 @@
 "google": false,
 "desc": "En 1987, sa formation avait connu une consécration internationale avec sa reprise de \"La Bamba\", chanson traditionnelle mexicaine, qui avait été propulsée en tête des classements américains et britanniques.",
 "img": "https://www.franceinfo.fr/pictures/idJMX8OEZiFhAX0D6ADnq5NWVq0/0x0:3300x1856/432x243/filters:format(jpg)/2027/01/01/6b37ced4512f4726139424.jpg"
-},
-{
-"titre": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; la tempête quitte la Bretagne et se dirige vers l’Est",
-"media": "Le Monde.fr",
-"zone": "F",
-"date": 1798819848,
-"lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPM0l4cHp3V29IVkFuOFZGaUtKY1NkNEVkOG9BR3BTci03QWhFSjNaemN0WXRJekpqZ0J1dUE4X1pnY3ZJdU9vSnFYTjFucDZpNXl3X01XSVNaa3NPS3VOSGlhNEtjY2dXTjN0blp3Zm9oUVJBaDBja3A1TXF3MjdhOEZZVHBwMXNQQjdCYlNCblMwTUZwZHY1YWhGSGxJRjMxX2tOVGxwc3EtSEI0blFYRnc2NFV6MWwtUUVCYkRZWW1RczY5TG84aHI4X09SYXJvN3BHUU5VY2ZoVXBfR1JTaG1ua3FtTi1DT21uaThhQzJ2bkkzQU9iZDAwRlowSXA3RzZrUlJlWUVHRjlpRi1rUEhDSzFOakN4ZUdZdnJpamN2ZEExNkNoQXBGLV9PT3J6MVp4Wm9CN3BlNjFGLXpMV2xtUmtfaEZMTnNfSlExT0E5cjVrWW1vUQ?oc=5",
-"google": true,
-"groupe": [
-[
-"DIRECT. Tempête Éric : 400 000 foyers privés d’électricité, les Landes et de la Gironde en vigilance rouge à partir de 18 h",
-"Ouest-France"
-],
-[
-"Tempête Éric : alerte rouge fortes pluies, vents violents, et tempête de neige en montagne",
-"La Chaîne Météo"
-],
-[
-"EN DIRECT - Tempête Éric : 400.000 foyers privés d'électricité, la Gironde et les Landes toujours en vigilance rouge pluie et inondation, 57 départements en orange",
-"RTL"
-],
-[
-"Tempête Éric. Plus de 5 000 clients privés d'électricité en Côte-d’Or, des vents à près de 100 km/h enregistrés",
-"Le Bien Public"
-]
-]
-},
-{
-"titre": "Trump justifie la frappe à Cuba… Grâce à une loi de 1954 contre les communistes",
-"media": "Le HuffPost",
-"zone": "",
-"date": 1798819762,
-"lien": "https://www.huffingtonpost.fr/international/article/trump-justifie-la-frappe-a-cuba-grace-a-une-loi-de-1954-contre-les-communistes_381946.html",
-"google": false,
-"desc": "Le président américain a signé un décret pour mettre en application le « Communist Control Act », un texte qui remonte aux débuts de la Guerre froide.",
-"img": "https://focus.huffingtonpost.fr/2026/10/08/169/0/4581/2576/0/0/60/0/98faa13_upload-1-isf092wczuv4-afp-20261008-d2ka6fb-v1-highres-uspresidentdonaldtrumpspeaksatcampaignrallyinte.jpg"
 },
 {
 "titre": "Face à \"la persistance de débordements et de blocages\", la préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi",
@@ -589,13 +687,13 @@
 "img": "https://www.franceinfo.fr/pictures/WuUmg1HN_Ix3PlKhFvEbH5y5r_c/0x421:4500x2953/432x243/filters:format(jpg)/2027/01/01/6b379ffd22ed8435207164.jpg"
 },
 {
-"titre": "Donald Trump exhume une loi de la guerre froide pour punir les communistes après sa frappe à Cuba, Fabien Roussel répond au président américain",
+"titre": "Donald Trump exhume une loi anticommuniste de la guerre froide après sa frappe à Cuba, Fabien Roussel et Jean-Luc Mélenchon lui répondent",
 "media": "BFM",
 "zone": "",
 "date": 1798818443,
 "lien": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-exhume-une-loi-de-la-guerre-froide-pour-punir-les-communistes-apres-sa-frappe-a-cuba-fabien-roussel-repond-au-president-americain_AD-202701010273.html",
 "google": false,
-"desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre Froide de criminaliser les personnes adhérentes à des organisations communistes. Le maire de New-York pourrait tomber sous le coup de cette législation. Fabien Roussel, candidat communiste à l'élection présidentielle français a réagi.",
+"desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre froide de criminaliser les personnes adhérentes à des organisations communistes. Fabien Roussel et Jean-Luc Mélenchon, candidats communiste et LFI à l'élection présidentielle française, ont réagi.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
 },
 {
@@ -657,16 +755,6 @@
 "google": false,
 "desc": "Présent en conférence de presse ce vendredi 1er janvier, Hansi Flick s’est montré rassurant concernant l’état de santé de Lamine Yamal. Blessé depuis le début du mois de décembre, l’attaquant du Barça devrait rejouer dès ce samedi lors du derby contre l’Espanyol Barcelone, et pourrait être titulaire.",
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYTVkOWE0N2QwOWEzZjIzMjQ3NDdhOWRhNmI3MGIwYTA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0a9580584d871f84443820ac2d3e5e97fa70d29e9d6dacb0decddae137a94d79"
-},
-{
-"titre": "«Trous dans les murs», invités volés, «porte arrachée»… Dans les Yvelines, une maison louée pour le réveillon est retrouvée saccagée",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798817732,
-"lien": "https://www.lefigaro.fr/faits-divers/trous-dans-les-murs-invites-voles-porte-arrachee-dans-les-yvelines-une-maison-louee-pour-le-reveillon-est-retrouvee-saccagee-20270101",
-"google": false,
-"desc": "Environ 150 personnes auraient participé à une soirée, à 20 euros l’entrée, organisée par le locataire, qui avait réservé la maison sur une plateforme en ligne. Alertés par la propriétaire, les policiers auraient découvert «de nombreuses dégradations».",
-"img": "https://i.f1g.fr/media/cms/3000x2002_crop/2027/01/01/de09b94c2ea22e261b17765ec569f6a3f6d34923e838f3e8f8585fb98aa02914.jpg"
 },
 {
 "titre": "EN DIRECT – Tempête Eric : 400 000 foyers sont privés d’électricité en France, selon Enedis",
@@ -1104,12 +1192,12 @@
 "Eurosport"
 ],
 [
-"Cyclo-cross. X2O Trofee - Mathieu van der Poel impérial à Baal… Wout van Aert pas dans le coup",
-"Cyclism'Actu"
+"Cyclo-cross. Mathieu van der Poel vainqueur de la première course de l'année, journée compliquée pour Wout Van Aert",
+"Le Dauphiné Libéré"
 ],
 [
-"DIRECT. Cyclo-cross : un Mathieu van der Poel déchaîné assomme un Wout van Aert qui commet beaucoup d’erreurs au Grand Prix Sven Nys à Baal",
-"Ouest-France"
+"Cyclo-cross : nouvelle démonstration de Van der Poel à Baal",
+"Le Figaro"
 ]
 ]
 },
@@ -1172,8 +1260,8 @@
 "ladepeche.fr"
 ],
 [
-"Emmanuel Macron revenu du fort de Brégançon pour adresser ses derniers vœux aux Français depuis l’Élysée : ce détail qui a étonné les téléspectateurs",
-"Gala"
+"Nouvel An : les vœux d’Emmanuel Macron divisent la classe politique",
+"Orange Actualités"
 ]
 ]
 },
@@ -1902,6 +1990,16 @@
 {
 "titre": "Qu’est-ce que le Communist Control Act, texte datant de la Guerre froide et exhumé par Trump pour cibler des «personnes liées au régime cubain» ?",
 "media": "Le Figaro",
+"zone": "",
+"date": 1798812142,
+"lien": "https://www.lefigaro.fr/international/qu-est-ce-que-le-communist-control-act-texte-datant-de-la-guerre-froide-et-exhume-par-trump-pour-cibler-des-personnes-liees-au-regime-cubain-20270101",
+"google": false,
+"desc": "DÉCRYPTAGE - Un mémorandum publié jeudi réactive une loi promulguée en 1954 à la fin du maccarthysme. La Maison-Blanche entend resserrer l’étau sur les organisations soupçonnées de «conspirer» avec Cuba, bombardée le 28 décembre 2026.",
+"img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/192be108d2c04f66de23c7a93c3a5f72b31f3ead3dcd4c70b35d30419c44339d.jpg"
+},
+{
+"titre": "Qu’est-ce que le Communist Control Act, texte datant de la Guerre froide et exhumé par Trump pour cibler des «personnes liées au régime cubain» ?",
+"media": "Le Figaro",
 "zone": "I",
 "date": 1798812141,
 "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOVkxeW5CUlBSRlBBVVU1WDJKSC10U0lGeHpUTFl3b1phZHdlX21iMnZqakRvbkNTcjhTeC1tWE4yY09aZ002d2ljYmRhVlhDMUtEUjNZbnhuSU12SjYwVkdXS2lmTjhFWWZqMFdTSXotRmJqVkhwdHdoVm53MjNYNnZrVldwWUlPSmRjUG1pM3JtTXVRMWR5SFAyaE1xSFprS2pLY0pQZjBBSHdHbTVHTlV0b2Uxd1RvdkRmVU1uSEZvWTJYbXp1NWtCem5FZXFyell6enRuNzR6bWNDR2s2anhaV3dSSl9kTnBzMnk5bnk2SG1iX1ZZc0V3Z1BhcG0xQW8zUk1lLVU2TVBwNl93LW1SMUJlZw?oc=5",
@@ -1920,8 +2018,8 @@
 "La Presse"
 ],
 [
-"Trump justifie la frappe à Cuba… Grâce à une loi de 1954 contre les communistes",
-"Le HuffPost"
+"Donald Trump exhume une loi anticommuniste de la guerre froide, un message envoyé à la formation de Zohran Mamdani et Alexandria Ocasio-Cortez",
+"Le Monde.fr"
 ]
 ]
 },
@@ -2215,12 +2313,12 @@
 "Le Soir"
 ],
 [
-"« C’était atroce » : une vingtaine de blessés lors d’un traditionnel feu du Nouvel An dans l’Oise",
-"Paris Match"
-],
-[
 "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
 "Le Figaro"
+],
+[
+"Ce que l’on sait de la terrible déflagration dans l’Oise lors du Nouvel An",
+"20 Minutes"
 ]
 ]
 },
@@ -2840,20 +2938,20 @@
 "google": true,
 "groupe": [
 [
-"Sauvetage miraculeux à Nanterre, trois enfants extirpés des flammes par des agents municipaux",
-"Orange Actualités"
-],
-[
 "Nanterre : pour fuir un incendie, une mère se jette par la fenêtre avec ses enfants, la piste criminelle privilégiée",
 "Le Figaro"
+],
+[
+"Sauvetage miraculeux à Nanterre, trois enfants extirpés des flammes par des agents municipaux",
+"Orange Actualités"
 ],
 [
 "« Leur acte héroïque a permis d’éviter un drame » : à Nanterre, trois enfants sauvés des flammes par des agents municipaux",
 "Le Parisien"
 ],
 [
-"\"Un acte héroïque\": trois enfants sauvés d’un incendie à Nanterre grâce à des agents municipaux",
-"BFM"
+"Un septième incendie en deux mois dans une barre d’immeuble à Nanterre fait sept blessés, dont trois enfants",
+"Actu.fr"
 ]
 ]
 },
@@ -2926,13 +3024,13 @@
 "img": "https://s.france24.com/media/display/5fa7e2ba-05da-11f2-a984-dda51d11c6f2/w:1024/p:16x9/2027-01-01T084621Z-58589270-RC2JJPAH02QV-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg"
 },
 {
-"titre": "Tempête Éric : environ 400 000 foyers privés d'électricité selon Enedis",
+"titre": "Tempête Éric : 52 000 foyers privés d'électricité, une soixantaine de départements en vigilance orange",
 "media": "Euronews",
 "zone": "I",
 "date": 1798807544,
 "lien": "https://fr.euronews.com/2027/01/01/tempete-eric-52-000-foyers-prives-delectricite-une-soixantaine-de-departements-en-vigilanc",
 "google": false,
-"desc": "La tempête Éric traverse la France ce vendredi 1er janvier, avec de fortes rafales de vent, des pluies abondantes et des vagues impressionnantes sur le littoral atlantique. Les premières perturbations ont été signalées dans l'Ouest dans la matinée"
+"desc": "La tempête Éric traverse la France ce vendredi 1er janvier, avec de fortes rafales de vent, des pluies abondantes et des vagues impressionnantes sur le littoral atlantique. Les premières perturbations sont déjà signalées dans l'Ouest."
 },
 {
 "titre": "Football – Loire-Atlantique",
@@ -3323,8 +3421,8 @@
 "Le Parisien"
 ],
 [
-"« C’était atroce » : une vingtaine de blessés lors d’un traditionnel feu du Nouvel An dans l’Oise",
-"Paris Match"
+"Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
+"Le Figaro"
 ]
 ]
 },
@@ -3777,20 +3875,20 @@
 "google": true,
 "groupe": [
 [
-"Automobile : comment l’électrique a porté le regain des ventes de voitures en France",
-"La Croix"
-],
-[
-"TÉMOIGNAGES. « Une facture divisée par plus de deux » : pourquoi les Français sont passés à l’électrique en 2026",
-"Ouest-France"
-],
-[
 "France: Les ventes de voitures neuves en hausse en décembre et sur l'année 2026",
 "Boursorama"
 ],
 [
 "Automobile : après la reprise de 2026 et plus de 1 700 000 immatriculations, le marché s’attend à une année 2027 incertaine",
 "Sud Ouest"
+],
+[
+"TÉMOIGNAGES. « Une facture divisée par plus de deux » : pourquoi les Français sont passés à l’électrique en 2026",
+"Ouest-France"
+],
+[
+"«Ce rebond profite davantage aux constructeurs étrangers» : en 2026, les ventes de voitures neuves ont progressé de 6,55 % en France",
+"Le Figaro"
 ]
 ]
 },
@@ -4091,12 +4189,12 @@
 "BFM"
 ],
 [
-"L’ONU dans l’impasse, le monde sans arbitre",
-"La Tribune"
-],
-[
 "Antonio Guterres, dont le mandat à l'ONU se termine, \"a placé la barre très haut\" en matière de lutte contre le réchauffement climatique, juge le Réseau action climat",
 "franceinfo"
+],
+[
+"L’ONU dans l’impasse, le monde sans arbitre",
+"La Tribune"
 ],
 [
 "Secrétariat général de l’ONU: Antonio Guterres, un défenseur affiché de l’Afrique mais qui a peu pesé sur son sort",
@@ -4224,7 +4322,21 @@
 "zone": "I",
 "date": 1798802838,
 "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX3ZGa0t0dnF4ODVGclNuOFRpRkY5UkRxZjNtWXRyaWlyWFdfc051Z2FWRFdWYi1NQzFGNEpFNXdoUkdTSmFiUFNtTDdRcElJbWdwRXl4SDBxT3E4bmdsUzh5QTlGeEhvUHZmdWs1bmVaR2gzNGx1NFVmYkRsQVJsWVpZUURFY2djR3V6UGdBRGlSMFVLNjhSSjdPQlF6bnU3X3lDSVR2N1FHeTRzeGV6UVlFWHBTX3Q2NFNUNTBUcXprbDdvbGE0UGN5LWQ4c2VhZHhTUldJZW43WUVRdDBoM1VrdkdwMVNVZjVpNnplRmNtd00?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Avec les “mog battles”, les jeunes hommes britanniques jouent à celui qui se fera le plus mâle",
+"Courrier international"
+],
+[
+"Qu'est-ce que les \"mog battles\", ces concours de beauté de rue qui réunissent des centaines d'ados outre-Manche",
+"TF1 Info"
+],
+[
+"Mog-Off: la police renforce les patrouilles dans le Suffolk",
+"KarloBag.eu"
+]
+]
 },
 {
 "titre": "TGV Bordeaux Toulouse : deux appels d’offres avant 2027",
@@ -4606,6 +4718,15 @@
 "google": false,
 "desc": "Des tempêtes alimentées par El Niño ont déjà déversé jeudi plus d'un mois de précipitations dans certaines régions de Californie, avant une nouvelle dégradation attendue dans la nuit du Nouvel An.",
 "img": "https://s.france24.com/media/display/e155ebac-05cd-11f2-9f1c-595a5dbdf734/w:1024/p:16x9/FR-20270101-101106-101218-CS.jpg"
+},
+{
+"titre": "\"Il criait 'Dieu va tous vous brûler !'\" L'incendie qui a ravagé un immeuble et fait deux blessés, à Toulouse, serait d'origine criminelle : un homme interpellé",
+"media": "ladepeche.fr",
+"zone": "F",
+"date": 1798801440,
+"lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOYXRoOE5JVnFBMUV3VHhBWnpxM1lUZ3JRTnpqWWtzNGpkU2NXVGpFZEZ5Ymo1WlZJSDVOWnduVnRxY0pIRVpfVUR1dmZxTk1JT2dIWlNVVm1RNm9Nb1pwWGx2bFdDcEN6N1RCeW5LLVVTZzdoRUtXNTc0dU9QU2JTT1B1eWVSaVlpTTAyMWE5SmZubUY0S3BoTW5mckxUNV9va3dDdmkydTh2Wi1mbWxSNzdJRWJ3VXBoSUtLMVZNcXhiX2RPaEdFNks3eGVYcFFDTWdDeGstYmplTnNoaW16VjUxd0VnTk5IdWVmSkdKUVkzUUpreGpTRzR5ZXN6U0VGYjlxUlpvU2wzZndDQXdlQTl2bTVYSm1MZUxqZVhnTEpFZm8?oc=5",
+"google": true,
+"local": 1
 },
 {
 "titre": "Dubaï, Londres, Rio... Les célébrations du Nouvel An 2027 aux quatre coins du monde",
@@ -5209,7 +5330,7 @@
 "Sud Ouest"
 ],
 [
-"« C’était famille discrète » : deux agriculteurs de 92 ans et 55 ans retrouvés morts le jour du réveillon",
+"« C’était une famille discrète » : deux agriculteurs de 92 ans et 55 ans retrouvés morts le jour du réveillon",
 "La Voix du Nord"
 ],
 [
@@ -5265,8 +5386,8 @@
 "Les Echos"
 ],
 [
-"Le site internet de la ville de Bourges victime d’une cyberattaque",
-"franceinfo"
+"« C’est sans comparaison possible avec l’année dernière » : Les cyberattaques se multiplient et changent de cibles à travers le monde",
+"Challenges"
 ],
 [
 "\"C'est un jeu du chat et de la souris\": entre outil d'\"industrialisation des attaques\" pour les hackers et menace pour le chiffrement, comment l'IA a mis à terre la cybersécurité en 2026",
@@ -5716,7 +5837,11 @@
 "google": true,
 "groupe": [
 [
-"Wembanyama et les Spurs finissent l'année sur une défaite",
+"Quand Victor Wembanyama « déforme la géométrie du terrain »",
+"Basket USA"
+],
+[
+"L'année 2026 de Wembanyama : un grand cru, même si le champagne est resté au frais",
 "L'Équipe"
 ],
 [
@@ -5726,10 +5851,6 @@
 [
 "NBA: les images du poster monstrueux et du chambrage de Wembanyama sur Salaün",
 "RMC Sport"
-],
-[
-"Un nouveau record de franchise pour Victor Wembanyama",
-"Basket USA"
 ]
 ]
 },
@@ -5848,16 +5969,16 @@
 "Le Figaro"
 ],
 [
-"Emmanuel Macron : 9,5 millions de téléspectateurs ont écouté les derniers vœux du Président, c'est plus qu'en 2025 mais très loin de son record",
-"ladepeche.fr"
-],
-[
-"A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+"Les échecs du double quinquennat d’Emmanuel Macron",
 "Le Monde.fr"
 ],
 [
-"Vœux d'Emmanuel Macron : les mots manquants d'un président",
-"Corse Matin"
+"Les derniers vœux d’Emmanuel Macron : l’illusion d’un bilan",
+"Mediapart"
+],
+[
+"Emmanuel Macron : 9,5 millions de téléspectateurs ont écouté les derniers vœux du Président, c'est plus qu'en 2025 mais très loin de son record",
+"ladepeche.fr"
 ]
 ]
 },
@@ -6089,7 +6210,25 @@
 "zone": "F",
 "date": 1798796700,
 "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOV1daUDJVWDRic2VTX1NnRXR6cUEtMmNmRW9PTk9tVnhGdlotQTRDNS02OHlGcm9XOFAxTzg2YUtaWEc2VE15N3pta2pvRm1GMkM1UnlsbjR0THpIVDI5ekRTeU4tWTZvZ0FLRUpYNXkwb1Z1ejQ3U3k0UzY0LXhPT1NaWHJzcUF4bVhoajFzR0VwM2p4NlduNm1TN0ctWkp3ckZ2azFwV3cxb1E4dXktQUtOUmJaSTJMOGcxOUw1WHlLNHZpWDJ6eGhqbTVteXRDOVFsYlYtRG9qTUk4MUc0eFczZElSd2V5Q0xZeG1VTVNwUGliRElKaGMwUVY5MVcwb1NVSHk1VQ?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"« On a annulé le Hellfest pour ça… » Pourquoi McFly et Carlito ont dit oui à TF1 pour commenter du minigolf géant ?",
+"20 Minutes"
+],
+[
+"« On s’est pris de belles gamelles ! » : Rebecca Wallace, la golfeuse de Haute-Savoie qui va faire le show sur TF1 avec McFly et Carlito",
+"Le Dauphiné Libéré"
+],
+[
+"Du golf miniature en prime time sur TF1 : notre classement des six pires idées de divertissement à la télévision",
+"TV Magazine"
+],
+[
+"Mcfly et Carlito arrivent en prime dans Crazy Mini Golf : \"TF1 ne nous a pas empêchés de dire quoi que ce soit\"",
+"Télé-Loisirs"
+]
+]
 },
 {
 "titre": "Basket. Après des menaces de violences sur un arbitre, un entraîneur australien risque jusqu’à un an de suspension",
@@ -7227,6 +7366,32 @@
 ]
 },
 {
+"titre": "En smoking pour le Nouvel An, Donald Trump balaie l’idée de frappes imminentes en Iran",
+"media": "Yahoo Actualités",
+"zone": "I",
+"date": 1798793744,
+"lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2lqb2F1S3dxNEFTZG1NdVgwU2VRVnVLTTdXeWJkdmFvRnE3dmFtWHdTSGZvT3JYUFA4TjdQbXpYZEVSQk11VVQ2WkhRZW81eWNHMGhfeFpyalJFSzAxbmw2QWtVSHZhS0JBMVN4Y1JuQmhRTjFNWm1PVW51MWtBNUNpTQ?oc=5",
+"google": true,
+"groupe": [
+[
+"« Son moral est anéanti » : après Cuba, Donald Trump envisage de frapper à nouveau l’Iran",
+"Le Point"
+],
+[
+"Donald Trump s’apprête-t-il à lancer de nouvelles frappes contre l’Iran ?",
+"Le Nouvel Obs"
+],
+[
+"Guerre en Iran : Trump dit qu’il n’y a «rien d’imminent» mais juge que Téhéran «se comporte mal»",
+"Le Figaro"
+],
+[
+"Les cours du pétrole repartent à la hausse face aux craintes de nouvelles frappes américaines sur l’Iran",
+"franceinfo"
+]
+]
+},
+{
 "titre": "Cuba peut «surmonter tous les obstacles», affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
 "media": "Le Figaro",
 "zone": "",
@@ -7252,7 +7417,25 @@
 "zone": "I",
 "date": 1798793595,
 "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQVlDcWQ0U2FFSjRWMnJhV3g4c21GS1N2QWNPeDNQSVJHc1E5QlRyZGtBZTlGMjZNbms1T2Z6SWdxS3AyVjVsZllqNW1mdDl2R3Y5eVhCY1VOLUtfUk1GRGZOVkRnRjVvUWhQaklXSzRIRW9BR3pUbkJyMEtLMWRmVDJGOEM0RlZhZmw4RVZ3elhEMUUwLUFMeDR0cHA1MkZDVTVpdHI5MVVVb0FPazZ1Qml0VkFUX3lRQlZXLTlsS0pOZkkwY0JSUHRnZERxRTVIdE9TclJMR2dsRk1zd3o4?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"« La fin du mythe » de toute puissance : la Californie rattrapée par un El Niño « sans précédent »",
+"Reporterre, le média de l'écologie"
+],
+[
+"La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
+"Le Monde.fr"
+],
+[
+"La Californie s'attend à essuyer de violentes tempêtes, un incendie ravage 485 ha à Hawaii",
+"Outre-mer La 1ère"
+],
+[
+"Inondations, chutes de neige, vent... De violentes tempêtes touchent la Californie",
+"BFM"
+]
+]
 },
 {
 "titre": "EXCLUSIF. 2026 a été une année exceptionnelle pour le transport aérien : la deuxième moins meurtrière depuis 1964, date des premières statistiques",
@@ -7555,12 +7738,12 @@
 "google": true,
 "groupe": [
 [
-"Sur vos écrans en 2027 : les 5 séries qu'on attend, les 5 séries qu'on redoute",
-"Marianne"
-],
-[
 "Les séries qu’on a hâte de découvrir en 2027",
 "Telerama"
+],
+[
+"Sur vos écrans en 2027 : les 5 séries qu'on attend, les 5 séries qu'on redoute",
+"Marianne"
 ],
 [
 "\"La ville nous appartient\", \"The Pitt\", \"Neuromancien\"… Quelles séries vous attendent en janvier 2027",
@@ -8026,12 +8209,12 @@
 "RFI"
 ],
 [
-"Dans la bande de Gaza, l’armée israélienne tue toujours malgré le cessez-le-feu et le changement de gouvernement",
-"Ouest-France"
-],
-[
 "Gaza : des frappes israéliennes font treize morts dont deux enfants",
 "Le Figaro"
+],
+[
+"Dans la bande de Gaza, l’armée israélienne tue toujours malgré le cessez-le-feu et le changement de gouvernement",
+"Ouest-France"
 ]
 ]
 },
@@ -8395,8 +8578,8 @@
 "TF1 Info"
 ],
 [
-"Guerre en Ukraine : comment 2026 a déjoué les pronostics et quelles sont les perspectives d’avenir ?",
-"BBC"
+"En direct : la trêve se poursuit en Ukraine, les Russes n'ont quasiment pas progressé en 2026",
+"France 24"
 ],
 [
 "Guerre en Ukraine : l’armée russe a gagné moins de 70 km² de territoire en 2026",
@@ -8763,7 +8946,7 @@
 "google": true,
 "groupe": [
 [
-"«Il est possible que le pire quinquennat de la Ve République soit le prochain», estime depuis la Guyane Sébastien Lecornu",
+"«Il est possible que le pire quinquennat de la Ve République soit le prochain»: depuis la Guyane, les confidences de Sébastien Lecornu",
 "Le Figaro"
 ],
 [
@@ -8906,7 +9089,7 @@
 "date": 1798787432,
 "lien": "https://fr.euronews.com/2027/01/01/fin-du-gaz-russe-en-europe-moscou-perd-un-marche-washington-gagne-du-terrain",
 "google": false,
-"desc": "L'interdiction de l'Union européenne (UE) des importations de gaz naturel liquéfié russe prend pleinement effet ce 1er janvier, mettant fin à un commerce lucratif malgré la guerre contre l'Ukraine. Les consommateurs européens ne doivent pas s'attendre à des factures d'énergie plus basses."
+"desc": "L'interdiction de l'Union européenne (UE) des importations de gaz naturel liquéfié russe prendra pleinement effet le 1er janvier, mettant fin à un commerce lucratif malgré la guerre contre l'Ukraine. Les consommateurs européens ne doivent pas s'attendre à des factures d'énergie plus basses."
 },
 {
 "titre": "Fin du gaz russe en Europe : Moscou perd un marché, Washington gagne du terrain",
@@ -9732,7 +9915,25 @@
 "zone": "I",
 "date": 1798785005,
 "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaUNzT3V6RDEwa1ZUOF9BLU5PZmxXOTFKOTAwVklmVkVkcHFPelQ3OWp0NExwWS11WE9QV1RyQnVMcnBTS0NpUnExc3h0V1F1T3BBcmZjdUtjWlZmQzNZQkkwR2hFTWNzT2pGcl9scjF2bTk3YVoyNFphanotaFNRTlQ2ZnJYdG04T2FQbVFUN1lRSndrSDBURWhPRXRJZEl0YjQwM2dwRmx2SzFJS2hSdnJRejVOdVlaWGxscmdhZDhKMGFpTnptRm5mNC1fUl9zZF94VmtnRWMyX052NEtxVXEyUTA2Zm1VSnkyNlBOTW5xVEVCT181eg?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Union européenne : la machine se grippe, sur fond de montée de l’euroscepticisme",
+"Le Monde.fr"
+],
+[
+"En Europe, onze pays aux urnes en 2027 et un coup de barre à droite ?",
+"Courrier international"
+],
+[
+"Avec des votes en France, en Italie et en Pologne, 2027 s’annonce comme une super année électorale pour toute l’Union européenne",
+"Ouest-France"
+],
+[
+"Argentine, Nigeria, Italie, Mexique, Palestine… Quelles sont les élections à suivre dans le monde en 2027",
+"maville.com"
+]
+]
 },
 {
 "titre": "La Lituanie prend la présidence tournante de l'UE avec la sécurité et la défense en ligne de mire",
@@ -10054,20 +10255,20 @@
 "google": true,
 "groupe": [
 [
-"Le pape Léon XIV dénonce \"le culte du pouvoir\" et appelle à la paix",
-"L'Indépendant"
+"Léon XIV: «Le nom de Jésus indique le chemin par lequel Dieu sauve»",
+"Vatican News"
 ],
 [
-"[Vidéo] \"En nul autre que lui, il n’y a de salut\" : Léon XIV place la nouvelle année sous le signe du Christ",
-"Tribune Chrétienne"
+"Angélus avec le pape Léon XIV - 1er janvier 2027",
+"KTO TV"
 ],
 [
-"Tripoli : Mgr Joseph Soueif appelle à une citoyenneté égale et à une technologie au service de la paix",
-"Libnanews"
+"Léon XIV dénonce le \"culte du pouvoir\" et appelle à la paix",
+"Boursorama"
 ],
 [
-"“ Magnifique humanitas ” : optimisme et « fidélité créative »",
-"www.omnesmag.com"
+"Le pape Léon XIV appelle à la paix et au salut d’un monde dominé par le culte de la puissance",
+"Euronews.com"
 ]
 ]
 },
@@ -13803,16 +14004,16 @@
 "franceinfo"
 ],
 [
-"Paris, Sydney, Dubaï, Boston : les images des festivités du Nouvel An dans le monde",
-"Le Figaro"
+"New York, Sydney, Kiev, Rio… Le passage à l’année 2027 en images",
+"Le Parisien"
 ],
 [
 "EN DIRECT Nouvel An : La France bascule en 2027, Macron reconnaît n’avoir « pas tout réussi » en dix ans...",
 "20 Minutes"
 ],
 [
-"Nouvel An, droits de douane, Cachemire : les informations de la nuit",
-"Courrier international"
+"Paris, Sydney, Dubaï, Boston : les images des festivités du Nouvel An dans le monde",
+"Le Figaro"
 ]
 ]
 },
@@ -15999,20 +16200,20 @@
 "google": true,
 "groupe": [
 [
-"«Elle n’a pas atteint ses objectifs mais a été utile» : quel bilan pour la Finul, qui va disparaître après 48 ans de présence au Sud Liban ?",
-"Le Figaro"
+"Liban : la Finul indique avoir entamé son retrait progressif",
+"Sud Ouest"
 ],
 [
 "\"Sacrée belle mission\", \"sur un fil en permanence\", \"une fin dramatique\": la Finul racontée par des Casques bleus français à l’heure de son départ du Liban",
 "BFM"
 ],
 [
-"Dans le sud du Liban, des sociétés privées déjà prêtes à prendre le relais des casques bleus",
-"La Croix"
+"«Elle n’a pas atteint ses objectifs mais a été utile» : quel bilan pour la Finul, qui va disparaître après 48 ans de présence au Sud Liban ?",
+"Le Figaro"
 ],
 [
-"Reportage international - Liban: avec les soldats français de la FINUL, dans la zone occupée par Israël",
-"RFI"
+"Dans le sud du Liban, des sociétés privées déjà prêtes à prendre le relais des casques bleus",
+"La Croix"
 ]
 ]
 },
@@ -17956,7 +18157,25 @@
 "zone": "I",
 "date": 1798735907,
 "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVHl2bVA5Vm5SRjZibW9sMEJFX29xUkVvb19tV1JpTHdJNTZpamw4NTcxU1dTWHdObGtUWEFOUGhoNmUxdlNtcUNTeW1kTUZFZ1BvVFBFZUcxeHEya0hRQmx6Sk9leWV1VGg2Zzl1SWZJQmJzdndOcUhCTGg2TnpkWDBuZGduYl8xRThiR0NUZ29aTXhIaDdEb1B0WFdWYXdsSk8tZEhXaW9nS0p5SW1ZdVk5NlVBLTlfaVk3UDJrUUh0ZU1nZ3BEV0VlZ2oyaEw2SDJCaGxVU1BsREVoemUzVnVlaGZSOGcx?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Indonésie : 20 ans de prison requis contre des adolescents dans une affaire de harcèlement",
+"Europe 1"
+],
+[
+"La menace de peine peut être réduite de moitié, la Chambre des Représentants rejette l'application de la loi SPPA dans le cas de Silva",
+"VOI.ID"
+],
+[
+"Indonésie: 20 ans de prison requis contre des adolescents pour meurtre",
+"Watson"
+],
+[
+"Présence à la séance d'audience pour le meurtre d'une lycéenne, Sufmi Dasco s'interroge sur la sécurité des enfants à l'école",
+"VOI.ID"
+]
+]
 },
 {
 "titre": "Gaza : accusés d’utiliser des Palestiniens comme boucliers humains, trois officiers israéliens ont été entendus par les autorités",
@@ -20956,7 +21175,25 @@
 "zone": "I",
 "date": 1798727580,
 "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT0xhQ0NacVN0aFhzLTJCMnR6T1lrSnhXQWI2ZnZ1VzgwWEFBWE5VUkwxWlJseF90Vi1hQlhfVXV6eldZUEU1YmlnVTlSRHpYbzIzU2JSV1RHaWNLUW9OdVRkZG9ydUthblprdmlRREpHaGtHOXQzd1FGSzBRUXBFSGJJaGRxMGlCdElKVEQ1Z1Jub3JZLUZCN0pheDFEUkI2M1ZjWi1TMnh3dFVNQjZoQlNSUldMS0FadnlwNWpGREYxUEp5WGFkVDNSZjJMWDJKYXJLZmhpeDlEei16bkFwU1Q4UjdqVUdQNWEtQ2VWN2xHb1hwZzFSag?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Fleuves à sec, chaleurs records, menace cyclonique : les outre-mer frappés par un El Niño d'une puissance inédite",
+"Outre-mer La 1ère"
+],
+[
+"En Polynésie, comment les chercheurs qui étudient les coraux se préparent aux conséquences du phénomène El Niño",
+"Ouest-France"
+],
+[
+"Inondations, glissements de terrain, lacs asséchés: une fin d’année marquée par le «super El Niño»",
+"Le Figaro"
+],
+[
+"En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
+"Le Monde.fr"
+]
+]
 },
 {
 "titre": "Auckland, Sydney... Les images des premières célébrations du Nouvel An 2027 à travers le monde",
@@ -21251,16 +21488,16 @@
 "google": true,
 "groupe": [
 [
-"Avalanche au Cachemire : des habitants ont dû creuser seuls pour sauver leurs voisins",
-"Euronews.com"
+"Avalanches dans le Cachemire indien : au moins 43 morts et 26 disparus",
+"Orange Actualités"
+],
+[
+"Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+"Le Monde.fr"
 ],
 [
 "Au moins 28 morts et soixante disparus après une avalanche au Cachemire",
 "20 Minutes"
-],
-[
-"La neige profonde et le mauvais temps entravent les opérations de secours sur le site d’une avalanche au Cachemire indien",
-"Zonebourse Suisse"
 ],
 [
 "Avalanche dans le Cachemire indien : le bilan passe à 31 morts et 26 disparus",
@@ -23546,6 +23783,10 @@
 "google": true,
 "groupe": [
 [
+"Le monde tourne la page 2026, année marquée par la guerre, les ravages climatiques et les craintes liées à l'IA",
+"Orange Actualités"
+],
+[
 "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images",
 "franceinfo"
 ],
@@ -23556,10 +23797,6 @@
 [
 "Trump, canicule, Coupe du monde et guerre en Iran : retour sur les temps forts de 2026",
 "France 24"
-],
-[
-"Guerres, IA, Conquête Spatiale : Les 15 Événements Les Plus Marquants De 2026",
-"i24NEWS"
 ]
 ]
 },
@@ -24202,10 +24439,29 @@
 {
 "titre": "François Piquemal, député Insoumis de Toulouse, veut faire interdire l'ébouillantage \"cruel\" des homards, des défenseurs de la gastronomie lui répondent",
 "media": "ladepeche.fr",
-"zone": "T",
+"zone": "F",
 "date": 1798717980,
 "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZnJYY0xmYW5UMGxIeUIyQ0JBQVg5T21UNTNjNWFlZVFzaXUyQk9lN2NhZmc1UE14TDc0dlhrWi1vN1h0d0FLc3VHNFgycGFoaGNwb3d4UEhsX29kUGV6Y0RCMFhBR2dBS3Zpa3pBaDhKdlZtWFZWUzhZUnVUaERiWmFSX25GWXdOMURJUTl4c24yZHRieGVkWmk5OGNaUkIwYXlNT1VwVmxQUkk4Mm5MM3cyQnFQenRRZEhpNi1VU1c4cjN1UFR3UXhIX2NhWjBSaVpZcEo0aWZ2bzFPZnQxVi1EZHExRVV5bkpCa0tHSTVJWjBidTNQaXcxQnVzbVEyU00zVXVfQ2ljbWNHNFphNDMyTEhWR3Z5dm1oY3pocVM?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"\"Il faut cesser avec cette pratique\" : le député LFI François Piquemal veut interdire l’ébouillantage des homards avec une proposition de loi",
+"RTL"
+],
+[
+"Homards, crabes, langoustes… Que ressentent vraiment les crustacés quand on les cuisine ?",
+"Le Point"
+],
+[
+"La France insoumise veut interdire l’ébouillantage des homards en France",
+"Orange Actualités"
+],
+[
+"« Un être vivant sensible à la douleur » : La France insoumise va déposer une proposition de loi pour interdire l’ébouillantage des homards",
+"Le Parisien"
+]
+],
+"local": 1
 },
 {
 "titre": "Varsovie rejette l'exigence russe d'un retour de l'OTAN à ses frontières de 1997",
@@ -60743,146 +60999,6 @@
 "google": false,
 "desc": "PORTRAIT.- Au lendemain des frappes américaines sur Cuba, Alina Fernández espère toujours voir tomber le régime instauré par son père. De son enfance à La Havane à sa fuite rocambolesque vers les États-Unis, retour sur le parcours de la fille d’«El Comandante».",
 "img": "https://i.f1g.fr/media/cms/3000x2219_crop/2026/12/29/eb9bbc82c6bf3ecb462b80ba968d063bde25d3bdaa692d1479c57e5671cf23be.JPG"
-},
-{
-"titre": "Mercato : le PSG se lance sur la piste de Kenan Yildiz, ailier de la Juventus",
-"media": "L'Équipe",
-"zone": "",
-"date": 1798562774,
-"lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZjdzMDZWaVRRZmpPVThocjhCVFFCaWs1bGY5aFBPMldJdzNMNndiWmNFWkNaeUxQSXNpZHhCSFdNUUhDaGdYSTlpQWtiM0NEeEF0VEdvN29HdnpVaG41T2VsRjlzUTI0RlJpeE9jbjBhdjRaNGZyMlBhcXc3OTNhQ1ppN0hDV0d1TVp6bXFTRW5jYjdfUmdFVXlwVnlmVXJGaU9CZ2Ewd2dyUGdNT0d0cTdnU0J6VDhFakdneURuQTNwWWs?oc=5",
-"google": true,
-"groupe": [
-[
-"David Trezeguet sur l’avenir de Yildiz : « Paris est un club très intéressant »",
-"Foot Mercato"
-],
-[
-"Mercato : le PSG cible Kenan Yildiz, la Juventus réclame 120 millions d’euros pour son prodige",
-"Le Parisien"
-],
-[
-"Mercato : le PSG accélère pour Yildiz, Cherki envisage un départ de City, Donnarumma dragué par l’Inter… Les infos à retenir mardi",
-"Le Figaro"
-],
-[
-"Offre du PSG à venir pour Yildiz, Donnarumma d'accord pour rejoindre l'Inter... les 10 rumeurs mercato du 29 décembre 2026",
-"RMC Sport"
-]
-]
-},
-{
-"titre": "Deux jeunes pris en flagrant délit avec plus de 300 kilos de protoxyde d'azote à Toulouse : ils le stockaient dans l'appartement d'un trentenaire vulnérable",
-"media": "La Dépêche",
-"zone": "",
-"date": 1798562759,
-"lien": "https://www.ladepeche.fr/2026/12/29/deux-jeunes-pris-en-flag-avec-plus-de-300-kilos-de-protoxyde-dazote-a-toulouse-ils-le-stockaient-dans-lappartement-dun-trentenaire-vulnerable-13724005.php",
-"google": false,
-"desc": "Deux jeunes hommes ont été interpellés le 23 décembre à Toulouse en possession de 367 kilos de protoxyde d'azote, bien au-delà du seuil légal. Les deux jeunes de 23 et 27 ans stockaient la drogue dans l'appartement...",
-"img": "https://images.ladepeche.fr/api/v1/images/view/6b33d9a02b46f09f3f00af90/standard/image.jpg?v=1",
-"local": 1
-},
-{
-"titre": "Sam Altman, Dario Amodei, Elon Musk... Les grands patrons de l'IA convoqués par le Congrès américain le 9 février pour mieux réguler cette technologie",
-"media": "BFM",
-"zone": "",
-"date": 1798562714,
-"lien": "https://www.bfmtv.com/tech/intelligence-artificielle/sam-altman-dario-amodei-elon-musk-les-grands-patrons-de-l-ia-convoques-par-le-congres-americain-le-9-fevrier-pour-mieux-reguler-cette-technologie_AD-202612290373.html",
-"google": false,
-"desc": "Cherchant à définir un cadre réglementaire pour l'IA, avec des \"garde-fous solides et applicables\", le Congrès américain auditionnera les grands patrons du secteur le 9 février.",
-"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/gMYKGpbEXwNT9MNZuAHFCwbgncI=/56x1:1992x1090/800x0/images/Patrons-de-l-IA-2408400.jpg"
-},
-{
-"titre": "\"La meilleure des réactions, c'est...\" : quand un animal surgit sur la route, le réflexe des conducteurs n'est souvent pas le bon",
-"media": "TF1 Info",
-"zone": "F",
-"date": 1798562519,
-"lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVGtpcHNDLUVJOHNlek5TMDNaVjFWdm5sSXN2RmRKald0S1c1a2RCOUtsejhzSTF6MTUtOXFGaWtzZkZEbTdnQkpNX1RqMUItQVkwNXhoWXd2Q1hOcThTVllIU3lPYTNIdXhoZWhsWWYxZlhXa2pvdmxhdkQ3NWgzYjNOaGJOLVV0VVRSUHNTTC1qN3htd0g1SG5DOEVBM1VSQ0NMeUMwTlBRcXJoRl85R3hWMk5SX3Z5OGpRR09xSFNmRFRBVkFjb0RTYlF2OGJqYThlbGlPRWNfZGxTY09lRXllSWR1ME80Umc0MkdNMUItd2RjMmo3eTE1dzV6N0dzN0M3QQ?oc=5",
-"google": true
-},
-{
-"titre": "\"On s'acharne sur les propriétaires\" : la surtaxe programmée à partir du 1er janvier sur les logements vacants et les résidences secondaires fait grincer des dents",
-"media": "France 3 Régions",
-"zone": "F",
-"date": 1798562505,
-"lien": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPMWhqSHJlWGNvelZfLVlzOHBUMnRJZGtOWGNEejNfa1M3SUN2T3VCdVpKRWxlckNCWWEtYnRYZjJBcmJUNEMyTkFwUFRYMzRiTjdmcXVLOXVPcWRFQWZISVZWTi11d0o2dTVsYTFCQUhPdjdWWldKSEk0aXREVkpzVHo3VklidnZGTThVS3paOW54VkJyVF9sWTgzLXktSmhEQWtmYnNlbFZBUmNySWk5cF9tU3MzLWlLMzd6bERSempvUHcwbzZoTXFrSHpPTDZqbVhjM2dTREZzR1ZZY1RBT2h6dUJXR05vTTQzREdPaHhlZ2s1dFlUUFh4Tkt2a0FlNGh1ckk5b1RhZ3E2eHNaekN1Mko1QTFDaDM1MTZYNHZuU3FnVEhxMTVhVko1RTJ5VjgtNE5Wd2UtTVdEYTJDS0tHcHJLN3JQdVNnSmJLbDVXcENLRHlv?oc=5",
-"google": true,
-"groupe": [
-[
-"Immobilier : cinq questions autour de la surtaxe sur les logements vacants qui entre en vigueur au 1er janvier",
-"Europe 1"
-],
-[
-"Taxe sur les logements vacants à Paris : ce que rapporte la mise en location",
-"Capital.fr"
-],
-[
-"\"Une atteinte à la vie privée\": cette ville va fortement augmenter sa taxe sur les logements vacants et interroge sur ses intentions",
-"RMC"
-],
-[
-"« Lutter contre la spéculation immobilière » : la taxe sur les logements vacants à Paris va doubler au 1er janvier",
-"Le Parisien"
-]
-]
-},
-{
-"titre": "Après les frappes américaines, la diaspora cubaine en France partagée entre «soulagement» et rejet de l’«ingérence» de Trump",
-"media": "Le Figaro",
-"zone": "I",
-"date": 1798562497,
-"lien": "https://www.lefigaro.fr/international/apres-les-frappes-americaines-la-diaspora-cubaine-en-france-partagee-entre-soulagement-et-rejet-de-l-ingerence-de-trump-20261229",
-"google": false,
-"desc": "RÉCIT - Entre peur pour la sécurité de leurs proches, espoir de voir la situation de l’île s’améliorer et condamnation de l’attaque américaine, les membres de la communauté cubaine en France aspirent tous à un changement.",
-"img": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/f9de5ae49292f0867a4761d08cc7d94a5af52a3a76d311234cd032fb2101aacc.jpg"
-},
-{
-"titre": "Records de douceur en altitude, températures au-dessus des normales de saison… Un passage en 2027 sous inquiétante chaleur hivernale",
-"media": "Libération",
-"zone": "",
-"date": 1798562423,
-"lien": "https://www.liberation.fr/environnement/climat/records-de-douceur-en-altitude-temperatures-au-dessus-des-normales-de-saison-un-passage-en-2027-sous-inquietante-chaleur-hivernale-20261229_577TZR4I6NFA5DQ2WLZASQXDIU/",
-"google": false,
-"desc": "Si Météo France prévoit un léger rafraîchissement pour la nouvelle année, l’absence du froid et de neige en quantité font s’inscrire les vacances de Noël dans la continuité d’un millésime 2026 surchauffé."
-},
-{
-"titre": "Cyberattaque : les données personnelles des abonnés de Canal + compromises après un «incident de sécurité» visant un prestataire de la chaîne",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798562405,
-"lien": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-les-donnees-personnelles-des-abonnes-de-canal-compromises-apres-un-incident-de-securite-visant-un-prestataire-de-la-chaine-20261229",
-"google": false,
-"desc": "Canal + assure que «les données bancaires, les identifiants et les mots de passe CANAL+» de ses abonnés «ne sont pas concernés».",
-"img": "https://i.f1g.fr/media/cms/3000x1875_crop/2026/12/29/9df534e5bbd248a459fa86e62e78ce3660878135c9095f8330cd68520b8e83c1.JPG"
-},
-{
-"titre": "Plus de 5.700 migrants morts en tentant de rejoindre l’Espagne, deux fois plus qu’en 2025",
-"media": "20 Minutes",
-"zone": "",
-"date": 1798562403,
-"lien": "https://www.20minutes.fr/monde/espagne/4272609-20261229-plus-5-700-migrants-morts-tentant-rejoindre-espagne-deux-fois-plus-2025?at_medium=display&at_campaign=149",
-"google": false,
-"desc": "Cela représente une hausse de plus de 3.000 décès par rapport à 2025, essentiellement dans des traversées entre la Gambie et les îles Canaries. Dans le même temps 29.000 migrants sont arrivés sur cet archipel espagnol",
-"img": "https://img.20mn.fr/Ab2C00Z8SACXUTC6aq2bzCk/1200x768_credit-obligatoire-photo-de-ioannis-alexopoulos-lnp-shutterstock-16935611c-wissant-francia-des-migrants-transportent-un-canot-pneumatique-vers-la-mer-sur-la-plage-de-wissant-alors-qu-ils-tentent-de-traverser-la-manche-trois-bateaux-sont-partis-de-la-meme-plage-rien-que-ce-matin-transportant-environ-80-migrants-a-bord-de-chaque-bateau-migrants-traversant-la-manche-dunkerque-nord-france-19-juin-2026-shutterstock-editorial-migrants-crossing-the-english-16935611c-2606191053"
-},
-{
-"titre": "Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798562375,
-"lien": "https://www.lefigaro.fr/flash-actu/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-20261229",
-"google": false,
-"desc": "Les enquêteurs ont retrouvé lundi dans un canal le corps de l’adolescente de 15 ans disparue du domicile familial à la veille de Noël en Meurthe-et-Moselle.",
-"img": "https://i.f1g.fr/media/cms/1280x720_crop/2026/12/29/8aab5d5fa5137b051686a02ff7dc3e60e71c631296d0fdf58d5eb71d2ca8d8be.JPG"
-},
-{
-"titre": "Un neveu vice-Premier ministre, un petit-fils émissaire auprès de la CIA : cette dynastie Castro qui plane toujours sur Cuba",
-"media": "Les Echos",
-"zone": "I",
-"date": 1798562368,
-"lien": "https://www.lesechos.fr/monde/ameriques/un-neveu-vice-president-un-petit-fils-emissaire-aupres-de-la-cia-cette-dynastie-castro-qui-plane-toujours-sur-cuba-2269732",
-"google": false,
-"desc": "A La Havane, la lignée de Fidel est omniprésente, malgré le passage de témoin de la présidence. Les descendants occupent toujours des postes clés dans les sphères politique, économique et militaire. Un élément incontournable à l'heure des discussions avec l'administration Trump.",
-"img": "https://media.lesechos.com/api/v1/images/view/6b33dbc514e553189d00ed41/640x360/0220185273528-web-tete.jpg"
 }
 ]
 }
