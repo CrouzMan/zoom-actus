@@ -1,9 +1,11 @@
 """Lit les flux RSS publics des médias et garde les métadonnées des 3 derniers jours.
 Écrit collecte/articles.json (titres, liens, dates, descriptions, adresses des photos)
 et collecte/etat.json (ce que chaque flux a répondu). Aucun texte d'article n'est copié."""
-import json,re,html,time,email.utils,datetime,urllib.request,urllib.error,os
+import json,re,html,time,email.utils,datetime,urllib.request,urllib.error,os,sys
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import ville
 RACINE=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
 G="hl=fr&gl=FR&ceid=FR:fr"
 FLUX=[
@@ -13,15 +15,15 @@ FLUX=[
 ("Libération","","https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml"),
 ("20 Minutes","","https://www.20minutes.fr/feeds/rss-une.xml"),("BFM","","https://www.bfmtv.com/rss/news-24-7/"),
 ("RFI","I","https://www.rfi.fr/fr/rss"),("France 24","I","https://www.france24.com/fr/rss"),("Euronews","I","https://fr.euronews.com/rss"),
-("Ouest-France","F","https://www.ouest-france.fr/rss/une"),("Le Parisien","F","https://feeds.leparisien.fr/leparisien/rss"),
+("Ouest-France","F","https://www.ouest-france.fr/rss/une"),
 ("Le HuffPost","","https://www.huffingtonpost.fr/rss/all_headline.xml"),("Courrier international","I","https://www.courrierinternational.com/feed/all/rss.xml"),
 ("Mediapart","","https://www.mediapart.fr/articles/feed"),("Les Echos","I","https://services.lesechos.fr/rss/les-echos-monde.xml"),("La Croix","","https://www.la-croix.com/RSS/UNIVERS"),
-("Le Point","","https://www.lepoint.fr/rss.xml"),("L'Humanité","","https://www.humanite.fr/feed"),
-("La Dépêche","T","https://www.ladepeche.fr/grand-sud/haute-garonne/toulouse/rss.xml"),("La Dépêche","","https://www.ladepeche.fr/rss.xml"),
-("Actu.fr","T","https://actu.fr/toulouse/rss.xml"),("France 3 Régions","T","https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/rss"),
-("ICI","T","https://www.ici.fr/rss/occitanie/infos.xml"),("Le Journal Toulousain","T","https://www.lejournaltoulousain.fr/feed/"),("L'Opinion Indépendante","T","https://lopinion.com/feed"),
+("L'Humanité","","https://www.humanite.fr/feed"),
+("La Dépêche","","https://www.ladepeche.fr/rss.xml"),
+# Le Point et Le Parisien n'ont plus de flux utilisable : on passe par Google Actualités
+("Google Actualités","","https://news.google.com/rss/search?"+G+"&q=site%3Alepoint.fr%20when%3A1d"),("Google Actualités","F","https://news.google.com/rss/search?"+G+"&q=site%3Aleparisien.fr%20when%3A1d"),
 ("Google Actualités","","https://news.google.com/rss?"+G),("Google Actualités","I","https://news.google.com/rss/headlines/section/topic/WORLD?"+G),
-("Google Actualités","F","https://news.google.com/rss/headlines/section/topic/NATION?"+G),("Google Actualités","T","https://news.google.com/rss/headlines/section/geo/Toulouse?"+G)]
+("Google Actualités","F","https://news.google.com/rss/headlines/section/topic/NATION?"+G)]+ville.flux()
 now=time.time()
 def texte(s): return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",html.unescape(s or ""))).strip()
 def date(s):
@@ -63,9 +65,12 @@ def lire(f):
     except Exception as e: return f,[],type(e).__name__+": "+str(e)[:80]
 if __name__=="__main__":
     os.makedirs(os.path.join(RACINE,"collecte"),exist_ok=True)
-    p=os.path.join(RACINE,"collecte","articles.json");tous={}
+    p=os.path.join(RACINE,"collecte","articles.json");tous={};ICI=ville.motif()
     try:
-        for a in json.load(open(p,encoding="utf-8"))["articles"]:
+        av=json.load(open(p,encoding="utf-8"))
+        for a in av["articles"]:
+            # Changement de ville : les articles locaux de l'ancienne ne servent plus
+            if a["zone"]=="T" and av.get("ville",ville.V["code"])!=ville.V["code"]: continue
             if now-a["date"]<3*86400: tous[a["lien"]]=a
     except (OSError,ValueError,KeyError): pass
     etat=[]
@@ -76,7 +81,11 @@ if __name__=="__main__":
                 if a["lien"] in tous and not a["zone"]: a["zone"]=tous[a["lien"]].get("zone","")
                 tous[a["lien"]]=a
             print(f"{s:28.28} {len(A):4} {etat[-1]['photos']:4}  {f[0]}  {f[2]}")
+    # Presse nationale et régionale : un titre qui parle de la ville compte aussi pour l'onglet local
+    for a in tous.values():
+        a.pop("local",None)
+        if a["zone"] not in("T","I") and ICI.search(a["titre"]): a["local"]=1
     L=sorted(tous.values(),key=lambda a:-a["date"])
-    json.dump(dict(date=int(now),articles=L),open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=0)
+    json.dump(dict(date=int(now),ville=ville.V["code"],articles=L),open(p,"w",encoding="utf-8"),ensure_ascii=False,indent=0)
     json.dump(dict(date=int(now),flux=etat),open(os.path.join(RACINE,"collecte","etat.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
     print(len(L),"articles gardés")

@@ -6,6 +6,8 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from edition import E,DATE,PHOTO
 import fils
 import audio
+import edition,ville
+VILLE=getattr(edition,"VILLE","Toulouse")
 O=os.path.dirname(os.path.abspath(__file__))
 def charge(f,d):
     try: return json.load(open(os.path.join(O,f),encoding="utf-8"))
@@ -104,5 +106,5 @@ for k,d in DOSSIERS.items():
     DOS[k]["arts"]=pioche(k,d["onglet"],d["motif"],d["requete"],av.get("arts",[]),14)
     DOS[k]["voisins"]=[dict(nom=v["nom"],texte=v["texte"],arts=pioche(v["nom"],d["onglet"],v["motif"],v["requete"],vo.get(v["nom"],[]),3)) for v in d.get("voisins",[])]
     DOS[k].update({x:av[x] for x in("img","credit") if x in av})
-js="// Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude\nconst EDITION="+json.dumps(dict(at=DATE,maj=int(now) if NEUF else VIEUX,tabs=[dict(name=n,themes=out[k]) for n,k in(("International","I"),("France","F"),("Toulouse","T"))],dossiers=DOS,**(dict(audio=dict(id=audio.ID,textes=audio.TEXTES)) if audio.TEXTES else {})),ensure_ascii=False,indent=1).replace("</","<\\/")+";\n"
+js="// Édition générée automatiquement à partir de Google Actualités, résumés rédigés par Claude\nconst EDITION="+json.dumps(dict(at=DATE,maj=int(now) if NEUF else VIEUX,tabs=[dict(name=n,themes=out[k]) for n,k in(("International","I"),("France","F"),(VILLE,"T"))],ville=dict(nom=VILLE,code=ville.V["code"] if ville.V["nom"]==VILLE else ""),dossiers=DOS,**(dict(audio=dict(id=audio.ID,textes=audio.TEXTES)) if audio.TEXTES else {})),ensure_ascii=False,indent=1).replace("</","<\\/")+";\n"
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","data.js"),"w").write(js)

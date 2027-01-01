@@ -1,6 +1,6 @@
 # Feuille de route de Zoom Actus
 
-Version actuelle : v2.5 (1er janvier 2027).
+Version actuelle : v2.6 (1er janvier 2027).
 
 ## Actus
 - [ ] Éditions des jours précédents
@@ -9,16 +9,14 @@ Version actuelle : v2.5 (1er janvier 2027).
 - [ ] Un sujet au hasard
 - [ ] Recherche dans les thèmes et les articles
 - [ ] Plus de vraies photos dans les articles
-- [ ] Flux à corriger : Le Point, ICI, L'Opinion Indépendante, La Dépêche Toulouse, Le Parisien
+- [ ] Écouter un dossier (voix préparées à part, sans retarder les textes)
 - [ ] Logos manquants : L'Opinion Indépendante, Mosaïque FM
 
 ## Météo
 - [ ] Qualité de l'air et pollens
 - [ ] Comparaison des modèles, pour juger de la fiabilité
-- [ ] Autres villes
 
 ## Application
-- [ ] Lecture hors connexion de la dernière édition
 - [ ] Voix du résumé encore plus vivante (Qwen est plus expressif, mais moins sûr sur les liaisons)
 - [ ] Notification quand l'édition du matin est prête
 
@@ -28,6 +26,7 @@ Version actuelle : v2.5 (1er janvier 2027).
 - Réglage « animations réduites » (l'application suit déjà celui de l'iPhone)
 
 ## Déjà fait
+- v2.6 : ville au choix (actualités, météo, vigilance), visite guidée, onglets en boucle, lecture hors connexion, vitesse de lecture, sources réparées (La Dépêche, ICI, Le Point, Le Parisien, L’Opinion Indépendante)
 - v2.5 : voix d’Hélène pour le résumé audio, chaque paragraphe réécouté automatiquement
 - v2.4 : résumé audio de l’édition, listes courtes, sommaire des dossiers, pluie dans l’heure, réglages avancés repliés, plein écran corrigé
 - v2.3 : dossier refait (chiffres clés, comprendre, qui dit quoi), doublons retirés, résumés plus complets

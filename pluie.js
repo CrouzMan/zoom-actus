@@ -1,8 +1,12 @@
 // Carte animée des précipitations : images horaires préparées par outils/pluie.py, colorées et fondues entre elles ici
 const PLUIE=(()=>{
 const{l:L,h:H,terre,front,villes}=CARTE,el=document.createElement('div');el.className='carte';
-const gros={Toulouse:1,Paris:1,Londres:1,Madrid:1,Rome:1,Berlin:1},gauche={Bruxelles:1,Toulouse:1,Lisbonne:0};
-el.innerHTML=`<div class="cadre"><svg viewBox="0 0 ${L} ${H}" aria-hidden="true"><path class="terre" d="${terre}"/></svg><canvas width="${L}" height="${H}" role="img" aria-label="Carte animée des précipitations prévues"></canvas><svg viewBox="0 0 ${L} ${H}" aria-hidden="true"><path class="front" d="${front}"/>${villes.map(([n,x,y])=>`${n==='Toulouse'?`<circle class="halo" cx="${x}" cy="${y}" r="8"/><circle class="moi" cx="${x}" cy="${y}" r="4.200"/>`:`<circle cx="${x}" cy="${y}" r="1.900"/>`}<text class="${gros[n]?'g':''}" x="${x+(n==='Toulouse'?-9:gauche[n]?-4:4)}" y="${y+(n==='Barcelone'?9:n==='Toulouse'?4:-2)}" ${gauche[n]?'text-anchor="end"':''}>${n}</text>`).join('')}</svg><p class="quand"></p><p class="att">Chargement de la carte…</p></div>
+const gros={Paris:1,Londres:1,Madrid:1,Rome:1,Berlin:1},gauche={Bruxelles:1,Toulouse:1};
+// Même projection que outils/pluie.py. La ville du lecteur est mise en avant ; les voisines trop proches s'effacent
+const merc=f=>Math.log(Math.tan(Math.PI/4+f*Math.PI/360)),MN=merc(54.5),MS=merc(33.5);
+function ville(v){const X=Math.round((v.lon+13)/33*L*10)/10,Y=Math.round((MN-merc(v.lat))/(MN-MS)*H*10)/10;
+ el.querySelector('.noms').innerHTML=villes.filter(([n,x,y])=>n!==v.nom&&!(Math.abs(x-X)<46&&Math.abs(y-Y)<11)&&Math.hypot(x-X,y-Y)>15).map(([n,x,y])=>`<circle cx="${x}" cy="${y}" r="1.900"/><text class="${gros[n]?'g':''}" x="${x+(gauche[n]?-4:4)}" y="${y+(n==='Barcelone'?9:-2)}" ${gauche[n]?'text-anchor="end"':''}>${n}</text>`).join('')+`<circle class="halo" cx="${X}" cy="${Y}" r="8"/><circle class="moi" cx="${X}" cy="${Y}" r="4.200"/><text class="g" x="${X-9}" y="${Y+4}" text-anchor="end"></text>`;el.querySelector('.noms').lastChild.textContent=v.nom}
+el.innerHTML=`<div class="cadre"><svg viewBox="0 0 ${L} ${H}" aria-hidden="true"><path class="terre" d="${terre}"/></svg><canvas width="${L}" height="${H}" role="img" aria-label="Carte animée des précipitations prévues"></canvas><svg viewBox="0 0 ${L} ${H}" aria-hidden="true"><path class="front" d="${front}"/><g class="noms"></g></svg><p class="quand"></p><p class="att">Chargement de la carte…</p></div>
 <div class="cmd"><button data-pluie aria-label="Lecture"></button><input type="range" min="0" step="0.05" value="0" aria-label="Heure de la prévision"></div><div class="ech"><span>faible</span><i></i><span>forte</span></div>`;
 const cv=el.querySelector('canvas'),cx=cv.getContext('2d'),sl=el.querySelector('input'),bt=el.querySelector('button'),qd=el.querySelector('.quand'),att=el.querySelector('.att');
 // Palette : transparent, bleu clair, bleu, violet, rose, orangé
@@ -28,4 +32,4 @@ async function charge(){
 bt.onclick=()=>{if(F)lance(!play)};
 sl.oninput=()=>{lance(false);pos=+sl.value;trace()};
 new IntersectionObserver(E=>{vis=E[0].isIntersecting;if(vis){charge();if(play&&!raf){last=performance.now();raf=requestAnimationFrame(boucle)}}}).observe(el);
-lance(false);return{el,charge}})();
+lance(false);return{el,charge,ville}})();

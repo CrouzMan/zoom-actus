@@ -1,8 +1,9 @@
-// Météo de Toulouse : données Open-Meteo, dessins et mise en page. Aucune clé ni compte.
+// Météo de la ville choisie : données Open-Meteo, dessins et mise en page. Aucune clé ni compte.
 const WX=(()=>{
 const MODELS=[['best_match','Automatique','Le meilleur modèle selon l’heure et l’échéance'],['meteofrance_seamless','Météo-France','AROME et ARPEGE, le plus fin sur la France, 4 à 5 jours'],['ecmwf_ifs','ECMWF','Le modèle européen de référence, 15 jours'],['icon_seamless','DWD ICON','Le modèle allemand, environ 7 jours'],['ukmo_seamless','Met Office','Le modèle britannique, environ 6 jours'],['gfs_seamless','NOAA GFS','Le modèle américain, 15 jours']];
 const H='temperature_2m,apparent_temperature,precipitation_probability,precipitation,weather_code,wind_speed_10m,wind_gusts_10m,wind_direction_10m,relative_humidity_2m,uv_index,is_day,cloud_cover_low,cloud_cover_mid,cloud_cover_high,pressure_msl'.split(',');
-const url=m=>`https://api.open-meteo.com/v1/forecast?latitude=43.6045&longitude=1.444&timezone=Europe%2FParis&forecast_days=15&models=${m}&hourly=${H}&daily=sunrise,sunset&current=temperature_2m,apparent_temperature,weather_code`;
+let LAT=43.6045,LON=1.444;const lieu=v=>{LAT=v.lat;LON=v.lon};
+const url=m=>`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&timezone=Europe%2FParis&forecast_days=15&models=${m}&hourly=${H}&daily=sunrise,sunset&current=temperature_2m,apparent_temperature,weather_code`;
 const nb=(x,d=0)=>x==null?'–':x.toLocaleString('fr-FR',{maximumFractionDigits:d}),deg=x=>x==null?'–':`${Math.round(x)||0}°`;
 // Dessins
 const SUN=(x,y,r)=>`<g stroke="#ffb52e" stroke-width="2.6" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map(a=>`<path d="M${x} ${y-r-3.5}v${-r*.38}" transform="rotate(${a} ${x} ${y})"/>`).join('')}</g><circle cx="${x}" cy="${y}" r="${r}" fill="#ffcb3d"/>`;
@@ -35,8 +36,8 @@ function phrase(d){
  if(d.min<=0)P.push(`gelée (${deg(d.min)})`);
  return P.join(', ')+'.'}
 const now=()=>new Date().toLocaleString('sv-SE',{timeZone:'Europe/Paris'}).replace(' ','T');
-// Astronomie (Meeus, termes principaux) : positions du soleil et de la lune vues de Toulouse, sans aucun service extérieur
-const R=Math.PI/180,LAT=43.6045,LON=1.444,sn=x=>Math.sin(x*R),cs=x=>Math.cos(x*R),mod=x=>(x%360+360)%360;
+// Astronomie (Meeus, termes principaux) : positions du soleil et de la lune vues de la ville, sans aucun service extérieur
+const R=Math.PI/180,sn=x=>Math.sin(x*R),cs=x=>Math.cos(x*R),mod=x=>(x%360+360)%360;
 function ciel(t){
  const d=t/864e5-10957.5,M=357.5291+.98560028*d,sol=mod(280.4665+.98564736*d+1.9148*sn(M)+.02*sn(2*M)),D=297.8502+12.19074912*d,A=134.9634+13.06499295*d,F=93.2721+13.22935024*d;
  const lon=218.3164+13.17639648*d+6.289*sn(A)+1.274*sn(2*D-A)+.658*sn(2*D)+.214*sn(2*A)-.186*sn(M)-.114*sn(2*F)+.059*sn(2*D-2*A)+.057*sn(2*D-M-A)+.053*sn(2*D+A)+.046*sn(2*D-M)-.041*sn(M-A)-.035*sn(D)-.031*sn(M+A);
@@ -68,7 +69,7 @@ const arr=(a,c='')=>`<svg class="${c}" width="13" height="13" viewBox="0 0 12 12
 const CARD=a=>['nord','nord-est','est','sud-est','sud','sud-ouest','ouest','nord-ouest'][Math.round(a/45)%8];
 const credit=W=>`<p class="note">Données <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> (CC BY 4.0), vigilance Météo-France relayée par <a href="https://meteoalarm.org/" target="_blank" rel="noopener noreferrer">MeteoAlarm</a>, modèle : ${MODELS.find(m=>m[0]===W.model)[1]}. Mise à jour à ${new Date(W.at).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}.</p>`;
 // Pluie dans l'heure : prévision d'Open-Meteo par quart d'heure, chaque valeur couvre les quinze minutes qui précèdent
-async function averses(){const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=43.6045&longitude=1.444&timezone=Europe%2FParis&minutely_15=precipitation,snowfall&forecast_minutely_15=10');if(!r.ok)throw 0;return(await r.json()).minutely_15}
+async function averses(){const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&timezone=Europe%2FParis&minutely_15=precipitation,snowfall&forecast_minutely_15=10`);if(!r.ok)throw 0;return(await r.json()).minutely_15}
 function dansLHeure(p){
  if(!p?.time)return'';const ms=t=>Date.parse(t+'Z'),n=ms(now().slice(0,19)),L=p.time.map((t,i)=>({de:ms(t)-9e5,a:ms(t),mm:p.precipitation[i],ne:p.snowfall?.[i]>0})).filter(x=>x.a>n&&x.mm!=null);if(L.length<4)return'';
  const h=t=>{const d=new Date(t),m=d.getUTCMinutes();return`${d.getUTCHours()} h${m?' '+String(m).padStart(2,'0'):''}`},w=L.findIndex(x=>x.mm>=.1),nom=x=>x.ne?'Neige':'Pluie';
@@ -129,4 +130,4 @@ function bas(W,i){
  return`<h3>Heure par heure</h3><div class="card">${(i?d.h:d.left).map(h=>`<div class="wr"><b>${hh(h.t)}</b>${icon(kind(h))}<b class="tt">${deg(h.temp)}</b><small class="pr">${h.mm>=.1?nb(h.mm,1)+' mm':h.prob>=10?nb(h.prob)+' %':''}</small><small class="wn">${arr(h.dir||0)} ${nb(h.wind)} km/h</small></div>`).join('')}</div>
  ${d.own?'':'<p class="note">Le modèle choisi ne va pas aussi loin : cette journée vient du mode automatique.</p>'}${i>7?'<p class="note">Prévision à plus d’une semaine : c’est une tendance.</p>':''}
  ${n?`<button class="next" data-next><span class="nb">${icon(n.kind)}</span><span class="nt"><small>Jour suivant</small><b>${n.long}</b><span>${TXT[n.kind]}, ${deg(n.min)} à ${deg(n.max)}</span></span><span class="ng"><i>‹ Précédent</i><i>Suivant ›</i></span></button>`:''}${credit(W)}`}
-return{MODELS,icon,TXT,build,load,home,averses,haut,bas,frise,deg,ciel,pleine,lune}})();
+return{lieu,MODELS,icon,TXT,build,load,home,averses,haut,bas,frise,deg,ciel,pleine,lune}})();

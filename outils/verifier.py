@@ -4,11 +4,13 @@ O=os.path.dirname(os.path.abspath(__file__));R=os.path.join(O,"..");sys.path.ins
 from edition import E,DATE,PHOTO
 from fils import pareil
 from audio import TEXTES,ID
+import edition,ville
 P=[];scenes=set(re.findall(r"(\w+):",open(os.path.join(R,"scenes.js"),encoding="utf-8").read()))
 if not 0<=time.time()-DATE<5400: P.append("DATE doit être l'heure actuelle (secondes Unix)")
 for o,a,b in(("I",12,15),("F",12,15),("T",6,15)):
     n=sum(e[0]==o for e in E)
     if not a<=n<=b: P.append(f"onglet {o} : {n} thèmes, attendu {a} à {b}")
+if getattr(edition,"VILLE","")!=ville.V["nom"]: P.append(f"VILLE doit valoir {ville.V['nom']!r} (ville.json)")
 if len({e[1] for e in E})<len(E): P.append("deux thèmes portent le même nom")
 for e in E:
     if len(e)!=9: P.append(f"{e[1]} : 9 champs attendus");continue

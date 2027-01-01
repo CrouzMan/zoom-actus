@@ -14,8 +14,13 @@ document.addEventListener('error',e=>{if(e.target.tagName==='IMG'){const p=e.tar
 const HUES={'Le Monde':'#24384f','Le Figaro':'#1d5fa8','Libération':'#c3122b','franceinfo':'#a87b00','Le Parisien':'#0d7fb8','BFM':'#0b4ea2','RFI':'#b5232c','France 24':'#0a86b8','20 Minutes':'#2465b5','Les Echos':'#a3312f','Ouest-France':'#c42a30','La Dépêche':'#b3282d','Actu.fr':'#c8472d','L\'Humanité':'#a81e2c','TF1 Info':'#26408f','France 3 Régions':'#1c6ec0','La Croix':'#2b6d8f','Mediapart':'#96272d'};
 const hue=n=>HUES[n]||`hsl(${[...n].reduce((x,c)=>(x*31+c.charCodeAt(0))%360,7)} 38% 36%)`;
 // Mémoire locale : onglet, thèmes déjà ouverts et réglages
-let mem={tab:0,seen:[],known:false,look:'dark',tourne:'carte',pince:true,gl:0,vu:0,duree:0,size:1,start:-1,court:7,haut:true,free:false,follow:[],hide:[],calm:[],lus:[],model:'best_match',off:[],ouvre:'safari',suivis:[],vus:null};
-try{const m=JSON.parse(localStorage.getItem('zoom-actu')||'{}');if(m.light&&!m.look)m.look='light';delete m.light;if(m.max)m.court=m.max;delete m.max;Object.assign(mem,m)}catch{}
+let mem={tab:0,seen:[],known:false,look:'dark',tourne:'carte',pince:true,gl:0,vu:0,duree:0,size:1,start:-1,court:7,haut:true,free:false,follow:[],hide:[],calm:[],lus:[],model:'best_match',off:[],ouvre:'safari',suivis:[],vus:null,ville:null,vit:1,tuto:0};let NEUVE=true;
+try{const t=localStorage.getItem('zoom-actu'),m=JSON.parse(t||'{}');NEUVE=!t;if(m.light&&!m.look)m.look='light';delete m.light;if(m.max)m.court=m.max;delete m.max;Object.assign(mem,m)}catch{}
+// Ville du troisième onglet et de la météo. Les lecteurs d'avant la v2.6 gardent Toulouse ; les nouveaux choisissent
+const TLS={code:'31555',nom:'Toulouse',lat:43.6045,lon:1.444,dep:'31',departement:'Haute-Garonne'},EV=EDITION.ville||TLS;if(!mem.ville&&!NEUVE)mem.ville=TLS;
+let V=mem.ville||TLS,autre=false;WX.lieu(V);PLUIE.ville(V);
+const deV=n=>/^Le /.test(n)?'du '+n.slice(3):/^Les /.test(n)?'des '+n.slice(4):/^[AEIOUYÉÈÊÎÂ]/.test(n)?'d’'+n:'de '+n;let attente=0;
+const aVille=n=>/^Le /.test(n)?'au '+n.slice(3):/^Les /.test(n)?'aux '+n.slice(4):'à '+n,court=n=>n.replace(/^Saint(e?)-/,'St$1-'),lettres=s=>s.normalize('NFD').replace(/œ/g,'oe').toLowerCase().replace(/[^a-z]/g,''),ailleurs=()=>V.code!==EV.code;
 const save=()=>{try{localStorage.setItem('zoom-actu',JSON.stringify(mem))}catch{}};
 if(!mem.vus){mem.vus={};for(const k of mem.seen){const m=k.match(/^(.+?)(\d{10})$/);if(m)mem.vus[m[1]]=Math.max(mem.vus[m[1]]||0,+m[2])}}
 // Ce qui était déjà lu en arrivant : l'ordre des listes ne bouge pas pendant la lecture, même au retour d'un article
@@ -33,6 +38,7 @@ function dossier(h){
  h.articles=L.map((x,i)=>({...x,i,r:h.r,scene:h.scene}));return h}
 const neuves=h=>(h.neuf||[]).filter(x=>x[0]>(VUS0[h.label]||0));
 const compose=()=>EDITION.tabs.map((t,ti)=>{
+ if(ti===2&&ailleurs()&&!autre)return{name:V.nom,cut:0,themes:[],attend:true};
  const all=t.themes.map(h=>({...h,arts:garde(h.arts)})).filter(h=>h.arts.length&&!has(`${h.label} ${h.lead} ${h.sum}`,mem.hide)).map((h,rang)=>({...h,rang,etoile:suit(h.label),suivi:suit(h.label)||has(`${h.label} ${h.lead} ${h.sum} ${h.arts.map(x=>x.title).join(' ')}`,mem.follow)})),L=[];
  all.map(h=>({...h,du:h.label in VUS0&&neuves(h).length>0,calme:h.label in VUS0&&!neuves(h).length})).sort((a,b)=>a.calme-b.calme||a.rang-b.rang).forEach((h,r)=>L.push(dossier({...h,L,fresh:h.fresh&&!mem.calm.includes(h.label),t:ti,r,key:h.label+EDITION.at})));
  return{name:t.name,cut:t.themes.length-all.length,themes:L}});
@@ -52,13 +58,13 @@ const arrow='<svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke=
 
 
 const quand=(o,s=EDITION.at)=>new Date(s*1000).toLocaleString('fr-FR',{weekday:'short',day:'numeric',month:'short',...o}),EDIT=quand({hour:'2-digit',minute:'2-digit'});
-let level=0,tab=mem.start>=0?mem.start:mem.tab;if(!(tab>=0&&tab<4))tab=0;
+let VIS=null,level=0,tab=mem.start>=0?mem.start:mem.tab;if(!(tab>=0&&tab<4))tab=0;
 let theme=null,W=null,jour=0;
 const MAJ=EDITION.maj||EDITION.at;$('day').textContent=quand({hour:'2-digit',minute:'2-digit'},MAJ);
 const PASTILLE=h=>`<span class="past" role="button" data-calm="${fr(h.label)}" aria-label="Nouveau sujet, toucher pour retirer la marque"></span>`;
 const code=x=>{let n=5381;for(const c of x.media+x.title)n=(n*33^c.charCodeAt(0))>>>0;return n.toString(36)};
 const BADGE=h=>`<span class="new" role="button" data-calm="${fr(h.label)}" aria-label="Retirer la marque Nouveau sujet">Nouveau sujet<svg width="9" height="9" viewBox="0 0 9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m1 1 7 7M8 1 1 8"/></svg></span>`;
-$('tabs').innerHTML='<span class="pill" id="pill"></span>'+tabs.map((t,i)=>`<button role="tab" id="t${i}" aria-controls="l${i}" data-tab="${i}">${t.name}<span class="dot" title="Nouveau sujet"></span></button>`).join('')+'<button role="tab" id="t3" aria-controls="l3" data-tab="3" class="wt"></button>';
+$('tabs').innerHTML='<span class="pill" id="pill"></span>'+tabs.map((t,i)=>`<button role="tab" id="t${i}" aria-controls="l${i}" data-tab="${i}"${i===2?' class="vl"':''}><span class="no">${fr(t.name)}</span><span class="dot" title="Nouveau sujet"></span></button>`).join('')+'<button role="tab" id="t3" aria-controls="l3" data-tab="3" class="wt"></button>';
 const BAS=`<div class="bas"><button data-set>${GEAR}Réglages</button><span>Zoom Actus v${VERSION}</span></div>`;
 const dots=()=>tabs.forEach((t,i)=>$('t'+i).querySelector('.dot').hidden=!t.themes.some(h=>h.fresh));
 const ETOILE='<svg class="et" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.200l2.700 5.600 6.100.8-4.500 4.200 1.100 6.100L12 16.900l-5.400 3 1.100-6.100L3.200 9.600l6.100-.8z"/></svg>';
@@ -71,8 +77,10 @@ const etiq=h=>{const L=[h.suivi?(h.etoile?ETOILE:'')+'Suivi':'',h.du&&!lu(h)?'Du
 // Listes courtes : les premiers sujets, puis le reste à la demande. plus : ce que le lecteur a déplié
 const plus={},suite=(k,t,n)=>`<button class="suite" data-suite="${k}"><b>${t}</b><small>${n} sujet${n>1?'s':''}</small></button>`;
 const ligne=(h,i)=>`<button class="row${h.fresh?' fresh':''}${lu(h)?' seen':''}" style="--i:${Math.min(h.r,7)}" data-theme-id="${i}-${h.r}" data-nom="${fr(h.label)}">${themePic(h)}<span class="ti">${fr(h.lead)}${etiq(h)}</span><span class="num">${h.r+1}</span>${h.fresh?PASTILLE(h):''}</button>`;
+// Ville changée : ses actualités arrivent avec l'édition suivante
+const attend=()=>`<div class="vide prep"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.300 7-11.500a7 7 0 0 0-14 0C5 14.700 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><h2>${fr(V.nom)} se prépare</h2><p>${attente?'Claude cherche et résume les actualités de ta ville. Compte environ 10 minutes, tu peux fermer l’application.':cle()?'Cette édition parle encore '+fr(deV(EV.nom))+'. Lance la préparation de la tienne, elle prend environ 10 minutes.':'Ta météo est déjà réglée sur '+fr(V.nom)+'. Pour recevoir aussi ses actualités, ajoute ta clé GitHub dans les réglages, onglet Actus, partie Avancé.'}</p>${attente?'':`<button class="cta" ${cle()?'data-prepare>Préparer '+fr(V.nom):'data-clef>Ajouter ma clé'}</button>`}<button class="lien" data-autre>Lire les actualités ${fr(deV(EV.nom))} en attendant</button></div>`;
 const lists=()=>{tabs.forEach((t,i)=>{const A=t.themes.filter(h=>!h.calme),B=t.themes.filter(h=>h.calme),l=h=>ligne(h,i),R=mem.court&&!plus['s'+i]?A.filter((h,k)=>k>=mem.court&&!h.suivi):[],V=R.length>2?A.filter(h=>!R.includes(h)):A;
- $('l'+i).innerHTML=`<div class="blocs">${bandeau()+bloc()}</div>`+(t.themes.length?V.map(l).join('')+(V.length<A.length?suite('s'+i,'Voir la suite',R.length):'')+`<div class="ajour" data-fin="${i}">${fin(i)}</div>`+(B.length?plus['d'+i]?`<h3 class="deja">Déjà lus, rien de neuf</h3>${B.map(l).join('')}`:suite('d'+i,'Déjà lus, rien de neuf',B.length):''):'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>')+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Édition rédigée le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS});dots()};
+ $('l'+i).innerHTML=`<div class="blocs">${bandeau()+bloc()}</div>`+(t.themes.length?V.map(l).join('')+(V.length<A.length?suite('s'+i,'Voir la suite',R.length):'')+`<div class="ajour" data-fin="${i}">${fin(i)}</div>`+(B.length?plus['d'+i]?`<h3 class="deja">Déjà lus, rien de neuf</h3>${B.map(l).join('')}`:suite('d'+i,'Déjà lus, rien de neuf',B.length):''):(t.attend?attend():'<p class="note">Aucun thème à afficher avec tes réglages actuels.</p>'))+(t.cut?`<p class="note">${t.cut} thème${t.cut>1?'s masqués':' masqué'} par tes réglages.</p>`:'')+`<p class="note">Édition rédigée le ${EDIT}, articles mis à jour le ${quand({hour:'2-digit',minute:'2-digit'},MAJ)}. Articles repérés par Google Actualités. Résumés rédigés par une IA (Claude) à partir de la presse : en cas de doute, l’article d’origine fait foi.</p>`+BAS});dots()};
 // Après une lecture : lignes grisées, compte restant et bloc « À suivre »
 function compteur(){for(const t of tabs)for(const h of t.themes){const e=document.querySelector(`[data-theme-id="${h.t}-${h.r}"]`);if(!e)continue;e.classList.toggle('seen',!!lu(h));const s=e.querySelector('.ti small');if(s)s.outerHTML=etiq(h)}document.querySelectorAll('[data-fin]').forEach(e=>e.innerHTML=fin(+e.dataset.fin));document.querySelectorAll('.blocs').forEach(e=>e.innerHTML=bandeau()+bloc())}
 // Recalcule tout sans perdre la place dans les listes
@@ -81,7 +89,7 @@ const retrouve=h=>(mode==='suivi'?suivisL():tabs[h.t].themes).find(x=>x.label===
 
 // Barres d'onglets (actualités et réglages) : même pastille, même glissement
 const TL={
- news:{box:$('tabs'),l:'l',n:4,get:()=>tab,set(i){tab=i;mem.tab=i;save();stage.dataset.tab=i;show('t','l',4,i);pill(TL.news)}},
+ news:{box:$('tabs'),l:'l',n:4,boucle:true,get:()=>tab,set(i){tab=i;mem.tab=i;save();stage.dataset.tab=i;show('t','l',4,i);pill(TL.news)}},
  set:{box:$('stabs'),l:'s',n:4,cur:0,get:()=>TL.set.cur,set(i){TL.set.cur=i;show('st','s',4,i);pill(TL.set)}}};
 function show(t,l,n,i){for(let k=0;k<n;k++){$(l+k).hidden=k!==i;$(t+k).setAttribute('aria-selected',k===i);$(t+k).tabIndex=k===i?0:-1}}
 function pill(T){const p=T.box.querySelector('.pill'),b=T.box.querySelectorAll('button')[T.get()];
@@ -130,16 +138,19 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)envoie()});
 const son=(()=>{
  const X=EDITION.audio,T=X?.textes||[],a=new Audio(),P=window.speechSynthesis,mn=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
  let info=null,on=false,k=0,jeton=0,tire=false;a.preload='none';
+ // Vitesse de lecture : le fichier ne change pas, c'est l'iPhone qui lit plus vite, sans changer la hauteur de la voix
+ const VIT=[1,1.15,1.3,1.5],dit=v=>'×'+String(v).replace('.',',');const regle=()=>{a.defaultPlaybackRate=a.playbackRate=mem.vit;a.preservesPitch=true};regle();
+ const vite=()=>{mem.vit=VIT[(VIT.indexOf(mem.vit)+1)%VIT.length];save();regle();dessine();if(on&&!info)parle(k)};
  // Le son arrive quelques minutes après les textes : on le cherche au démarrage, puis à chaque ouverture du résumé
- let vu=0;const cherche=()=>{if(!X||info||Date.now()-vu<2e4)return;vu=Date.now();fetch('audio.json?'+X.id+'-'+vu).then(r=>r.ok?r.json():null).then(j=>{if(j?.id===X.id&&!on&&!info){info=j;k=0;a.src='audio.mp3?'+X.id}dessine()}).catch(()=>{})};cherche();
+ let vu=0;const cherche=()=>{if(!X||info||Date.now()-vu<2e4)return;vu=Date.now();fetch('audio.json?'+X.id+'-'+vu).then(async r=>{const j=r.ok?await r.json():null,garde=r.headers.get('x-garde')&&await(await caches.match('./audio.mp3',{ignoreSearch:true}))?.blob();if(j?.id===X.id&&!on&&!info&&(garde||!r.headers.get('x-garde'))){info=j;k=0;a.src=garde?URL.createObjectURL(garde):'audio.mp3?'+X.id;regle()}dessine()}).catch(()=>{})};cherche();
  const ici=()=>info?Math.max(0,info.debuts.findLastIndex(d=>d<=a.currentTime+.05)):k;
  const ICO=j=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${j?'M6 4h4.500v16H6zM13.500 4H18v16h-4.500z':'M7 3.800v16.400a1 1 0 0 0 1.500.9l13-8.200a1 1 0 0 0 0-1.800l-13-8.200a1 1 0 0 0-1.500.9z'}"/></svg>`;
  function dessine(){const e=$('son');if(!e)return;const b=e.querySelector('[data-son]'),r=e.querySelector('input'),v=info?a.currentTime/info.duree:k/T.length;
   if(b.dataset.j!==String(on)){b.dataset.j=on;b.innerHTML=ICO(on);b.setAttribute('aria-label',on?'Pause':'Écouter le résumé')}
   if(!tire){r.value=v*1000;r.style.setProperty('--p',v*100+'%')}
   e.querySelector('.nson').hidden=!!info;
-  e.querySelector('.tps').textContent=info?mn(Math.max(0,info.duree-a.currentTime)):'2 min';const i=on||v>0?ici():-1;e.querySelectorAll('[data-para]').forEach((x,j)=>x.classList.toggle('dit-la',j===i))}
- function parle(i){if(!P)return toast('La lecture audio n’est pas disponible');const j=++jeton;k=i;on=true;P.cancel();const u=new SpeechSynthesisUtterance(T[i]);u.lang='fr-FR';u.onend=()=>{if(j===jeton&&on)i+1<T.length?parle(i+1):(on=false,k=0,dessine())};P.speak(u);dessine()}
+  e.querySelector('.tps').textContent=info?mn(Math.max(0,info.duree-a.currentTime)/mem.vit):'2 min';const z=e.querySelector('[data-vite]');z.textContent=dit(mem.vit);z.setAttribute('aria-label','Vitesse de lecture : '+dit(mem.vit));const i=on||v>0?ici():-1;e.querySelectorAll('[data-para]').forEach((x,j)=>x.classList.toggle('dit-la',j===i))}
+ function parle(i){if(!P)return toast('La lecture audio n’est pas disponible');const j=++jeton;k=i;on=true;P.cancel();const u=new SpeechSynthesisUtterance(T[i]);u.lang='fr-FR';u.rate=mem.vit;u.onend=()=>{if(j===jeton&&on)i+1<T.length?parle(i+1):(on=false,k=0,dessine())};P.speak(u);dessine()}
  function joue(){if(!info)return parle(k);on=true;dessine();a.play().then(carte).catch(e=>{on=false;dessine();if(e.name!=='AbortError')toast('Le son n’a pas pu démarrer, réessaie')})}
  function pause(){on=false;jeton++;info?a.pause():P?.cancel();dessine()}
  // Commandes sur l'écran verrouillé
@@ -147,39 +158,40 @@ const son=(()=>{
   for(const[n,f]of[['play',joue],['pause',pause],['nexttrack',()=>va(Math.min(T.length-1,ici()+1))],['previoustrack',()=>va(Math.max(0,ici()-1))]])try{M.setActionHandler(n,f)}catch{}}
  function va(i){if(info){a.currentTime=info.debuts[i]+.01;joue()}else parle(i)}
  a.addEventListener('timeupdate',dessine);a.addEventListener('pause',()=>{if(on&&!a.seeking){on=false;dessine()}});a.addEventListener('play',()=>{on=true;dessine()});a.addEventListener('ended',()=>{on=false;a.currentTime=0;dessine()});
- stage.addEventListener('input',e=>{if(!e.target.matches('#son input'))return;tire=true;e.target.style.setProperty('--p',e.target.value/10+'%');if(!info)return;$('son').querySelector('.tps').textContent=mn(info.duree*(1-e.target.value/1000))});
+ stage.addEventListener('input',e=>{if(!e.target.matches('#son input'))return;tire=true;e.target.style.setProperty('--p',e.target.value/10+'%');if(!info)return;$('son').querySelector('.tps').textContent=mn(info.duree*(1-e.target.value/1000)/mem.vit)});
  stage.addEventListener('change',e=>{if(!e.target.matches('#son input'))return;tire=false;const v=e.target.value/1000;if(info){a.currentTime=Math.min(info.duree-.1,v*info.duree);dessine()}else{k=Math.min(T.length-1,Math.floor(v*T.length));on?parle(k):dessine()}});
- return{va,bascule:()=>on?pause():joue(),html:()=>{setTimeout(dessine);cherche();return T.length?`<div class="son" id="son"><div class="cmd"><button data-son aria-label="Écouter le résumé">${ICO(false)}</button><input type="range" min="0" max="1000" value="0" aria-label="Position dans le résumé audio"><span class="tps"></span></div><p class="nson" hidden>La voix d’Hélène est en préparation. En attendant, celle du téléphone lit le texte.</p><details class="av"><summary>Lire le texte</summary>${T.map((t,i)=>`<button data-para="${i}">${fr(t)}</button>`).join('')}<p class="nson">Voix : Hélène, d’après le corpus CML-TTS (licence CC BY 4.0), avec Chatterbox.</p></details></div>`:''}}})();
+ return{va,vite,bascule:()=>on?pause():joue(),html:()=>{setTimeout(dessine);cherche();return T.length?`<div class="son" id="son"><div class="cmd"><button data-son aria-label="Écouter le résumé">${ICO(false)}</button><input type="range" min="0" max="1000" value="0" aria-label="Position dans le résumé audio"><span class="tps"></span><button class="vit" data-vite></button></div><p class="nson" hidden>La voix d’Hélène est en préparation. En attendant, celle du téléphone lit le texte.</p><details class="av"><summary>Lire le texte</summary>${T.map((t,i)=>`<button data-para="${i}">${fr(t)}</button>`).join('')}<p class="nson">Voix : Hélène, d’après le corpus CML-TTS (licence CC BY 4.0), avec Chatterbox.</p></details></div>`:''}}})();
 // « L'essentiel » : les trois premiers thèmes de chaque onglet, en une phrase
 function fillEss(){
  const G=tabs.map((t,i)=>({t,i,L:[...t.themes].sort((a,b)=>a.rang-b.rang).slice(0,3)})).filter(g=>g.L.length);
- $('ce').innerHTML=`<h2>L’essentiel en 2 minutes</h2><p class="lo">Édition du ${EDIT}</p>${son.html()}${G.map(({t,i,L})=>`<section class="c${i}"><h3>${t.name}</h3>${L.map(h=>`<button class="es" data-es="${h.t}-${h.r}">${themePic(h)}<span class="ti">${fr(h.lead)}</span></button>`).join('')}</section>`).join('')}${W?`<section class="c3"><h3>Météo à Toulouse</h3><button class="es" data-es="wx">${WX.icon(W.days[0].kind)}<span class="ti">${WX.TXT[W.days[0].kind]}, de ${WX.deg(W.days[0].min)} à ${WX.deg(W.days[0].max)}. ${W.days[0].say}</span></button></section>`:''}`+BAS;
+ $('ce').innerHTML=`<h2>L’essentiel en 2 minutes</h2><p class="lo">Édition du ${EDIT}</p>${son.html()}${G.map(({t,i,L})=>`<section class="c${i}"><h3>${t.name}</h3>${L.map(h=>`<button class="es" data-es="${h.t}-${h.r}">${themePic(h)}<span class="ti">${fr(h.lead)}</span></button>`).join('')}</section>`).join('')}${W?`<section class="c3"><h3>Météo ${fr(aVille(V.nom))}</h3><button class="es" data-es="wx">${WX.icon(W.days[0].kind)}<span class="ti">${WX.TXT[W.days[0].kind]}, de ${WX.deg(W.days[0].min)} à ${WX.deg(W.days[0].max)}. ${W.days[0].say}</span></button></section>`:''}`+BAS;
  $('ce').scrollTop=0}
 
 // Météo
 // Vigilance Météo-France : 2 jaune, 3 orange, 4 rouge. Un relevé de plus de 15 heures n'est plus affiché
-let VIG=null;const NIV=['','','jaune','orange','rouge'],alertes=()=>VIG&&Date.now()/1000-VIG.le<54e3?VIG.alertes.filter(a=>a.a>Date.now()/1000):null;
+let VIG=null;const NIV=['','','jaune','orange','rouge'],alertes=()=>VIG&&Date.now()/1000-VIG.le<54e3?(VIG.zones?VIG.zones[lettres(V.departement)]||[]:VIG.alertes).filter(a=>a.a>Date.now()/1000):null;
 const quandV=a=>{const J=t=>new Date(t*1000).toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'}),n=Date.now()/1000,j=t=>J(t)===J(n)?'':J(t)===J(n+86400)?' demain':' '+new Date(t*1000).toLocaleDateString('fr-FR',{timeZone:'Europe/Paris',weekday:'long'}),h=t=>new Date(t*1000).toLocaleTimeString('fr-FR',{timeZone:'Europe/Paris',hour:'numeric',minute:'2-digit'}).replace(/^0?(\d+):(\d+)$/,(_,x,m)=>x==='0'&&m==='00'?'minuit':x+' h'+(m==='00'?'':' '+m));
  // minuit appartient à la journée qui se termine
  if(a.de>n&&h(a.de)==='minuit'&&h(a.a)==='minuit'&&J(a.de)===J(a.a-60))return`${j(a.de).trim()}, toute la journée`;
  return a.de>n?`${j(a.de)||' aujourd’hui'}, de ${h(a.de)} à ${h(a.a)}${J(a.de)===J(a.a-60)?'':j(a.a-60)||' aujourd’hui'}`.trim():`en cours, jusqu’à${j(a.a-60)} ${h(a.a)}`};
-const vigi=(L,b)=>`<${b?'button data-vig':'a href="https://vigilance.meteofrance.fr/fr/haute-garonne" target="_blank" rel="noopener noreferrer"'} class="vig v${L[0].c}"><svg width="26" height="24" viewBox="0 0 26 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 2.500 21h21zM13 10v5M13 18v.1"/></svg><span class="ti">Vigilance ${NIV[L[0].c]} en Haute-Garonne${L.map(a=>`<small><b>${a.p}</b>${a.c<L[0].c?` (${NIV[a.c]})`:''} : ${quandV(a)}</small>`).join('')}</span></${b?'button':'a'}>`;
+const lienV=()=>'https://vigilance.meteofrance.fr/fr/'+V.departement.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z]+/g,'-');
+const vigi=(L,b)=>`<${b?'button data-vig':'a href="'+lienV()+'" target="_blank" rel="noopener noreferrer"'} class="vig v${L[0].c}"><svg width="26" height="24" viewBox="0 0 26 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 2.500 21h21zM13 10v5M13 18v.1"/></svg><span class="ti">Vigilance ${NIV[L[0].c]}, ${fr(V.departement)}${L.map(a=>`<small><b>${a.p}</b>${a.c<L[0].c?` (${NIV[a.c]})`:''} : ${quandV(a)}</small>`).join('')}</span></${b?'button':'a'}>`;
 // Sur les onglets d'actualités, seulement l'orange et le rouge
 const bandeau=()=>{const L=(alertes()||[]).filter(a=>a.c>2);return L.length?vigi(L,1):''};
-const etatV=()=>{const L=alertes();return L?.length?vigi(L):`<p class="rasv">${L?`<i></i>Vigilance : rien à signaler en Haute-Garonne`:`<i class="q"></i>Vigilance indisponible, voir <a href="https://vigilance.meteofrance.fr/fr/haute-garonne" target="_blank" rel="noopener noreferrer">Météo-France</a>`}</p>`};
+const etatV=()=>{const L=alertes();return L?.length?vigi(L):`<p class="rasv">${L?`<i></i>Vigilance : rien à signaler, ${fr(V.departement)}`:`<i class="q"></i>Vigilance indisponible, voir <a href="${lienV()}" target="_blank" rel="noopener noreferrer">Météo-France</a>`}</p>`};
 async function vload(){try{const r=await fetch('vigilance.json?'+Date.now(),{cache:'no-store'});if(r.ok)VIG=await r.json()}catch{}
  document.querySelectorAll('.blocs').forEach(e=>e.innerHTML=bandeau()+bloc());const e=$('vigi');if(e)e.innerHTML=etatV()}
 const age=()=>W?Date.now()-W.at:1/0;let wbusy=false;
 function wdraw(){
- $('t3').innerHTML=W?`${WX.icon(W.days[0].kind)}${WX.deg(W.cur.temp)}`:WX.icon('part');$('t3').setAttribute('aria-label',W?`Météo à Toulouse : ${WX.TXT[W.days[0].kind]}, ${WX.deg(W.cur.temp)}`:'Météo à Toulouse');pill(TL.news);
+ $('t3').innerHTML=W?`${WX.icon(W.days[0].kind)}${WX.deg(W.cur.temp)}`:WX.icon('part');$('t3').setAttribute('aria-label',`Météo ${aVille(V.nom)}${W?` : ${WX.TXT[W.days[0].kind]}, ${WX.deg(W.cur.temp)}`:''}`);pill(TL.news);
  $('l3').innerHTML=(W?WX.home(W,P15):`<div class="vide"><p>${wbusy?'Chargement de la météo…':'La météo est injoignable pour le moment.'}</p>${wbusy?'':'<button class="cta" data-wretry>Réessayer</button>'}</div>`)+BAS;$('carte')?.append(PLUIE.el);{const e=$('vigi');if(e)e.innerHTML=etatV()}ajuste();if(W&&W.days[jour])fillDay(jour)}
 // La date du jour occupe toute la largeur
 function ajuste(){const e=$('dj');if(!e)return;e.style.fontSize='20px';const w=e.firstChild.getBoundingClientRect().width,L=e.getBoundingClientRect().width;if(w)e.style.fontSize=Math.min(27,Math.floor(200*L/w-.5)/10)+'px'}
 new ResizeObserver(ajuste).observe(stage);document.fonts?.ready.then(ajuste);
 async function wload(force){
- averses();if(wbusy||!force&&age()<18e5)return;wbusy=true;if(!W)wdraw();const model=mem.model;
- try{const raw=await WX.load(model);W=WX.build(raw);try{localStorage.setItem('zoom-meteo',JSON.stringify(raw))}catch{}}catch{}
- wbusy=false;if(model!==mem.model)return wload(true);wdraw()}
+ averses();if(wbusy||!force&&age()<18e5)return;wbusy=true;if(!W)wdraw();const model=mem.model,lieu=V.code;
+ try{const raw=await WX.load(model);if(lieu!==V.code)throw 0;W=WX.build(raw);try{localStorage.setItem('zoom-meteo',JSON.stringify({...raw,ville:lieu}))}catch{}}catch{}
+ wbusy=false;if(model!==mem.model||lieu!==V.code)return wload(true);wdraw()}
 // Pluie dans l'heure : relevé à part, au quart d'heure ; en cas de panne, la ligne n'apparaît pas
 let P15=null,le15=0;async function averses(){if(Date.now()-le15<6e5)return;le15=Date.now();try{P15=await WX.averses();if(W)wdraw()}catch{le15=0}}
 let graphe='temp';
@@ -192,7 +204,7 @@ function rendJ(P,i){ // la frise des jours reste en place pendant qu'on y glisse
  stage.addEventListener('pointerdown',e=>{const x=e.isPrimary&&e.target.closest('#w2 .frise');if(!x)return;solde();f=x;id=e.pointerId;stage.setPointerCapture(id);f.classList.add('tenu');va(e)});
  stage.addEventListener('pointermove',e=>{if(f&&e.pointerId===id)va(e)});
  for(const t of['pointerup','pointercancel'])stage.addEventListener(t,e=>{if(f&&e.pointerId===id){f.classList.remove('tenu');f=null}})}
-try{const raw=JSON.parse(localStorage.getItem('zoom-meteo'));if(raw&&Date.now()-raw.at<432e5)W=WX.build(raw)}catch{}
+try{const raw=JSON.parse(localStorage.getItem('zoom-meteo'));if(raw&&Date.now()-raw.at<432e5&&(raw.ville||TLS.code)===V.code)W=WX.build(raw)}catch{}
 lists();wdraw();wload();vload();
 
 // Navigation : trois piles de niveaux qui partent du même écran d'accueil. Les niveaux 2 et 3 sont des cartes posées sur la liste.
@@ -230,7 +242,7 @@ function aller(n,o={}){
    const a=joue(B,r,y=>({transform:fiche(y,s0&&(ferme?s0:s0*borne(y/y0)))}));joue(F,r2,t=>({transform:fond(t)}));joue(voile(F),r2,t=>({opacity:.6*borne(t)}));
    const t0=performance.now();aLaFin(ferme?anims[1]:a,fin);cours=()=>({i,y:r.f(Math.min(r.T,(performance.now()-t0)/1000))})}}
  panels.forEach((el,k)=>el.inert=k!==n);
- if(n>was){if(!mem.known){mem.known=true;$('hint').style.opacity=0}if(at()==='p2')mark();save()}
+ if(n>was){if(!mem.known&&!VIS){mem.known=true;$('hint').style.opacity=0}if(at()==='p2'&&!VIS)mark();save()}
  if(o.focus)(n<was&&opener[n+1]?.isConnected?opener[n+1]:panels[n].querySelector('.back')||$('t'+tab)).focus({preventScroll:true});
  if(n<was)montre()}
 // Au retour, la liste montre la dernière news lue
@@ -311,14 +323,24 @@ function astuce(){
 // Onglets (accueil et réglages) : les listes glissent côte à côte et la pastille suit
 const liste=(T,k)=>$(T.l+k);
 function poseT(T,q){
- const i=T.get(),s=Math.sign(q),C=liste(T,i),B=s&&liste(T,i+s);C.style.transform=`translate3d(${-q*100}%,0,0)`;
- for(let k=0;k<T.n;k++)if(k!==i&&k!==i+s){liste(T,k).hidden=true;liste(T,k).style.transform=''}
+ const i=T.get(),s=Math.sign(q),j=voisinT(T,i,s),C=liste(T,i),B=s&&liste(T,j);C.style.transform=`translate3d(${-q*100}%,0,0)`;
+ for(let k=0;k<T.n;k++)if(k!==i&&k!==j){liste(T,k).hidden=true;liste(T,k).style.transform=''}
  if(B){B.hidden=false;B.style.transform=`translate3d(${(s-q)*100}%,0,0)`}
- const b=T.box.querySelectorAll('button'),x=b[i],y=b[i+s]||x,f=Math.abs(q),p=T.box.querySelector('.pill'),m=(a,z)=>a+(z-a)*f;
+ const b=T.box.querySelectorAll('button');if(s&&j!==i+s&&b[j])return tourP(T,b[i],b[j],s,Math.abs(q));jumeau(T)?.remove();
+ const x=b[i],y=b[i+s]||x,f=Math.abs(q),p=T.box.querySelector('.pill'),m=(a,z)=>a+(z-a)*f;
  p.style.cssText=`transition:none;width:${m(x.offsetWidth,y.offsetWidth)}px;transform:translateX(${m(x.offsetLeft,y.offsetLeft)-(y===x?q*-30:0)}px)`}
-function vaT(T,k,q=0,v=0){ // q : décalage déjà fait par le doigt
- const i=T.get();if(!q)solde();if(k===i&&!q)return;const s=Math.sign(k-i)||Math.sign(q),A=liste(T,i),B=k===i?liste(T,i+s):liste(T,k),x0=k===i?q:q-s;
- T.set(k);const C=liste(T,k),O=k===i?B:A,r=ressort(x0,0,v,210,.82);C.style.transform='';
+// Boucle : après le dernier onglet vient le premier. La pastille sort d'un côté pendant que sa jumelle entre de l'autre
+const voisinT=(T,i,s)=>T.boucle?(i+s+T.n)%T.n:i+s,jumeau=T=>T.box.querySelector('.pill.bis');
+const coins=(T,x,y,s)=>{const L=T.box.offsetWidth+8;return{x0:x.offsetLeft,x1:s>0?L:-x.offsetWidth-8,y0:s>0?-y.offsetWidth-8:L,y1:y.offsetLeft}};
+function tourP(T,x,y,s,f){const p=T.box.querySelector('.pill:not(.bis)');let z=jumeau(T);if(!z){z=p.cloneNode();z.removeAttribute('id');z.classList.add('bis');p.after(z)}
+ const c=coins(T,x,y,s);p.style.cssText=`transition:none;width:${x.offsetWidth}px;transform:translateX(${c.x0+(c.x1-c.x0)*f}px)`;z.style.cssText=`transition:none;width:${y.offsetWidth}px;transform:translateX(${c.y0+(c.y1-c.y0)*f}px)`}
+function finP2(T,x,y,s,f,but){ // termine le tour : la pastille qui reste est toujours la principale
+ tourP(T,x,y,s,f);const p=T.box.querySelector('.pill:not(.bis)'),z=jumeau(T),c=coins(T,x,y,s),t=(a,b)=>`translateX(${a+(b-a)*but}px)`,o={duration:CALM?1:330,easing:'cubic-bezier(.2,.9,.3,1)'};
+ const A=p.animate([{transform:p.style.transform},{transform:t(c.x0,c.x1)}],o),B=z.animate([{transform:z.style.transform},{transform:t(c.y0,c.y1)}],o);p.style.transform=t(c.x0,c.x1);z.style.transform=t(c.y0,c.y1);
+ (but?B:A).onfinish=()=>{jumeau(T)?.remove();pill(T);p.style.transition='none';p.offsetWidth;p.style.transition='';};void A}
+function vaT(T,k,q=0,v=0,sens=0){ // q : décalage déjà fait par le doigt ; sens : imposé pour passer du dernier onglet au premier
+ const i=T.get();if(!q)solde();if(k===i&&!q)return;const s=sens||Math.sign(q)||Math.sign(k-i),j=voisinT(T,i,s),A=liste(T,i),B=k===i?liste(T,j):liste(T,k),x0=k===i?q:q-s,tour=T.boucle&&j!==i+s&&(k===j||k===i),b=T.box.querySelectorAll('button');
+ T.set(k);if(tour)finP2(T,b[i],b[j],s,Math.abs(q),k===i?0:1);const C=liste(T,k),O=k===i?B:A,r=ressort(x0,0,v,210,.82);C.style.transform='';
  const a=joue(C,r,x=>({transform:`translate3d(${-x*100}%,0,0)`}));
  if(O){O.hidden=false;O.style.transform=`translate3d(${(k===i?s:-s)*100}%,0,0)`;joue(O,r,x=>({transform:`translate3d(${((k===i?s:-s)-x)*100}%,0,0)`}))}
  aLaFin(a,()=>{if(O){O.hidden=true;O.style.transform=''}})}
@@ -353,7 +375,7 @@ stage.addEventListener('pointermove',e=>{
   else{g=null;return}
   g.x=e.clientX;g.y=e.clientY;try{stage.setPointerCapture(e.pointerId)}catch{}
   return}
- if(g.lock==='T'){let q=-dx/L;const i=g.T.get(),k=i+Math.sign(q);if(k<0||k>=g.T.n)q*=.2;g.q=borne(q,-1,1);poseT(g.T,g.q)}
+ if(g.lock==='T'){let q=-dx/L;const i=g.T.get(),k=voisinT(g.T,i,Math.sign(q));if(k<0||k>=g.T.n)q*=.2;g.q=borne(q,-1,1);poseT(g.T,g.q)}
  else if(g.lock==='N'){let q=borne(-dx/L*1.05,-1,1);const s=q<0?-1:1;if(!N||N.s!==s&&Math.abs(q)>.01)debutN(s);if(!N)return;if(N.s!==s)q=0;g.q=q;if(N.bout)g.t=q*.18;else g.t=N.s>0?q:1+q;poseN(g.t)}
  else if(g.lock==='Y'){let y=dy/H+(g.y0||0);if(y<0)y*=.15;g.q=y;pose(level,y)}
  else{g.q=Math.max(0,dy/H);$('set').style.cssText=`transition:none;transform:translateY(${g.q*H}px)`}});
@@ -362,7 +384,7 @@ function end(e,annule){
  const tard=e.timeStamp-k.pt>90,vx=tard?0:k.vx,vy=tard?0:k.vy,L=stage.clientWidth,H=stage.clientHeight,q=k.q||0;
  // Un déplacement de 12 % suffit, ou un petit coup rapide ; repartir en arrière annule
  const part=(q,v)=>!annule&&q!==0&&(v*Math.sign(q)>-.15)&&(Math.abs(q)>.12||Math.abs(q)*L>6&&v*Math.sign(q)>.12);
- if(k.lock==='T'){if(!q)return poseT(k.T,0);const i=k.T.get(),j=i+Math.sign(q);vaT(k.T,j>=0&&j<k.T.n&&part(q,-vx)?j:i,q,-vx*1000/L)}
+ if(k.lock==='T'){if(!q)return poseT(k.T,0);const i=k.T.get(),j=voisinT(k.T,i,Math.sign(q));vaT(k.T,j>=0&&j<k.T.n&&part(q,-vx)?j:i,q,-vx*1000/L)}
  else if(k.lock==='N'){if(!N)return repos();N.geste=true;finN(!N.bout&&part(q,-vx),k.t,-vx*1000/L*(N.bout?.18:1))}
  else if(k.lock==='Y')aller(!annule&&vy>-.2&&(q>.14||q>.015&&vy>.4)?level-1:level,{y:q,v:vy*1000/H,astuce:0});
  else{const f=!annule&&vy>-.2&&(q>.14||q>.015&&vy>.4);$('set').offsetWidth;$('set').style.cssText='';if(f)closeSet()}}
@@ -381,7 +403,7 @@ stage.addEventListener('touchend',e=>finP(e));stage.addEventListener('touchcance
 stage.addEventListener('gesturestart',e=>{if(mem.pince&&level)e.preventDefault()});
 stage.addEventListener('click',e=>{
  if(e.detail&&e.timeStamp-mute<80){e.preventDefault();e.stopPropagation();return}
- if(e.target.closest('#set'))return;
+ if(e.target.closest('#set,#ville,#tuto'))return;
  const c=e.target.closest('[data-calm]');if(c){e.preventDefault();e.stopPropagation();calm(c.dataset.calm);return}
  const focus=!e.detail,b=e.target.closest('button');if(!b)return;const D=b.dataset;
  if('set'in D)openSet(b);
@@ -392,6 +414,10 @@ stage.addEventListener('click',e=>{
  else if(D.suite){plus[D.suite]=true;refait(true)}
  else if(D.aller){const c=b.closest('.sc'),x=c.querySelector(`[data-s="${D.aller}"]`);c.scrollTo({top:c.scrollTop+x.getBoundingClientRect().top-c.getBoundingClientRect().top-6,behavior:CALM?'auto':'smooth'})}
  else if('son'in D)son.bascule();
+ else if('vite'in D)son.vite();
+ else if('prepare'in D)demandeVille();
+ else if('clef'in D){openSet(b,1);$('s1').scrollTop=1e5}
+ else if('autre'in D){autre=true;refait();nomme()}
  else if(D.para)son.va(+D.para);
  else if('vig'in D)vaT(TL.news,3);
  else if('suivre'in D){solde();suivre(theme)}
@@ -403,9 +429,10 @@ stage.addEventListener('click',e=>{
  else avance(b,focus)},true);
 function avance(b,focus){const p=prepare(b);if(p==='open')launch(theme.articles[b.dataset.art]);else if(p){b.offsetWidth;aller(level+1,{focus})}}
 addEventListener('keydown',e=>{
+ if(VIS||$('ville').classList.contains('open'))return;
  const f=document.activeElement;if(f?.matches('input:not([type=checkbox],[type=radio])'))return;
  const T=f?.dataset.tab?TL.news:f?.dataset.stab?TL.set:null,s=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
- if(T&&s){const k=T.get()+s;if(k>=0&&k<T.n){vaT(T,k);T.box.querySelectorAll('button')[k].focus()}return}
+ if(T&&s){const k=voisinT(T,T.get(),s);if(k>=0&&k<T.n){vaT(T,k,0,0,s);T.box.querySelectorAll('button')[k].focus()}return}
  if(inSet()){if(e.key==='Escape')closeSet();return}
  if(f?.matches('.frise')&&s){const k=jour+s;if(W.days[k])fillDay(k);return}
  if(s&&level)go(s);else if(e.key==='Escape'&&level)aller(level-1,{focus:true})});
@@ -427,8 +454,8 @@ const mots=(k,t,p,n)=>`<h3>${t}</h3><form class="card mot" data-k="${k}"><input 
 const deplie={},av=(i,h)=>`<details class="av" data-av="${i}"${deplie[i]??(i===1&&!cle())?' open':''}><summary>Avancé</summary>${h}</details>`;
 $('set').addEventListener('toggle',e=>{const k=e.target.dataset?.av;if(k)deplie[k]=e.target.open},true);
 function fillSet(){
- $('s0').innerHTML=`<h3>Apparence</h3>${seg('look',[['auto','Auto'],['dark','Sombre'],['light','Clair']])}<p class="note">Auto suit le réglage de ton iPhone.</p><h3>Taille du texte</h3>${seg('size',[[.92,'Petit'],[1,'Normal'],[1.12,'Grand'],[1.25,'Très grand']])}${av(0,`<h3>Changement de news</h3>${seg('tourne',[['carte','Carte qui s’enlève'],['page','Page qui se tourne']])}<p class="note">Pour passer d’une news ou d’un jour à l’autre, en glissant à gauche ou à droite.</p><h3>Fermer une carte</h3><div class="card"><label class="so"><b>Pincer pour fermer</b><input type="checkbox" role="switch" data-sw="pince"${mem.pince?' checked':''}></label></div><p class="note">Tirer la carte vers le bas fonctionne toujours. Avec le pincement, on ne peut plus agrandir une news avec deux doigts.</p>${bande?`<h3>Plein écran</h3><div class="card"><label class="so"><b>Utiliser tout l’écran</b><input type="checkbox" role="switch" data-sw="haut"${mem.haut?' checked':''}></label></div><p class="note">À désactiver si le bas des pages est coupé.</p>`:''}`)}<p class="note">Tes choix sont enregistrés sur cet iPhone, sans compte.</p>`+BAS;
- $('s1').innerHTML=`<h3>Onglet à l’ouverture</h3>${seg('start',[[-1,'Dernier vu'],...tabs.map((t,i)=>[i,t.name]),[3,'Météo']])}<h3>Sujets affichés d’abord</h3>${seg('court',[[5,'5'],[7,'7'],[10,'10'],[0,'Tous']])}<p class="note">Les autres restent à portée de main, sous « Voir la suite ».</p>${PLEIN?`<h3>Ouvrir les articles</h3>${seg('ouvre',[['safari','Dans Safari'],['app','Dans Zoom Actus']])}<p class="note">Dans Safari : mode Lecteur, résumé et tes réglages habituels. Pour revenir, touche « Zoom Actus » en haut à gauche de l’écran.</p>`:''}<h3>Articles</h3><div class="card"><label class="so"><b>Masquer les « Parfois payant »</b><input type="checkbox" role="switch" data-sw="free"${mem.free?' checked':''}></label></div>${av(1,`${mots('follow','Mots-clés à suivre','Exemple : Airbus','Les thèmes concernés portent la mention « Suivi » et sont toujours affichés d’abord.')}${mots('hide','Mots-clés à masquer','Exemple : football','Les thèmes et articles concernés disparaissent.')}<h3>Bouton de mise à jour</h3>${cle()?'<div class="card"><div class="so"><b>Clé enregistrée</b><button class="lien" data-verif>Vérifier</button><button class="lien" data-oubli>Supprimer</button></div></div>':`<form class="card mot" data-cle><input type="password" aria-label="Clé GitHub" placeholder="Coller la clé GitHub" autocomplete="off"><button>Enregistrer</button></form>`}<p class="note">Cette clé permet au bouton en haut à droite de lancer la mise à jour de l’édition. Elle reste sur cet iPhone et n’est envoyée qu’à GitHub. <a href="https://github.com/settings/personal-access-tokens/new?name=Zoom+Actus&description=Bouton+de+mise+a+jour&target_name=CrouzMan&expires_in=365&actions=write" target="_blank" rel="noopener noreferrer">Créer la clé</a></p>`)}`+BAS;
+ $('s0').innerHTML=`<h3>Apparence</h3>${seg('look',[['auto','Auto'],['dark','Sombre'],['light','Clair']])}<p class="note">Auto suit le réglage de ton iPhone.</p><h3>Taille du texte</h3>${seg('size',[[.92,'Petit'],[1,'Normal'],[1.12,'Grand'],[1.25,'Très grand']])}${av(0,`<h3>Changement de news</h3>${seg('tourne',[['carte','Carte qui s’enlève'],['page','Page qui se tourne']])}<p class="note">Pour passer d’une news ou d’un jour à l’autre, en glissant à gauche ou à droite.</p><h3>Fermer une carte</h3><div class="card"><label class="so"><b>Pincer pour fermer</b><input type="checkbox" role="switch" data-sw="pince"${mem.pince?' checked':''}></label></div><p class="note">Tirer la carte vers le bas fonctionne toujours. Avec le pincement, on ne peut plus agrandir une news avec deux doigts.</p>${bande?`<h3>Plein écran</h3><div class="card"><label class="so"><b>Utiliser tout l’écran</b><input type="checkbox" role="switch" data-sw="haut"${mem.haut?' checked':''}></label></div><p class="note">À désactiver si le bas des pages est coupé.</p>`:''}`)}<h3>Aide</h3><div class="card"><div class="so"><b>Visite guidée</b><button class="lien" data-visite>Revoir</button></div></div><p class="note">Tes choix sont enregistrés sur cet iPhone, sans compte.</p>`+BAS;
+ $('s1').innerHTML=`<h3>Ta ville</h3><div class="card"><div class="so"><b>${fr(V.nom)}</b><button class="lien" data-ville>Changer</button></div></div><p class="note">Pour le troisième onglet, la météo et la vigilance.</p><h3>Onglet à l’ouverture</h3>${seg('start',[[-1,'Dernier vu'],...tabs.map((t,i)=>[i,t.name]),[3,'Météo']])}<h3>Sujets affichés d’abord</h3>${seg('court',[[5,'5'],[7,'7'],[10,'10'],[0,'Tous']])}<p class="note">Les autres restent à portée de main, sous « Voir la suite ».</p>${PLEIN?`<h3>Ouvrir les articles</h3>${seg('ouvre',[['safari','Dans Safari'],['app','Dans Zoom Actus']])}<p class="note">Dans Safari : mode Lecteur, résumé et tes réglages habituels. Pour revenir, touche « Zoom Actus » en haut à gauche de l’écran.</p>`:''}<h3>Articles</h3><div class="card"><label class="so"><b>Masquer les « Parfois payant »</b><input type="checkbox" role="switch" data-sw="free"${mem.free?' checked':''}></label></div>${av(1,`${mots('follow','Mots-clés à suivre','Exemple : Airbus','Les thèmes concernés portent la mention « Suivi » et sont toujours affichés d’abord.')}${mots('hide','Mots-clés à masquer','Exemple : football','Les thèmes et articles concernés disparaissent.')}<h3>Bouton de mise à jour</h3>${cle()?'<div class="card"><div class="so"><b>Clé enregistrée</b><button class="lien" data-verif>Vérifier</button><button class="lien" data-oubli>Supprimer</button></div></div>':`<form class="card mot" data-cle><input type="password" aria-label="Clé GitHub" placeholder="Coller la clé GitHub" autocomplete="off"><button>Enregistrer</button></form>`}<p class="note">Cette clé permet au bouton en haut à droite de lancer la mise à jour de l’édition. Elle reste sur cet iPhone et n’est envoyée qu’à GitHub. <a href="https://github.com/settings/personal-access-tokens/new?name=Zoom+Actus&description=Bouton+de+mise+a+jour&target_name=CrouzMan&expires_in=365&actions=write" target="_blank" rel="noopener noreferrer">Créer la clé</a></p>`)}`+BAS;
  $('s2').innerHTML=`<h3>Modèle de prévision</h3><div class="card">${WX.MODELS.map(([v,n,d])=>`<label class="so"><span class="md"><b>${n}</b><small>${d}</small></span><input type="radio" name="model" data-model="${v}"${mem.model===v?' checked':''}></label>`).join('')}</div><p class="note">Quand un modèle ne va pas jusqu’au bout, le mode automatique prend le relais. Pour obtenir la météo, l’application interroge Open-Meteo, un service gratuit.</p>`+BAS;
  $('s3').innerHTML=`<div class="sh"><h3 id="cnt"></h3><button id="all">Tout réactiver</button></div><div class="card">${SOURCES.map(([n,s])=>`<label class="so">${logo({media:n,site:s})}<span class="md"><b>${fr(n)}</b>${today[s]?`<small>${today[s]} article${today[s]>1?'s':''} dans cette édition</small>`:''}</span><input type="checkbox" role="switch" data-site="${fr(s)}"${mem.off.includes(s)?'':' checked'}></label>`).join('')}</div><p class="note">Une source désactivée disparaît des articles proposés. Si un thème n’a plus aucun article, il est masqué. Les résumés, eux, ne changent pas.</p>`+BAS;count()}
 const etat=()=>JSON.stringify([mem.off,mem.free,mem.follow,mem.hide,mem.court]);
@@ -449,6 +476,8 @@ $('set').addEventListener('click',e=>{
  if('close'in D)closeSet();
  else if('set'in D){TL.set.set(0);$('s0').scrollTop=0}
  else if('verif'in D)verifie();
+ else if('ville'in D)choisir();
+ else if('visite'in D){closeSet();visite()}
  else if('oubli'in D){cle('');fillSet()}
  else if(D.stab)vaT(TL.set,+D.stab);
  else if(D.opt){mem[D.opt]=isNaN(D.val)?D.val:+D.val;save();paint();b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))}
@@ -463,7 +492,7 @@ $('set').addEventListener('change',e=>{const D=e.target.dataset;
 // Bouton de mise à jour : lance la collecte sur GitHub, puis attend que la nouvelle version soit en ligne
 function cle(v){try{if(v===undefined)return localStorage.getItem('zoom-cle')||'';v?localStorage.setItem('zoom-cle',v):localStorage.removeItem('zoom-cle')}catch{}return''}
 // Le bouton lance GitHub (articles, 1 minute), qui réveille Claude (thèmes et résumés, environ 5 minutes)
-const LIMITE=18e5;let attente=0,tic=0;
+const LIMITE=18e5;let tic=0;
 const JOUR=$('day').textContent;
 const tourne=x=>{$('maj').classList.toggle('on',x);$('maj').setAttribute('aria-label',x?'Mise à jour en cours':'Mettre à jour l’édition');clearInterval(tic);tic=0;if(!x)$('day').textContent=JOUR};
 const marque=v=>{try{v?localStorage.setItem('zoom-maj',v):localStorage.removeItem('zoom-maj')}catch{}};
@@ -488,12 +517,93 @@ async function actualiser(){
   marque(String(t0));toast('Mise à jour lancée : articles, puis thèmes et résumés');compte(t0);guette(t0)}catch{fini('Connexion impossible')}}
 {let t=0;try{t=+localStorage.getItem('zoom-maj')||0}catch{}if(t&&Date.now()-t<LIMITE&&EDITION.at*1000<t)guette(t);else marque('')}
 
+// Choix de la ville : au premier lancement, puis depuis les réglages. Recherche : service public geo.api.gouv.fr
+const GRANDES=[['75056','Paris',48.8589,2.347,'75','Paris'],['13055','Marseille',43.2803,5.3806,'13','Bouches-du-Rhône'],['69123','Lyon',45.758,4.8351,'69','Rhône'],['31555','Toulouse',43.6045,1.444,'31','Haute-Garonne'],['06088','Nice',43.7032,7.2528,'06','Alpes-Maritimes'],['44109','Nantes',47.2316,-1.5484,'44','Loire-Atlantique'],['34172','Montpellier',43.61,3.8742,'34','Hérault'],['67482','Strasbourg',48.5691,7.7621,'67','Bas-Rhin'],['33063','Bordeaux',44.8624,-0.5848,'33','Gironde'],['59350','Lille',50.6311,3.0468,'59','Nord']].map(([code,nom,lat,lon,dep,departement])=>({code,nom,lat,lon,dep,departement}));
+let VR=[],chT=0,chN=0;
+function nomme(){const n=court(tabs[2].name),e=$('t2').querySelector('.no');e.textContent=n;e.style.fontSize=n.length>13?'12px':n.length>9?'13px':'';$('t2').setAttribute('aria-label',tabs[2].name);pill(TL.news)}
+const villesL=(L,t)=>{VR=L;$('vres').innerHTML=(t?`<p class="note">${t}</p>`:'')+L.map((v,i)=>`<button data-v="${i}"><b>${fr(v.nom)}</b><small>${fr(v.departement)}</small></button>`).join('')};
+function choisir(){
+ const un=!mem.ville,e=$('ville');e.querySelector('.tt').innerHTML=un?'<p class="bv">Bienvenue dans Zoom Actus</p><h2>Quelle ville veux-tu suivre ?</h2><p>Tu auras ses actualités, sa météo et ses alertes. Tu pourras en changer dans les réglages.</p>':'<h2>Changer de ville</h2><p>La météo change tout de suite. Les actualités demandent environ 10 minutes de préparation.</p>';
+ $('vferme').hidden=un;$('vq').value='';villesL(GRANDES,'Grandes villes');$('vres').scrollTop=0;e.inert=false;e.classList.add('open')}
+function fermeV(){const e=$('ville');document.activeElement?.blur();e.classList.remove('open');e.inert=true}
+async function cherche(){
+ const q=$('vq').value.trim(),n=++chN;if(q.length<2)return villesL(GRANDES,'Grandes villes');
+ try{const r=await fetch('https://geo.api.gouv.fr/communes?'+(/^\d{5}$/.test(q)?'codePostal=':'nom=')+encodeURIComponent(q)+'&boost=population&limit=12&fields=nom,code,centre,departement');if(!r.ok)throw 0;const L=await r.json();if(n!==chN)return;
+  const A=L.filter(c=>c.centre&&c.departement?.code.length===2).slice(0,8).map(c=>({code:c.code,nom:c.nom,lat:c.centre.coordinates[1],lon:c.centre.coordinates[0],dep:c.departement.code,departement:c.departement.nom}));
+  villesL(A,A.length?'':'Aucune ville trouvée en métropole. Vérifie l’orthographe ou essaie le code postal.')}
+ catch{if(n!==chN)return;const A=GRANDES.filter(v=>lettres(v.nom).startsWith(lettres(q)));villesL(A,A.length?'':'La recherche ne répond pas. Vérifie ta connexion.')}}
+function prend(v){
+ const un=!mem.ville,change=v.code!==V.code;mem.ville=V=v;autre=false;save();fermeV();
+ if(change){WX.lieu(V);PLUIE.ville(V);W=null;P15=null;le15=0;jour=0}refait();nomme();wdraw();wload(change);vload();if(inSet()){const y=$('s1').scrollTop;fillSet();$('s1').scrollTop=y}
+ if(change&&cle())demandeVille();else if(change&&!un)toast(`Météo réglée sur ${fr(V.nom)}`);
+ if(un&&!mem.tuto)setTimeout(visite,500)}
+// La ville part sur GitHub, qui relance la collecte puis Claude : même attente que le bouton de mise à jour
+async function demandeVille(){
+ const k=cle();if(!k)return;try{const t0=Date.now(),R=await fetch('https://api.github.com/repos/CrouzMan/zoom-actus/actions/workflows/ville.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+k,Accept:'application/vnd.github+json'},body:JSON.stringify({ref:'main',inputs:{code:V.code}})});
+  if(!R.ok)return toast(R.status===401?'Clé refusée ou expirée : remplace-la dans les réglages':'GitHub ne répond pas, réessaie plus tard');
+  if(ailleurs()){clearTimeout(attente);attente=0;clearInterval(tic);tic=0;mem.duree=Math.max(mem.duree||0,6e5);marque(String(t0));guette(t0);refait(true);toast(`Les actualités ${fr(deV(V.nom))} arrivent dans 10 minutes environ`)}else toast(`Retour ${fr(aVille(V.nom))}`)}catch{toast('Connexion impossible')}}
+{const e=$('ville');for(const t of['pointerdown','pointermove','pointerup','touchstart','touchmove'])e.addEventListener(t,x=>x.stopPropagation(),{passive:true});
+ e.addEventListener('click',x=>{const b=x.target.closest('button');if(!b)return;if(b.id==='vferme')fermeV();else if(b.dataset.v)prend(VR[b.dataset.v])});
+ e.addEventListener('submit',x=>{x.preventDefault();if(VR.length&&$('vq').value.trim().length>1)prend(VR[0])});
+ $('vq').addEventListener('input',()=>{clearTimeout(chT);chT=setTimeout(cherche,250)})}
+
+// Visite guidée (textes dans tuto.js) : l'écran se met en place, un rond de lumière montre l'endroit, une main fait le geste
+function visite(){
+ if(VIS)return;const T=VISITE(V.nom),M=Math.max(1,...T.etapes.map(e=>e.v||1)),E=mem.tuto>0&&mem.tuto<M?T.etapes.filter(e=>(e.v||1)>mem.tuto):T.etapes,o=$('tuto'),bu=o.querySelector('.bulle'),tr=o.querySelector('.trou'),ma=o.querySelector('.doigt');
+ let i=-1,raf=0,jet=0,fige=null,lieu='';VIS={tourne:d=>va(i+d)};if(inSet())closeSet();solde();if(level)aller(0,{sec:true,astuce:0});
+ o.classList.add('open');o.inert=false;panels[0].inert=true;
+ const stop=()=>{cancelAnimationFrame(raf);raf=0;fige?.();fige=null;ma.setAttribute('class','doigt');ma.style.transform=''};
+ const pret=ms=>new Promise(f=>setTimeout(f,CALM?40:ms));
+ async function place(l){ // met l'application sur le bon écran
+  if(l===lieu)return;const av=lieu;lieu=l;
+  if(av==='reglages'){closeSet();await pret(430)}
+  if(level){aller(0,{astuce:0});await pret(650)}
+  if(l==='meteo'){if(tab!==3){vaT(TL.news,3);await pret(500)}}
+  else if(tab!==0){vaT(TL.news,0);await pret(500)}
+  if(l==='news'){const h=tabs[0].themes[0]||tabs[1].themes[0];if(h){use('news');fillTheme(h);aller(1,{astuce:0});await pret(800)}}
+  else if(l==='essentiel'){use('ess');fillEss();aller(1,{astuce:0});await pret(800)}
+  else if(l==='reglages'){openSet($('maj'),1);await pret(450)}
+  else if(l==='accueil')$('l0').scrollTop=0}
+ const onde=t=>{t%=2900;return t<400?0:t<1100?(1-Math.cos(Math.PI*(t-400)/700))/2:t<1500?1:t<2200?(1+Math.cos(Math.PI*(t-1500)/700))/2:0};
+ function demo(d,j){ // le vrai écran suit la main
+  if(CALM)return;const L=stage.clientWidth,t0=performance.now();
+  if(d==='news'){if(voisin(1)==null)return;debutN(1)}
+  fige=()=>{if(d==='onglets'){poseT(TL.news,0);for(let k=0;k<4;k++){$('l'+k).style.transform='';$('l'+k).hidden=k!==tab}pill(TL.news)}else{if(N)voit(N.B,false);N=null;repos()}};
+  const f=n=>{if(j!==jet)return;const q=onde(n-t0);if(d==='onglets')poseT(TL.news,q*.55);else if(d==='news'){if(N)poseN(q*.5)}else pose(level,q*.2);
+   ma.style.transform=d==='fermer'?`translateY(${q*stage.clientHeight*.18}px)`:`translateX(${-q*L*.42}px)`;raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)}
+ async function va(n){
+  if(n<0)return;if(n>=E.length)return quitte();const j=++jet;i=n;const e=E[n];stop();bu.classList.remove('la');tr.classList.remove('la');
+  await place(e.lieu);if(j!==jet)return;
+  const S=stage.getBoundingClientRect(),c=e.cible&&document.querySelector(e.cible);let r=null;
+  if(c){const sc=c.closest('.sc');if(sc){const a=c.getBoundingClientRect(),b=sc.getBoundingClientRect();if(a.top<b.top||a.bottom>b.bottom-210){sc.scrollTop+=a.top-b.top-70}}r=c.getBoundingClientRect()}
+  const W0=S.width,H0=S.height;if(r&&r.width&&r.bottom>S.top&&r.top<S.bottom){const m=6,x=Math.max(4,r.left-S.left-m),y=Math.max(4,r.top-S.top-m);tr.style.cssText=`left:${x}px;top:${y}px;width:${Math.min(W0-4,r.right-S.left+m)-x}px;height:${Math.min(r.height+2*m,H0*.5)}px`;tr.classList.add('la')}else{r=null;tr.style.cssText=`left:${W0/2}px;top:${H0/2}px;width:0;height:0`}
+  o.classList.toggle('clair',!!e.demo);
+  const ch=[...new Set(E.map(x=>x.c))],k=ch.indexOf(e.c);
+  bu.innerHTML=`<div class="av2" aria-hidden="true">${ch.map((_,a)=>{const G=E.filter(x=>x.c===ch[a]).length,p=a<k?1:a>k?0:(E.slice(0,n+1).filter(x=>x.c===e.c).length)/G;return`<i><b style="width:${p*100}%"></b></i>`}).join('')}</div><small>${ch.length>1?`Étape ${k+1} sur ${ch.length} · `:'Nouveau · '}${T.chapitres[e.c]}</small><h2>${e.t}</h2><p>${fr(e.x)}</p><div class="nav2">${n?'<button data-t="-1">Retour</button>':'<button data-t="x">Passer</button>'}<button class="cta" data-t="1">${n===E.length-1?'Commencer':'Suivant'}</button></div>${n&&n<E.length-1?'<button class="fin2" data-t="x" aria-label="Quitter la visite">×</button>':''}`;
+  const bas=r&&r.top-S.top+r.height/2>H0*.52;bu.classList.toggle('haut2',!!bas);bu.classList.add('la');bu.focus({preventScroll:true});
+  if(e.geste){const gx=r&&e.geste==='touche'?Math.min(W0-58,r.left-S.left+Math.min(r.width*.5,r.width-14)):W0*(e.geste==='cote'?.68:.5)-16,gy=r&&e.geste==='touche'?r.top-S.top+Math.min(r.height*.5,40):H0*(e.geste==='bas'?.16:.42);ma.style.left=gx-14+'px';ma.style.top=gy+'px';ma.setAttribute('class','doigt la '+e.geste);if(e.demo)demo(e.demo,j)}}
+ async function quitte(){
+  ++jet;stop();bu.classList.remove('la');tr.classList.remove('la');o.classList.add('part');mem.tuto=M;mem.known=true;$('hint').style.opacity=0;save();await place('accueil');
+  o.classList.remove('open','part','clair');o.inert=true;VIS=null;repos();vaT(TL.news,0)}
+ o.onclick=x=>{const t=x.target.closest('[data-t]')?.dataset.t;if(t==='x')quitte();else if(t)va(i+ +t)};
+ let dx=null;o.onpointerdown=x=>{x.stopPropagation();dx=x.clientX};o.onpointermove=x=>x.stopPropagation();o.onpointerup=x=>{x.stopPropagation();const d=dx==null?0:x.clientX-dx;dx=null;if(Math.abs(d)>40&&!x.target.closest('button'))va(i+(d<0?1:-1))};o.ontouchstart=o.ontouchmove=x=>x.stopPropagation();
+ va(0)}
+addEventListener('keydown',e=>{if(!VIS)return;if(e.key==='ArrowRight')VIS.tourne(1);else if(e.key==='ArrowLeft')VIS.tourne(-1);else if(e.key==='Escape')VIS.tourne(1e3)});
+nomme();
+if(!mem.ville)choisir();else if(!mem.tuto&&!level||mem.tuto&&mem.tuto<Math.max(1,...VISITE('').etapes.map(e=>e.v||1)))setTimeout(()=>{if(!level&&!inSet())visite()},1400);
+
+// Sans connexion : sw.js garde la dernière édition sur l'iPhone
+if('serviceWorker'in navigator&&document.documentElement.dataset.id!=='__'+'ID__')setTimeout(async()=>{try{
+ await navigator.serviceWorker.register('sw.js');const r=await navigator.serviceWorker.ready;
+ if(navigator.onLine)r.active.postMessage({type:'garde',id:document.documentElement.dataset.id,fichiers:['scenes','data','sources','carte','meteo','pluie','tuto','app'].map(f=>f+'.js').concat('icone-180.png','icone-192.png','icone-512.png','manifest.webmanifest'),plus:['audio.json','pluie.json','pluie.png','vigilance.json',...Object.keys(today).filter(s=>/^[a-z0-9.-]+$/.test(s)).map(s=>'logos/'+s+'.png')]})}catch{}},2500);
+if(!navigator.onLine)toast('Hors connexion : voici la dernière édition enregistrée');
+
 // Mise à jour : compare l'empreinte de la page à celle du site et recharge si elle a changé
 const ID=document.documentElement.dataset.id;
 async function check(force){
  if(attente&&!force)return'ok';
  try{const{id}=await(await fetch('version.json?'+Date.now(),{cache:'no-store'})).json();if(!id||id===ID)return'ok';
-  if(!force&&(sessionStorage.getItem('maj')===id||level||g||inSet()))return'ok';
+  if(!force&&(sessionStorage.getItem('maj')===id||level||g||inSet()||VIS||$('ville').classList.contains('open')))return'ok';
   sessionStorage.setItem('maj',id);location.replace('./?v='+id);return'maj'}catch{return'non'}}
 if(ID!=='__'+'ID__')check();envoie();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){wload();vload();if(ID!=='__'+'ID__')check()}});

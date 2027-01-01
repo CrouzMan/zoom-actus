@@ -14,12 +14,15 @@ if sys.argv[1]=="cherche":
         if re.search(sys.argv[2],t,re.I): print(f"- {(time.time()-c['date'])/3600:.0f} h | {c['media']} | {c['titre']} :: {c.get('desc') or ''}\n")
     sys.exit()
 z=sys.argv[1];n=int(sys.argv[2]) if len(sys.argv)>2 else 45;now=time.time()
-A=sorted((c for c in C if c["zone"] in (z,"" if z!="T" else z) and now-c["date"]<(3 if z=="T" else 1.5)*86400),key=lambda c:-c["date"]);G=[]
+A=sorted((c for c in C if (c["zone"] in (z,"" if z!="T" else z) or z=="T" and c.get("local")) and now-c["date"]<(3 if z=="T" else 1.5)*86400),key=lambda c:-c["date"]);G=[]
 for c in A:
     m=mots(c["titre"]);b=max(G,key=lambda g:max(len(m&k) for k in g["m"]),default=None)
     if b and max(len(m&k) for k in b["m"])>=3: b["a"].append(c);b["m"].append(m)
     else: G.append(dict(a=[c],m=[m]))
 G.sort(key=lambda g:-len({c["media"] for c in g["a"]}))
+if z=="T":
+    sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import ville
+    print("Ville :",ville.V["nom"],"|",ville.V["departement"],"|",ville.V["region"])
 print(len(A),"articles,",len(G),"sujets")
 for g in G[:n]:
     print(f"\n[{len({c['media'] for c in g['a']})} médias]");vus=set()
