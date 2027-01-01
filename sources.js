@@ -24,6 +24,10 @@ const SOURCES=[
 "actu.fr"
 ],
 [
+"Actu17",
+"actu17.fr"
+],
+[
 "Actualités Tunisie Focus",
 "tunisiefocus.com"
 ],
@@ -108,6 +112,10 @@ const SOURCES=[
 "capital.fr"
 ],
 [
+"Centre Presse Aveyron",
+"centrepresseaveyron.fr"
+],
+[
 "CEO Economy",
 "ceoeconomy.com"
 ],
@@ -130,6 +138,10 @@ const SOURCES=[
 [
 "Courrier international",
 "courrierinternational.com"
+],
+[
+"Cridem",
+"cridem.org"
 ],
 [
 "La Croix",
@@ -194,6 +206,10 @@ const SOURCES=[
 [
 "FinanceFeeds",
 "financefeeds.com"
+],
+[
+"FO Justice",
+"fojustice.fr"
 ],
 [
 "Forbes Belgique",
@@ -276,8 +292,16 @@ const SOURCES=[
 "lejdf.fr"
 ],
 [
+"Journal du Geek",
+"journaldugeek.com"
+],
+[
 "Le Journal Toulousain",
 "lejournaltoulousain.fr"
+],
+[
+"Kivu Morning Post",
+"kivumorningpost.com"
 ],
 [
 "laclepublique.fr",
@@ -294,6 +318,10 @@ const SOURCES=[
 [
 "lecourrier.vn",
 "lecourrier.vn"
+],
+[
+"lejournaldici.com",
+"lejournaldici.com"
 ],
 [
 "letarnlibre.com",
@@ -318,6 +346,10 @@ const SOURCES=[
 [
 "LSi Africa",
 "lsi-africa.com"
+],
+[
+"martinique.franceantilles.fr",
+"martinique.franceantilles.fr"
 ],
 [
 "maville.com",
@@ -388,6 +420,10 @@ const SOURCES=[
 "noovo.info"
 ],
 [
+"Le Nouvel Obs",
+"nouvelobs.com"
+],
+[
 "Le nouvel Économiste",
 "lenouveleconomiste.fr"
 ],
@@ -456,12 +492,20 @@ const SOURCES=[
 "lequotidiendumedecin.fr"
 ],
 [
+"Radio Okapi |",
+"radiookapi.net"
+],
+[
 "Radio Totem",
 "radiototem.net"
 ],
 [
 "Radio-Canada",
 "ici.radio-canada.ca"
+],
+[
+"ResMusica",
+"resmusica.com"
 ],
 [
 "Le Revenu",
@@ -482,6 +526,14 @@ const SOURCES=[
 [
 "RTL",
 "rtl.fr"
+],
+[
+"RTL Info",
+"rtl.be"
+],
+[
+"rts.ch",
+"rts.ch"
 ],
 [
 "La République des Pyrénées",
@@ -578,6 +630,10 @@ const SOURCES=[
 [
 "Zonebourse Suisse",
 "ch.zonebourse.com"
+],
+[
+"L'Éclaireur Fnac",
+"leclaireur.fnac.com"
 ],
 [
 "재경일보",
