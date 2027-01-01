@@ -1,5 +1,5 @@
 {
- "date": 1798809759,
+ "date": 1798812630,
  "flux": [
   {
    "media": "franceinfo",
@@ -12,15 +12,15 @@
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/titres.rss",
    "resultat": "ok",
-   "articles": 29,
-   "photos": 29
+   "articles": 28,
+   "photos": 28
   },
   {
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/france.rss",
    "resultat": "ok",
    "articles": 20,
-   "photos": 20
+   "photos": 19
   },
   {
    "media": "Le Monde",
@@ -138,8 +138,8 @@
    "media": "Les Echos",
    "flux": "https://services.lesechos.fr/rss/les-echos-monde.xml",
    "resultat": "ok",
-   "articles": 19,
-   "photos": 19
+   "articles": 18,
+   "photos": 18
   },
   {
    "media": "La Croix",
@@ -159,7 +159,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alepoint.fr%20when%3A1d",
    "resultat": "ok",
-   "articles": 39,
+   "articles": 38,
    "photos": 0
   },
   {
@@ -222,7 +222,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aici.fr%20%22Toulouse%22%20when%3A2d",
    "resultat": "ok",
-   "articles": 85,
+   "articles": 80,
    "photos": 0
   },
   {
@@ -257,7 +257,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alopinion.com%20when%3A3d",
    "resultat": "ok",
-   "articles": 34,
+   "articles": 33,
    "photos": 0
   }
  ]
