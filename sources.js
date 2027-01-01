@@ -48,6 +48,10 @@ const SOURCES=[
 "my-angers.info"
 ],
 [
+"APAnews - Agence de Presse Africaine",
+"fr.apanews.net"
+],
+[
 "arabcanadanews.ca",
 "arabcanadanews.ca"
 ],
@@ -72,6 +76,10 @@ const SOURCES=[
 "rmc.bfmtv.com"
 ],
 [
+"Le Bien Public",
+"bienpublic.com"
+],
+[
 "Bourse Direct",
 "boursedirect.fr"
 ],
@@ -90,6 +98,10 @@ const SOURCES=[
 [
 "Capital.fr",
 "capital.fr"
+],
+[
+"CEO Economy",
+"ceoeconomy.com"
 ],
 [
 "La Chaîne Météo",
@@ -128,6 +140,10 @@ const SOURCES=[
 "democrata.es"
 ],
 [
+"DHnet",
+"dhnet.be"
+],
+[
 "La Dépêche",
 "ladepeche.fr"
 ],
@@ -164,6 +180,10 @@ const SOURCES=[
 "lefigaro.fr"
 ],
 [
+"FinanceFeeds",
+"financefeeds.com"
+],
+[
 "France 24",
 "france24.com"
 ],
@@ -186,6 +206,10 @@ const SOURCES=[
 [
 "H24info",
 "h24info.ma"
+],
+[
+"https://horticulture-abadie-pyrenees.com/",
+"horticulture-abadie-pyrenees.com"
 ],
 [
 "Le HuffPost",
@@ -266,6 +290,10 @@ const SOURCES=[
 [
 "maville.com",
 "vannes.maville.com"
+],
+[
+"mediacongo.net",
+"mediacongo.net"
 ],
 [
 "Mediapart",
@@ -376,6 +404,10 @@ const SOURCES=[
 "leprogres.fr"
 ],
 [
+"La Provence",
+"laprovence.com"
+],
+[
 "putsch.media",
 "putsch.media"
 ],
@@ -390,6 +422,10 @@ const SOURCES=[
 [
 "Radio Totem",
 "radiototem.net"
+],
+[
+"Radio-Canada",
+"ici.radio-canada.ca"
 ],
 [
 "Le Revenu",

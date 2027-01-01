@@ -1,5 +1,5 @@
 {
- "date": 1798781688,
+ "date": 1798781923,
  "flux": [
   {
    "media": "franceinfo",
@@ -166,7 +166,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alepoint.fr%20when%3A1d",
    "resultat": "ok",
-   "articles": 48,
+   "articles": 46,
    "photos": 0
   },
   {
@@ -187,7 +187,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 67,
+   "articles": 66,
    "photos": 0
   },
   {
