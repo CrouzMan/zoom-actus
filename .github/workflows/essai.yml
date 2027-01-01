@@ -2,17 +2,15 @@ name: Essai des flux
 on:
   push:
     branches: [essai-flux]
+permissions:
+  contents: read
 jobs:
-  e:
+  essai:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 3
     steps:
       - uses: actions/checkout@v4
       - run: |
-          cd outils; python3 - <<'PY'
-          import regions,collecte,json
-          from concurrent.futures import ThreadPoolExecutor
-          T=[(n,"",u) for n,s,F,_ in regions.J for u in F+[regions.google(s)]]
-          with ThreadPoolExecutor(6) as ex:
-              for f,A,s in ex.map(collecte.lire,T): print("FLUX",s[:24],len(A),sum("img" in a for a in A),f[0],f[2][:90],"|",A[0]["titre"][:60] if A else "")
-          PY
+          U="https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&FORMAT=image/png&TILEMATRIXSET=PM&TILEMATRIX=13&TILEROW=2988&TILECOL=4128"
+          curl -s -m 20 -D - -H "Origin: https://crouzman.github.io" -o t.png "$U"; ls -la t.png; file t.png; echo "B64:$(base64 -w0 t.png)"
+          curl -s -m 20 "https://geo.api.gouv.fr/departements/31/communes?fields=nom,code,population" | head -c 300
