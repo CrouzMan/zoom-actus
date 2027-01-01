@@ -120,6 +120,10 @@ const SOURCES=[
 "cyberattaque.org"
 ],
 [
+"Le Dauphiné Libéré",
+"ledauphine.com"
+],
+[
 "Demócrata",
 "democrata.es"
 ],
@@ -218,6 +222,10 @@ const SOURCES=[
 [
 "Journal de Brazza",
 "journaldebrazza.com"
+],
+[
+"Le Journal de Montréal",
+"journaldemontreal.com"
 ],
 [
 "Le Journal des Français",
@@ -360,6 +368,10 @@ const SOURCES=[
 "politiquematin.fr"
 ],
 [
+"La Presse",
+"lapresse.ca"
+],
+[
 "Le Progrès",
 "leprogres.fr"
 ],
@@ -414,6 +426,10 @@ const SOURCES=[
 [
 "Seneweb",
 "seneweb.com"
+],
+[
+"Le Singulier",
+"lesinguliersete.fr"
 ],
 [
 "Le Soir",
@@ -474,6 +490,10 @@ const SOURCES=[
 [
 "Univers-Simu.com",
 "univers-simu.com"
+],
+[
+"upday News",
+"upday.com"
 ],
 [
 "Yahoo Actualités",
