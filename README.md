@@ -18,6 +18,14 @@ Application web d'actualités pensée pour l'iPhone : trois focus (International
 
 Les articles et les photos appartiennent à leurs médias, vers lesquels l'application renvoie.
 
+## EasyVoeux
+
+Le dossier `easyvoeux/` contient une autre application, indépendante : des vœux 2027 courts, prêts à copier. Mise en ligne par `actus.yml` à l'adresse `/zoom-actus/easyvoeux/`.
+
+- `textes.js` : la réserve de phrases, à enrichir librement (mode d'emploi en tête de fichier)
+- `app.js`, `index.html` : l'application. Version : attribut `data-version` de `index.html`
+- Publiée sur Claude, la même application fait rédiger les vœux par Claude ; ailleurs, elle utilise la réserve
+
 ## Version
 
 Le numéro affiché dans l'application est l'attribut `data-version` de `index.html`. Il augmente à chaque changement de l'application : v1.4, v1.5 … v1.9, puis v2.0, v2.1, etc.
