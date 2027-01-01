@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798799819,
- "maj": 1798812634,
+ "maj": 1798819319,
  "tabs": [
   {
    "name": "International",
@@ -20,6 +20,26 @@ const EDITION={
      "reach": 39,
      "arts": [
       {
+       "title": "Donald Trump exhume une loi de la guerre froide pour punir les communistes après sa frappe à Cuba, Fabien Roussel répond au président américain",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-exhume-une-loi-de-la-guerre-froide-pour-punir-les-communistes-apres-sa-frappe-a-cuba-fabien-roussel-repond-au-president-americain_AD-202701010273.html",
+       "at": 1798818443,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre Froide de criminaliser les personnes adhérentes à des organisations communistes. Le maire de New-York…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
+      },
+      {
+       "title": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-iran-dement-avoir-fourni-des-armes-a-cuba-apres-des-accusations-americaines_8352536.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798815502,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Les Etats-Unis \"ont dit que les Cubains ont reçu des drones et des armes offensives de la part de l'Iran. C'est un mensonge éhonté\", a affirmé le porte-parole du ministère iranien des Affaires étrangères dans une interview…",
+       "img": "https://www.franceinfo.fr/pictures/D2NX9il_gS6GAYnj6HmkjzxEdes/0x283:5397x3319/432x243/filters:format(jpg)/2027/01/01/6b37b9a1a0a70422925321.jpg"
+      },
+      {
        "title": "Des chamans péruviens à Lima accueillent 2027 et prédisent un dialogue entre Washington et La Havane",
        "media": "Euronews",
        "url": "https://fr.euronews.com/video/2027/01/01/des-chamans-peruviens-a-lima-accueillent-2027-et-predisent-un-dialogue-entre-washington-et",
@@ -32,7 +52,7 @@ const EDITION={
        "title": "« Je suis en prison dans un pays avec lequel je n’ai aucun lien » : un Cubain expulsé des Etats-Unis raconte son calvaire en Eswatini",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2027/01/01/je-suis-en-prison-dans-un-pays-avec-lequel-je-n-ai-aucun-lien-un-cubain-expulse-des-etats-unis-raconte-son-calvaire-en-eswatini_6827308_3212.html",
-       "at": 1798810203,
+       "at": 1798810202,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "« Afrique, les expulsés de Trump » (2/4). Depuis quinze mois, Roberto Mosquera est détenu dans une prison de haute sécurité du royaume enclavé dans l’Afrique du Sud. « Le Monde » s’est entretenu avec celui qui est présenté à tort…",
@@ -57,26 +77,6 @@ const EDITION={
        "acc": 2,
        "desc": "Une longue histoire commune explique l’importance symbolique de l’île aux yeux des Américains et de leurs dirigeants, ainsi que la présence d’une communauté cubaine largement anticastriste, même si cette dernière n’est pas si…",
        "img": "https://focus.courrierinternational.com/2026/12/28/0/0/5000/3333/644/0/60/0/8a9c058_ftp-1-zebem44tcz0d-us-cuba-29.JPG"
-      },
-      {
-       "title": "« Quelque chose de grand va se produire à Cuba » : à Miami, la diaspora cubaine entre espoir et crainte",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/quelque-chose-de-grand-va-se-produire-a-cuba-a-miami-la-diaspora-cubaine-entre-espoir-et-crainte-20270101",
-       "at": 1798801820,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Si une partie des exilés applaudit l’offensive de Donald Trump contre La Havane, survenue le 28 décembre 2026, avec l’espoir de voir un changement sur l’île, d’autres s’inquiètent des prochaines étapes et défendent une issue…",
-       "img": "https://i.la-croix.com/x/2027/01/01/2625928-lors-d-un-rassemblement-dans-le-quartier-de-little.jpg"
-      },
-      {
-       "title": "Pour la nouvelle année, Cuba espère «un changement, oui, mais pas la guerre»",
-       "media": "Mediapart",
-       "url": "https://www.mediapart.fr/journal/international/010127/pour-la-nouvelle-annee-cuba-espere-un-changement-oui-mais-pas-la-guerre",
-       "at": 1798800040,
-       "site": "mediapart.fr",
-       "acc": 2,
-       "desc": "Quelques jours après les bombardements états-uniens sur La Havane, l’attente d’un avenir meilleur est sur toutes les lèvres. Fêtant modestement la nouvelle année, des habitants rencontrés dans la capitale cubaine et alentour…",
-       "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20261231-cuba-celebration-reveillon.jpg"
       }
      ],
      "carte": {
@@ -132,8 +132,8 @@ const EDITION={
        "Cuba libère l'opposant Manuel Cuesta, arrêté après les frappes américaines"
       ]
      ],
-     "img": "https://img.lemde.fr/2026/12/27/888/0/6378/3189/644/322/60/0/80052b6_upload-1-inbtrye5th5h-se-rieice-mondeafrique-image2.jpg",
-     "credit": "Le Monde"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Guerre en Ukraine",
@@ -149,6 +149,45 @@ const EDITION={
      "reach": 44,
      "arts": [
       {
+       "title": "Guerre en Ukraine : une trêve de Nouvel an fragile",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile",
+       "at": 1798817671,
+       "site": "france24.com",
+       "acc": 1,
+       "img": "https://s.france24.com/media/display/a307a4d8-05f7-11f2-abba-595a5dbdf734/w:1024/p:16x9/FR-20270101-160711-161021-CS.jpg"
+      },
+      {
+       "title": "DIRECT. Guerre en Ukraine : \"Le pays tient la ligne de front, libère son territoire et deviendra un pays membre de l'Union européenne\", affirme Volodymyr Zelensky",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/direct-guerre-en-ukraine-le-pays-tient-la-ligne-de-front-libere-son-territoire-et-deviendra-un-pays-membre-de-lunion-europeenne-affirme-volodymyr-13727103.php",
+       "at": 1798815409,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Retrouvez en direct l'actualité de la guerre en Ukraine de ce vendredi 1er janvier 2026 sur La depeche.fr",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b374f6f446ebf33d40b961c/standard/image.jpg?v=1"
+      },
+      {
+       "title": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
+       "at": 1798814795,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Accusée par l’armée ukrainienne d’avoir rompu la trêve par des attaques de drones et des bombardements, qui ont fait six morts parmi les civils, l’armée russe accuse l’Ukraine d’avoir violé le cessez-le-feu à « 4 007 reprises ».",
+       "img": "https://img.lemde.fr/2026/12/31/713/0/6000/3000/644/322/60/0/e712ff5_ftp-1-zlhpj2jgnaxu-2026-12-31t182515z-355679902-rc2xipaxf912-rtrmadp-3-ukraine-crisis-ceasefire.JPG"
+      },
+      {
+       "title": "Guerre en Ukraine: trêve de Nouvel An fragile entre Moscou et Kiev",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-treve-de-nouvel-an-fragile-entre-moscou-et-kiev_AD-202701010247.html",
+       "at": 1798812684,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "La trêve de 48 heures a débuté ce mercredi 30 décembre entre l'Ukraine et la Russie. Et le cessez-le-feu du Nouvel An semble globalement tenir ce vendredi 1er janvier, malgré les accusations russes de violations sur la ligne de…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/btpNCAQFHnCsvobjkrfc7GnCNjo=/0x106:2048x1258/800x0/images/Ukraine-Guerre-Soldats-Conflits-2397014.jpg"
+      },
+      {
        "title": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front",
@@ -159,26 +198,6 @@ const EDITION={
        "img": "https://s.rfi.fr/media/display/16a6ba9c-05e8-11f2-acd1-dda51d11c6f2/w:1024/p:16x9/AP26365635738879.jpg"
       },
       {
-       "title": "DIRECT. Guerre en Ukraine : \"Le pays tient la ligne de front, libère son territoire et deviendra un pays membre de l'Union européenne\", affirme Volodymyr Zelensky",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/direct-guerre-en-ukraine-le-pays-tient-la-ligne-de-front-libere-son-territoire-et-deviendra-un-pays-membre-de-lunion-europeenne-affirme-volodymyr-13727103.php",
-       "at": 1798809480,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Retrouvez en direct l'actualité de la guerre en Ukraine de ce vendredi 1er janvier 2026 sur La depeche.fr",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b374f6f446ebf33d40b961c/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
-       "at": 1798808402,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Dans un entretien au « Monde », la spécialiste des questions stratégiques revient sur l’architecture d’un système international en pleine recomposition.",
-       "img": "https://img.lemde.fr/2026/11/16/321/0/4370/2185/644/322/60/0/0eee106_upload-1-ttnrob6db14k-schmid-dorothee-19a8131.jpg"
-      },
-      {
        "title": "Élections en Europe, guerres en Ukraine et au Proche-Orient… Quels seront les enjeux internationaux de 2027 ?",
        "media": "La Croix",
        "url": "https://www.la-croix.com/international/elections-en-europe-guerres-en-ukraine-et-au-proche-orient-quels-seront-les-enjeux-internationaux-de-2027-20270101",
@@ -187,26 +206,6 @@ const EDITION={
        "acc": 2,
        "desc": "De la Chine à l’Europe en passant par les États-Unis, dans les mois à venir, un certain nombre d’échéances vont peser sur la marche du monde. Deux années de mandat de Donald Trump ont approfondi les fractures déjà existantes. En…",
        "img": "https://i.la-croix.com/x/2026/12/31/2625651-en-2027-plusieurs-scrutins-importants-sont-prevus-.jpg"
-      },
-      {
-       "title": "En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798798993,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "\"Depuis le début de la deuxième phase du cessez-le-feu, 5 726 violations [ont été] commises par l'ennemi\", a déclaré vendredi l'état-major ukrainien sur les réseaux sociaux.",
-       "img": "https://www.franceinfo.fr/pictures/QSkiwFveu3vuTPbc7AvnijrSm98/0x625:6000x4000/432x243/filters:format(jpg)/2027/01/01/6b375630366cc673147484.jpg"
-      },
-      {
-       "title": "Guerre en Ukraine: Vladimir Poutine et Volodymyr Zelensky promettent tous les deux la victoire lors de leurs discours du Nouvel an",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-vladimir-poutine-et-volodymyr-zelensky-promettent-tous-les-deux-la-victoire-lors-de-leurs-discours-du-nouvel-an_VN-202701010183.html",
-       "at": 1798798088,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Le président ukrainien Volodymyr Zelensky, dans son discours du Nouvel an, salue la résilience des Ukrainiens, qui continuent, \"malgré toutes les attaques et toutes les coupures de courant, à préserver la vie autour de nous\". Il…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HAgiY2_fcvulbBvf_5ruKYamuiM=/0x0:1280x720/800x0/images/Guerre-en-Ukraine-Vladimir-Poutine-et-Volodymyr-Zelensky-promettent-tous-les-deux-la-victoire-lors-de-leurs-discours-du-Nouvel-an-2409432.jpg"
       }
      ],
      "carte": {
@@ -262,8 +261,8 @@ const EDITION={
        "Un enfant tué à Kharkiv en pleine trêve, Kiev et Moscou s'accusent de la violer"
       ]
      ],
-     "img": "https://s.rfi.fr/media/display/16a6ba9c-05e8-11f2-acd1-dda51d11c6f2/w:1024/p:16x9/AP26365635738879.jpg",
-     "credit": "RFI"
+     "img": "https://s.france24.com/media/display/a307a4d8-05f7-11f2-abba-595a5dbdf734/w:1024/p:16x9/FR-20270101-160711-161021-CS.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Guerre à Gaza",
@@ -278,6 +277,26 @@ const EDITION={
      "fresh": 0,
      "reach": 11,
      "arts": [
+      {
+       "title": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/gaza-15-morts-dont-deux-enfants-dans-des-frappes-israeliennes-secours-20270101",
+       "at": 1798815162,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Quinze personnes dont deux enfants ont péri vendredi 1er janvier dans des frappes israéliennes à Gaza, selon la Défense civile.",
+       "img": "https://i.la-croix.com/x/2027/01/01/2625988-un-jeune-palestinien-reconforte-lors-des-funeraill.jpg"
+      },
+      {
+       "title": "Des frappes israéliennes à Gaza font 15 morts dont deux enfants",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/moyen-orient/palestine/des-frappes-israeliennes-a-gaza-font-15-morts-dont-deux-enfants_AD-202701010252.html",
+       "at": 1798814884,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Quinze personnes dont deux enfants sont morts vendredi dans des frappes israéliennes à Gaza ont annoncé les secours de ce territoire palestinien.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ltlt9lXXp2m2JjTaU7JeF6zKnzA=/0x0:2048x1152/800x0/images/Bombardements-Gaza-2348912.jpg"
+      },
       {
        "title": "A Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
        "media": "franceinfo",
@@ -316,24 +335,6 @@ const EDITION={
        "acc": 1,
        "desc": "Treize personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le…",
        "img": "https://s.rfi.fr/media/display/cac3bd88-05c8-11f2-a767-595a5dbdf734/w:1024/p:16x9/AFP-20270101-AA-01012027-3105960-v1-MidRes-PalestiniansMournSevenKilledInIsrael.jpg"
-      },
-      {
-       "title": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
-       "at": 1798791040,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.",
-       "img": "https://img.lemde.fr/2027/01/01/37/0/3511/1755/644/322/60/0/d69907e_ftp-1-kfrzdbe5m4ep-afp-e3rq3cu.jpg"
-      },
-      {
-       "title": "Gaza : des frappes israéliennes font treize morts dont deux enfants",
-       "media": "Le Figaro",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEZLOC1NREhMU2hZdU8taERnQ2kyeWNqQVoyTU1ocnA5TkNoNGptZmlNS2dza1VwSkJSYklheERaZVNWeGZpZWJzU0RjdXV2MnpPOXZPbWhPbkx2ZHFOelhjcHIxYTVtRURhWUdCQ3hUNnVXUmdaYW5sT3NTaG1FUHA2YUc5elJLRUNkTGhoUi1pZk94Wmg5b1lXSFN5UnFpMDhzQnNlY0pvTkpmUGc?oc=5",
-       "at": 1798789827,
-       "site": "lefigaro.fr",
-       "acc": 2
       }
      ],
      "carte": {
@@ -381,8 +382,8 @@ const EDITION={
        "Israël donne jusqu'au 15 avril pour désarmer le Hamas à Gaza"
       ]
      ],
-     "img": "https://www.franceinfo.fr/pictures/O95TDxdPawYtHRXsKchRDwnjzqo/0x482:8192x5090/432x243/filters:format(jpg)/2027/01/01/6b37ade6c07f1891918826.jpg",
-     "credit": "franceinfo"
+     "img": "https://i.la-croix.com/x/2027/01/01/2625988-un-jeune-palestinien-reconforte-lors-des-funeraill.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Iran et États-Unis",
@@ -524,7 +525,7 @@ const EDITION={
        "title": "L'Union européenne met fin progressivement à ses importations de GNL russe",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798808694,
+       "at": 1798814083,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Cette nouvelle étape s'inscrit dans un vaste plan de l'UE visant à se sevrer totalement des hydrocarbures russes, RePowerEU.",
@@ -567,7 +568,7 @@ const EDITION={
        "at": 1798787432,
        "site": "fr.euronews.com",
        "acc": 1,
-       "desc": "L'interdiction de l'Union européenne (UE) des importations de gaz naturel liquéfié russe prendra pleinement effet le 1er janvier, mettant fin à un commerce lucratif malgré la guerre contre l'Ukraine. Les consommateurs européens…"
+       "desc": "L'interdiction de l'Union européenne (UE) des importations de gaz naturel liquéfié russe prend pleinement effet ce 1er janvier, mettant fin à un commerce lucratif malgré la guerre contre l'Ukraine. Les consommateurs européens ne…"
       },
       {
        "title": "L'Europe ferme ses ports au GNL russe: à partir de ce 1er janvier, l'UE interdit officiellement les importations de gaz naturel liquifié depuis la Russie (mais les approvisionnements par gazoduc pourront continuer jusqu’à la fin de l'année)",
@@ -906,6 +907,26 @@ const EDITION={
      "reach": 50,
      "arts": [
       {
+       "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
+       "at": 1798818411,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Les familles endeuillées et les rescapés de l'incendie qui a fait 41 morts et 115 blessés lors du réveillon du Nouvel An 2026 ont livré de poignants témoignages devant les plus hautes autorités suisses, à l'occasion d'une…",
+       "img": "https://www.franceinfo.fr/pictures/y-ggvJeukfBdmtWELtqGh9Y9YuI/0x0:9984x5616/432x243/filters:format(jpg)/2027/01/01/6b37bd0a45172400676951.jpg"
+      },
+      {
+       "title": "Les images de l’hommage aux victimes de l’incendie de Crans-Montana",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/videos/video/2027/01/01/les-images-de-l-hommage-aux-victimes-de-l-incendie-de-crans-montana_6827312_1669088.html",
+       "at": 1798812407,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Un an après l’incendie qui a fait 41 morts et 115 blessés, une cérémonie d’hommage était organisée à Grône, commune voisine de Crans-Montana.",
+       "img": "https://img.lemde.fr/2027/01/01/323/0/3871/1935/644/322/60/0/48b0199_ftp-1-v7zifugetarz-2027-01-01t104453z-183444106-rc2mjpaftacs-rtrmadp-3-swiss-fire.JPG"
+      },
+      {
        "title": "Crans-Montana commémore les 41 victimes de l'incendie du bar Le Constellation",
        "media": "Euronews",
        "url": "https://fr.euronews.com/video/2027/01/01/crans-montana-commemore-les-41-victimes-de-lincendie-du-bar-le-constellation",
@@ -913,16 +934,6 @@ const EDITION={
        "site": "fr.euronews.com",
        "acc": 1,
        "desc": "Les survivants et les familles commémorent un an depuis l'incendie du bar de Crans-Montana qui a fait 41 morts, avec un hommage au bord du lac, une veillée aux chandelles et une enquête toujours en cours."
-      },
-      {
-       "title": "\"Aujourd'hui, j'ai peur du noir, d'une foule, d'une simple bougie\", témoigne Charlotte, rescapée de l'incendie de Crans-Montana, lors d'une cérémonie de commémoration en Suisse",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html#xtor=RSS-3-[lestitres]",
-       "at": 1798807206,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Plusieurs centaines de personnes étaient rassemblées vendredi, à Grône, en Suisse, pour assister à une cérémonie officielle de commémoration des victimes de l'incendie de Crans-Montana.",
-       "img": "https://www.franceinfo.fr/pictures/hj4JAcsOi_Pm0us15_OTPvDoV0c/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b3795c64abd4578514121.jpg"
       },
       {
        "title": "\"Aujourd'hui j'ai peur d'une simple bougie\": Charlotte, rescapée de l'incendie de Crans-Montana, témoigne lors de la cérémonie d'hommage",
@@ -953,15 +964,6 @@ const EDITION={
        "acc": 1,
        "desc": "La station de ski suisse a rendu un hommage lumineux et silencieux aux victimes. À 1 h 26, heure de départ de l’incendie, l’émotion était forte devant le bar Le Constellation.",
        "img": "https://focus.huffingtonpost.fr/2027/01/01/0/0/1920/1080/0/0/60/0/390c667_upload-1-jojfhurrh9en-crans-montana.jpg"
-      },
-      {
-       "title": "Hommage aux victimes de l’incendie de Crans-Montana un an après le drame : trouver «la force de continuer à avancer»",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/europe/hommage-aux-victimes-de-lincendie-de-crans-montana-un-an-apres-le-drame-trouver-la-force-de-continuer-a-avancer-20270101_AHGTIFRLYZGGXEIUBDUAPVNZXU/",
-       "at": 1798803018,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Lors d’une cérémonie poignante, quelque 500 personnes – familles de victimes, blessés, responsables politiques et diplomates – ont commémoré la tragédie qui a tué 41 personnes."
       }
      ],
      "carte": {
@@ -1008,7 +1010,7 @@ const EDITION={
        "Un an après l'incendie, Crans-Montana se recueille cette nuit pour ses 41 morts"
       ]
      ],
-     "img": "https://www.franceinfo.fr/pictures/hj4JAcsOi_Pm0us15_OTPvDoV0c/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b3795c64abd4578514121.jpg",
+     "img": "https://www.franceinfo.fr/pictures/y-ggvJeukfBdmtWELtqGh9Y9YuI/0x0:9984x5616/432x243/filters:format(jpg)/2027/01/01/6b37bd0a45172400676951.jpg",
      "credit": "franceinfo"
     },
     {
@@ -1612,62 +1614,63 @@ const EDITION={
      "reach": 62,
      "arts": [
       {
-       "title": "EN IMAGES. Rafales de vent, mer forte… La tempête Eric souffle sur la France et sa côte Atlantique ce vendredi 1er janvier",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/meteo/tempete/en-images-rafales-de-vent-mer-forte-la-tempete-eric-souffle-sur-la-france-et-sa-cote-atlantique-ce-vendredi-1er-janvier-fb278e16-05df-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798812347,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Les rafales de vent atteignent 140 km / h sur la pointe bretonne, alors que la tempête Eric balaie le territoire ce vendredi 1er janvier 2027. 66 départements sont placés en vigilance orange par Météo France. Les Landes et la…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYmU4YmNmMmZhYWQ3MzA5OWY0ZmEyMzVhZTJiZmZkMGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=80eca2fbe9dd147cee14d242457a4ba7e7bbf64426e2d530e9360d2366ee8afb"
+       "title": "Dunkerque: ils bravent la tempête Éric pour le traditionnel bain des givrés",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/meteo/video-dunkerque-ils-bravent-la-tempete-eric-pour-le-traditionnel-bain-des-givres_VN-202701010277.html",
+       "at": 1798819146,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Malgré la tempête Éric, quelques milliers de Dunkerquois se jettent à l'eau dans des conditions météorologiques difficiles pour le traditionnel bain de la nouvelle année qui lance la saison des carnavals. Avec un ressenti de -2…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/pZgRnV9ykgBYIxn0t9wLGz2au3Q=/0x0:1280x720/800x0/images/Dunkerque-ils-bravent-la-tempete-Eric-pour-le-traditionnel-bain-des-givres-2409503.jpg"
       },
       {
-       "title": "EN DIRECT - Tempête Eric : plus de 50.000 foyers privés d’électricité dans le Nord-Ouest, les Landes et la Gironde basculent en vigilance rouge pluie-inondation",
+       "title": "Tempête Eric : un arbre s'effondre sur une Citroën en Loire-Atlantique, le conducteur coincé entre deux branches s'en sort miraculeusement",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/tempete-eric-un-arbre-seffondre-sur-une-citroen-en-loire-atlantique-le-conducteur-coince-entre-deux-branches-sen-sort-miraculeusement-13727398.php",
+       "at": 1798818992,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Alors que la tempête Eric déchaîne la France ce premier jour de l'an 2027, une personne miraculée a déjà été recensée par \"Ouest-France\". Un automobiliste s'en est sorti indemne après qu'un arbre s'est effondré sur sa...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37cbb4fc50390099039d16/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Tempête Éric : 65 départements en vigilance orange ; 400 000 foyers privés d’électricité",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-l-an-20261231",
+       "at": 1798818489,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "La tempête Éric balaie la France ce vendredi 1er janvier avec des rafales, perturbant les transports. Les départements du sud-ouest de la Gironde et des Landes ont été placés à mi-journée sous vigilance rouge pluie-inondation, 65…",
+       "img": "https://i.la-croix.com/x/2026/12/31/2625576-des-passants-devant-une-mer-agitee-a-l-arrivee-de-.jpg"
+      },
+      {
+       "title": "EN DIRECT - Tempête Eric : 400.000 clients privés d’électricité, indique Enedis",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
-       "at": 1798812302,
+       "at": 1798818367,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Cette tempête, qui devrait concerner plus de 60 départements placés en «vigilance orange», verra des rafales de vent jusqu’à 130 km/h s’abattre à partir de vendredi matin, avec des cumuls de pluie jusqu’à 150 millimètres par…",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/b01e4ba154fb7752a67a18f2e79e1f067fa64ccfa93ab762d02411827d38a062.jpg"
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/298b1e081045d37a491e8acbc4f9dcfe44adab5e187a99124a0f645c71c3050b.jpg"
       },
       {
-       "title": "Toiture arrachée, fortes vagues... Les images de la tempête Éric qui balaie la France",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/meteo/intemperies/toiture-arrachee-fortes-vagues-les-images-de-la-tempete-eric-qui-balaie-la-france_AV-202701010244.html",
-       "at": 1798812073,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Le passage de la tempête Éric sur le Nord-Ouest de la France provoque, ce vendredi, des dégâts avec des rafales qui ont atteint plus de 140 km/h et privé 52.000 foyers d'électricité.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/XAO19AAHxKncrxj7yJ4WX650QCU=/0x106:2048x1258/800x0/images/Les-vagues-provoquees-par-la-tempete-Eric-a-Granville-le-1er-janvier-2027-2409475.jpg"
-      },
-      {
-       "title": "Tempête Eric : Ce 1er janvier annonce-t-il une année 2027 de catastrophes naturelles ?",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/planete/canicule/4273013-20270101-tempete-eric-1er-janvier-annonce-annee-2027-catastrophes-naturelles?at_medium=display&at_campaign=149",
-       "at": 1798811601,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Une tempête ne prédit pas l’année qui commence. Mais les scientifiques ont d’autres raisons, bien plus solides, de s’inquiéter pour 2027",
-       "img": "https://img.20mn.fr/TwgUNZn9Scu7JaivEiZZDCk/1200x768_31-decembre-2026-anglet-nouvelle-aquitaine-france-un-panneau-indiquant-acces-interdit-risque-de-vagues-et-d-inondations-cotieres-est-suspendu-a-une-barriere-metallique-sur-le-front-de-mer-a-anglet-dans-le-sud-ouest-de-la-france-le-31-decembre-2026-l-acces-a-la-cote-basque-est-interdit-en-vertu-d-une-alerte-jaune-en-cas-de-vents-violents-et-d-inondations-cotieres-car-la-tempete-eric-doit-frapper-la-france-le-1er-janvier-avec-des-rafales-pouvant-atteindre-120-km-h-75-mph-prevues-le-long-de-la-cote-de-la-nouvelle-aquitaine-image-de-credit-jules-buon-zuma-press-wire-20261231-zsp-b298-004-zeus-2612311957"
-      },
-      {
-       "title": "Des tempêtes hivernales inondent Los Angeles et ensevelissent la Sierra Nevada de neige",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/video/2027/01/01/des-tempetes-hivernales-inondent-los-angeles-et-ensevelissent-la-sierra-nevada-de-neige",
-       "at": 1798811505,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "De puissantes tempêtes hivernales frappent la Californie, inondent Los Angeles, reportent la Rose Parade et ensevelissent des villes de la Sierra Nevada sous une épaisse neige."
-      },
-      {
-       "title": "EN DIRECT – Tempête Eric : la Gironde face à une situation «inédite», plus de 50 000 foyers privés d’électricité en France",
+       "title": "EN DIRECT – Tempête Eric : 400 000 foyers sont privés d’électricité en France, selon Enedis",
        "media": "Libération",
        "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
-       "at": 1798811471,
+       "at": 1798817686,
        "site": "liberation.fr",
        "acc": 2,
        "desc": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements."
+      },
+      {
+       "title": "La tempête Éric balaie la France, 400 000 foyers sans électricité",
+       "media": "Mediapart",
+       "url": "https://www.mediapart.fr/journal/ecologie/010127/la-tempete-eric-balaie-la-france-400-000-foyers-sans-electricite",
+       "at": 1798817669,
+       "site": "mediapart.fr",
+       "acc": 2,
+       "desc": "La tempête Éric traverse la France vendredi 1er janvier, accompagnée de vents violents, de neige et de fortes précipitations, notamment dans les Landes et la Gironde, placées sous vigilance rouge pluie-inondations. Soixante-six…",
+       "img": "https://static.mediapart.fr/etmagine/default/files/2027/01/01/20270101-tempete-eric-granville.jpg"
       }
      ],
      "neuf": [
@@ -1710,8 +1713,8 @@ const EDITION={
        "Tempête Éric : 63 départements en vigilance orange vendredi, des trains à l'arrêt"
       ]
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYmU4YmNmMmZhYWQ3MzA5OWY0ZmEyMzVhZTJiZmZkMGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=80eca2fbe9dd147cee14d242457a4ba7e7bbf64426e2d530e9360d2366ee8afb",
-     "credit": "Ouest-France"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/pZgRnV9ykgBYIxn0t9wLGz2au3Q=/0x0:1280x720/800x0/images/Dunkerque-ils-bravent-la-tempete-Eric-pour-le-traditionnel-bain-des-givres-2409503.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Feu de joie dans l'Oise",
@@ -1727,10 +1730,20 @@ const EDITION={
      "reach": 31,
      "arts": [
       {
+       "title": "\"Tout le stade était enflammé, les gens couraient et hurlaient\" : l’explosion d'un feu de joie dans l'Oise fait 20 blessés",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/c-etait-comme-dans-les-films-l-explosion-d-un-feu-de-joie-dans-l-oise-lors-du-nouvel-an-fait-20-blesses_8352458.html#xtor=RSS-3-%5Bfrance%5D",
+       "at": 1798814055,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Les festivités du Nouvel An ont tourné au drame dans l'Oise, jeudi 31 décembre, après qu'un feu de joie a explosé dans la ville de Montataire. Le souffle a pulvérisé les vitres de trois immeubles. Au moins 20 personnes sont…",
+       "img": "https://www.franceinfo.fr/pictures/qxvIyuuBfC6jdapH4Bdm9Y2xWFU/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b379d17616ab825365296.jpg"
+      },
+      {
        "title": "Dans l’Oise à Montataire, ce que l’on sait de cette violente explosion lors d’un feu de Nouvel An",
        "media": "Le HuffPost",
        "url": "https://www.huffingtonpost.fr/france/article/dans-l-oise-a-montataire-ce-que-l-on-sait-de-cette-violente-explosion-lors-d-un-feu-de-nouvel-an_381713.html",
-       "at": 1798811806,
+       "at": 1798812952,
        "site": "huffingtonpost.fr",
        "acc": 1,
        "desc": "Plus d’une vingtaine de personnes ont été blessées, dont six grièvement. D’importants moyens de secours ont été déployés.",
@@ -1744,16 +1757,6 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "L’explosion survenue dans la nuit du 31 décembre au 1er janvier a eu lieu au milieu de quatre bâtiments. Sans reconnaissance officielle, le «feu de joie» est une tradition depuis une quarantaine d’années dans la commune de…"
-      },
-      {
-       "title": "REPORTAGE. \"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/accident/reportage-on-aurait-dit-une-bombe-dans-l-oise-les-habitants-de-montataire-choques-apres-l-explosion-durant-un-traditionnel-feu-du-nouvel-an_8352413.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798809187,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Beaucoup d'interrogations persistent après ce drame survenu dans la nuit du 31 décembre dans cette petite ville de 16 000 habitants près de Creil. Des dizaines de personnes ont été blessées mais le bilan aurait pu être plus lourd…",
-       "img": "https://www.franceinfo.fr/pictures/N-vXkQDR1e41hEtPPlWq5Ul-9DQ/0x1:1196x673/432x243/filters:format(jpg)/2027/01/01/6b37ab0ec4096068304454.jpg"
       },
       {
        "title": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
@@ -1809,8 +1812,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://focus.huffingtonpost.fr/2027/01/01/209/0/6000/3375/0/0/60/0/8e9cfe6_upload-1-7dkymnml6bgg-afp-20260811-hl-jmdelage-3253394-v1-highres-fireandrescueservicesandemergencynu.jpg",
-     "credit": "Le HuffPost"
+     "img": "https://www.franceinfo.fr/pictures/qxvIyuuBfC6jdapH4Bdm9Y2xWFU/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b379d17616ab825365296.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Piratage de l'Assemblée",
@@ -1826,6 +1829,16 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
+       "title": "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798818867,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Cette décision prise \"à titre préventif\" prive temporairement quelque cinq millions d'utilisateurs de leurs accès de services bancaires en ligne.",
+       "img": "https://www.franceinfo.fr/pictures/WuUmg1HN_Ix3PlKhFvEbH5y5r_c/0x421:4500x2953/432x243/filters:format(jpg)/2027/01/01/6b379ffd22ed8435207164.jpg"
+      },
+      {
        "title": "Appel à témoignages : la multiplication des cyberattaques vous inquiète-t-elle ? En avez-vous déjà été victime ? Racontez-nous",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/societe/cyberattaque/appel-a-temoignages-la-multiplication-des-cyberattaques-vous-inquiete-t-elle-en-avez-vous-deja-ete-victime-racontez-nous-20ed4c02-051e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1834,16 +1847,6 @@ const EDITION={
        "acc": 2,
        "desc": "La fin d’année 2026 a connu une recrudescence des cyberattaques et aucun organisme ou entreprise n’est épargné par les piratages. Même les plus grandes institutions sont vulnérables. Avec chaque jour une nouvelle annonce, ces…",
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzk0NDBmMzJhZTY3OGM3YTc0ZmY3ODg1Nzc0ZWFlYjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ab333b706eb3ce6253d8102c2c8077d6af4b27c29d21f4b86fac43ae2cee6eae"
-      },
-      {
-       "title": "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798807589,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Cette décision prise \"à titre préventif\" prive temporairement quelque cinq millions d'utilisateurs de leurs accès de services bancaires en ligne.",
-       "img": "https://www.franceinfo.fr/pictures/WuUmg1HN_Ix3PlKhFvEbH5y5r_c/0x421:4500x2953/432x243/filters:format(jpg)/2027/01/01/6b379ffd22ed8435207164.jpg"
       },
       {
        "title": "Cyberattaques : « Un véritable tsunami auquel nous ne sommes pas prêts nous attend »",
@@ -1922,8 +1925,8 @@ const EDITION={
        "Cyberattaques : un même pirate serait à l'origine de quatre attaques contre l'État"
       ]
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzk0NDBmMzJhZTY3OGM3YTc0ZmY3ODg1Nzc0ZWFlYjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ab333b706eb3ce6253d8102c2c8077d6af4b27c29d21f4b86fac43ae2cee6eae",
-     "credit": "Ouest-France"
+     "img": "https://www.franceinfo.fr/pictures/WuUmg1HN_Ix3PlKhFvEbH5y5r_c/0x421:4500x2953/432x243/filters:format(jpg)/2027/01/01/6b379ffd22ed8435207164.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "1er janvier 2027",
@@ -1938,6 +1941,16 @@ const EDITION={
      "fresh": 0,
      "reach": 76,
      "arts": [
+      {
+       "title": "Antidopage : ce qui change en 2027 avec le nouveau code mondial",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/sport/antidopage-ce-qui-change-en-2027-avec-le-nouveau-code-mondial-20270101",
+       "at": 1798814141,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "À partir de ce 1er janvier 2027, une nouvelle version du code mondial antidopage entre en vigueur. En France, cette réforme s’accompagne d’une évolution importante des missions et des pouvoirs de l’Agence française de lutte…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2624813-witold-banka-president-de-l-agence-mondiale-antido.jpg"
+      },
       {
        "title": "Le Royaume-Uni interdit la vente de cigarettes aux personnes nées après le 1er janvier 2009",
        "media": "Euronews",
@@ -1986,14 +1999,6 @@ const EDITION={
        "acc": 2,
        "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200",
        "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…"
-      },
-      {
-       "title": "Revenus, impôts, retraite, santé, logement… la liste de tout ce qui change au 1er janvier 2027",
-       "media": "Actu.fr",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTGdoMkU2dEl0YnhFWFFiSTlqRjRPRFFCYmJxYmpzczhzbVM5QVo1TlpOa3ctb0xETHlNXy1RdDBFWHI3WmRKVDNCUUNUMHNXaHdmNGpGWE5pbGJTYUtzWlRIc1E2cnRDZ1NBTlEtLUhJbXpfSWw1UUhwQ2JERUVHRjNqQ3J3YjI4aWZFWWwyU1pRUEFCVVJYV0hDbFpkS1I2YTVBVnZGT2RtajRITkRlazBVYmg1ZElXaWxwM1NpSjFEcXR1ZUE?oc=5",
-       "at": 1798789136,
-       "site": "actu.fr",
-       "acc": 0
       }
      ],
      "neuf": [
@@ -2028,8 +2033,8 @@ const EDITION={
        "Tabac, gaz, assurances, retraites : ce qui change au 1er janvier"
       ]
      ],
-     "img": "https://img.lemde.fr/2026/11/27/125/0/1500/750/644/322/60/0/41b88e6_upload-1-1lkkynalih8x-money-money.jpg",
-     "credit": "Le Monde"
+     "img": "https://i.la-croix.com/x/2027/01/01/2624813-witold-banka-president-de-l-agence-mondiale-antido.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Vœux du président",
@@ -2044,6 +2049,16 @@ const EDITION={
      "fresh": 0,
      "reach": 53,
      "arts": [
+      {
+       "title": "Emmanuel Macron : 9,5 millions de téléspectateurs ont écouté les derniers vœux du Président, c'est plus qu'en 2025 mais très loin de son record",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/emmanuel-macron-95-millions-de-telespectateurs-ont-ecoute-les-derniers-voeux-du-president-cest-plus-quen-2025-mais-tres-loin-de-son-record-13727362.php",
+       "at": 1798814848,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Près de 10 millions de Français ont écouté les derniers vœux d'Emmanuel Macron hier soir, quelques heures avant le passage à la nouvelle année, selon les chiffres de Médiamétrie publiés ce vendredi 1er janvier.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37ba13771cbc4f5b0dd610/standard/image.jpg?v=1"
+      },
       {
        "title": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
        "media": "franceinfo",
@@ -2092,16 +2107,6 @@ const EDITION={
        "acc": 1,
        "desc": "Pour ses derniers voeux, suivi par près de 9,5 millions de téléspectateurs, Emmanuel Macron a fait court, onze minutes face aux Français dans un plan fixe, avec un ton grave, et presque nostalgique sur la fin. Usé par dix ans de…",
        "img": "https://s.rfi.fr/media/display/d1210a58-e766-11f1-ad05-13439ca2fe89/w:1024/p:16x9/000-D8CW322.jpg"
-      },
-      {
-       "title": "Les derniers vœux d’Emmanuel Macron suivis par 9,5 millions de téléspectateurs",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/arts-stars/television/4273012-20270101-derniers-voeux-emmanuel-macron-suivis-9-5-millions-telespectateurs?at_medium=display&at_campaign=149",
-       "at": 1798798017,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Une audience dans la moyenne des vœux des deux quinquennats",
-       "img": "https://img.20mn.fr/5uBt6HnWQlW9paGfQTHnMik/1200x768_emmanuel-macron-derniers-v-ux-du-president-de-la-republique-francaise-a-quelques-mois-de-l-election-presidentielle-2027-retransmission-televisee-sur-france-2-ultra-hd-paris-france-31-12-2026-syspeo-sys-c010-credit-syspeo-sipa-2612312050"
       }
      ],
      "neuf": [
@@ -2132,8 +2137,8 @@ const EDITION={
        "Emmanuel Macron prononce à 20 heures ses derniers vœux de président"
       ]
      ],
-     "img": "https://www.franceinfo.fr/pictures/V7SmHGwuRnT5lKVIqPEkAaPIxZo/0x491:4724x3149/432x243/filters:format(jpg)/2027/01/01/6b377f055debc757189206.jpg",
-     "credit": "franceinfo"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b37ba13771cbc4f5b0dd610/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Présidentielle 2027",
@@ -2151,7 +2156,7 @@ const EDITION={
        "title": "DIRECT. Présidentielle 2027 : \"Il est possible que le pire quinquennat de la Ve République soit le prochain\", avertit Sébastien Lecornu",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/direct-presidentielle-2027-presidentielle-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-avertit-sebastien-lecornu-13727098.php",
-       "at": 1798807059,
+       "at": 1798813474,
        "site": "ladepeche.fr",
        "acc": 2,
        "desc": "Decouvrez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce vendredi 1er janvier 2026 sur Ladepeche.fr.",
@@ -2345,6 +2350,16 @@ const EDITION={
      "reach": 9,
      "arts": [
       {
+       "title": "Grêle : un double carambolage fait 30 blessés sur l’A64",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/grele-un-double-carambolage-fait-30-blesses-sur-l-a64_8352488.html#xtor=RSS-3-%5Bfrance%5D",
+       "at": 1798815638,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Un double carambolage a eu lieu sur l'autoroute A64, jeudi 31 décembre, après une intense averse de grêle à hauteur de Lahontan, dans les Pyrénées-Atlantiques. Une trentaine de personnes ont été blessées.",
+       "img": "https://www.franceinfo.fr/pictures/v7Zf9MoLmoHSlanIA8snkJJookQ/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b37a829c3afd638226399.jpg"
+      },
+      {
        "title": "Pyrénées-Atlantiques : une averse de grêle provoque un carambolage d’une vingtaine de véhicules sur l’A64, 18 blessés",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/faits-divers/pyrenees-atlantiques-une-averse-de-grele-provoque-un-carambolage-d-une-vingtaine-de-vehicules-sur-l-a64-18-blesses-20270101",
@@ -2353,16 +2368,6 @@ const EDITION={
        "acc": 2,
        "desc": "Trente personnes ont été impliquées dans l’accident et quatre d’entre elles ont été prises en charge en urgence absolue par les secours.",
        "img": "https://i.f1g.fr/media/cms/orig/2027/01/01/b71952bee2f06e81681f404291dc6132f2b010741230006419b39ebac4c93314.JPG"
-      },
-      {
-       "title": "Grêle : un double carambolage fait 30 blessés sur l’A64",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/grele-un-double-carambolage-fait-30-blesses-sur-l-a64_8352488.html#xtor=RSS-3-%5Bfrance%5D",
-       "at": 1798810006,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Dans les Pyrénées-Atlantiques, jeudi 31 décembre, un double carambolage a eu lieu sur l'autoroute A64 après une intense averse de grêle, à hauteur de Lahontan. Une trentaine de personnes ont été blessées.",
-       "img": "https://www.franceinfo.fr/pictures/v7Zf9MoLmoHSlanIA8snkJJookQ/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b37a829c3afd638226399.jpg"
       },
       {
        "title": "Accident sur l’A64 : une vingtaine de véhicules impliqués, une trentaine de blessés, l’autoroute est coupée entre Béarn et Landes",
@@ -2419,8 +2424,8 @@ const EDITION={
        "Une trentaine de blessés, dont dix graves, dans un double carambolage sur l'A64"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/orig/2027/01/01/b71952bee2f06e81681f404291dc6132f2b010741230006419b39ebac4c93314.JPG",
-     "credit": "Le Figaro"
+     "img": "https://www.franceinfo.fr/pictures/v7Zf9MoLmoHSlanIA8snkJJookQ/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b37a829c3afd638226399.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Grève du Samu",
@@ -2443,6 +2448,22 @@ const EDITION={
        "acc": 1,
        "desc": "Confronté à une crise chronique faute de moyens financiers, le Samu-Urgences de France appelle à une \"grève nationale\" à partir du 4 janvier et \"sans limitation de durée.\"",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5iBL-POBmH1jmoWryDv8iLD-tXE=/0x0:1280x720/800x0/images/Tous-les-ans-on-tire-la-sonnette-d-alarme-le-Samu-appelle-a-une-greve-nationale-illimitee-a-partir-du-4-janvier-2409333.jpg"
+      },
+      {
+       "title": "Plus de 70 sollicitations par heure : encore une nuit très chargée au SAMU de Toulouse, un appel national à la grève est lancé pour lundi dans les services d'urgences",
+       "media": "La Dépêche",
+       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPMl9XanlfT3ZOak5SanpwTmFaU1VFMjl4MUx0UjZYYlhJSGdhd2x5aHlqcVF1cEtCdnVlYkdEZEFfRUJuV0xsdmhKM3NhVW9EYnFhRFpoaWNHREJ3SnRmR0RGbFNiSHFMZWxDRkhoVjlXMWJ1NTNfVW5qMEpzNWdVcmZJZGpCSy1pTmVKRmxxNkZ6dGpYd09aWHFFNlo5dkZfS2RvLW1JVzBMZTFreGdMaUpFNTFFbzhURklQTE9XVTZLTkhZanNrbjhhbHVadDFlemlWQWJKOV9IcnlDaEg2dzJ4R295YzNNT25iY1RUQ1Q0eXpOSTFnd05NQ0tUWjV3ZmRBdzl6U2VBUDJZUmdKcHdhcUFMaUZfRU1SMw?oc=5",
+       "at": 1798804200,
+       "site": "ladepeche.fr",
+       "acc": 2
+      },
+      {
+       "title": "\"L’IA leur a dit d’appeler le 15\" : fortement mobilisé par les épidémies, le SAMU est sous haute tension avant une grève nationale",
+       "media": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMC1Rbi1fRnotYlAxNkd1V2tQc2FUMU5YN1JFYlRFSzBGLWJ3VTRvT2lpVk53RGROTlIwa1FEZGpmUlBvWEJzcmYtWW9XSHpsSmVsTkFGbmZIcEY1VnJ6R2RIcG9ud2VYdjFaWHA3YXNNcXJMQk5kLVh4QVZVRmxJZ1J3V0V0SmtueGtiSmJOOVgwOU94OXhBbUQ4eUc4QlZETmc4bGNUX0liRWJqaXlPVEtWWE8wNlRHVV9Oa3I2aS1KTE9OZmJIa3BWUWU1TlV6ZjFNTUhFbXhoZ0VsUjZrd2tJcnNxa0M2ckNXbjJrYi15RTJpeURtTHhjdDdTLW8tdXA5WWkxLUk3a295RTlQdFNla2RIblRLQ05KSlMzRlpxaGstYVFqaFRvWGpkLUwyMVZwYldFc3BILVUt?oc=5",
+       "at": 1798801954,
+       "site": "france3-regions.franceinfo.fr",
+       "acc": 1
       },
       {
        "title": "Le Samu-Urgences de France appelle à une grève nationale le 4 janvier pour réclamer plus de moyens",
@@ -2472,26 +2493,6 @@ const EDITION={
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Pointant «l’absence de réponses» du gouvernement sur leurs difficultés, le syndicat d’urgentistes annonce ce jeudi 31 décembre un mouvement «sans limitation de durée»."
-      },
-      {
-       "title": "Le Samu-Urgences de France appelle à une grève nationale «sans limitation de durée» à partir du 4 janvier",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/social/le-samu-urgences-de-france-appelle-a-une-greve-nationale-sans-limitation-de-duree-a-partir-du-4-janvier-20261231",
-       "at": 1798709447,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "«Nous ne faisons pas grève par choix : nous y sommes contraints par l’absence de réponses à des difficultés que nous dénonçons depuis des mois», estime le Samu-Urgences de France.",
-       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/1ad62a266435c9e87ead762a47368dbddf6e5e02d008ebf6be5cd88c9cd280b6.JPG"
-      },
-      {
-       "title": "Le Samu-Urgences de France appelle à une grève nationale à partir du 4 janvier 2027, sans limitation de durée",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sante/hopital/le-samu-urgences-de-france-appelle-a-une-greve-nationale-a-partir-du-4-janvier-2027-sans-limitation-de-duree-f7523802-04f6-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798707875,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Le syndicat dénonce l’absence de réponse du gouvernement face à une crise qui menace la sécurité et la continuité des soins. L’augmentation de l’activité des Samu-SAS est de près de 40 % en fin d’année. 633 patients ont dû dormir…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzZhM2M1MGQ0OThiYzZkMzBlNzNlNmY3YzE2NDU0NGE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d382d8e54d2cf55041c7f14d59f5f0594793934d6989119b2f8c4e49abbc8f8b"
       }
      ],
      "neuf": [
@@ -2667,11 +2668,11 @@ const EDITION={
        "img": "https://i.la-croix.com/x/2027/01/01/2625884-selon-les-chiffres-devoiles-vendredi-1er-janvier-l.jpg"
       },
       {
-       "title": "«Ce rebond profite davantage aux constructeurs étrangers» : en 2026, les ventes de voitures neuves ont progressé de 6,55 % en France",
-       "media": "Le Figaro",
-       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRlRMUGVZNDMtLUpZeGloRk1WcmE1VDNJRDE3anBIaDRYRDlaTmdKbmhNdlNiTENaMTlHRzZGOUJCYVdSNkhUczBkOTE5aU13Uk5CaEloa0IzR1RWS0N4S3djQ0pGaWFabFVmbmgzaVhuRHFtbl9MUXlkUm55LXlJVld1c01PMjFpWHJHMHhsSUJydlFXc01OVVZGSTg3VFlGZTI4SFQ3VUFUSjY2ZjdoZTZ3MzBzd3g0WkdRY0xrSkJUWU5OakZCZk00YS1lb0tBTEZfeTlJeXB0bm5BN0lSTVlIUTY3OGgyZTFwYWZPUUZsMDRZTnZ6ajVadw?oc=5",
-       "at": 1798797034,
-       "site": "lefigaro.fr",
+       "title": "Les ventes de voitures neuves en hausse en 2026, les électriques bondissent de 86 %",
+       "media": "Le Point",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdTNodlBXUGdiQUtFVHZGT0w1c3l3bjk1UHFVd1lHbHQ2NVpweUF2VWtOOGJjOEdtTGJjcDlfa2xvZTNvYVNTZnZVQ040YVF1ZTVWNE5VYXRsYmwwYXp2Q1loYmE2d25IVWxfY0xwVndYUXl0MWRrSURYR3hMdFF4X0hCNlQ0RjM0Z1E0TlRtemV0aFoweXN3Vy0tUHRxMjkxSnNuYmRxQzd0ZkRwemZTRm1fNmFCYlV5QzZSWGlHT3Z4aEYxMEtjdEJxN2dib3JNX0RhaUM1SzFmUQ?oc=5",
+       "at": 1798812826,
+       "site": "",
        "acc": 2
       }
      ],
@@ -3891,8 +3892,8 @@ const EDITION={
      "at": 1798811635,
      "site": "bfmtv.com",
      "acc": 1,
-     "desc": "En 2026, le prix du baril de Brent de la mer du Nord s'est envolé de plus de 48% quand son équivalent américain, le baril de WTI, a gagné 40%. Liée au conflit au Moyen-Orient, cette flambée s'est répercutée sur les prix des…",
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/caExkmp_9yeO-yZtJUxLU-tqnBs=/0x105:2048x1257/800x0/images/Des-barils-de-petrole-2248768.jpg"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/caExkmp_9yeO-yZtJUxLU-tqnBs=/0x105:2048x1257/800x0/images/Des-barils-de-petrole-2248768.jpg",
+     "desc": "En 2026, le prix du baril de Brent de la mer du Nord s'est envolé de plus de 48% quand son équivalent américain, le baril de WTI, a gagné 40%. Liée au conflit au Moyen-Orient, cette flambée s'est répercutée sur les prix des…"
     },
     {
      "title": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
@@ -4086,32 +4087,30 @@ const EDITION={
      "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
      "arts": [
       {
+       "title": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798814033,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Mise en application une première fois en 1954, cette loi a été exhumée par le chef d'Etat américain jeudi dans la foulée de l'attaque qu'il a lui-même ordonnée afin d'identifier tout individu affiler au régime cubain qui…",
+       "img": "https://www.franceinfo.fr/pictures/9DZENLqou6U83OhNTZXQbOPW2ro/0x0:1024x576/432x243/filters:format(jpg)/2025/10/22/063-2242452052-68f8718f65e71555626386.jpg"
+      },
+      {
+       "title": "Frappes américaines à Cuba : le Nigeria rappelle son ambassadeur à l'ONU",
+       "media": "Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNlVoQmNvdTEtcGxQN1ZjQTA1T2V4SzhwU25NaklJUndTWlZUczhJUzJZV19CWUFsSEFjUDhsU2Q2TFJEYktienhpVi1WOUM3VWdVQmpydW1ZM1NXRUczcU8ySW1XREw3RWFIRGVDWG9wYjVRTnRwWTJ1V1BfX2VnVDhKZmRJZktSWmVjYV9nTnBnT015dGZqcjVvdzI3dnNPMUtWSWE3R0hYczBkV0ZLd1J1NENFSl9E?oc=5",
+       "at": 1798812137,
+       "site": "lefigaro.fr",
+       "acc": 2
+      },
+      {
        "title": "« Il n’y a plus rien à Cuba » : le pays du bio fragilisé par l’offensive de Trump",
        "media": "Reporterre, le média de l'écologie",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2poOXV4WkxlcjdFMjRQRmhLVXVYcHIyTWdhOHU4VUp4WExIalI3MERaY2ZSQndST24tcDdmcXdObENjRk9qSFczZnRTel9jQ2RQelppS2plN2FweEVGT3VETWlzd09rWnV0Y2VhVjBfX1RodUp0MEgzTUJ5OWo5bGljY1BVVlpNMzhodVNES2V4bm9qWVVQNnBUajlLa1E?oc=5",
        "at": 1798798808,
        "site": "",
        "acc": 0
-      },
-      {
-       "title": "Frappes américaines sur Cuba : Donald Trump réactive la loi de 1954 qui avait mis le Parti communiste hors la loi... des socialistes américains dans le viseur ?",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/frappes-americaines-sur-cuba-donald-trump-reactive-la-loi-de-1954-qui-avait-mis-le-parti-communiste-hors-la-loi-des-socialistes-americains-dans-le-13727116.php",
-       "at": 1798796548,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b375aade925dde80a06d772/standard/image.jpg?v=1",
-       "desc": "Quatre jours après avoir ordonné un bombardement à Cuba, Donald Trump a demandé au ministère américain de la Justice d’appliquer un texte hérité du maccarthysme. Dans le viseur de la Maison-Blanche, des personnes et..."
-      },
-      {
-       "title": "Raul Castro s'exprime pour la première fois depuis les frappes américaines et assure que Cuba peut \"surmonter tous les obstacles\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-latine/raul-castro-s-exprime-pour-la-premiere-fois-depuis-les-frappes-americaines-et-assure-que-cuba-peut-surmonter-tous-les-obstacles_AD-202701010154.html",
-       "at": 1798792977,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-Z2WbPTpTMA7A8GvNh-q3s4-5RI=/0x60:768x492/800x0/images/Photo-de-l-Agence-cubaine-de-presse-ACN-de-l-ex-dirigeant-du-Parti-communiste-cubain-Raul-Castro-a-La-Havane-le-19-avril-2021-1010420.jpg",
-       "desc": "L'ancien président cubain Raul Castro s'est exprimé pour la première fois depuis les frappes américaines. Il assure que son pays peut \"surmonter tous les obstacles.\""
       }
      ]
     }
@@ -4248,6 +4247,44 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Donald Trump exhume une loi de la guerre froide pour punir les communistes après sa frappe à Cuba, Fabien Roussel répond au président américain",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump-exhume-une-loi-de-la-guerre-froide-pour-punir-les-communistes-apres-sa-frappe-a-cuba-fabien-roussel-repond-au-president-americain_AD-202701010273.html",
+     "at": 1798818443,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Donald Trump a annoncé ce jeudi qu'il signait un décret pour remettre au goût du jour une loi qui permettait durant la guerre Froide de criminaliser les personnes adhérentes à des organisations communistes. Le maire de New-York…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg"
+    },
+    {
+     "title": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-iran-dement-avoir-fourni-des-armes-a-cuba-apres-des-accusations-americaines_8352536.html#xtor=RSS-3-%5Bmonde%5D",
+     "at": 1798815502,
+     "site": "franceinfo.fr",
+     "acc": 1,
+     "desc": "Les Etats-Unis \"ont dit que les Cubains ont reçu des drones et des armes offensives de la part de l'Iran. C'est un mensonge éhonté\", a affirmé le porte-parole du ministère iranien des Affaires étrangères dans une interview…",
+     "img": "https://www.franceinfo.fr/pictures/D2NX9il_gS6GAYnj6HmkjzxEdes/0x283:5397x3319/432x243/filters:format(jpg)/2027/01/01/6b37b9a1a0a70422925321.jpg"
+    },
+    {
+     "title": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-%5Bmonde%5D",
+     "at": 1798814033,
+     "site": "franceinfo.fr",
+     "acc": 1,
+     "desc": "Mise en application une première fois en 1954, cette loi a été exhumée par le chef d'Etat américain jeudi dans la foulée de l'attaque qu'il a lui-même ordonnée afin d'identifier tout individu affiler au régime cubain qui…",
+     "img": "https://www.franceinfo.fr/pictures/9DZENLqou6U83OhNTZXQbOPW2ro/0x0:1024x576/432x243/filters:format(jpg)/2025/10/22/063-2242452052-68f8718f65e71555626386.jpg"
+    },
+    {
+     "title": "Frappes américaines à Cuba : le Nigeria rappelle son ambassadeur à l'ONU",
+     "media": "Le Figaro",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNlVoQmNvdTEtcGxQN1ZjQTA1T2V4SzhwU25NaklJUndTWlZUczhJUzJZV19CWUFsSEFjUDhsU2Q2TFJEYktienhpVi1WOUM3VWdVQmpydW1ZM1NXRUczcU8ySW1XREw3RWFIRGVDWG9wYjVRTnRwWTJ1V1BfX2VnVDhKZmRJZktSWmVjYV9nTnBnT015dGZqcjVvdzI3dnNPMUtWSWE3R0hYczBkV0ZLd1J1NENFSl9E?oc=5",
+     "at": 1798812137,
+     "site": "lefigaro.fr",
+     "acc": 2
+    },
+    {
      "title": "Des chamans péruviens à Lima accueillent 2027 et prédisent un dialogue entre Washington et La Havane",
      "media": "Euronews",
      "url": "https://fr.euronews.com/video/2027/01/01/des-chamans-peruviens-a-lima-accueillent-2027-et-predisent-un-dialogue-entre-washington-et",
@@ -4263,8 +4300,8 @@ const EDITION={
      "at": 1798810203,
      "site": "lemonde.fr",
      "acc": 2,
-     "desc": "« Afrique, les expulsés de Trump » (2/4). Depuis quinze mois, Roberto Mosquera est détenu dans une prison de haute sécurité du royaume enclavé dans l’Afrique du Sud. « Le Monde » s’est entretenu avec celui qui est présenté à tort…",
-     "img": "https://img.lemde.fr/2026/12/27/888/0/6378/3189/644/322/60/0/80052b6_upload-1-inbtrye5th5h-se-rieice-mondeafrique-image2.jpg"
+     "img": "https://img.lemde.fr/2026/12/27/888/0/6378/3189/644/322/60/0/80052b6_upload-1-inbtrye5th5h-se-rieice-mondeafrique-image2.jpg",
+     "desc": "« Afrique, les expulsés de Trump » (2/4). Depuis quinze mois, Roberto Mosquera est détenu dans une prison de haute sécurité du royaume enclavé dans l’Afrique du Sud. « Le Monde » s’est entretenu avec celui qui est présenté à tort…"
     },
     {
      "title": "« Viva Marco Rubio ! » : Cuba, un pari risqué sur la route de la Maison-Blanche",
@@ -4340,44 +4377,6 @@ const EDITION={
      "at": 1798798808,
      "site": "",
      "acc": 0
-    },
-    {
-     "title": "Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
-     "media": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-%5Bmonde%5D",
-     "at": 1798797993,
-     "site": "franceinfo.fr",
-     "acc": 1,
-     "img": "https://www.franceinfo.fr/pictures/orBnoMrgz3QAZhySxOnrNXgPsxI/0x0:3000x1687/432x243/filters:format(jpg)/2027/01/01/6b376846efa6d323269597.jpg",
-     "desc": "Dans un message publié par les médias d'Etat jeudi, l'ancien dirigeant de 95 ans s'est dit \"convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles\"."
-    },
-    {
-     "title": "Frappes américaines sur Cuba : Donald Trump réactive la loi de 1954 qui avait mis le Parti communiste hors la loi... des socialistes américains dans le viseur ?",
-     "media": "La Dépêche",
-     "url": "https://www.ladepeche.fr/2027/01/01/frappes-americaines-sur-cuba-donald-trump-reactive-la-loi-de-1954-qui-avait-mis-le-parti-communiste-hors-la-loi-des-socialistes-americains-dans-le-13727116.php",
-     "at": 1798796548,
-     "site": "ladepeche.fr",
-     "acc": 2,
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b375aade925dde80a06d772/standard/image.jpg?v=1",
-     "desc": "Quatre jours après avoir ordonné un bombardement à Cuba, Donald Trump a demandé au ministère américain de la Justice d’appliquer un texte hérité du maccarthysme. Dans le viseur de la Maison-Blanche, des personnes et..."
-    },
-    {
-     "title": "Frappes américaines sur Cuba : l’Iran dément toute aide militaire à La Havane comme l’ont avancé les États-Unis",
-     "media": "Sud Ouest",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNFNjZkY4c1FZMTFpNkJ6QXJIb3F4X0lWRjVKREU1NGg4SGZLZFJMR01ydEU0Tk5zLTA3MjlnUGEySmxOQWdNQkxqemY5OVN1VUJGelJVVTFnM3R2Mk1rMmNDNTBiTkk0YlNpOXpSSVhjbWw2azRkV0M1RlgyNEI3ZDBrT3pfU3E2ZnNJZEtybW5NZHQ4VUU1TFNYbzZzb01Ba1A1U04tX1ktaUZGYTRlX2x0VFlpb0VVZmgwWkpfX1ZkME1pUWJERTNLclFXbzl6c05aS1dIMERyVFJTZVltXzdjNlBHNnl4UXRmcHNMUGxfZzBvVjFCNEUxakhwMFNK?oc=5",
-     "at": 1798795917,
-     "site": "sudouest.fr",
-     "acc": 2
-    },
-    {
-     "title": "«C’est un mensonge éhonté » : l'Iran dément toute aide militaire à Cuba comme l'ont soutenu les États-Unis",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/c-est-un-mensonge-ehonte-l-iran-dement-toute-aide-militaire-a-cuba-comme-l-ont-soutenu-les-etats-unis-20270101",
-     "at": 1798795639,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "img": "https://i.f1g.fr/media/cms/2500x1667_crop/2027/01/01/e4a4525107920fd4989886b1ed9eae8e27c1651c87f37666b6eb131fe0f9ed02.jpg",
-     "desc": "L’Iran dément l’accusation américaine selon laquelle la république islamique aurait fourni Cuba en drones et en armes."
     }
    ],
    "voisins": [
@@ -4482,8 +4481,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://img.lemde.fr/2026/12/27/888/0/6378/3189/644/322/60/0/80052b6_upload-1-inbtrye5th5h-se-rieice-mondeafrique-image2.jpg",
-   "credit": "Le Monde"
+   "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/KFckYL3C9uSogGoZxam8anx4f0s=/0x106:2048x1258/800x0/images/Le-president-americain-Donald-Trump-a-Mar-a-Lago-a-Palm-Beach-Floride-le-28-decembre-2026-2407998.jpg",
+   "credit": "BFM"
   }
  },
  "audio": {
