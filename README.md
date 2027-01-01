@@ -22,9 +22,8 @@ Les articles et les photos appartiennent à leurs médias, vers lesquels l'appli
 
 Le dossier `easyvoeux/` contient une autre application, indépendante : des vœux 2027 courts, prêts à copier. Mise en ligne par `actus.yml` à l'adresse `/zoom-actus/easyvoeux/`.
 
-- `textes.js` : la réserve de phrases, à enrichir librement (mode d'emploi en tête de fichier)
 - `app.js`, `index.html` : l'application. Version : attribut `data-version` de `index.html`
-- Publiée sur Claude, la même application fait rédiger les vœux par Claude ; ailleurs, elle utilise la réserve
+- Chaque message est écrit par Claude : directement quand la page est ouverte sur claude.ai, sinon avec une clé personnelle saisie dans l'application et gardée dans le téléphone. Ne jamais mettre de clé dans ces fichiers, ils sont publics
 
 ## Version
 

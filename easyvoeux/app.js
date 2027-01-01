@@ -3,15 +3,15 @@
 const $ = id => document.getElementById(id);
 const VERSION = document.documentElement.dataset.version;
 const TONS = { fun: 'Fun', chaleureux: 'Chaleureux', sobre: 'Sobre', poetique: 'Poétique', tendre: 'Tendre', motivant: 'Motivant' };
-const PUCES = ['Ami', 'Amie', 'Famille', 'Collègue', 'Parents', 'Mon amour', 'Voisin', 'Client', 'Chef'];
+const PUCES = ['Ami', 'Amie', 'Famille', 'Collègue', 'Parents', 'Voisin', 'Client', 'Chef'];
 const NB = 6;
-const VIERGE = { type: 'envoi', adresse: 'tu', prenom: '', montre: true, relation: '', ton: 'chaleureux', modele: null };
+const VIERGE = { type: 'envoi', adresse: 'tu', genre: '', prenom: '', montre: true, relation: '', ton: 'chaleureux', modele: null };
 
 /* ---------- mémoire ---------- */
 const CLE = 'easyvoeux';
 // attente : changements de favoris pas encore enregistrés dans la base (édition publiée sur Claude)
-const S = { form: { ...VIERGE }, blocs: [], favoris: [], vus: [], attente: {} };
-try { Object.assign(S, JSON.parse(localStorage.getItem(CLE))); S.form = { ...VIERGE, ...S.form }; } catch {}
+const S = { form: { ...VIERGE }, blocs: [], favoris: [], recents: [], attente: {} };
+try { Object.assign(S, JSON.parse(localStorage.getItem(CLE))); delete S.vus; S.form = { ...VIERGE, ...S.form }; } catch {}
 const garde = () => { try { localStorage.setItem(CLE, JSON.stringify(S)); } catch {} };
 const neufId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
@@ -51,75 +51,13 @@ if (claude) (async () => {
 /* ---------- textes ---------- */
 const sansEmoji = t => t.replace(/[ \t]*(?:\p{Extended_Pictographic}|[\u{1F3FB}-\u{1F3FF}\u{1F1E6}-\u{1F1FF}\uFE0F\u200D])+/gu, '').trim();
 const affiche = m => m.emo ? m.t : sansEmoji(m.t);
-const simple = t => t.toLowerCase().replace(/œ/g, 'oe').replace(/’/g, "'").normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-
-function accorde(t, f) {
-  const vous = f.adresse === 'vous', p = f.montre && f.prenom.trim();
-  if (t.includes('||')) t = t.split('||')[+vous];
-  t = t.replace(/\[([^|\]]*)\|([^\]]*)\]/g, (_, a, b) => vous ? b : a)
-    .replace('{p}', () => p ? ', ' + p : '').replace('{P}', () => p ? p + ', ' : '');
-  return t.charAt(0).toUpperCase() + t.slice(1);
-}
-const assemble = (src, f) => src.filter(Boolean).map(t => accorde(t, f)).join(' ').replace(/ ([!?:;])/g, '\u00a0$1');
-
-// Relation écrite librement : on reconnaît le premier mot connu. Dans le doute, aucun texte spécifique.
-function relation(texte) {
-  const r = simple(texte);
-  if (/\bex\b/.test(r)) return null;
-  let mieux = null, pos = 1e9;
-  for (const g of TEXTES.relations) { const m = g.mots.exec(r); if (m && m.index < pos) { mieux = g; pos = m.index; } }
-  // « la mère de Léo » n'est pas ma mère
-  const i = TEXTES.relations.indexOf(mieux);
-  return i >= 0 && i < 4 && /\b(de|du|des|d'\w*)(?!\w)/.test(r) ? null : mieux;
-}
-function melange(t) { t = [...t]; for (let i = t.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [t[i], t[j]] = [t[j], t[i]]; } return t; }
-// Les phrases vues le moins récemment d'abord
-function pioche(liste, n) {
-  return melange(liste).sort((a, b) => S.vus.lastIndexOf(a) - S.vus.lastIndexOf(b)).slice(0, n);
-}
-const heurte = (a, b) => [/souhaite/, /merci/i].some(m => m.test(a) && m.test(b));
-function composeIci(f) {
-  const ouv = TEXTES.ouvertures[f.type][f.ton], rel = relation(f.relation);
-  let chutes = TEXTES.chutes[f.ton];
-  if (rel?.formel) chutes = chutes.filter(t => !/embrasse|bisous|Tendres|Amitiés|fête/.test(t));
-  else if (rel && f.ton === 'sobre') chutes = ['À bientôt.']; // « Cordialement » à sa mère, non
- 
-  const registre = { fun: 'leger', motivant: 'leger', sobre: 'sobre' }[f.ton] || 'doux';
-  const ouvertures = pioche(ouv, NB); while (ouvertures.length < NB) ouvertures.push(melange(ouv)[0]);
-  const fins = melange([...chutes, ...chutes, '', '', '']);
-  let sources;
-  if (f.modele) {
-    const m = f.modele;
-    // Modèle écrit par la réserve : on garde le cœur du message et on varie l'ouverture et la fin
-    if (m.src) sources = melange(ouv.flatMap(o => ['', ...chutes].map(c => [o, m.src[1], c]))).sort((a, b) => heurte(a[0], a[1]) - heurte(b[0], b[1]) || ouvertures.indexOf(b[0]) - ouvertures.indexOf(a[0]));
-    // Les débuts les plus variés d'abord, six au total
-    if (m.src) { const par = new Map(); sources = sources.map(s => { const n = par.get(s[0]) || 0; par.set(s[0], n + 1); return { s, n }; }).sort((a, b) => a.n - b.n).map(x => x.s).slice(0, NB); }
-    else {
-      let t = m.t;
-      if (m.nom) t = f.montre && f.prenom.trim() ? t.split(m.nom).join(f.prenom.trim()) : t.split(', ' + m.nom).join('').split(m.nom + ', ').join('');
-      const bouts = melange(['', ...chutes, ...(rel ? rel[registre] : [])]);
-      return bouts.slice(0, NB).map(b => ({ t: (t + ' ' + assemble([b], f)).trim() }));
-    }
-  } else {
-    const propres = rel ? pioche(rel[registre], 3) : [], corps = pioche(TEXTES.corps[f.ton], NB - propres.length);
-    const coeurs = melange([...propres, ...corps]);
-    // Pas deux « je te souhaite » ni deux « merci » à la suite : les ouvertures les plus contraintes choisissent d'abord
-    const gene = o => coeurs.filter(c => heurte(o, c)).length, libres = ouvertures.map(o => [gene(o), o]).sort((a, b) => b[0] - a[0]);
-    sources = melange(libres.map(([, o]) => [o, coeurs.splice(Math.max(0, coeurs.findIndex(c => !heurte(o, c))), 1)[0], '']));
-    sources.forEach((s, i) => { s[2] = fins[i]; });
-  }
-  S.vus = [...S.vus, ...sources.flat().filter(Boolean)].slice(-90);
-  const uniques = new Map(sources.map(s => [assemble(s, f), s]));
-  return [...uniques].map(([t, src]) => ({ t, src }));
-}
-
-async function composeClaude(f, sample) {
+async function compose(f, demande) {
   const nom = f.prenom.trim(), infos = {
     situation: f.type === 'envoi' ? "J'envoie mes vœux en premier" : "Je réponds à des vœux que j'ai reçus : remercier et souhaiter en retour",
-    adresse: f.adresse === 'tu' ? 'tutoiement' : 'vouvoiement', prenom_du_destinataire: nom || 'inconnu',
+    adresse: f.adresse === 'tu' ? 'tutoiement' : 'vouvoiement', genre_du_destinataire: { il: 'masculin (il)', elle: 'féminin (elle)' }[f.genre] || 'non précisé', prenom_du_destinataire: nom || 'inconnu',
     prenom_dans_le_message: nom && f.montre ? 'oui, dans chaque message' : 'non, ne jamais le citer',
     relation: f.relation.trim() || 'non précisée', ton: TONS[f.ton],
-    ...(f.modele && { modele: f.modele.t }), a_ne_pas_repeter: S.blocs.map(b => b.t).slice(0, 14)
+    ...(f.modele && { modele: f.modele.t }), a_ne_pas_repeter: S.recents
   };
   const consigne = `Écris ${NB} messages de vœux pour la nouvelle année 2027, en français, prêts à coller dans un SMS ou une messagerie.
 
@@ -131,20 +69,55 @@ Règles :
 - Naturel, comme écrit par une vraie personne. Évite les formules toutes faites et l'emphase.
 - Respecte strictement le tutoiement ou le vouvoiement, et le ton demandé.
 - La relation colore le message sans être nommée lourdement. N'invente aucun souvenir, projet ou fait.
-- Évite les accords qui supposent le genre de la personne qui écrit, et du destinataire si rien ne l'indique.
+- Accorde tout ce qui concerne le destinataire avec le genre indiqué. S'il n'est pas précisé, tourne les phrases pour éviter ces accords. Évite toujours les accords qui supposent le genre de la personne qui écrit.
+- Les messages de « a_ne_pas_repeter » ont déjà été proposés : trouve d'autres idées et d'autres débuts.
 - Mets un à trois emojis adaptés par message, toujours après un mot ou une ponctuation, jamais à la place d'un mot.
 - Typographie française correcte. N'utilise jamais de tiret long ni de tiret demi-cadratin.
 - Pas de signature, pas de texte à compléter.
-${f.modele ? "- Un modèle est fourni : garde son idée et son style dans les messages, en l'adaptant à toutes les informations ci-dessus (adresse, prénom, relation, situation, ton).\n" : ''}
-Réponds uniquement avec un tableau JSON de ${NB} chaînes.`;
-  const stop = new AbortController(), t = setTimeout(() => stop.abort(), 60000);
-  try {
-    const r = await sample.json(consigne, { signal: stop.signal, cache: false });
-    const l = (Array.isArray(r) ? r : []).filter(x => typeof x === 'string' && x.trim()).slice(0, NB).map(x => ({ t: x.trim().replace(/\s*[\u2013\u2014]\s*/g, ', ') }));
-    if (!l.length) throw { code: 'vide' };
-    return l;
-  } finally { clearTimeout(t); }
+${f.modele ? "- Un modèle est fourni : garde son idée et son style dans les messages, en l'adaptant à toutes les informations ci-dessus (adresse, genre, prénom, relation, situation, ton).\n" : ''}
+`;
+  const l = (await demande(consigne)).filter(x => typeof x === 'string' && x.trim()).slice(0, NB).map(x => x.trim().replace(/\s*[\u2013\u2014]\s*/g, ', '));
+  if (!l.length) throw { code: 'vide' };
+  S.recents = [...l, ...S.recents].slice(0, 18);
+  return l;
 }
+
+/* ---------- Claude : par la page publiée sur claude.ai, sinon avec la clé personnelle ---------- */
+// Gardée à part des autres données, dans ce téléphone uniquement
+const CLE_API = 'easyvoeux-cle';
+let cleVive = '';
+try { cleVive = localStorage.getItem(CLE_API) || ''; } catch {}
+const DELAI = 60000;
+async function parPage(consigne) {
+  const sample = await Promise.race([plume, new Promise(r => setTimeout(r, 15000, null))]);
+  if (!sample) throw { code: 'absent' };
+  const stop = new AbortController(), t = setTimeout(() => stop.abort(), DELAI);
+  try { const r = await sample.json(consigne + `Réponds uniquement avec un tableau JSON de ${NB} chaînes.`, { signal: stop.signal, cache: false }); return Array.isArray(r) ? r : []; }
+  finally { clearTimeout(t); }
+}
+async function parCle(consigne) {
+  let r;
+  try {
+    r = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST', signal: AbortSignal.timeout(DELAI),
+      headers: { 'content-type': 'application/json', 'x-api-key': cleVive, 'anthropic-version': '2026-10-21', 'anthropic-dangerous-direct-browser-access': 'true' },
+      body: JSON.stringify({
+        model: 'claude-opus-5-6', max_tokens: 16000,
+        output_config: { effort: 'low', format: { type: 'json_schema', schema: { type: 'object', properties: { messages: { type: 'array', items: { type: 'string' }, description: `Les ${NB} messages` } }, required: ['messages'], additionalProperties: false } } },
+        messages: [{ role: 'user', content: consigne }]
+      })
+    });
+  } catch (e) { throw { code: e?.name === 'TimeoutError' ? 'lent' : 'reseau' }; }
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw { code: r.status === 401 || r.status === 403 ? 'cle' : /credit balance/i.test(d.error?.message) || r.status === 402 ? 'credit' : r.status === 429 || r.status === 529 ? 'rate_limited' : 'refus', detail: d.error?.message };
+  if (d.stop_reason !== 'end_turn') throw { code: 'vide' };
+  try { return JSON.parse(d.content.filter(b => b.type === 'text').map(b => b.text).join('')).messages; } catch { throw { code: 'vide' }; }
+}
+const SOUCIS = {
+  absent: "Claude n'est pas joignable ici. Recharge la page puis réessaie.", not_granted: "Claude n'a pas reçu l'autorisation d'écrire. Recharge la page puis accepte la demande.",
+  reseau: 'Pas de connexion : Claude a besoin du réseau pour écrire.', lent: 'Claude met trop de temps à répondre. Réessaie.', rate_limited: 'Claude est très demandé. Réessaie dans une minute.',
+  cle: 'Cette clé est refusée. Vérifie-la dans « Ma clé Claude ».', credit: 'Le compte lié à la clé n\'a plus de crédit.'
+};
 
 /* ---------- propositions ---------- */
 const ic = n => `<svg class="ic" aria-hidden="true"><use href="#i-${n}"/></svg>`;
@@ -180,35 +153,39 @@ function peint(anime) {
 let enCours = null;
 async function genere() {
   if (enCours) return;
+  if (!claude && !cleVive) return ouvreCle(true);
   const jeton = enCours = {}, f = { ...S.form };
   for (const b of [$('go'), $('encore')]) b.disabled = true;
-  const gardes = S.blocs.filter(b => estFav(b.id));
   $('prop').hidden = false;
-  let l = null, origine = '', sample = null;
-  if (plume) {
-    $('pile').replaceChildren(...gardes.map(m => creeBloc(m, 'bloc')), ...Array.from({ length: NB }, () => { const x = document.createElement('li'); x.className = 'bloc attente'; return x; }));
-    $('etat').textContent = 'Claude écrit tes messages…';
-    montre();
-    sample = await Promise.race([plume, new Promise(r => setTimeout(r, 6000, null))]);
-    if (sample) try { l = await composeClaude(f, sample); origine = 'Écrits par Claude.'; }
-    catch (e) { origine = e?.code === 'rate_limited' ? 'Claude est très demandé : ces messages viennent de la réserve intégrée.' : "Claude n'a pas pu répondre : ces messages viennent de la réserve intégrée."; }
-    else origine = "Claude n'est pas disponible ici : ces messages viennent de la réserve intégrée.";
-  }
+  $('pile').replaceChildren(...S.blocs.filter(b => estFav(b.id)).map(m => creeBloc(m, 'bloc')), ...Array.from({ length: NB }, () => { const x = document.createElement('li'); x.className = 'bloc attente'; return x; }));
+  $('etat').textContent = 'Claude écrit tes messages…';
+  montre();
+  let l = null, souci = null;
+  try { l = await compose(f, claude ? parPage : parCle); } catch (e) { souci = e || {}; }
   if (enCours !== jeton) return; // tout a été effacé entre-temps
-  if (!l) {
-    l = composeIci(f);
-    if (f.modele && !f.modele.src && f.modele.adresse !== f.adresse) origine += ' Le modèle garde son tutoiement ou vouvoiement d\'origine : à vérifier avant envoi.';
-  }
-  const nom = f.montre ? f.prenom.trim() : '';
-  // Les cœurs ont pu changer pendant l'attente
-  S.blocs = [...S.blocs.filter(b => estFav(b.id)), ...l.map(x => ({ id: neufId(), emo: f.modele?.emo ?? true, nom, adresse: f.adresse, ...x }))];
   enCours = null;
   for (const b of [$('go'), $('encore')]) b.disabled = false;
-  garde(); peint(true);
-  $('etat').textContent = (origine + ' Touche un message pour le copier.').trim();
-  if (!plume) montre();
+  // Les cœurs ont pu changer pendant l'attente. En cas d'échec, les messages précédents restent.
+  if (l) S.blocs = [...S.blocs.filter(b => estFav(b.id)), ...l.map(t => ({ id: neufId(), emo: f.modele?.emo ?? true, t }))];
+  garde(); peint(!!l); $('prop').hidden = false;
+  if (!l) { $('etat').textContent = SOUCIS[souci.code] || "Claude n'a pas pu répondre. Réessaie." + (souci.detail ? ' (' + souci.detail + ')' : ''); if (souci.code === 'cle') ouvreCle(true); return; }
+  $('etat').textContent = 'Touche un message pour le copier.';
   const r = $('t2').getBoundingClientRect(); confettis(innerWidth / 2, Math.max(80, Math.min(r.top, innerHeight * .5)), 70);
 }
+/* clé personnelle, seulement hors de claude.ai */
+let puisEcrit = false;
+function ouvreCle(suite) { puisEcrit = suite; $('cle').value = ''; $('cleEtat').textContent = cleVive ? 'Une clé est déjà enregistrée, elle finit par ' + cleVive.slice(-4) + '.' : ''; $('oublie').hidden = !cleVive; $('dCle').showModal(); }
+$('maCle').hidden = !!claude;
+$('maCle').onclick = () => ouvreCle(false);
+$('fermeCle').onclick = () => $('dCle').close();
+$('dCle').addEventListener('click', e => { if (e.target === $('dCle')) $('dCle').close(); });
+$('oublie').onclick = () => { cleVive = ''; try { localStorage.removeItem(CLE_API); } catch {} $('dCle').close(); dis('Clé effacée de ce téléphone'); };
+$('fCle').onsubmit = e => {
+  e.preventDefault(); const v = $('cle').value.trim();
+  if (!/^sk-ant-\S{20,}$/.test(v)) { $('cleEtat').textContent = 'Une clé Claude commence par « sk-ant- ». Recopie-la en entier.'; return; }
+  cleVive = v; try { localStorage.setItem(CLE_API, v); } catch {} $('cle').value = ''; $('dCle').close();
+  if (puisEcrit) genere(); else dis('Clé enregistrée');
+};
 const doux = matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
 function montre() { $('t2').focus({ preventScroll: true }); $('prop').scrollIntoView({ behavior: doux, block: 'start' }); }
 
@@ -252,7 +229,7 @@ function peintFavoris() {
   $('listeFav').replaceChildren(...S.favoris.map((m, i) => { const li = creeBloc(m, choix ? 'choix' : 'fav'); li.style.setProperty('--i', Math.min(i, 8)); return li; }));
   $('rien').hidden = !!S.favoris.length;
   $('t3').textContent = choix ? 'Choisir un modèle' : 'Mes favoris';
-  $('aide').textContent = !S.favoris.length ? '' : choix ? 'Il sera adapté au prénom, au tu ou au vous et au ton choisis.' : 'Touche un message pour le copier, fais glisser la poignée pour le déplacer.';
+  $('aide').textContent = !S.favoris.length ? '' : choix ? 'Claude l\'adaptera à tous tes choix : prénom, tu ou vous, il ou elle, ton.' : 'Touche un message pour le copier, fais glisser la poignée pour le déplacer.';
 }
 const ouvre = c => { choix = c; peintFavoris(); $('favs').showModal(); };
 $('favs').addEventListener('close', () => document.body.append($('mot'), $('pluie')));
@@ -318,7 +295,7 @@ $('tons').innerHTML = Object.entries(TONS).map(([k, v]) => `<button type="button
 $('puces').innerHTML = PUCES.map(p => `<button type="button">${p}</button>`).join('');
 function peintForm() {
   const f = S.form;
-  for (const s of document.querySelectorAll('.seg')) { const v = f[s.dataset.cle]; [...s.children].forEach((b, i) => { const oui = b.dataset.v === v; b.setAttribute('aria-pressed', oui); if (oui) s.classList.toggle('b', !!i); }); }
+  for (const s of document.querySelectorAll('.seg')) { const v = f[s.dataset.cle]; s.classList.toggle('sans', !v); [...s.children].forEach((b, i) => { const oui = b.dataset.v === v; b.setAttribute('aria-pressed', oui); if (oui) s.classList.toggle('b', !!i); }); }
   for (const b of $('tons').children) b.setAttribute('aria-pressed', b.dataset.v === f.ton);
   for (const b of $('puces').children) b.classList.toggle('oui', b.textContent === f.relation);
   for (const k of ['prenom', 'relation']) if ($(k).value !== f[k]) $(k).value = f[k];
@@ -329,7 +306,8 @@ const regle = (k, v) => { S.form[k] = v; garde(); peintForm(); };
 $('form').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   const s = b.closest('.seg');
-  if (s) regle(s.dataset.cle, b.dataset.v);
+  // Le genre est facultatif : retoucher le choix l'annule
+  if (s) regle(s.dataset.cle, s.dataset.cle === 'genre' && S.form.genre === b.dataset.v ? '' : b.dataset.v);
   else if (b.closest('#tons')) regle('ton', b.dataset.v);
   else if (b.closest('#puces')) regle('relation', S.form.relation === b.textContent ? '' : b.textContent);
 });

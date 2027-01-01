@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-version="1.0"><head><meta charset="utf-8">
+<html lang="fr" data-version="1.1"><head><meta charset="utf-8">
 <title>EasyVoeux</title>
 <meta name="claude:search" content="EasyVoeux, petite application en français pour écrire des vœux de nouvelle année 2027. On choisit envoi ou réponse, prénom, tutoiement ou vouvoiement, relation et ton, puis on copie un des messages proposés. Favoris, emojis en option, ordre modifiable. Interface sombre, festive, pensée pour téléphone. Générateur de messages, cartes de vœux.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -50,13 +50,15 @@ form{display:grid;gap:18px}
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 .lab{display:block;margin-bottom:7px;font-weight:600;font-size:15px;color:var(--mid)}
 .seg{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:16px;background:var(--up)}
-.seg::before{content:"";position:absolute;inset:4px 50% 4px 4px;border-radius:12px;background:var(--ink);transition:transform .35s var(--rebond)}
+.seg::before{content:"";position:absolute;inset:4px 50% 4px 4px;border-radius:12px;background:var(--ink);transition:transform .35s var(--rebond),opacity .2s}
 .seg.b::before{transform:translateX(100%)}
+.seg.sans::before{opacity:0}
+.ligne{display:flex;align-items:center;gap:14px}.ligne .champ{flex:1}.ligne .inter{flex:none}
 .seg button{position:relative;background:none;font-weight:600;padding:0 4px;color:var(--mid)}
 .seg [aria-pressed=true]{color:var(--bg)}
 .champ{width:100%;height:50px;padding:0 15px;font-size:16px;border:2px solid transparent;border-radius:14px;background:var(--up);transition:border-color .2s}
 .champ::placeholder{color:#a78d98}.champ:focus{outline:0;border-color:var(--ac)}
-.inter{display:flex;align-items:center;gap:11px;min-height:44px;margin-top:4px;color:var(--mid);cursor:pointer}
+.inter{display:flex;align-items:center;gap:11px;min-height:44px;color:var(--mid);cursor:pointer}
 .inter input{appearance:none;-webkit-appearance:none;flex:none;width:46px;height:28px;margin:0;border-radius:99px;background:var(--on);position:relative;transition:background .2s;cursor:pointer}
 .inter input::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:var(--ink);transition:transform .3s var(--rebond)}
 .inter input:checked{background:#238a73}.inter input:checked::after{transform:translateX(18px)}
@@ -99,6 +101,10 @@ form{display:grid;gap:18px}
 .suite .fort{flex:1;min-height:50px;font-size:16px;padding:0 10px;border-radius:16px}
 .suite #zero{padding:0 14px;min-height:50px;font-weight:600;background:var(--on);border-radius:16px}
 .vide{display:none}
+
+#maCle{justify-self:center;padding:0 14px;margin-top:-8px;background:none;color:var(--mid);text-decoration:underline;text-underline-offset:3px;font-size:15px}
+#fCle{display:grid;gap:14px;padding:0 var(--g) 24px}#fCle p{color:var(--mid)}#fCle a{color:var(--mint)}#cleEtat:empty{display:none}
+#dCle{height:auto;max-height:100dvh;overflow-y:auto}#dCle #oublie{color:var(--mid);background:none}
 
 /* favoris */
 dialog{width:min(620px,100%);max-width:none;height:100dvh;max-height:none;margin:0 auto;padding:0;border:0;color:var(--ink);background:var(--bg);overflow:hidden}
@@ -153,17 +159,19 @@ dialog .aide{padding:0 var(--g) 12px;color:var(--mid)}
 
 <main>
 <form id="form" autocomplete="off">
+ <div><span class="lab" id="l1">C'est pour</span><div class="seg" role="group" aria-labelledby="l1" data-cle="type"><button type="button" data-v="envoi">Envoyer</button><button type="button" data-v="reponse">Répondre</button></div></div>
+ <div><label class="lab" for="prenom">Prénom du destinataire</label><div class="ligne"><input class="champ" id="prenom" maxlength="40" placeholder="Camille" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="done">
+  <label class="inter"><input type="checkbox" role="switch" id="montre" aria-label="Faire apparaître le prénom dans le message">Afficher</label></div></div>
  <div class="duo">
-  <div><span class="lab" id="l1">C'est pour</span><div class="seg" role="group" aria-labelledby="l1" data-cle="type"><button type="button" data-v="envoi">Envoyer</button><button type="button" data-v="reponse">Répondre</button></div></div>
+  <div><span class="lab" id="l4">C'est</span><div class="seg" role="group" aria-labelledby="l4" data-cle="genre"><button type="button" data-v="il">Il</button><button type="button" data-v="elle">Elle</button></div></div>
   <div><span class="lab" id="l2">On se dit</span><div class="seg" role="group" aria-labelledby="l2" data-cle="adresse"><button type="button" data-v="tu">Tu</button><button type="button" data-v="vous">Vous</button></div></div>
  </div>
- <div><label class="lab" for="prenom">Prénom du destinataire</label><input class="champ" id="prenom" maxlength="40" placeholder="Camille" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="done">
-  <label class="inter"><input type="checkbox" role="switch" id="montre">Faire apparaître le prénom</label></div>
  <div><label class="lab" for="relation">Qui est cette personne pour moi ?</label><input class="champ" id="relation" maxlength="80" placeholder="Amie d'enfance, voisin, cliente…" enterkeyhint="done"><div class="puces" id="puces"></div></div>
  <div><span class="lab" id="l3">Le ton</span><div class="tons" role="group" aria-labelledby="l3" id="tons"></div></div>
  <div><button type="button" class="modele" id="prendsModele"><svg class="ic" aria-hidden="true"><use href="#i-coeur"/></svg>Partir d'un de mes favoris</button>
   <div class="choisi" id="modele" hidden><p><b>Modèle utilisé</b><span id="modeleTxt"></span></p><button type="button" class="rond" id="sansModele" aria-label="Retirer le modèle"><svg class="ic"><use href="#i-x"/></svg></button></div></div>
  <button class="fort" id="go"><svg class="ic" aria-hidden="true"><use href="#i-eclat"/></svg><span>Écrire mes vœux</span></button>
+ <button type="button" id="maCle" hidden>Ma clé Claude</button>
 </form>
 
 <section id="prop" hidden aria-labelledby="t2">
@@ -175,9 +183,13 @@ dialog .aide{padding:0 var(--g) 12px;color:var(--mid)}
 </main>
 
 <dialog id="favs" aria-labelledby="t3"><header><h2 id="t3">Mes favoris</h2><button type="button" class="rond" id="fermeFav" aria-label="Fermer les favoris"><svg class="ic"><use href="#i-x"/></svg></button></header><p class="aide" id="aide"></p><div class="defile"><ul class="pile" id="listeFav"></ul><div class="rien" id="rien"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><p>Aucun favori pour l'instant. Touche le cœur d'un message pour le garder ici.</p></div></div></dialog>
+<dialog id="dCle" aria-labelledby="t4"><header><h2 id="t4">Ma clé Claude</h2><button type="button" class="rond" id="fermeCle" aria-label="Fermer"><svg class="ic"><use href="#i-x"/></svg></button></header>
+<form id="fCle"><p>Claude écrit chaque message en direct. Pour lui parler depuis ton écran d'accueil, l'appli a besoin d'une clé personnelle, à créer une seule fois sur <a href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener">platform.claude.com</a>.</p>
+<p>Elle est payante à l'usage et reste dans ce téléphone. Fixe un petit plafond de dépense sur ton compte, et ne la partage avec personne.</p>
+<input class="champ" id="cle" type="password" aria-label="Clé Claude" placeholder="sk-ant-…" autocomplete="off" autocapitalize="none" spellcheck="false"><p id="cleEtat" role="status"></p>
+<button class="fort">Enregistrer</button><button type="button" id="oublie">Effacer la clé de ce téléphone</button></form></dialog>
 <div id="mot" role="status"><span></span><button type="button" hidden>Annuler</button></div>
 <canvas id="pluie" aria-hidden="true"></canvas>
 
-<script src="textes.js"></script>
 <script src="app.js"></script>
 </body></html>
