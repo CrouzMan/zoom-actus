@@ -1436,7 +1436,7 @@ const EDITION={
        "title": "Nouvel An : \"la plus grande prudence s’impose\" avec la tempête Eric, alerte Sébastien Lecornu",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798781397,
+       "at": 1798781646,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Le Premier ministre invite les Françaises et les Français à la vigilance \"notamment lors des retours de réveillon\".",
@@ -3689,8 +3689,8 @@ const EDITION={
      "at": 1798778043,
      "site": "ouest-france.fr",
      "acc": 2,
-     "desc": "Interrogé sur d’éventuelles nouvelles frappes contre l’Iran, Donald Trump a lancé qu’il n’y avait « rien d’imminent » et que Téhéran « se comportait mal ». Le conflit entre la coalition menée par l’Arabie saoudite et les…",
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNjlhMDk0NDk2NmY0YWEyMjNlNzZjY2RkNjIyMDI0YmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7538d5a469543afefc89e033255b2dd77dc26a8323b6a7101c1e6b1f2a8cf036"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNjlhMDk0NDk2NmY0YWEyMjNlNzZjY2RkNjIyMDI0YmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7538d5a469543afefc89e033255b2dd77dc26a8323b6a7101c1e6b1f2a8cf036",
+     "desc": "Interrogé sur d’éventuelles nouvelles frappes contre l’Iran, Donald Trump a lancé qu’il n’y avait « rien d’imminent » et que Téhéran « se comportait mal ». Le conflit entre la coalition menée par l’Arabie saoudite et les…"
     },
     {
      "title": "L’Iran se dit “prêt” à une reprise de la guerre, alors que Trump envisagerait de nouvelles frappes",
@@ -3699,8 +3699,8 @@ const EDITION={
      "at": 1798777808,
      "site": "courrierinternational.com",
      "acc": 2,
-     "desc": "Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump…",
-     "img": "https://focus.courrierinternational.com/2026/12/31/0/0/8192/5464/644/0/60/0/a4133f8_ftp-1-avxqk2ai08sz-afp-e3pk6qf.jpg"
+     "img": "https://focus.courrierinternational.com/2026/12/31/0/0/8192/5464/644/0/60/0/a4133f8_ftp-1-avxqk2ai08sz-afp-e3pk6qf.jpg",
+     "desc": "Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump…"
     },
     {
      "title": "Guerre en Iran : Trump dit qu’il n’y a «rien d’imminent» mais juge que Téhéran «se comporte mal»",
@@ -3856,8 +3856,8 @@ const EDITION={
        "at": 1798778043,
        "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "Interrogé sur d’éventuelles nouvelles frappes contre l’Iran, Donald Trump a lancé qu’il n’y avait « rien d’imminent » et que Téhéran « se comportait mal ». Le conflit entre la coalition menée par l’Arabie saoudite et les…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNjlhMDk0NDk2NmY0YWEyMjNlNzZjY2RkNjIyMDI0YmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7538d5a469543afefc89e033255b2dd77dc26a8323b6a7101c1e6b1f2a8cf036"
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNjlhMDk0NDk2NmY0YWEyMjNlNzZjY2RkNjIyMDI0YmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7538d5a469543afefc89e033255b2dd77dc26a8323b6a7101c1e6b1f2a8cf036",
+       "desc": "Interrogé sur d’éventuelles nouvelles frappes contre l’Iran, Donald Trump a lancé qu’il n’y avait « rien d’imminent » et que Téhéran « se comportait mal ». Le conflit entre la coalition menée par l’Arabie saoudite et les…"
       },
       {
        "title": "Marieke Brandt, anthropologue : « Pour les houthistes du Yémen, perdre le soutien des tribus constituerait une menace existentielle pour leur pouvoir »",
@@ -3892,8 +3892,8 @@ const EDITION={
        "at": 1798781544,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Donald Trump a dit ce jeudi s'attendre à ce que la famille Castro, qui a dirigé Cuba pendant des décennies et dispose encore d'une grande influence, quitte l'île communiste, trois jours après l'attaque américaine sur La Havane.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IzqTEw8mamJea_0phB8puf9nRjs=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Donald-Trump-dit-s-attendre-a-ce-que-la-famille-Castro-quitte-Cuba-2409322.jpg"
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IzqTEw8mamJea_0phB8puf9nRjs=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Donald-Trump-dit-s-attendre-a-ce-que-la-famille-Castro-quitte-Cuba-2409322.jpg",
+       "desc": "Donald Trump a dit ce jeudi s'attendre à ce que la famille Castro, qui a dirigé Cuba pendant des décennies et dispose encore d'une grande influence, quitte l'île communiste, trois jours après l'attaque américaine sur La Havane."
       },
       {
        "title": "Après sa frappe à Cuba, Donald Trump exhume une loi anticommuniste de la Guerre froide",
@@ -3902,8 +3902,8 @@ const EDITION={
        "at": 1798763294,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "Cette initiative intervient alors que la gauche du Parti démocrate a vivement condamné l’intervention militaire américaine.",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/ba75ec6cd52fef772a67c88e8fbb8112effe5c82d6c2e1ae4337a1cd812a07e0.jpg"
+       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/ba75ec6cd52fef772a67c88e8fbb8112effe5c82d6c2e1ae4337a1cd812a07e0.jpg",
+       "desc": "Cette initiative intervient alors que la gauche du Parti démocrate a vivement condamné l’intervention militaire américaine."
       },
       {
        "title": "Frappes américaines à Cuba: un réveillon dans le flou à Miami",
@@ -4034,8 +4034,8 @@ const EDITION={
      "at": 1798781544,
      "site": "bfmtv.com",
      "acc": 1,
-     "desc": "Donald Trump a dit ce jeudi s'attendre à ce que la famille Castro, qui a dirigé Cuba pendant des décennies et dispose encore d'une grande influence, quitte l'île communiste, trois jours après l'attaque américaine sur La Havane.",
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IzqTEw8mamJea_0phB8puf9nRjs=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Donald-Trump-dit-s-attendre-a-ce-que-la-famille-Castro-quitte-Cuba-2409322.jpg"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/IzqTEw8mamJea_0phB8puf9nRjs=/0x0:1280x720/800x0/images/Frappes-americaines-a-Cuba-Donald-Trump-dit-s-attendre-a-ce-que-la-famille-Castro-quitte-Cuba-2409322.jpg",
+     "desc": "Donald Trump a dit ce jeudi s'attendre à ce que la famille Castro, qui a dirigé Cuba pendant des décennies et dispose encore d'une grande influence, quitte l'île communiste, trois jours après l'attaque américaine sur La Havane."
     },
     {
      "title": "Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
@@ -4062,8 +4062,8 @@ const EDITION={
      "at": 1798763294,
      "site": "lefigaro.fr",
      "acc": 2,
-     "desc": "Cette initiative intervient alors que la gauche du Parti démocrate a vivement condamné l’intervention militaire américaine.",
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/ba75ec6cd52fef772a67c88e8fbb8112effe5c82d6c2e1ae4337a1cd812a07e0.jpg"
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/ba75ec6cd52fef772a67c88e8fbb8112effe5c82d6c2e1ae4337a1cd812a07e0.jpg",
+     "desc": "Cette initiative intervient alors que la gauche du Parti démocrate a vivement condamné l’intervention militaire américaine."
     },
     {
      "title": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
