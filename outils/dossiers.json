@@ -1,11 +1,11 @@
 {
  "Iran et États-Unis": {
   "onglet": "I",
-  "titre": "Guerre en Iran : Donald Trump assure que de nouvelles frappes ne sont pas imminentes",
-  "resume": "Les États-Unis et Israël sont en guerre contre l'Iran **depuis février**. Les principales opérations sont suspendues depuis plusieurs mois, mais la **médiation piétine** et des navires sont visés autour du **détroit d'Ormuz**. Le président américain a discuté mercredi d'une reprise des bombardements, puis assuré jeudi qu'il n'y avait « rien d'imminent ».",
+  "titre": "Guerre en Iran : Washington et Téhéran démentent toute action après des explosions",
+  "resume": "Les États-Unis et Israël sont en guerre contre l'Iran **depuis février**. Les principales opérations sont suspendues depuis plusieurs mois, mais la **médiation piétine** et des navires sont visés autour du détroit d'Ormuz. Donald Trump a discuté mercredi d'une reprise des bombardements. Des **explosions inexpliquées** au Nouvel An ont conduit les deux pays à démentir toute action militaire.",
   "decor": "mer",
-  "maj": 1798799819,
-  "motif": "frappes.*\\biran|\\biran.*frappes|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran)|(trump|guerre|médiation).*\\biran\\b",
+  "maj": 1798821497,
+  "motif": "frappes.*\\biran|\\biran.*frappes|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran)|(trump|guerre|médiation).*\\biran\\b|iran.*explosions",
   "requete": "Iran États-Unis Trump frappes OR Ormuz OR négociations",
   "faits": [
    [
@@ -38,15 +38,15 @@
    ],
    [
     "2026-12-31",
-    "Le pétrole bondit de plus de 5 %, le baril de Brent dépasse 88 dollars"
-   ],
-   [
-    "2026-12-31",
     "Donald Trump déclare qu'il n'y a « rien d'imminent », mais que Téhéran « se comporte mal »"
    ],
    [
     "2027-01-01",
     "Téhéran dément avoir fourni des drones et des armes à Cuba, comme l'affirme Washington"
+   ],
+   [
+    "2027-01-01",
+    "Washington et Téhéran démentent toute activité militaire après des explosions non identifiées"
    ]
   ],
   "suite": [
@@ -85,9 +85,9 @@
     "source": "New York Times"
    },
    {
-    "valeur": "88 dollars",
-    "texte": "le baril de Brent jeudi, en hausse de plus de 5 %",
-    "source": "Euronews"
+    "valeur": "+48 %",
+    "texte": "la hausse du baril de Brent sur l'année 2026, liée au conflit",
+    "source": "BFM"
    }
   ],
   "comprendre": [
@@ -117,10 +117,10 @@
  },
  "Frappes sur Cuba": {
   "onglet": "I",
-  "titre": "Cuba : Raul Castro sort de son silence, Donald Trump parie sur le départ de sa famille",
-  "resume": "Les États-Unis ont bombardé lundi 28 décembre le **port de La Havane**. Dans sa première déclaration depuis l'attaque, l'ancien président Raul Castro assure que l'île peut « surmonter tous les obstacles ». Donald Trump **n'exclut pas** de frapper encore et s'attend au départ de la **famille Castro**. Le président Miguel Díaz-Canel juge possible un « dialogue respectueux ».",
+  "titre": "Cuba : après les frappes, Donald Trump réactive une loi anticommuniste de 1954",
+  "resume": "Les États-Unis ont bombardé lundi 28 décembre le **port de La Havane**. Jeudi, Donald Trump a remis en vigueur une **loi de 1954** contre les communistes, pour viser les personnes liées au régime cubain. Il **n'exclut pas** de frapper encore. L'ancien président Raul Castro assure que l'île surmontera « tous les obstacles », et le président Miguel Díaz-Canel juge possible un dialogue.",
   "decor": "ville",
-  "maj": 1798799819,
+  "maj": 1798821497,
   "motif": "\\bcuba|cubain|la havane|díaz-canel|diaz-canel",
   "requete": "frappes américaines Cuba La Havane",
   "chiffres": [
@@ -138,11 +138,6 @@
     "valeur": "1961",
     "texte": "la précédente attaque américaine directe, à la baie des Cochons",
     "source": "France 24"
-   },
-   {
-    "valeur": "57 heures",
-    "texte": "passées en cellule par l'opposant Manuel Cuesta",
-    "source": "BFM"
    }
   ],
   "faits": [
@@ -168,10 +163,6 @@
    ],
    [
     "2026-12-30",
-    "L'opposant Manuel Cuesta sort de cellule, assigné à résidence"
-   ],
-   [
-    "2026-12-30",
     "CNN révèle que la CIA jugeait les drones cubains incapables d'atteindre les États-Unis"
    ],
    [
@@ -185,12 +176,16 @@
    [
     "2026-12-31",
     "Raul Castro, 95 ans, sort de son silence et promet que l'île « surmontera tous les obstacles »"
+   ],
+   [
+    "2026-12-31",
+    "Donald Trump signe un décret qui réactive une loi anticommuniste de 1954"
    ]
   ],
   "comprendre": [
    {
     "question": "Pourquoi Washington a-t-il frappé ?",
-    "texte": "L'administration Trump invoque des drones et des missiles menaçant son territoire. Mais une évaluation de la CIA, citée par CNN, juge ces drones incapables de l'atteindre. La presse évoque aussi des intérêts économiques, comme le nickel, le cobalt et le tourisme.",
+    "texte": "L'administration Trump invoque des drones et des missiles menaçant son territoire. Mais une évaluation de la CIA, citée par CNN, juge ces drones incapables d'atteindre le continent américain. La presse évoque aussi des intérêts économiques, comme le nickel, le cobalt et le tourisme.",
     "source": "D'après Le Figaro et franceinfo"
    },
    {
