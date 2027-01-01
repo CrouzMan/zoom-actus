@@ -38,6 +38,7 @@ def resout(lieu,onglet,dep,ville):
         C=[]
         for n in lieu.get("communes",[]):
             if net(n) in N: C.append([N[net(n)]["a"],n])
+            elif len(d:={x["a"] for k,x in N.items() if k.startswith(net(n))})==1: C.append([d.pop(),n])  # commune fusionnée, nom allongé
             else: P.append(f"commune inconnue dans le département {dep} : {n}")
         q=lieu.get("quartier")
         if q:

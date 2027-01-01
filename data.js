@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798781882,
- "maj": 1798798847,
+ "maj": 1798798879,
  "tabs": [
   {
    "name": "International",
@@ -598,19 +598,19 @@ const EDITION={
        "acc": 0
       },
       {
-       "title": "RDC: Kinshasa et le FRN s’entendent sur une trêve d’un mois dans l’est",
-       "media": "Le360 Afrique",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV043QjkxZm1rZzExN1M4ckllUUx3TG1uOUdjVW01bzU0anZQdklPZDFCanFyUTc2ekx3Z1I1QVJXb1prYlNFeDEyaUpxSVVXV2Jad0lMc1FXeFdILU9fZGZDcTkteFFWbGw2Y1ZndVl5V2U5S2t2c3dvSjBfLVFESUJodzlUTmhsNHR4YktjYlhwclNWVWFvdjVmYVcxcDVqMDhpUk5WUUExdjNHbFAyWGZUazMtUGs0VTc3TTRXbDZxUkprVlZXcw?oc=5",
-       "at": 1798760160,
-       "site": "afrique.le360.ma",
-       "acc": 0
-      },
-      {
        "title": "Violences dans l'est de la RDC - RDC: Prévot appelle à ce que les engagements de trêve se traduisent en actes",
        "media": "La Libre.be",
        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMlRBcHB2NHd2Q1ZyX3UxVUhESWhfRllQbTJrWEdvenZlaUZjMC01b2tSUXJNWFRoNHd4QnZCY2w5czQ4bVhfSktyMnI3bjQ1Z2puOUxISnBBSnZQRGZGZjFXX3pTMTQwZjM1SmYxY2ZOMTZXOUY4N2txRHRRWGhVNVVzZnlBOWlhenZnaVNSRHJIRmlSRUt0QThKUzdNTzBqajVFekZFUmI5NkpDRlhvYkM1T3VrQjVtN2I3bjNpaW1ZMmV4WDczM2dsbldDTUM0LV8xM1BPZ2oxeUpnQnFDdk84czhueEJTUFdDa2pQTTRkajZ3VG53V05McEJEdlFaMnJta01hRXEzbkVBeE9SZ2lQNXM?oc=5",
        "at": 1798753440,
        "site": "lalibre.be",
+       "acc": 0
+      },
+      {
+       "title": "RDC: Kinshasa et le FRN s’entendent sur une trêve d’un mois dans l’est",
+       "media": "Le360 Afrique",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV043QjkxZm1rZzExN1M4ckllUUx3TG1uOUdjVW01bzU0anZQdklPZDFCanFyUTc2ekx3Z1I1QVJXb1prYlNFeDEyaUpxSVVXV2Jad0lMc1FXeFdILU9fZGZDcTkteFFWbGw2Y1ZndVl5V2U5S2t2c3dvSjBfLVFESUJodzlUTmhsNHR4YktjYlhwclNWVWFvdjVmYVcxcDVqMDhpUk5WUUExdjNHbFAyWGZUazMtUGs0VTc3TTRXbDZxUkprVlZXcw?oc=5",
+       "at": 1798760160,
+       "site": "afrique.le360.ma",
        "acc": 0
       }
      ],
@@ -814,7 +814,7 @@ const EDITION={
      ],
      "scene": "bougie",
      "fresh": 0,
-     "reach": 50,
+     "reach": 49,
      "arts": [
       {
        "title": "A Crans-Montana, un an après le drame, les proches des victimes se sont recueillis durant la nuit, avant une cérémonie officielle vendredi",
@@ -1776,7 +1776,7 @@ const EDITION={
      ],
      "scene": "maison",
      "fresh": 0,
-     "reach": 75,
+     "reach": 76,
      "arts": [
       {
        "title": "Frais médicaux, chèque énergie, impôts… Tout ce qui change au 1er janvier 2027",
@@ -3378,6 +3378,15 @@ const EDITION={
      ],
      "img": "https://images.ladepeche.fr/api/v1/images/view/6b34bc60e9511944620b3880/standard/image.jpg?v=1",
      "credit": "La Dépêche",
+     "carte": {
+      "d": "31",
+      "c": [
+       [
+        "31471",
+        "Saint-Béat"
+       ]
+      ]
+     },
      "neuf": [
       [
        1798713348,
