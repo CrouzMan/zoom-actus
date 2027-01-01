@@ -35,6 +35,13 @@ if re.search(r"kilomètres[ -]heure|\b(vingt|trente|quarante|cinquante|soixante)
 # Dossiers des sujets suivis
 lit=lambda f:json.load(open(os.path.join(R,f),encoding="utf-8"))
 S=lit("suivis.json")["sujets"];DO=lit("outils/dossiers.json")
+import lieux
+LI=getattr(edition,"LIEUX",{});ON={**{k:d.get("onglet") for k,d in DO.items()},**{e[1]:e[0] for e in E}}
+for k,l in LI.items():
+    if k not in ON: P.append(f"LIEUX : « {k} » n'est plus un thème, à retirer");continue
+    for m in lieux.resout(l,ON[k],ville.V["dep"],ville.V["nom"])[1]: P.append(f"LIEUX « {k} » : {m}")
+for e in E:
+    if e[0]=="I" and e[1] not in LI: P.append(f"LIEUX : il manque « {e[1]} »")
 for k in S:
     if k not in DO: P.append(f"dossier manquant : {k}")
 for k,d in DO.items():

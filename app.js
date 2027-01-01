@@ -51,7 +51,7 @@ const lu=h=>h.calme||mem.vus[h.label]>=EDITION.at;
 // Sujets suivis : le thème du jour s'il existe, sinon le dossier tenu par Claude, sinon ce qu'on en savait
 function suivisL(){const L=[];mem.suivis.forEach((s,r)=>{
  const h=tabs.flatMap(t=>t.themes).find(h=>h.label===s.n),D=DOS[s.n];
- L.push(h?{...h,L,r}:dossier({label:s.n,lead:D?.titre||s.lead,sum:D?.resume||'Ce sujet n’est plus dans l’édition du jour. Il reviendra ici dès qu’il y aura du nouveau.',pts:[],scene:D?.decor||s.scene,img:D?.img||s.img,credit:D?.credit,arts:[],neuf:[],fil:s.fil||[],hors:true,etoile:true,L,r,t:s.t,key:s.n+EDITION.at}))});return L}
+ L.push(h?{...h,L,r}:dossier({label:s.n,lead:D?.titre||s.lead,sum:D?.resume||'Ce sujet n’est plus dans l’édition du jour. Il reviendra ici dès qu’il y aura du nouveau.',pts:[],scene:D?.decor||s.scene,carte:D?.carte,img:D?.img||s.img,credit:D?.credit,arts:[],neuf:[],fil:s.fil||[],hors:true,etoile:true,L,r,t:s.t,key:s.n+EDITION.at}))});return L}
 const FREE='<span class="tag">Gratuit</span>',PAY='<span class="tag pay"><svg width="11" height="13" viewBox="0 0 11 13" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="5.5" width="9" height="6.5" rx="1.5"/><path d="M3 5.5V3.5a2.5 2.5 0 0 1 5 0v2"/></svg>Parfois payant</span>';
 // Vrai pictogramme du média ; l'initiale colorée ne sert que si l'image manque
 const logo=a=>`<span class="logo" style="background:${hue(a.media)}">${fr(a.media.replace(/^(Le|La|Les|L') ?/,'')[0].toUpperCase())}${/^[a-z0-9.-]+$/.test(a.site)?`<img src="logos/${a.site}.png" alt="">`:''}</span>`;
@@ -115,6 +115,7 @@ stage.addEventListener('scroll',e=>{if(!mem.known&&!level)$('hint').style.opacit
 
 // Chaque carte (news, jour) existe en double : la seconde sert à montrer la voisine pendant le geste
 const TAMPON={};for(const k of['p2','w2']){const c=$(k).cloneNode(true);c.removeAttribute('id');$(k).after(c);TAMPON[k]=c}
+const PICCARTE='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m3 6.500 6-2.500 6 2.500 6-2.500v13.500l-6 2.500-6-2.500-6 2.500zM9 4v13.500M15 6.500V20"/></svg>';
 function fillTheme(h){theme=h;rendT($('p2'),h)}
 function rendT(P,h){
  const list=h.L,nx=list[h.r+1],c=P.querySelector('.sc'),D=h.dos;
@@ -124,7 +125,7 @@ function rendT(P,h){
  const N=neuves(h).filter(x=>x[1]!==h.lead).slice(-3).reverse(),der=(h.neuf||[]).length>1&&h.neuf.at(-1)[0]===EDITION.at&&h.neuf.at(-1)[1]!==h.lead?[h.neuf.at(-1)]:[],Q=h.du?N:h.label in VUS0||h.fresh?[]:der;
  const jr=t=>new Date(t).toLocaleDateString('fr-FR',{timeZone:'Europe/Paris',weekday:'short',day:'numeric',month:'short'}),fil=D?D.faits.map(([d,x])=>[jr(d+'T12:00Z'),x]):h.fil.slice(-3).map(([t,x])=>[jr(t*1000),x]);
  const som=D?`<nav class="som" aria-label="Sommaire du dossier">${[['chif','Chiffres',D.chiffres?.length],['comp','Comprendre',D.comprendre?.length],['fil','Le fil',fil.length],['dit','Qui dit quoi',D.positions?.length],['suite','À surveiller',D.suite.length],['arts','Articles',h.nb]].filter(x=>x[2]).map(([k,t])=>`<button data-aller="${k}">${t}</button>`).join('')}</nav>`:'';
- c.innerHTML=`<div><div class="top2">${themePic(h,'hero')}<span class="name"><i>${h.r+1}</i><b>${fr(h.label)}</b></span></div>${h.fresh?`<p class="alert">${BADGE(h)}Apparu ces dernières 48 heures</p>`:''}<h2>${fr(h.lead)}</h2>${D?som:''}${Q.length?`<div class="quoi"><b>${h.du?'Depuis ta dernière lecture':'Nouveau dans cette édition'}</b>${Q.map(x=>`<p>${fr(x[1])}${Q.length>1?` <small>${quand({hour:'2-digit',minute:'2-digit'},x[0])}</small>`:''}</p>`).join('')}</div>`:''}<p class="sum">${fr(h.sum)}</p><ul class="pts">${h.pts.map(p=>`<li>${fr(p)}</li>`).join('')}</ul>${h.img&&h.credit?`<p class="credit">${h.illus?'Photo d’illustration':'Photo'} : ${h.lien?`<a href="${fr(h.lien)}" target="_blank" rel="noopener noreferrer">${fr(h.credit)}</a>`:fr(h.credit)}</p>`:''}</div>${on&&!D?`<p class="attente">${ETOILE}<span>${cle()?'Zoom Actus prépare ton dossier sur ce sujet : les chiffres clés, ce qu’il faut comprendre, le fil des événements et les sujets voisins. Il arrivera avec la prochaine édition, '+suivante()+'.':'Sujet suivi. Il reste en haut de tes listes, même quand il quitte la une.'}</span></p>`:''}${D?.chiffres?.length?`<h3 data-s="chif">En chiffres</h3><div class="chif">${D.chiffres.map(x=>`<div><b>${fr(x.valeur)}</b><p>${fr(x.texte)}</p><small>${fr(x.source)}</small></div>`).join('')}</div>`:''}${D?.comprendre?.length?`<h3 data-s="comp">Comprendre</h3>${D.comprendre.map(x=>`<div class="angle"><b>${fr(x.question)}</b><p>${fr(x.texte)}</p><small>${fr(x.source)}</small></div>`).join('')}`:''}${fil.length?`<h3 data-s="fil">${D?'Le fil du sujet':'Les jours précédents'}</h3><ol class="fil">${fil.map(([d,x])=>`<li><small>${d}</small>${fr(x)}</li>`).join('')}</ol>`:''}${D?`${D.positions?.length?`<h3 data-s="dit">Qui dit quoi</h3><dl class="dit">${D.positions.map(x=>`<div><dt>${fr(x.nom)}</dt><dd>${fr(x.texte)}<small>${fr(x.source)}</small></dd></div>`).join('')}</dl>`:''}${D.suite.length?`<h3 data-s="suite">À surveiller</h3><ul class="pts">${D.suite.map(x=>`<li>${fr(x)}</li>`).join('')}</ul>`:''}`:''}${h.nb?`<h3 data-s="arts">${h.nb>1?h.nb+' articles':'Un article'} sur cette info</h3>`:''}${h.articles.slice(0,h.nb).map(art).join('')}${h.autour.map((v,i)=>`${i?'':'<h3>Autour du sujet</h3>'}<div class="angle"><b>${fr(v.nom)}</b><p>${fr(v.texte)}</p></div>${h.articles.slice(v.de,v.a).map(art).join('')}`).join('')}${nx?`<button class="next" data-next>${themePic(nx)}<span class="nt"><small>${mode==='suivi'?'Sujet suivant':'Actualité suivante'}</small><b>${nx.r+1}. ${fr(nx.label)}</b><span>${fr(nx.lead)}</span></span><span class="ng"><i>‹ Précédent</i><i>Suivant ›</i></span></button>`:''}${BAS}`;
+ c.innerHTML=`<div><div class="top2">${themePic(h,'hero')}<span class="name"><i>${h.r+1}</i><b>${fr(h.label)}</b></span>${h.carte?`<button class="bplan" data-plan aria-label="Voir la carte">${PICCARTE}Carte</button>`:''}</div>${h.fresh?`<p class="alert">${BADGE(h)}Apparu ces dernières 48 heures</p>`:''}<h2>${fr(h.lead)}</h2>${D?som:''}${Q.length?`<div class="quoi"><b>${h.du?'Depuis ta dernière lecture':'Nouveau dans cette édition'}</b>${Q.map(x=>`<p>${fr(x[1])}${Q.length>1?` <small>${quand({hour:'2-digit',minute:'2-digit'},x[0])}</small>`:''}</p>`).join('')}</div>`:''}<p class="sum">${fr(h.sum)}</p><ul class="pts">${h.pts.map(p=>`<li>${fr(p)}</li>`).join('')}</ul>${h.img&&h.credit?`<p class="credit">${h.illus?'Photo d’illustration':'Photo'} : ${h.lien?`<a href="${fr(h.lien)}" target="_blank" rel="noopener noreferrer">${fr(h.credit)}</a>`:fr(h.credit)}</p>`:''}</div>${on&&!D?`<p class="attente">${ETOILE}<span>${cle()?'Zoom Actus prépare ton dossier sur ce sujet : les chiffres clés, ce qu’il faut comprendre, le fil des événements et les sujets voisins. Il arrivera avec la prochaine édition, '+suivante()+'.':'Sujet suivi. Il reste en haut de tes listes, même quand il quitte la une.'}</span></p>`:''}${D?.chiffres?.length?`<h3 data-s="chif">En chiffres</h3><div class="chif">${D.chiffres.map(x=>`<div><b>${fr(x.valeur)}</b><p>${fr(x.texte)}</p><small>${fr(x.source)}</small></div>`).join('')}</div>`:''}${D?.comprendre?.length?`<h3 data-s="comp">Comprendre</h3>${D.comprendre.map(x=>`<div class="angle"><b>${fr(x.question)}</b><p>${fr(x.texte)}</p><small>${fr(x.source)}</small></div>`).join('')}`:''}${fil.length?`<h3 data-s="fil">${D?'Le fil du sujet':'Les jours précédents'}</h3><ol class="fil">${fil.map(([d,x])=>`<li><small>${d}</small>${fr(x)}</li>`).join('')}</ol>`:''}${D?`${D.positions?.length?`<h3 data-s="dit">Qui dit quoi</h3><dl class="dit">${D.positions.map(x=>`<div><dt>${fr(x.nom)}</dt><dd>${fr(x.texte)}<small>${fr(x.source)}</small></dd></div>`).join('')}</dl>`:''}${D.suite.length?`<h3 data-s="suite">À surveiller</h3><ul class="pts">${D.suite.map(x=>`<li>${fr(x)}</li>`).join('')}</ul>`:''}`:''}${h.nb?`<h3 data-s="arts">${h.nb>1?h.nb+' articles':'Un article'} sur cette info</h3>`:''}${h.articles.slice(0,h.nb).map(art).join('')}${h.autour.map((v,i)=>`${i?'':'<h3>Autour du sujet</h3>'}<div class="angle"><b>${fr(v.nom)}</b><p>${fr(v.texte)}</p></div>${h.articles.slice(v.de,v.a).map(art).join('')}`).join('')}${nx?`<button class="next" data-next>${themePic(nx)}<span class="nt"><small>${mode==='suivi'?'Sujet suivant':'Actualité suivante'}</small><b>${nx.r+1}. ${fr(nx.label)}</b><span>${fr(nx.lead)}</span></span><span class="ng"><i>‹ Précédent</i><i>Suivant ›</i></span></button>`:''}${BAS}`;
  c.scrollTop=0}
 // Liste des sujets suivis, dans la même carte que L'essentiel
 function fillSuivis(){
@@ -419,7 +420,7 @@ stage.addEventListener('touchend',e=>finP(e));stage.addEventListener('touchcance
 stage.addEventListener('gesturestart',e=>{if(mem.pince&&level)e.preventDefault()});
 stage.addEventListener('click',e=>{
  if(e.detail&&e.timeStamp-mute<80){e.preventDefault();e.stopPropagation();return}
- if(e.target.closest('#set,#ville,#tuto,#test'))return;
+ if(e.target.closest('#set,#ville,#tuto,#test,#plan'))return;
  if(VIS&&!VIS.clic(e)){e.preventDefault();e.stopPropagation();return}
  const c=e.target.closest('[data-calm]');if(c){e.preventDefault();e.stopPropagation();calm(c.dataset.calm);return}
  const focus=!e.detail,b=e.target.closest('button');if(!b)return;const D=b.dataset;
@@ -438,6 +439,7 @@ stage.addEventListener('click',e=>{
  else if('aide'in D)visite();
  else if(D.para)son.va(+D.para);
  else if('vig'in D)vaT(TL.news,3);
+ else if('plan'in D)ouvrePlan(theme);
  else if('suivre'in D){solde();suivre(theme)}
  else if(D.toutlu)toutLu(+D.toutlu)
  else if('wretry'in D)wload(true);
@@ -448,6 +450,7 @@ stage.addEventListener('click',e=>{
 function avance(b,focus){const p=prepare(b);if(p==='open')launch(theme.articles[b.dataset.art]);else if(p){b.offsetWidth;aller(level+1,{focus})}}
 addEventListener('keydown',e=>{
  if(VIS||$('ville').classList.contains('open'))return;
+ if(planOuvert()){if(e.key==='Escape')fermePlan();return}
  const f=document.activeElement;if(f?.matches('input:not([type=checkbox],[type=radio])'))return;
  const T=f?.dataset.tab?TL.news:f?.dataset.stab?TL.set:null,s=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
  if(T&&s){const k=voisinT(T,T.get(),s);if(k>=0&&k<T.n){vaT(T,k,0,0,s);T.box.querySelectorAll('button')[k].focus()}return}
@@ -573,20 +576,41 @@ async function demandeVille(){
  e.addEventListener('submit',x=>{x.preventDefault();if(VR.length&&$('vq').value.trim().length>1)prend(VR[0])});
  $('vq').addEventListener('input',()=>{clearTimeout(chT);chT=setTimeout(cherche,250)})}
 
+// Carte du sujet (dessin dans plan.js), dans un panneau qui se ferme d'un toucher à côté, de la croix ou en le tirant vers le bas
+const planOuvert=()=>$('plan').classList.contains('open');let planN=0;
+async function ouvrePlan(h){
+ const o=$('plan'),c=o.querySelector('.cplan'),f=o.querySelector('.feuille'),j=++planN;if(!h?.carte)return;
+ o.className='c'+h.t;o.querySelector('h2').textContent=h.label;o.querySelector('.leg').innerHTML='';f.style.cssText='';o.inert=false;
+ const l=Math.min(stage.clientWidth,560)-28,H=Math.round(Math.min(l*1.02,stage.clientHeight*.52));c.style.height=H+'px';c.innerHTML='<p class="att">La carte arrive…</p>';
+ o.offsetWidth;o.classList.add('open');if(!VIS)o.querySelector('.fplan').focus({preventScroll:true});
+ const essai=async()=>{try{await document.fonts?.ready;const r=await PLAN.dessine(h.carte,l,H,EV.nom);if(j!==planN)return;
+  c.style.height='';c.innerHTML=`<div class="apparait">${r.g}</div>`;
+  o.querySelector('.leg').innerHTML=r.leg.map(([i,n])=>`<span><i class="p${i}"></i>${fr(n)}</span>`).join('')+(r.cap?'<span><i class="cap"></i>Capitale</span>':'')+(r.note?`<em>${r.note}</em>`:'')+`<small>Fond de carte : ${r.src}</small>`
+ }catch{if(j!==planN)return;c.innerHTML='<p class="att">La carte n’a pas pu s’afficher.<button>Réessayer</button></p>';c.querySelector('button').onclick=()=>{c.innerHTML='<p class="att">La carte arrive…</p>';essai()}}};
+ essai()}
+function fermePlan(){if(!planOuvert())return;const o=$('plan');planN++;o.querySelector('.feuille').style.cssText='';o.classList.remove('open');o.inert=true;if(!VIS)$('p2').querySelector('[data-plan]')?.focus({preventScroll:true})}
+{const o=$('plan'),f=o.querySelector('.feuille');let d=null;for(const t of['pointerdown','pointermove','pointerup','pointercancel','touchstart','touchmove'])o.addEventListener(t,e=>e.stopPropagation());
+ o.addEventListener('click',e=>{if(!e.target.closest('.feuille')||e.target.closest('.fplan'))fermePlan()});
+ f.addEventListener('pointerdown',e=>{if(e.isPrimary&&!e.target.closest('button'))d={y:e.clientY,t:e.timeStamp,q:0}});
+ f.addEventListener('pointermove',e=>{if(!d)return;d.q=Math.max(0,e.clientY-d.y);if(d.q>5){try{f.setPointerCapture(e.pointerId)}catch{}f.style.cssText=`transition:none;transform:translateY(${d.q}px)`}});
+ const fin=e=>{if(!d)return;const{q,t}=d;d=null;if(!q)return;f.offsetWidth;if(e.type==='pointerup'&&(q>90||q>25&&q/(e.timeStamp-t)>.5)){f.style.cssText='';fermePlan()}else f.style.cssText=''};f.addEventListener('pointerup',fin);f.addEventListener('pointercancel',fin)}
+// Le fond du monde est mis de côté une fois pour toutes, même pour une lecture sans connexion
+setTimeout(()=>PLAN.avance(tabs[2]?.themes.find(h=>h.carte?.d)?.carte.d),4000);
+
 // Visite guidée (textes dans tuto.js). Pour chaque geste : on le montre une fois, puis c'est au lecteur de le faire.
 // Rien ici n'anime de taille ni de position : seulement des opacités et des déplacements, confiés au téléphone, pour rester fluide partout
 function visite(){
- if(VIS)return;const T=VISITE(V.nom),M=Math.max(...T.map(e=>e.v||1)),E=mem.tuto>0&&mem.tuto<M?T.filter(e=>(e.v||1)>mem.tuto):T,o=$('tuto'),bu=o.querySelector('.bulle'),om=o.querySelector('.ombre'),bo=o.querySelector('.bord'),ma=o.querySelector('.main');
- let i=-1,jet=0,tic=0,demo=[],finDemo=null,depart=null;const pret=ms=>new Promise(f=>setTimeout(f,CALM?30:ms)),pose2=async()=>{for(let k=0;k<50&&anims.length;k++)await pret(40)};
+ if(VIS)return;const T=VISITE(V.nom),M=Math.max(...T.map(e=>e.v||1)),E=mem.tuto>0&&mem.tuto<M?T.filter(e=>(e.v||1)>mem.tuto):T,o=$('tuto'),bu=o.querySelector('.bulle'),om=o.querySelector('.ombre'),bo=o.querySelector('.bord'),ma=o.querySelector('.main'),fl=o.querySelector('.bravo');
+ let i=-1,jet=0,tic=0,retour=0,demo=[],finDemo=null,depart=null;const pret=ms=>new Promise(f=>setTimeout(f,CALM?30:ms)),pose2=async()=>{for(let k=0;k<50&&anims.length;k++)await pret(40)};
  VIS={geste:'',clic:e=>VIS.cible?.contains(e.target),tourne:d=>va(i+d),fin:()=>quitte()};
  if(inSet())closeSet();solde();o.classList.add('open');o.inert=false;
- const cacher=()=>{clearInterval(tic);finDemo?.();ma.className='main';for(const e of[bu,om,bo])e.classList.remove('la');VIS.geste='';VIS.cible=null};
+ const cacher=()=>{clearInterval(tic);finDemo?.();ma.className='main';for(const e of[bu,om,bo])e.classList.remove('la');VIS.geste='';VIS.cible=null;VIS.actif=false;bu.classList.remove('efface');om.classList.remove('efface');fl.classList.remove('la')};
  const ICI={accueil:()=>!level,actu:()=>at()==='p2',essentiel:()=>at()==='e1',meteo:()=>!level&&tab===3};
  async function place(l){ // met l'application sur le bon écran, seulement si elle n'y est pas déjà
-  await pose2();if(ICI[l]())return;
+  if(planOuvert()){fermePlan();await pret(260)}await pose2();if(ICI[l]())return;
   if(level){aller(0,{astuce:0});await pret(60);await pose2()}
   if(l==='meteo'&&tab!==3){vaT(TL.news,3);await pose2()}
-  if(l==='actu'){const h=tabs[tab]?.themes[0]||tabs[0].themes[0];use('news');fillTheme(h);aller(1,{astuce:0});await pose2()}
+  if(l==='actu'){const h=E[i].carte&&[...(tabs[tab]?.themes||[]),...tabs[0].themes].find(h=>h.carte)||tabs[tab]?.themes[0]||tabs[0].themes[0];use('news');fillTheme(h);aller(1,{astuce:0});await pose2()}
   if(l==='essentiel'){use('ess');fillEss();aller(1,{astuce:0});await pose2()}}
  // Démonstration : l'écran suit la main une fois, aller et retour
  const D=2100,onde=x=>x<.2?0:x<.55?(1-Math.cos(Math.PI*(x-.2)/.35))/2:x<.68?1:x<.95?(1+Math.cos(Math.PI*(x-.68)/.27))/2:0;
@@ -598,10 +622,10 @@ function visite(){
   ma.className='main la une '+e.geste;
   const z=setTimeout(()=>finDemo?.(),D);finDemo=()=>{clearTimeout(z);finDemo=null;demo.forEach(a=>a.cancel());demo=[];ma.className='main';fini();f()}})}
  function carte(e,n,toi){
-  const act=!!e.geste;
-  bu.innerHTML=`<button class="ferme" data-t="x" aria-label="Fermer la visite"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" aria-hidden="true"><path d="m2 2 10 10M12 2 2 12"/></svg></button>${act?`<span class="puce"><b class="${toi?'':'la'}">Regarde</b><b class="${toi?'la':''}">À toi !</b></span>`:''}<h2>${fr(e.t)}</h2><p>${fr(e.x)}</p><div class="pied"><span class="pts2" role="img" aria-label="Étape ${n+1} sur ${E.length}">${E.map((_,k)=>`<i class="${k===n?'ici':k<n?'fait':''}"></i>`).join('')}</span><button class="${act?'passe':'suiv'}" data-t="1">${act?'Passer':e.b||'Suivant'}</button></div>`}
+  const act=!!e.geste;bu.classList.toggle('toi',act&&toi);bu.classList.toggle('bout',!!e.fin);
+  bu.innerHTML=`<button class="ferme" data-t="x" aria-label="Fermer la visite"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" aria-hidden="true"><path d="m2 2 10 10M12 2 2 12"/></svg></button>${act?`<span class="puce"><b class="${toi?'':'la'}">Je te montre</b><b class="${toi?'la':''}">À toi !</b></span>`:''}${e.fin?'<span class="coche"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.500 4.800 4.800L19.500 7"/></svg></span>':''}<h2>${fr(e.t)}</h2><p>${fr(e.x)}</p><div class="pied"><span class="pts2" role="img" aria-label="Étape ${n+1} sur ${E.length}">${E.map((_,k)=>`<i class="${k===n?'ici':k<n?'fait':''}"></i>`).join('')}</span><button class="${act?'passe':'suiv'}" data-t="1">${act?'Passer':e.b||'Suivant'}</button></div>`}
  async function va(n){
-  if(n<0)return;if(n>=E.length)return quitte();const e=E[n];if(e.sauf?.({W}))return va(n+(n<i?-1:1));const j=++jet;i=n;cacher();
+  if(n<0)return;if(n>=E.length)return quitte();const e=E[n];if(e.sauf?.({W,theme:at()==='p2'&&theme}))return va(n+(n<i?-1:1));const j=++jet;i=n;cacher();
   await pret(140);await place(e.lieu);if(j!==jet)return;
   const S=stage.getBoundingClientRect(),c=e.cible&&[...document.querySelectorAll(e.cible)].find(x=>x.getClientRects().length&&!x.closest('[hidden]'));let R=null;
   if(c){const sc=c.closest('.sc');if(sc){const a=c.getBoundingClientRect(),b=sc.getBoundingClientRect();if(a.top<b.top+4||a.bottom>b.bottom-240)sc.scrollTop+=a.top-b.top-20}R=c.getBoundingClientRect()}
@@ -612,21 +636,29 @@ function visite(){
   om.style.clipPath=`path(evenodd,"M0 0H${L}V${H}H0Z${trou}")`;om.classList.toggle('leger',e.geste==='cote'||e.geste==='bas');om.classList.remove('ouvert');
   // Le panneau se place sous la zone montrée, sinon au-dessus, avec une pointe vers elle
   const b=bu.offsetHeight,bas=H-bx-16-b;let haut=bas,sens='';if(R){if(y+h+20<=bas){haut=y+h+20;sens='dessous'}else if(y-20-b>=hx+18){haut=y-20-b;sens='dessus'}}
-  bu.className='bulle '+sens;bu.style.top=Math.max(hx+18,haut)+'px';bu.style.setProperty('--px',borne(x+w/2-16,30,L-62)+'px');
+  if(e.fin)haut=(H-b)/2;bu.className='bulle '+sens+(e.geste==='touche'||e.geste&&CALM?' toi':'')+(e.fin?' bout':'');bu.style.top=Math.max(hx+18,haut)+'px';bu.style.setProperty('--px',borne(x+w/2-16,30,L-62)+'px');
   const px=e.geste==='touche'&&R?x+w*(w>150?.55:.5):e.geste==='cote'?L*.72:L*.5,py=e.geste==='touche'&&R?y+h*.55:e.geste==='cote'?Math.min(haut-90,H*.44):Math.max(hx+70,H*.14);
   ma.style.left=px+'px';ma.style.top=py+'px';bu.offsetWidth;bu.classList.add('la');om.classList.add('la');if(R)bo.classList.add('la');bu.focus({preventScroll:true});
   depart={tab,theme,level};if(!e.geste)return;
-  if(e.demo&&!CALM){await pret(350);if(j!==jet)return;await montreGeste(e);if(j!==jet)return;bu.querySelectorAll('.puce b').forEach((z,k)=>z.classList.toggle('la',k===1))}
+  if(e.demo&&!CALM){await pret(350);if(j!==jet)return;await montreGeste(e);if(j!==jet)return;bu.classList.add('toi');bu.querySelectorAll('.puce b').forEach((z,k)=>z.classList.toggle('la',k===1))}
   // Au lecteur : seul le geste attendu répond
-  VIS.geste=e.geste==='touche'?'':e.geste;VIS.cible=e.geste==='touche'?c:null;om.classList.toggle('ouvert',e.geste!=='touche');ma.className='main la boucle '+e.geste;
-  tic=setInterval(()=>{if(g?.lock)ma.classList.add('pause');else ma.classList.remove('pause');if(g||!e.fait({tab,level,ecran:at(),theme,depart}))return;
-   clearInterval(tic);ma.className='main';bo.classList.remove('la');om.classList.remove('la');bu.querySelector('.puce').innerHTML='<b class="la ok">Bien joué !</b>';VIS.geste='';VIS.cible=null;setTimeout(()=>{if(j===jet)va(n+1)},CALM?300:750)},90)}
+  VIS.geste=e.geste==='touche'?'':e.geste;VIS.cible=e.geste==='touche'?c:null;VIS.actif=true;om.classList.toggle('ouvert',e.geste!=='touche');ma.className='main la boucle '+e.geste;
+  const reussi=()=>{if(g||!e.fait({tab,level,ecran:at(),theme,depart,plan:planOuvert()}))return false;
+   // Le lecteur a le temps de voir ce que son geste a changé avant l'étape suivante
+   clearInterval(tic);clearTimeout(retour);VIS.actif=false;VIS.geste='';VIS.cible=null;ma.className='main';bo.classList.remove('la');om.classList.remove('la');bu.classList.add('efface');fl.classList.add('la');setTimeout(()=>{if(j===jet)va(n+1)},1600);return true};
+  VIS.touche=()=>{clearTimeout(retour);bu.classList.add('efface');ma.classList.add('pause');if(e.geste!=='touche')om.classList.add('efface')};
+  // Geste incomplet ou à côté : le panneau revient
+  VIS.leve=()=>{clearTimeout(retour);retour=setTimeout(async()=>{await pose2();if(j!==jet||!VIS?.actif||g||reussi())return;bu.classList.remove('efface');ma.classList.remove('pause');om.classList.remove('efface')},260)};
+  tic=setInterval(reussi,60)}
  async function quitte(){
-  ++jet;cacher();mem.tuto=M;mem.known=true;$('hint').style.opacity=0;save();await pret(160);o.classList.remove('open');o.inert=true;VIS=null;
+  ++jet;cacher();clearTimeout(retour);if(planOuvert())fermePlan();mem.tuto=M;mem.known=true;$('hint').style.opacity=0;save();await pret(160);o.classList.remove('open');o.inert=true;VIS=null;
   if(level)aller(0,{astuce:0});await pose2();if(tab!==0&&!level&&!VIS)vaT(TL.news,0)}
  o.onclick=x=>{const t=x.target.closest('[data-t]')?.dataset.t;if(t==='x')quitte();else if(t)va(i+ +t)};
  om.onpointerdown=()=>finDemo?.();
  va(0)}
+// Dès que le doigt touche l'écran hors du panneau, celui-ci s'efface
+addEventListener('pointerdown',e=>{if(VIS?.actif&&!e.target.closest?.('.bulle'))VIS.touche()},true);
+for(const t of['pointerup','pointercancel'])addEventListener(t,()=>{if(VIS?.actif&&VIS.leve)VIS.leve()},true);
 for(const t of['pointerdown','pointermove','pointerup'])$('tuto').addEventListener(t,x=>x.stopPropagation());
 addEventListener('keydown',e=>{if(!VIS)return;if(e.key==='ArrowRight')VIS.tourne(1);else if(e.key==='ArrowLeft')VIS.tourne(-1);else if(e.key==='Escape')VIS.fin()});
 nomme();
@@ -635,7 +667,7 @@ if(!mem.ville)choisir();else if((mem.tuto||0)<Math.max(...VISITE('').map(e=>e.v|
 // Sans connexion : sw.js garde la dernière édition sur l'iPhone
 if('serviceWorker'in navigator&&document.documentElement.dataset.id!=='__'+'ID__')setTimeout(async()=>{try{
  await navigator.serviceWorker.register('sw.js');const r=await navigator.serviceWorker.ready;
- if(navigator.onLine)r.active.postMessage({type:'garde',id:document.documentElement.dataset.id,fichiers:['scenes','data','sources','carte','meteo','pluie','tuto','app'].map(f=>f+'.js').concat('icone-180.png','icone-192.png','icone-512.png','manifest.webmanifest'),plus:['audio.json','pluie.json','pluie.png','vigilance.json',...(ailleurs()?['local/'+V.dep+'.json']:[]),...Object.keys(today).filter(s=>/^[a-z0-9.-]+$/.test(s)).map(s=>'logos/'+s+'.png')]})}catch{}},2500);
+ if(navigator.onLine)r.active.postMessage({type:'garde',id:document.documentElement.dataset.id,fichiers:['scenes','data','sources','carte','meteo','pluie','tuto','plan','app'].map(f=>f+'.js').concat('icone-180.png','icone-192.png','icone-512.png','manifest.webmanifest'),plus:['audio.json','pluie.json','pluie.png','vigilance.json',...(ailleurs()?['local/'+V.dep+'.json']:[]),...Object.keys(today).filter(s=>/^[a-z0-9.-]+$/.test(s)).map(s=>'logos/'+s+'.png')]})}catch{}},2500);
 if(!navigator.onLine)toast('Hors connexion : voici la dernière édition enregistrée');
 
 // Mise à jour : compare l'empreinte de la page à celle du site et recharge si elle a changé
@@ -643,7 +675,7 @@ const ID=document.documentElement.dataset.id;
 async function check(force){
  if(attente&&!force)return'ok';
  try{const{id}=await(await fetch('version.json?'+Date.now(),{cache:'no-store'})).json();if(!id||id===ID)return'ok';
-  if(!force&&(sessionStorage.getItem('maj')===id||level||g||inSet()||VIS||$('ville').classList.contains('open')))return'ok';
+  if(!force&&(sessionStorage.getItem('maj')===id||level||g||inSet()||VIS||planOuvert()||$('ville').classList.contains('open')))return'ok';
   sessionStorage.setItem('maj',id);location.replace('./?v='+id);return'maj'}catch{return'non'}}
 if(ID!=='__'+'ID__')check();envoie();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){wload();vload();local();if(ID!=='__'+'ID__')check()}});

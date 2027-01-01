@@ -6,7 +6,7 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from edition import E,DATE,PHOTO
 import fils
 import audio
-import edition,ville
+import edition,ville,lieux
 VILLE=getattr(edition,"VILLE","Toulouse")
 O=os.path.dirname(os.path.abspath(__file__))
 def charge(f,d):
@@ -82,6 +82,12 @@ for e,A in zip(E,R):
         out[e[0]][-1].update(arts=arts,reach=n)
     print(e[0],n,len(A),"plus ancien",f"{(now-min(a['d'] for a in A))/3600:.0f}h" if A else "-","|",e[1]);
     for a in ch: print("     ",f"{(now-a['d'])/3600:.0f}h",a["s"],"|",a["t"][:100])
+# Cartes des lieux cités
+LIEUX=getattr(edition,"LIEUX",{})
+for z,L in out.items():
+    for h in L:
+        c=lieux.carte(LIEUX.get(h["label"]),z,ville.V["dep"],VILLE)
+        if c: h["carte"]=c
 # Ce qui a changé d'une édition à l'autre
 F=fils.ajoute(fils.lire(),E,DATE);fils.ecrire(F)
 for L in out.values():
@@ -103,6 +109,8 @@ DOS={}
 for k,d in DOSSIERS.items():
     av=DAV.get(k,{});vo={v["nom"]:v.get("arts",[]) for v in av.get("voisins",[])}
     DOS[k]={x:d.get(x) for x in("onglet","titre","resume","decor","maj","chiffres","faits","comprendre","positions","suite")}
+    c=lieux.carte(LIEUX.get(k),d["onglet"],ville.V["dep"],VILLE)
+    if c: DOS[k]["carte"]=c
     DOS[k]["arts"]=pioche(k,d["onglet"],d["motif"],d["requete"],av.get("arts",[]),14)
     DOS[k]["voisins"]=[dict(nom=v["nom"],texte=v["texte"],arts=pioche(v["nom"],d["onglet"],v["motif"],v["requete"],vo.get(v["nom"],[]),3)) for v in d.get("voisins",[])]
     DOS[k].update({x:av[x] for x in("img","credit") if x in av})

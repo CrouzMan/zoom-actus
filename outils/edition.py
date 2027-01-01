@@ -94,6 +94,34 @@ PHOTO={
 "Déviation de Saint-Béat":(r"saint-béat","Saint-Béat"),
 "Stockage de CO2":(r"\bco2|co₂","Comminges")}
 # Résumé audio : un paragraphe par information, nombres en toutes lettres
+# Cartes : voir « Lieux » dans EDITION.md. Un thème absent n'a pas de carte.
+LIEUX={
+"Frappes sur Cuba":dict(pays=["Cuba","États-Unis"],villes=["La Havane"]),
+"Iran et États-Unis":dict(pays=["Iran","États-Unis"]),
+"Guerre en Ukraine":dict(pays=["Ukraine","Russie"],villes=["Kharkiv"]),
+"Guerre à Gaza":dict(pays=["Palestine","Israël"],villes=["Gaza"]),
+"Soudan":dict(pays=["Soudan","Éthiopie"]),
+"Trêve en RDC":dict(pays=["RD Congo"],villes=["Kinshasa"]),
+"Casques bleus au Liban":dict(pays=["Liban"]),
+"Avalanche au Cachemire":dict(pays=["Inde"],villes=[["Gurez",34.63,74.83]]),
+"Crans-Montana":dict(pays=["Suisse"],villes=[["Crans-Montana",46.31,7.48]]),
+"Droits de douane":dict(pays=["États-Unis"],villes=["Washington"]),
+"Ambassadeur à l'ONU":dict(pays=["États-Unis"],villes=["New York"]),
+"Niger":dict(pays=["Niger"]),
+"Voitures chinoises":dict(pays=["États-Unis","Chine"]),
+"Accident en Turquie":dict(pays=["Turquie"]),
+"Fillette tuée en Hongrie":dict(pays=["Hongrie"]),
+"Feu de joie dans l'Oise":dict(villes=[["Montataire",49.26,2.44]]),
+"Interpellation à Nice":dict(villes=["Nice"]),
+"Lycées":dict(villes=["Paris"]),
+"Cathédrale de Strasbourg":dict(villes=["Strasbourg"]),
+"Reynerie":dict(quartier=["La Reynerie",43.571,1.402]),
+"Tirs mortels à Valence":dict(villes=[["Valence",44.93,4.89]]),
+"Aéronautique en 2027":dict(communes=["Blagnac"]),
+"Cambriolages à L'Union":dict(communes=["L'Union"]),
+"Déviation de Saint-Béat":dict(communes=["Saint-Béat"]),
+"Stockage de CO2":dict(communes=["Martres-Tolosane"]),
+}
 AUDIO=[
 "Bonjour. Voici l'essentiel de l'actualité, ce vendredi premier janvier. Et bonne année.",
 "À l'international d'abord. Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba. Il n'exclut pas une nouvelle intervention, trois jours après les frappes américaines sur La Havane. Le président cubain, lui, se dit ouvert à un dialogue respectueux.",

@@ -24,9 +24,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 outils/ville.py
+          bash outils/fond.sh $(python3 -c "import sys;sys.path.insert(0,'outils');import ville;print(ville.V['dep'],ville.slug(ville.V['departement']))") || echo "Pas de carte locale"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ville.json
+          git add ville.json cartes
           if git diff --cached --quiet; then
             # Ville inchangée : rien à refaire si l'édition en ligne est déjà la sienne
             if python3 -c "import sys;sys.path.insert(0,'outils');import edition,ville;sys.exit(edition.VILLE!=ville.V['nom'])"; then echo "Ville déjà prête"; exit 0; fi
