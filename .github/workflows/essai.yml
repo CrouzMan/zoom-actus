@@ -11,6 +11,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          U="https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&FORMAT=image/png&TILEMATRIXSET=PM&TILEMATRIX=13&TILEROW=2988&TILECOL=4128"
-          curl -s -m 20 -D - -H "Origin: https://crouzman.github.io" -o t.png "$U"; ls -la t.png; file t.png; echo "B64:$(base64 -w0 t.png)"
-          curl -s -m 20 "https://geo.api.gouv.fr/departements/31/communes?fields=nom,code,population" | head -c 300
+          for x in 4126 4127 4128 4129 4130; do for y in 2989 2990 2991 2992 2993 2994; do
+          curl -s -m 20 "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&STYLE=normal&FORMAT=image/png&TILEMATRIXSET=PM&TILEMATRIX=13&TILEROW=$y&TILECOL=$x" | base64 -w3000 | sed "s/^/B64 $x $y /"; done; done
+          curl -s -m 20 "https://geo.api.gouv.fr/departements/31/communes?fields=nom,code,population" | base64 -w3000 | sed "s/^/B64 n n /"
