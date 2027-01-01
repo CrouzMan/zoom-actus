@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798799819,
- "maj": 1798806803,
+ "maj": 1798809763,
  "tabs": [
   {
    "name": "International",
@@ -23,7 +23,7 @@ const EDITION={
        "title": "« Viva Marco Rubio ! » : Cuba, un pari risqué sur la route de la Maison-Blanche",
        "media": "Les Echos",
        "url": "https://www.lesechos.fr/monde/etats-unis/viva-marco-rubio-cuba-un-pari-risque-sur-la-route-de-la-maison-blanche-2270013",
-       "at": 1798806612,
+       "at": 1798806621,
        "site": "lesechos.fr",
        "acc": 2,
        "desc": "Marco Rubio s'est imposé comme la figure de proue de l'administration Trump sur Cuba alors que le vice-président J.D. Vance se fait discret. L'avenir de l'île et du régime castriste risque de peser sur leurs ambitions…",
@@ -152,11 +152,21 @@ const EDITION={
        "title": "DIRECT. Guerre en Ukraine : \"Le pays tient la ligne de front, libère son territoire et deviendra un pays membre de l'Union européenne\", affirme Volodymyr Zelensky",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/direct-guerre-en-ukraine-le-pays-tient-la-ligne-de-front-libere-son-territoire-et-deviendra-un-pays-membre-de-lunion-europeenne-affirme-volodymyr-13727103.php",
-       "at": 1798806010,
+       "at": 1798809480,
        "site": "ladepeche.fr",
        "acc": 2,
        "desc": "Retrouvez en direct l'actualité de la guerre en Ukraine de ce vendredi 1er janvier 2026 sur La depeche.fr",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b374f6f446ebf33d40b961c/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
+       "at": 1798808402,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Dans un entretien au « Monde », la spécialiste des questions stratégiques revient sur l’architecture d’un système international en pleine recomposition.",
+       "img": "https://img.lemde.fr/2026/11/16/321/0/4370/2185/644/322/60/0/0eee106_upload-1-ttnrob6db14k-schmid-dorothee-19a8131.jpg"
       },
       {
        "title": "Élections en Europe, guerres en Ukraine et au Proche-Orient… Quels seront les enjeux internationaux de 2027 ?",
@@ -177,16 +187,6 @@ const EDITION={
        "acc": 1,
        "desc": "\"Depuis le début de la deuxième phase du cessez-le-feu, 5 726 violations [ont été] commises par l'ennemi\", a déclaré vendredi l'état-major ukrainien sur les réseaux sociaux.",
        "img": "https://www.franceinfo.fr/pictures/QSkiwFveu3vuTPbc7AvnijrSm98/0x625:6000x4000/432x243/filters:format(jpg)/2027/01/01/6b375630366cc673147484.jpg"
-      },
-      {
-       "title": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
-       "at": 1798798752,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Six civils ont été tués depuis le début de la trêve en raison de violations commises par la Russie, a affirmé l’armée ukrainienne vendredi matin.",
-       "img": "https://img.lemde.fr/2027/01/01/1377/0/6424/3212/644/322/60/0/0b933f5_upload-1-cngne1dxzofm-sitararajh-lemonde-4.jpg"
       },
       {
        "title": "Guerre en Ukraine: Vladimir Poutine et Volodymyr Zelensky promettent tous les deux la victoire lors de leurs discours du Nouvel an",
@@ -278,6 +278,16 @@ const EDITION={
      "reach": 11,
      "arts": [
       {
+       "title": "Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens",
+       "at": 1798807624,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Noga Tarnopolsky décrypte la situation en direct de Jérusalem.",
+       "img": "https://s.france24.com/media/display/5fa7e2ba-05da-11f2-a984-dda51d11c6f2/w:1024/p:16x9/2027-01-01T084621Z-58589270-RC2JJPAH02QV-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg"
+      },
+      {
        "title": "Gaza : quinze morts dont deux enfants dans des frappes israéliennes",
        "media": "Libération",
        "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/",
@@ -304,7 +314,7 @@ const EDITION={
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.",
-       "img": "https://img.lemde.fr/2026/12/31/550/0/6000/3000/644/322/60/0/adf5847_ftp-1-8th00xqif3zw-2026-12-31t090025z-1835232990-rc2wipaxwsbn-rtrmadp-3-israel-palestinians-gaza.JPG"
+       "img": "https://img.lemde.fr/2027/01/01/37/0/3511/1755/644/322/60/0/d69907e_ftp-1-kfrzdbe5m4ep-afp-e3rq3cu.jpg"
       },
       {
        "title": "Gaza : des frappes israéliennes font treize morts dont deux enfants",
@@ -323,14 +333,6 @@ const EDITION={
        "acc": 2,
        "desc": "L'ONG israélienne B'Tselem annonce, dans son bilan annuel, qu'Israël a tué en moyenne quatre Palestiniens par jour dans la bande de Gaza sur l'année 2026. En Cisjordanie occupée, sur la même période, l'organisation a répertorié…",
        "img": "https://www.humanite.fr/wp-content/uploads/2026/12/gaza-morts.jpg?w=1200"
-      },
-      {
-       "title": "Des frappes et tirs israéliens font treize morts à Gaza, dont deux enfants",
-       "media": "Nice-Matin",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUxWMXVuYi1jWTZUVUp6QTNMM2swUmFid3hJbEk2SkNvbW14bWVaMXpnelMyZ0JZUkMyeEtQRFNqRExmX29QM2NOcEJfeHJWRlNfVkFmb3h3WXVOMHU0LXdVUWNhUnNyMHpHSEY0b3llZHV3V2JWSWR1WlZYdWxXblVyUlRLX25lSkJGOC1aaEtDRGRXYXJvc0Z2VWVIcDBYejhELXN4MnQySDNPc082Z1ZjX0pZSUppVjVtU0tfLXlpQVU?oc=5",
-       "at": 1798795327,
-       "site": "nicematin.com",
-       "acc": 2
       }
      ],
      "carte": {
@@ -378,8 +380,8 @@ const EDITION={
        "Israël donne jusqu'au 15 avril pour désarmer le Hamas à Gaza"
       ]
      ],
-     "img": "https://s.rfi.fr/media/display/cac3bd88-05c8-11f2-a767-595a5dbdf734/w:1024/p:16x9/AFP-20270101-AA-01012027-3105960-v1-MidRes-PalestiniansMournSevenKilledInIsrael.jpg",
-     "credit": "RFI"
+     "img": "https://s.france24.com/media/display/5fa7e2ba-05da-11f2-a984-dda51d11c6f2/w:1024/p:16x9/2027-01-01T084621Z-58589270-RC2JJPAH02QV-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Iran et États-Unis",
@@ -517,6 +519,26 @@ const EDITION={
      "reach": 12,
      "arts": [
       {
+       "title": "L'Union européenne met fin progressivement à ses importations de GNL russe",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798808694,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Cette nouvelle étape s'inscrit dans un vaste plan de l'UE visant à se sevrer totalement des hydrocarbures russes, RePowerEU.",
+       "img": "https://www.franceinfo.fr/pictures/WiOg1pwSOF9ayMLnV2X1_v97iZE/0x285:5489x3373/432x243/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg"
+      },
+      {
+       "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+       "at": 1798806628,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les…",
+       "img": "https://img.lemde.fr/2026/12/23/812/0/5480/2740/644/322/60/0/d17bddd_upload-1-hewxhbk266ae-afp-20230425-33dt9ac-v1-highres-croatiaeconomygasukrainerussia.jpg"
+      },
+      {
        "title": "« Il y aura un énorme fossé que les Etats-Unis vont combler » : le gaz russe en Europe, c'est (presque) fini",
        "media": "Les Echos",
        "url": "https://www.lesechos.fr/monde/europe/il-y-aura-un-enorme-fosse-que-les-etats-unis-vont-combler-le-gaz-russe-en-europe-cest-presque-fini-2270002",
@@ -554,26 +576,6 @@ const EDITION={
        "acc": 1,
        "desc": "À compter de ce 1er janvier, l'Union européenne interdit les importations de gaz naturel liquéfié depuis la Russie, qui représentait encore 15% de ses importations totales en 2026.",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/F6h_7AauL_oCLjlsEU8rfL4EM4w=/0x0:2048x1152/800x0/images/GNL-terminal-Allemagne-Stade-2409331.jpg"
-      },
-      {
-       "title": "EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html",
-       "at": 1798782305,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Derrière les Etats-Unis, dont l’Union européenne est de plus en plus dépendante, la Russie restait, en 2026, le deuxième fournisseur de gaz naturel liquéfié, jusqu’à jeudi soir.",
-       "img": "https://img.lemde.fr/2026/12/18/432/0/5152/2576/644/322/60/0/0958901_ftp-1-dx75orpnmvpx-2026-12-18t162030z-469277933-rc2onfa8qs27-rtrmadp-3-autos-eu-britain-trade.JPG"
-      },
-      {
-       "title": "L’Europe va cesser d’importer du gaz liquéfié russe : mais où en sont ses stocks ?",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/economie/energie/gaz-naturel/leurope-va-cesser-dimporter-du-gaz-liquefie-russe-mais-ou-en-sont-ses-stocks-55a2b7d4-0505-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798781418,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "L’Union européenne cesse officiellement ce 1er janvier d’importer par bateau du gaz naturel (GNL) en provenance de Russie. L’importation par gazoduc prendra, elle, fin à l’automne. Des mesures qui interviennent alors que les…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNmZiMmIxZDIyMTBlOTUyZDBiNDA0ODEwMjY3ZmEzOWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c721804088515235d9920b990f1c4a9f872d721476996aeb59ddbd7753848717"
       }
      ],
      "carte": {
@@ -588,8 +590,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://s.rfi.fr/media/display/e9542f0a-934d-11ec-adda-005056bfb2b6/w:1024/p:16x9/GettyImages-1317609890.jpg",
-     "credit": "RFI"
+     "img": "https://www.franceinfo.fr/pictures/WiOg1pwSOF9ayMLnV2X1_v97iZE/0x285:5489x3373/432x243/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Droits de douane",
@@ -902,6 +904,26 @@ const EDITION={
      "reach": 50,
      "arts": [
       {
+       "title": "\"Aujourd'hui, j'ai peur du noir, d'une foule, d'une simple bougie\", témoigne Charlotte, rescapée de l'incendie de Crans-Montana, lors d'une cérémonie de commémoration en Suisse",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html#xtor=RSS-3-[lestitres]",
+       "at": 1798807206,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Plusieurs centaines de personnes étaient rassemblées vendredi, à Grône, en Suisse, pour assister à une cérémonie officielle de commémoration des victimes de l'incendie de Crans-Montana.",
+       "img": "https://www.franceinfo.fr/pictures/hj4JAcsOi_Pm0us15_OTPvDoV0c/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b3795c64abd4578514121.jpg"
+      },
+      {
+       "title": "\"Aujourd'hui j'ai peur d'une simple bougie\": Charlotte, rescapée de l'incendie de Crans-Montana, témoigne lors de la cérémonie d'hommage",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/europe/suisse/aujourd-hui-j-ai-peur-d-une-simple-bougie-charlotte-rescapee-de-l-incendie-de-crans-montana-temoigne-lors-de-la-ceremonie-d-hommage_AV-202701010224.html",
+       "at": 1798807175,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Un an jour pour jour après l'incendie qui s'est déclaré au sous-sol du bar Le Constellation à Crans-Montana en Suisse, dans lequel 41 personnes ont perdu la vie et 115 autres ont été blessées, familles des victimes, rescapés et…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZKP0FToLpIVMywnBTzTCqK5pwRU=/0x0:1920x1080/800x0/images/Charlotte-rescapee-de-l-incendie-de-Crans-Montana-temoigne-lors-des-hommages-en-Suisse-le-1er-janvier-2027-2409431.jpg"
+      },
+      {
        "title": "EN IMAGES. « Nos vies ont basculé sans prévenir » : un an après, la Suisse rend hommage aux victimes de l’incendie de Crans-Montana",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/faits-divers/incendie/en-images-nos-vies-ont-bascule-sans-prevenir-un-an-apres-la-suisse-rend-hommage-aux-victimes-de-lincendie-de-crans-montana-99325c4e-05d1-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -931,16 +953,6 @@ const EDITION={
        "desc": "Lors d’une cérémonie poignante, quelque 500 personnes – familles de victimes, blessés, responsables politiques et diplomates – ont commémoré la tragédie qui a tué 41 personnes."
       },
       {
-       "title": "Crans-Montana: \"Nous sommes arrivés à 12, nous sommes ressortis à 6\", témoigne Charlotte, rescapée",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/video-crans-montana-nous-sommes-arrives-a-12-nous-sommes-ressortis-a-6-temoigne-charlotte-rescapee_VN-202701010201.html",
-       "at": 1798801761,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Un an jour pour jour après l'incendie qui s'est déclaré au sous-sol du bar Le Constellation à Crans-Montana en Suisse, dans lequel 41 personnes ont perdu la vie et 115 autres ont été blessées, familles des victimes, rescapés et…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6DIat81Zj0t2Rs0Q51_qmcXlp_g=/0x0:1280x720/800x0/images/Crans-Montana-Nous-sommes-arrives-a-12-nous-sommes-ressortis-a-6-temoigne-Charlotte-rescapee-2409443.jpg"
-      },
-      {
        "title": "Incendie de Crans-Montana : « Vous avez droit à la justice », assure le président suisse aux proches des victimes",
        "media": "20 Minutes",
        "url": "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes?at_medium=display&at_campaign=149",
@@ -949,16 +961,6 @@ const EDITION={
        "acc": 1,
        "desc": "Une cérémonie officielle d’hommage aux 41 morts et 115 blessés s’est tenu à Grône, commune voisine de la station de ski suisse.",
        "img": "https://img.20mn.fr/KrtTNzsBSXKw6ZEzNv3BOCk/1200x768_des-personnes-se-rassemblent-pour-rendre-hommage-devant-un-memorial-temporaire-devant-le-bar-le-constellation-a-crans-montana-pour-commemorer-les-victimes-d-un-incendie-meurtrier-a-crans-montana-en-suisse-le-vendredi-1er-janvier-2027-jean-christophe-bott-keystone-via-ap-keym803-27001093260093-credit-obligatoire-2701010343"
-      },
-      {
-       "title": "«Vous avez droit à la vérité, vous avez droit à la justice», assure le président suisse aux proches des victimes de Crans-Montana",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/vous-avez-droit-a-la-verite-vous-avez-droit-a-la-justice-assure-le-president-suisse-aux-proches-des-victimes-de-crans-montana-20270101",
-       "at": 1798800744,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Après une nuit chargée d’émotion à Crans-Montana, où familles et victimes de l’incendie meurtrier du bar Le Constellation se sont rassemblées sous la neige un an après le drame, un hommage officiel s’est tenu à Grône, commune…",
-       "img": "https://i.f1g.fr/media/cms/orig/2027/01/01/0cec7a70083ed1decbb494de5f6740e63cfdf35d1bc3b6fedb5f44075dc50695.JPG"
       }
      ],
      "carte": {
@@ -1005,8 +1007,8 @@ const EDITION={
        "Un an après l'incendie, Crans-Montana se recueille cette nuit pour ses 41 morts"
       ]
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzQ5NmQ5ZGY3MWJjYWNlNjYzZjM3ZDhlZWYyODQxYzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b7071eb61a4c1a9ed35f82899fb4b4d4edae00e991aa26cb91f79d2d4be11ac3",
-     "credit": "Ouest-France"
+     "img": "https://www.franceinfo.fr/pictures/hj4JAcsOi_Pm0us15_OTPvDoV0c/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b3795c64abd4578514121.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Soudan",
@@ -1021,6 +1023,16 @@ const EDITION={
      "fresh": 0,
      "reach": 17,
      "arts": [
+      {
+       "title": "La frontière avec l’Éthiopie, nouveau front de la guerre au Soudan",
+       "media": "Mediapart",
+       "url": "https://www.mediapart.fr/journal/international/010127/la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan",
+       "at": 1798808929,
+       "site": "mediapart.fr",
+       "acc": 2,
+       "desc": "Les Forces de soutien rapide, opposées à l’armée régulière, ont ouvert un troisième front au Soudan, en pénétrant dans l’est du pays depuis l’Éthiopie. Cette nouvelle offensive terrorise les civils des deux côtés de la frontière…",
+       "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan.jpg"
+      },
       {
        "title": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
        "media": "France 24",
@@ -1068,14 +1080,6 @@ const EDITION={
        "acc": 2,
        "desc": "Un hôtel de la ville de Gedaref, dans l’est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, laquelle a aussi tué un caméraman de la chaîne Al Jazeera, alors que Khartoum reproche à l’Éthiopie…",
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTc4NDEzZTY1ZDEyOWVkMTA2YjU3OWQ4MTkwMWYyYzI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=fe9a882584b43ca98158682659fd4d5470801afc3e019241087301df661c2544"
-      },
-      {
-       "title": "Soudan : attaque sur Gedaref près de la frontière éthiopienne, 3 morts, dont un caméraman d'Al Jazeera",
-       "media": "Courrier international",
-       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWDR4aV91cUNGUTNHSENySC1vTTJZOVBpOGlab2E3R3hPMzc1T2RvZFRlVGxyR0xsMU45cERSY2JCSElvRDNpTFlXMW5qQW9jSjJzWnhoVHFzTjN0aldYc0xyZi1NWXBqbTJPWm9YSGZNNGNjMzc0cU84eFRnSi03cU9lN1JpUVZKd2xtSjNyZW1sX1BhUnNjMV9FdTZTeDZBT3JvQ3pnWnBnNGhBREctUGMwa3Z5d2xOdm15Nk5hT2hmeXFxLUZuMTMwdVFFOUhCeWRPVVhHM0pOVlNWLTU2ZU50a1FkMkxiTFJ1RzJ1OXZEdjJMYjVjSg?oc=5",
-       "at": 1798719367,
-       "site": "courrierinternational.com",
-       "acc": 2
       }
      ],
      "carte": {
@@ -1120,8 +1124,8 @@ const EDITION={
        "La Ligue arabe condamne à l'unanimité l'« agression » éthiopienne au Soudan"
       ]
      ],
-     "img": "https://s.france24.com/media/display/e94be21e-02dd-11f2-a509-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZE364-v1-MidRes-SudanEthiopiaConflict.jpg",
-     "credit": "France 24"
+     "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan.jpg",
+     "credit": "Mediapart"
     },
     {
      "label": "Casques bleus au Liban",
@@ -1404,7 +1408,7 @@ const EDITION={
        "title": "Tornade et coulées de boue : une tempête alimentée par El Niño balaie la Californie",
        "media": "Courrier international",
        "url": "https://www.courrierinternational.com/video/video-tornade-et-coulees-de-boue-une-tempete-alimentee-par-el-nino-balaie-la-californie_299181",
-       "at": 1798801498,
+       "at": 1798801494,
        "site": "courrierinternational.com",
        "acc": 2,
        "desc": "L’équivalent de plus d’un mois de précipitations est tombé dans certaines régions de Californie jeudi 31 décembre, alors qu’une nouvelle dégradation était attendue dans la nuit. Des festivités, dont la célèbre Parade des roses…",
@@ -1514,6 +1518,16 @@ const EDITION={
      "reach": 12,
      "arts": [
       {
+       "title": "Hongrie: le Premier ministre appelle au calme après le meurtre d'une fillette rom",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/video-hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-d-une-fillette-rom_VN-202701010233.html",
+       "at": 1798808453,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Le drame a eu lieu dans le village de Zalaszentbalazs, dans le sud-est de la Hongrie. Ce 30 décembre, un homme de 56 ans est entré chez son voisin sans autorisation. Muni d’un fusil de chasse détenu illégalement, il a tiré dans…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/k5hVHY8e_neJldbzsaoEyEr50UQ=/0x0:1280x720/800x0/images/Hongrie-le-Premier-ministre-appelle-au-calme-apres-le-meurtre-d-une-fillette-rom-2409468.jpg"
+      },
+      {
        "title": "En Hongrie, le Premier ministre appelle au calme après le meurtre \"horrible\" d'une fillette rom",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/en-hongrie-le-premier-ministre-appelle-au-calme-apres-le-meurtre-horrible-d-une-fillette-rom_8351456.html#xtor=RSS-3-%5Bmonde%5D",
@@ -1541,16 +1555,6 @@ const EDITION={
        "site": "fr.euronews.com",
        "acc": 1,
        "desc": "Une attaque armée mortelle a eu lieu à Zalaszentbalázs, dans l'ouest du pays, où un homme de 56 ans, détenant illégalement un fusil de chasse, a tué une fillette rom de 9 ans."
-      },
-      {
-       "title": "La piste du mobile raciste étudiée après \"l'horrible\" meurtre d'une fillette rom en Hongrie, le Premier ministre appelle \"au calme\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/la-piste-du-mobile-racistee-etudiee-apres-l-horrible-meurtre-d-une-fillette-rom-en-hongrie-le-premier-ministre-appelle-au-calme_AD-202612310330.html",
-       "at": 1798721960,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "En Hongrie, une petite fille rom de 9 ans a été tuée par balle par son voisin mercredi soir. Les autorités étudient la piste d'un mobile raciste, cet homme ayant proféré des menaces racistes la veille. Le Premier ministre a…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6pXGRQBRAk7sUA0Ri6c8FdeQugs=/0x53:1024x629/800x0/images/Hongrie-1407013.jpg"
       },
       {
        "title": "Hongrie : Péter Magyar appelle au calme après le meurtre d’une fillette rom de neuf ans",
@@ -1585,8 +1589,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/hDR89bwcgaY06JJLpu25GqDVQYw/0x53:1024x629/432x243/filters:format(jpg)/2026/12/31/6b3668069bc38973729707.jpg",
-     "credit": "franceinfo"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/k5hVHY8e_neJldbzsaoEyEr50UQ=/0x0:1280x720/800x0/images/Hongrie-le-Premier-ministre-appelle-au-calme-apres-le-meurtre-d-une-fillette-rom-2409468.jpg",
+     "credit": "BFM"
     }
    ]
   },
@@ -1607,63 +1611,64 @@ const EDITION={
      "reach": 62,
      "arts": [
       {
-       "title": "Tempête Éric et coupures d'électricité: \"On attend notre tour\", explique Gilbert Le Briand, maire de Pleubian (Côtes-d'Armor)",
+       "title": "Tempête Éric: \"En Bretagne, le plus gros pic est passé\", explique Corentin Perrot, prévisionniste à Météo France, qui assure que la tempête va se décaler vers l'est",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/meteo/video-tempete-eric-et-coupures-d-electricite-on-attend-notre-tour-explique-gilbert-le-briand-maire-de-pleubian-cotes-d-armor_VN-202701010220.html",
-       "at": 1798806556,
+       "url": "https://www.bfmtv.com/meteo/video-tempete-eric-en-bretagne-le-plus-gros-pic-est-passe-explique-corentin-perrot-previsionniste-a-meteo-france-qui-assure-que-la-tempete-va-se-decaler-vers-l-est_VN-202701010238.html",
+       "at": 1798809547,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "La tempête Éric arrive en France ce vendredi 1er janvier, obligeant Météo-France à placer 66 départements en vigilance orange vent, pluie-inondation et neige-verglas dans la journée. Les Landes et la Gironde seront en vigilance…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kqkwMEMtEqgtNp70A9foMy_STTQ=/0x0:1280x720/800x0/images/Tempete-Eric-et-coupures-d-electricite-On-attend-notre-tour-explique-Gilbert-Le-Briand-maire-de-Pleubian-Cotes-d-Armor-2409458.jpg"
+       "desc": "La tempête Éric frappe le pays. La France débute l'année 2027 en étant secouée, des côtes à l'intérieur des terres, par de fortes rafales de vent ce vendredi 1er janvier.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/W9oy7I1k9kI_tfSBseJdumg2cJM=/0x0:1280x720/800x0/images/Tempete-Eric-En-Bretagne-le-plus-gros-pic-est-passe-explique-Corentin-Perrot-previsionniste-a-Meteo-France-qui-assure-que-la-tempete-va-se-decaler-vers-l-est-2409471.jpg"
       },
       {
-       "title": "Tempête Éric : la Gironde et les Landes passent en vigilance rouge pluie-inondation",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-l-an-20261231",
-       "at": 1798806141,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "La tempête Éric balaie la France ce vendredi 1er janvier avec des rafales, perturbant les transports. Les départements du sud-ouest de la Gironde et des Landes ont été placés à mi-journée sous vigilance rouge pluie-inondation, 66…",
-       "img": "https://i.la-croix.com/x/2026/12/31/2625576-des-passants-devant-une-mer-agitee-a-l-arrivee-de-.jpg"
-      },
-      {
-       "title": "Tempête Eric : 52 000 foyers sont privés d'électricité, selon Enedis",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
-       "at": 1798805523,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "La Gironde et les Landes seront en vigilance rouge vendredi soir et 66 départements sont d’ores et déjà concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\"…",
-       "img": "https://www.franceinfo.fr/pictures/_n-XnIThwqe6gf7QI1EOpiOild0/0x342:5240x3290/432x243/filters:format(jpg)/2027/01/01/6b3748aa1b473846976815.jpg"
-      },
-      {
-       "title": "EN DIRECT - Tempête Eric : des rafales à plus de 139 km/h à Ouessant, les Landes et la Gironde basculent en vigilance rouge pluie-inondation",
+       "title": "EN DIRECT - Tempête Eric : plus de 50.000 foyers privés d’électricité dans le Nord-Ouest, les Landes et la Gironde basculent en vigilance rouge pluie-inondation",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
-       "at": 1798804082,
+       "at": 1798809101,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Cette tempête, qui devrait concerner plus de 60 départements placés en «vigilance orange», verra des rafales de vent jusqu’à 130 km/h s’abattre à partir de vendredi matin, avec des cumuls de pluie jusqu’à 150 millimètres par…",
        "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/01/b01e4ba154fb7752a67a18f2e79e1f067fa64ccfa93ab762d02411827d38a062.jpg"
       },
       {
-       "title": "La tempête Éric balaye la France, les transports fortement affectés",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-la-temp%C3%AAte-%C3%A9ric-balaye-la-france-les-transports-fortement-affect%C3%A9s",
-       "at": 1798803278,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "La tempête Éric a commencé à balayer la France vendredi matin accompagnée de vents violents avec des rafales atteignant jusqu'à 130 km/h sur les côtes Ouest, de fortes précipitations et de neige, 68 départements étant placés en…",
-       "img": "https://s.france24.com/media/display/057a0064-05d7-11f2-acf6-595a5dbdf734/w:1024/p:16x9/capture-e355e59a.jpg"
+       "title": "Tempête Éric : la Gironde et les Landes passent en vigilance rouge pluie-inondation",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/tempete-eric-appel-a-la-vigilance-pour-le-jour-de-l-an-20261231",
+       "at": 1798809005,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "La tempête Éric balaie la France ce vendredi 1er janvier avec des rafales, perturbant les transports. Les départements du sud-ouest de la Gironde et des Landes ont été placés à mi-journée sous vigilance rouge pluie-inondation, 66…",
+       "img": "https://i.la-croix.com/x/2026/12/31/2625576-des-passants-devant-une-mer-agitee-a-l-arrivee-de-.jpg"
       },
       {
-       "title": "EN DIRECT – Tempête Eric : 52 000 foyers privés d’électricité, des vents à 140 km/h...",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
-       "at": 1798802526,
-       "site": "liberation.fr",
+       "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
+       "at": 1798808971,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
+       "img": "https://www.franceinfo.fr/pictures/b0z-2HRkxbIx8tzjjf3C2UV4Kl4/0x456:5461x3528/432x243/filters:format(jpg)/2027/01/01/6b3789b9eed64189072271.jpg"
+      },
+      {
+       "title": "DIRECT. Tempête Éric : des rafales à plus de 140 km/h, 52 000 foyers privés d’électricité : aucune victime à déplorer rapporte Laurent Nunez",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/direct-tempete-eric-des-rafales-a-plus-de-130-kmh-enregistrees-63-departements-en-vigilance-orange-13727147.php",
+       "at": 1798808588,
+       "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements."
+       "desc": "Retrouvez en direct les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDepeche.fr.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b377141984accdeca021298/standard/image.png?v=1"
+      },
+      {
+       "title": "RC Vannes. Avec la tempête Éric, le départ des Vannetais pour le match de Top 14 à Clermont se complique",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/rugby/rugby-club-vannes/rc-vannes-avec-la-tempete-eric-le-depart-des-vannetais-pour-le-match-de-top-14-a-clermont-se-complique-12353676-05db-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798807950,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Les déplacements pour Clermont ou Vannes ne sont pas forcément simples. Aujourd’hui encore, si les Vannetais prendront bien l’avion, le départ a été décalé en fin d’après-midi ce vendredi 1er janvier 2027 en raison de la tempête…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxOWY2Yzc2MzM1YmZiZDQ0OTQxMjZlMmEyNDY3Yjc2NzE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8655dd2998993329cdaf43d68c8b1ce9a69ba7588f5404eb56b83aa659e88991"
       }
      ],
      "neuf": [
@@ -1706,7 +1711,7 @@ const EDITION={
        "Tempête Éric : 63 départements en vigilance orange vendredi, des trains à l'arrêt"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kqkwMEMtEqgtNp70A9foMy_STTQ=/0x0:1280x720/800x0/images/Tempete-Eric-et-coupures-d-electricite-On-attend-notre-tour-explique-Gilbert-Le-Briand-maire-de-Pleubian-Cotes-d-Armor-2409458.jpg",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/W9oy7I1k9kI_tfSBseJdumg2cJM=/0x0:1280x720/800x0/images/Tempete-Eric-En-Bretagne-le-plus-gros-pic-est-passe-explique-Corentin-Perrot-previsionniste-a-Meteo-France-qui-assure-que-la-tempete-va-se-decaler-vers-l-est-2409471.jpg",
      "credit": "BFM"
     },
     {
@@ -1723,13 +1728,13 @@ const EDITION={
      "reach": 31,
      "arts": [
       {
-       "title": "Explosion lors d'un feu de joie pour le Nouvel An dans l'Oise : \"Aucune piste n'est écartée\" après un \"effet blast\"",
+       "title": "REPORTAGE. \"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise-aucune-piste-n-est-ecartee-apres-un-effet-blast_8352422.html#xtor=RSS-3-%5Bfrance%5D",
-       "at": 1798805300,
+       "url": "https://www.franceinfo.fr/faits-divers/accident/reportage-on-aurait-dit-une-bombe-dans-l-oise-les-habitants-de-montataire-choques-apres-l-explosion-durant-un-traditionnel-feu-du-nouvel-an_8352413.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798809187,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Selon les premiers éléments de l'enquête, ce \"feu de joie\", au milieu de plusieurs bâtiments, \"a ravagé toutes les fenêtres des trois immeubles autour du City Stade\". Le bilan est d'au moins vingt blessés, dont six grièvement.",
+       "desc": "Beaucoup d'interrogations persistent après ce drame survenu dans la nuit du 31 décembre dans cette petite ville de 16 000 habitants près de Creil. Des dizaines de personnes ont été blessées mais le bilan aurait pu être plus lourd…",
        "img": "https://www.franceinfo.fr/pictures/x-beLBt28P6EuJ8FYvjm7eJcU_8/0x375:4000x2625/432x243/filters:format(jpg)/2027/01/01/6b37972cdefc6712063909.jpg"
       },
       {
@@ -1822,6 +1827,26 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
+       "title": "Appel à témoignages : la multiplication des cyberattaques vous inquiète-t-elle ? En avez-vous déjà été victime ? Racontez-nous",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/cyberattaque/appel-a-temoignages-la-multiplication-des-cyberattaques-vous-inquiete-t-elle-en-avez-vous-deja-ete-victime-racontez-nous-20ed4c02-051e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798808403,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "La fin d’année 2026 a connu une recrudescence des cyberattaques et aucun organisme ou entreprise n’est épargné par les piratages. Même les plus grandes institutions sont vulnérables. Avec chaque jour une nouvelle annonce, ces…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzk0NDBmMzJhZTY3OGM3YTc0ZmY3ODg1Nzc0ZWFlYjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ab333b706eb3ce6253d8102c2c8077d6af4b27c29d21f4b86fac43ae2cee6eae"
+      },
+      {
+       "title": "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798807589,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Cette décision prise \"à titre préventif\" prive temporairement quelque cinq millions d'utilisateurs de leurs accès de services bancaires en ligne.",
+       "img": "https://www.franceinfo.fr/pictures/WuUmg1HN_Ix3PlKhFvEbH5y5r_c/0x421:4500x2953/432x243/filters:format(jpg)/2027/01/01/6b379ffd22ed8435207164.jpg"
+      },
+      {
        "title": "Cyberattaques : « Un véritable tsunami auquel nous ne sommes pas prêts nous attend »",
        "media": "Les Echos",
        "url": "https://www.lesechos.fr/tech-medias/hightech/cyberattaques-un-veritable-tsunami-auquel-nous-ne-sommes-pas-prets-nous-attend-2270011",
@@ -1860,26 +1885,6 @@ const EDITION={
        "acc": 1,
        "desc": "Le pirate informatique 0xRuby a revendiqué plusieurs cyberattaques visant notamment l’Assemblée nationale, le cadastre et Parcoursup, Sébastien Lecornu déplorant \"une vague de cyberattaques d'une ampleur et d'une intensité sans…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/NTTKkp_mwJ_hxqObOLNZ82hiU_U=/0x4:2048x1156/800x0/images/Sebastien-Lecornu-le-10-septembre-2026-a-l-Elysee-2351827.jpg"
-      },
-      {
-       "title": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-[lestitres]",
-       "at": 1798797007,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Le Premier ministre a également annoncé jeudi avoir demandé à l'Agence nationale de la sécurité des systèmes d'information de réévaluer \"dans les meilleurs délais (…) son appréciation\" sur la sécurité du vote électronique avant…",
-       "img": "https://www.franceinfo.fr/pictures/dVg1FyYdP6tdUvvxc3H4DnXB90g/0x0:8192x4608/432x243/filters:format(jpg)/2027/01/01/6b374cbcbc14b369399545.jpg"
-      },
-      {
-       "title": "Les cyberattaques, une manne financière pour la Corée du Nord",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/les-cyberattaques-une-manne-financiere-pour-la-coree-du-nord-20270101",
-       "at": 1798793840,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "La Corée du Nord aurait dérobé un montant record de 6,6 milliards d’euros de cryptomonnaie en 2026, selon les services de renseignement sud-coréens. Les cyberattaques représenteraient, avec les ventes d’armes à la Russie, l’une…",
-       "img": "https://i.la-croix.com/x/2027/01/01/2625574-un-journal-televise-evoquant-le-hack-de-la-platefo.jpg"
       }
      ],
      "neuf": [
@@ -1918,8 +1923,8 @@ const EDITION={
        "Cyberattaques : un même pirate serait à l'origine de quatre attaques contre l'État"
       ]
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b378ec0b44fd65ebe0e33c3/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzk0NDBmMzJhZTY3OGM3YTc0ZmY3ODg1Nzc0ZWFlYjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ab333b706eb3ce6253d8102c2c8077d6af4b27c29d21f4b86fac43ae2cee6eae",
+     "credit": "Ouest-France"
     },
     {
      "label": "1er janvier 2027",
@@ -2041,6 +2046,16 @@ const EDITION={
      "reach": 53,
      "arts": [
       {
+       "title": "Derniers vœux présidentiels : quand Emmanuel Macron s’inspire de ses prédécesseurs",
+       "media": "La Croix",
+       "url": "https://www.la-croix.com/politique/derniers-voux-presidentiels-quand-emmanuel-macron-s-inspire-de-ses-predecesseurs-20270101",
+       "at": 1798808232,
+       "site": "la-croix.com",
+       "acc": 2,
+       "desc": "Emmanuel Macron a prononcé, jeudi 31 décembre 2026, ses derniers vœux aux Français depuis l’Élysée. Le président de la République sortant s’est inspiré du même exercice, incontournable et attendu, chez François Hollande, Jacques…",
+       "img": "https://i.la-croix.com/x/2027/01/01/2625931-emmanuel-macron-lors-de-ses-derniers-voux-presiden.jpg"
+      },
+      {
        "title": "Vœux d’Emmanuel Macron : « Il ouvre une petite porte d’un avenir politique dans lequel il se voit », souligne le politologue Bruno Cautrès",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/politique/emmanuel-macron/vux-demmanuel-macron-il-ouvre-une-petite-porte-dun-avenir-politique-dans-lequel-il-se-voit-souligne-le-politologue-bruno-cautres-c123c6ac-05b8-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -2089,16 +2104,6 @@ const EDITION={
        "acc": 1,
        "desc": "À l'occasion du passage à la nouvelle année, le chef de l'État a prononcé ce jeudi 31 décembre ses derniers vœux aux Français après dix ans à l'Élysée. Si l'ex-bloc central salue son action, le reste de l'échiquier politique y va…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/MuFpRdWH9LIQwAhR26dZlHzKJvc=/0x64:2032x1207/800x0/images/Emmanuel-Macron-2409277.jpg"
-      },
-      {
-       "title": "Emmanuel Macron : ses derniers vœux aux Français",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/emmanuel-macron-ses-derniers-v-ux-aux-francais_8352221.html#xtor=RSS-3-%5Bfrance%5D",
-       "at": 1798786142,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Emmanuel Macron a présenté ses dixième et derniers vœux ce jeudi 31 décembre 2026 dans un contexte particulier : le président ne sera plus au pouvoir dans quelques mois. Que retenir de cette allocution ?",
-       "img": "https://www.franceinfo.fr/pictures/66swb5CqE6mCDZuhMteOE8lXIxs/138x0:1100x541/432x243/filters:format(jpg)/2027/01/01/6b37486d95f9b057257589.jpg"
       }
      ],
      "neuf": [
@@ -2129,8 +2134,8 @@ const EDITION={
        "Emmanuel Macron prononce à 20 heures ses derniers vœux de président"
       ]
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZWQ1NWVkOWI5M2E4NmZjZDY1YmM1NTUyM2MyMGM0N2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8164364f56a84021c083c35ccb601028ab4ea4f1fa17489f71476a81b221e11c",
-     "credit": "Ouest-France"
+     "img": "https://i.la-croix.com/x/2027/01/01/2625931-emmanuel-macron-lors-de-ses-derniers-voux-presiden.jpg",
+     "credit": "La Croix"
     },
     {
      "label": "Présidentielle 2027",
@@ -2148,7 +2153,7 @@ const EDITION={
        "title": "DIRECT. Présidentielle 2027 : \"Il est possible que le pire quinquennat de la Ve République soit le prochain\", avertit Sébastien Lecornu",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/direct-presidentielle-2027-presidentielle-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-avertit-sebastien-lecornu-13727098.php",
-       "at": 1798806244,
+       "at": 1798807059,
        "site": "ladepeche.fr",
        "acc": 2,
        "desc": "Decouvrez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce vendredi 1er janvier 2026 sur Ladepeche.fr.",
@@ -2283,6 +2288,14 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/s4QH1jeVlJDCr4f9qYpo6ioaie0=/0x0:2048x1152/800x0/images/La-police-municipale-de-Nice-le-19-mai-2025-2125412.jpg"
       },
       {
+       "title": "Nice : un homme hospitalisé en réanimation après une interpellation par la police municipale",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRlMyRDBod2M0LURzbG5HZzBSRjJMRW5sT2pPQ21kTVFVdllZRklvaHAzOFIxQ084X1IyLTNydU9GM0FEVUx6WTB4ekdxYzZXRDlLeVVFd09Zc1J5QVQ4UDFmU0hXYmdYRWUxRWk2MTM5MFh2N1pQN3E2RWRzeGo3bHZTd19SMjhiakM5amNZVnlEc3RkdUtFVGxDeXRwSzJadkVSNWxsVHQyeE1DSlZPc2d4dEJLNktXNmg0RjFnNldjODRabHAyeWRySThqb0R4SnBIT0V2Q0dLZU1sNmphYVloZEhYQy1vSnUydTJIdzY5clg2bTVFX1BFbGM1QU1w?oc=5",
+       "at": 1798741875,
+       "site": "leparisien.fr",
+       "acc": 2
+      },
+      {
        "title": "À Nice, un homme en urgence absolue après une intervention de la police municipale",
        "media": "ICI",
        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZjhEN3Z0MEdFZ2tTS0JZOU93ek9KbzNIY2NrVndYeHpRd2w2Rnp0SGVnQk9qQzhXZWRONHktQ3d0dThXRmVnR3dhTjBKVEJLWDFZRWlfemtDZU1ETEkxRUJ4MGxUaHZlUlY0OEpiUWo4T01MLWpsRDI5ODBkMWdNSG9JbF9pOXh1S2lmLUpBOW04NUU3ZG8wTjhZc0I0c3RCSTN4Z1FYZGhhbktBQ0xZV0IzWTFONWlEQk9qVVFscjJUVVZ5Ulo4UTBQbEVzbGY4OVIzVFZ6X1h2UHE3?oc=5",
@@ -2297,14 +2310,6 @@ const EDITION={
        "at": 1798790400,
        "site": "linfo.re",
        "acc": 0
-      },
-      {
-       "title": "« Help me, help me ! » : un jeune homme entre la vie et la mort après une interpellation de la police municipale à Nice",
-       "media": "Nice-Matin",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTG10eTlUVWM3ZVZxck9IV0N2ZkRkcjZ4SkEtT20yRG1WSEhVTE9jMThBNENGU0pYNVVoV0piSmRuQlVwcENMdnFRcURIVGdTYnNPM2dHbXdjemY4Wmt1LWhSekp2SGdlMG9sdW41X3FpMVZPUXVySWxCcXlmcG9vb0ctVHNVbm1KOV9qTVlpR0szXzQ0LUxKQmpTTW15RENpVkVTM04tc1c2eHJkSGloSUNWUlhQMi1Zc005TGFaYTVHZ0V6bkNvVFR6SmhvbGlNRzFOejlyb3g0ZzdwOER1NTNNODZzdm90ek5ENjhqOA?oc=5",
-       "at": 1798728279,
-       "site": "nicematin.com",
-       "acc": 2
       }
      ],
      "carte": {
@@ -2341,6 +2346,16 @@ const EDITION={
      "fresh": 0,
      "reach": 9,
      "arts": [
+      {
+       "title": "Pyrénées-Atlantiques : une averse de grêle provoque un carambolage d’une vingtaine de véhicules sur l’A64, 18 blessés",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/faits-divers/pyrenees-atlantiques-une-averse-de-grele-provoque-un-carambolage-d-une-vingtaine-de-vehicules-sur-l-a64-18-blesses-20270101",
+       "at": 1798804154,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Trente personnes ont été impliquées dans l’accident et quatre d’entre elles ont été prises en charge en urgence absolue par les secours.",
+       "img": "https://i.f1g.fr/media/cms/3000x2046_crop/2027/01/01/ce954e5cbff7bc31fc299a2c26550c4c079919f891543f501b5eb06962ab4d6b.jpg"
+      },
       {
        "title": "Un double carambolage fait une trentaine de blessés dont 4 en urgence absolue sur l'A64 dans les Pyrénées-Atlantiques",
        "media": "franceinfo",
@@ -2384,14 +2399,6 @@ const EDITION={
        "at": 1798736152,
        "site": "france3-regions.franceinfo.fr",
        "acc": 1
-      },
-      {
-       "title": "Trente blessés dont quatre graves dans un double carambolage sur l'A64 dans les Pyrénées-Atlantiques",
-       "media": "ICI",
-       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRVJGeFl1dVY5cGlHV2ZET1c4ckZqMnlxcE50dXNibC1JQkZiaFZJSlVTcEZUbDAxOVN2NHJkSmZfRmVsRXNQUjhxYzdsRWVlZDdQdXltMjJpM2tkZzliaUkyUzNpdEkyWnRqTDQ1b24yV002MWtucE4yZW1DampXT1FvZ08tVl9NTGtIM1loaVg1eFlDM0hwQlJLOVhPUWhrVU44R0pLelpCYWJWVTEyUDRyWmdsbXBvSVR5MnJRNWd5Tng5NDk1Z0IxVDdENXZGdXc1S3I4NXF3RDZORU9aVnc0Y056eWxxSnV1QnY4aFFVUnprMmp4RA?oc=5",
-       "at": 1798735014,
-       "site": "ici.fr",
-       "acc": 1
       }
      ],
      "neuf": [
@@ -2414,8 +2421,8 @@ const EDITION={
        "Une trentaine de blessés, dont dix graves, dans un double carambolage sur l'A64"
       ]
      ],
-     "img": "https://www.franceinfo.fr/pictures/VkXOVSVI9mKI_mmd3_bMnAJ3voA/0x339:4300x2758/432x243/filters:format(jpg)/2026/12/31/6b3692df64323059804706.jpg",
-     "credit": "franceinfo"
+     "img": "https://i.f1g.fr/media/cms/3000x2046_crop/2027/01/01/ce954e5cbff7bc31fc299a2c26550c4c079919f891543f501b5eb06962ab4d6b.jpg",
+     "credit": "Le Figaro"
     },
     {
      "label": "Grève du Samu",
@@ -2615,10 +2622,10 @@ const EDITION={
        "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
-       "at": 1798803903,
+       "at": 1798803900,
        "site": "lemonde.fr",
        "acc": 2,
-       "desc": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027 face aux quotas d’importations sur leurs voitures hybrides.",
+       "desc": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027, face aux quotas d’importations concernant leurs voitures hybrides.",
        "img": "https://img.lemde.fr/2026/12/22/500/0/5999/2999/644/322/60/0/63096c9_upload-1-ofe4cy0dird0-2026-07-15t115531z-1351450077-rc28emarfvur-rtrmadp-3-renault-france.JPG"
       },
       {
@@ -3880,6 +3887,16 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
+     "media": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
+     "at": 1798808402,
+     "site": "lemonde.fr",
+     "acc": 2,
+     "desc": "Dans un entretien au « Monde », la spécialiste des questions stratégiques revient sur l’architecture d’un système international en pleine recomposition.",
+     "img": "https://img.lemde.fr/2026/11/16/321/0/4370/2185/644/322/60/0/0eee106_upload-1-ttnrob6db14k-schmid-dorothee-19a8131.jpg"
+    },
+    {
      "title": "L'Iran et les États-Unis démentent toute activité militaire après des explosions non identifiées",
      "media": "Euronews",
      "url": "https://fr.euronews.com/2027/01/01/liran-et-les-etats-unis-dementent-toute-activite-militaire-apres-des-explosions-non-identi",
@@ -3995,14 +4012,6 @@ const EDITION={
      "acc": 2,
      "img": "https://focus.courrierinternational.com/2026/12/31/0/0/8192/5464/644/0/60/0/a4133f8_ftp-1-avxqk2ai08sz-afp-e3pk6qf.jpg",
      "desc": "Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump…"
-    },
-    {
-     "title": "Iran : Trump assure qu'il n'y a « rien d'imminent », mais que Téhéran « se comporte mal »",
-     "media": "upday News",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRnJUcVEtLUpCY2t5ZkRITEJObEEwUjM3aTBoNG1NVnhLTVE4RXlPbk93NjBBMV8xQVZpaXlHRjZfNG56Rm5CeUgyTERPMWhpVWJSbGRsV1Rfc1J6OXRhZkcwNWhwNmttdUtOMzJqeGowZ0kyU3VaMWxfaElmOWxVMEpqTkpMZF9fRnVzdURWalFtTGduQU1KeEJ2WWRXRno2d0JuVGI2UGlqbkUwaXhURmd5X00xMVFkQzloVXV0Yw?oc=5",
-     "at": 1798772439,
-     "site": "upday.com",
-     "acc": 0
     }
    ],
    "voisins": [
@@ -4109,8 +4118,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://i.f1g.fr/media/cms/2500x1667_crop/2027/01/01/e4a4525107920fd4989886b1ed9eae8e27c1651c87f37666b6eb131fe0f9ed02.jpg",
-   "credit": "Le Figaro"
+   "img": "https://img.lemde.fr/2026/11/16/321/0/4370/2185/644/322/60/0/0eee106_upload-1-ttnrob6db14k-schmid-dorothee-19a8131.jpg",
+   "credit": "Le Monde"
   },
   "Frappes sur Cuba": {
    "onglet": "I",
@@ -4244,7 +4253,7 @@ const EDITION={
      "title": "« Viva Marco Rubio ! » : Cuba, un pari risqué sur la route de la Maison-Blanche",
      "media": "Les Echos",
      "url": "https://www.lesechos.fr/monde/etats-unis/viva-marco-rubio-cuba-un-pari-risque-sur-la-route-de-la-maison-blanche-2270013",
-     "at": 1798806612,
+     "at": 1798806621,
      "site": "lesechos.fr",
      "acc": 2,
      "desc": "Marco Rubio s'est imposé comme la figure de proue de l'administration Trump sur Cuba alors que le vice-président J.D. Vance se fait discret. L'avenir de l'île et du régime castriste risque de peser sur leurs ambitions…",
