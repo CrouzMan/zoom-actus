@@ -1,0 +1,18 @@
+name: Essai des flux
+on:
+  push:
+    branches: [essai-flux]
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd outils; python3 - <<'PY'
+          import regions,collecte,json
+          from concurrent.futures import ThreadPoolExecutor
+          T=[(n,"",u) for n,s,F,_ in regions.J for u in F+[regions.google(s)]]
+          with ThreadPoolExecutor(6) as ex:
+              for f,A,s in ex.map(collecte.lire,T): print("FLUX",s[:24],len(A),sum("img" in a for a in A),f[0],f[2][:90],"|",A[0]["titre"][:60] if A else "")
+          PY
