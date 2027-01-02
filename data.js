@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798868321,
- "maj": 1798868386,
+ "maj": 1798869451,
  "tabs": [
   {
    "name": "International",
@@ -19,6 +19,16 @@ const EDITION={
      "fresh": 0,
      "reach": 31,
      "arts": [
+      {
+       "title": "Frappes en Iran: Donald Trump tiendra une conférence de presse ce samedi à 15 heures",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-frappes-en-iran-donald-trump-tiendra-une-conference-de-presse-ce-samedi-a-15-heures_VN-202701020058.html",
+       "at": 1798868871,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/xPXPG_hCU2tYe4ViK7cDKAYVfAw=/0x0:1280x720/800x0/images/Frappes-en-Iran-Donald-Trump-tiendra-une-conference-de-presse-ce-samedi-a-15-heures-2409595.jpg"
+      },
       {
        "title": "Guerre au Moyen-Orient : Les États-Unis et Israël frappent l’Iran, qui riposte… Le point sur la nuit",
        "media": "Ouest-France",
@@ -40,16 +50,6 @@ const EDITION={
        "img": "https://i.f1g.fr/media/cms/3000x1676_crop/2027/01/02/8a612baa4cff3e99c6dd77f3e755a1e0133df0496eec460132818a1d802f3def.jpg"
       },
       {
-       "title": "Frappes en Iran: Jean-Luc Mélenchon condamne la reprise des \"activités d'agressions militaires\" d'Israël et des États-Unis",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/video-frappes-en-iran-jean-luc-melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-israel-et-des-etats-unis_VN-202701020052.html",
-       "at": 1798867464,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Après une période d'accalmie, le conflit entre Washington et Téhéran vient de connaître une brusque escalade. Au cours de la nuit, les armées américaine et israélienne ont lancé une offensive aérienne massive visant des dizaines…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_Z-hcFHIsDPGIs0GRfLDVFFO7iQ=/0x0:1280x720/800x0/images/Frappes-en-Iran-Jean-Luc-Melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-Israel-et-des-Etats-Unis-2409590.jpg"
-      },
-      {
        "title": "EN DIRECT, Iran : ​les Etats-Unis et Israël bombardent massivement l’Iran, disant viser le Guide suprême et les capacités nucléaires de Téhéran",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
@@ -57,7 +57,7 @@ const EDITION={
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "L’armée américaine a dit avoir largué sur une île iranienne sa bombe conventionnelle la plus puissante. Dans un message publié sur Truth Social, Donald Trump évoque « le comportement de plus en plus effronté de l’Iran »…",
-       "img": "https://img.lemde.fr/2027/01/02/60/0/1920/960/644/322/60/0/cd4f3d1_ftp-1-eii7v0rszo3j-2027-01-02t034353z-431618510-rc23kpa5hf1o-rtrmadp-3-iran-crisis-strike.JPG"
+       "img": "https://img.lemde.fr/2027/01/02/625/0/7497/3748/644/322/60/0/0dc3915_ftp-1-pgs3z72a0siw-c7aab8191f82487d8b06712c881cad0a-1-f4fe77e9aaa24a4186d2af088ab71aff.jpg"
       },
       {
        "title": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
@@ -143,8 +143,8 @@ const EDITION={
        "L'Iran et les États-Unis démentent toute action militaire après des explosions inexpliquées"
       ]
      ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzJmMmVjMjI3NTg3ZmE1YWMwMGM1YzIwNjFlYTYzZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc10ba917485e6965fb8dc50564235c8393c2469228e5de1408a699dfb1fa0ad",
-     "credit": "Ouest-France"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/xPXPG_hCU2tYe4ViK7cDKAYVfAw=/0x0:1280x720/800x0/images/Frappes-en-Iran-Donald-Trump-tiendra-une-conference-de-presse-ce-samedi-a-15-heures-2409595.jpg",
+     "credit": "BFM"
     },
     {
      "label": "Guerre en Ukraine",
@@ -1464,6 +1464,16 @@ const EDITION={
      "reach": 51,
      "arts": [
       {
+       "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
+       "at": 1798869144,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Les familles endeuillées et les rescapés de l'incendie qui a fait 41 morts et 115 blessés lors du réveillon du Nouvel An 2026 ont livré de poignants témoignages devant les plus hautes autorités suisses, à l'occasion d'une…",
+       "img": "https://www.franceinfo.fr/pictures/y-ggvJeukfBdmtWELtqGh9Y9YuI/0x0:9984x5616/432x243/filters:format(jpg)/2027/01/01/6b37bd0a45172400676951.jpg"
+      },
+      {
        "title": "Incendie de Crans-Montana: un an après le drame, rescapés et proches de victimes se sont réunis devant le Constellation",
        "media": "BFM",
        "url": "https://www.bfmtv.com/societe/video-incendie-de-crans-montana-un-an-apres-le-drame-rescapes-et-proches-de-victimes-se-sont-reunis-devant-le-constellation_VN-202701010331.html",
@@ -1481,16 +1491,6 @@ const EDITION={
        "site": "fr.euronews.com",
        "acc": 1,
        "desc": "L'incendie du bar Le Constellation s'est déclaré aux premières heures du 1er janvier 2026, alors que des fêtards, surtout des ados et jeunes adultes, célébraient le Nouvel An."
-      },
-      {
-       "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
-       "at": 1798820850,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Les familles endeuillées et les rescapés de l'incendie qui a fait 41 morts et 115 blessés lors du réveillon du Nouvel An 2026 ont livré de poignants témoignages devant les plus hautes autorités suisses, à l'occasion d'une…",
-       "img": "https://www.franceinfo.fr/pictures/y-ggvJeukfBdmtWELtqGh9Y9YuI/0x0:9984x5616/432x243/filters:format(jpg)/2027/01/01/6b37bd0a45172400676951.jpg"
       },
       {
        "title": "Les images de l’hommage aux victimes de l’incendie de Crans-Montana",
@@ -1571,8 +1571,8 @@ const EDITION={
        "Un an après l'incendie, Crans-Montana se recueille cette nuit pour ses 41 morts"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9HMpdeyf7uQrmuO-elfHLZXMgFE=/0x0:1280x720/800x0/images/Incendie-de-Crans-Montana-un-an-apres-le-drame-rescapes-et-proches-de-victimes-se-sont-reunis-devant-le-Constellation-2409543.jpg",
-     "credit": "BFM"
+     "img": "https://www.franceinfo.fr/pictures/y-ggvJeukfBdmtWELtqGh9Y9YuI/0x0:9984x5616/432x243/filters:format(jpg)/2027/01/01/6b37bd0a45172400676951.jpg",
+     "credit": "franceinfo"
     },
     {
      "label": "Réseaux sociaux en Grèce",
@@ -1670,6 +1670,16 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
+       "title": "INFOGRAPHIES. Inondations, canicules, sécheresse… Ville par ville, le bilan météorologique d’une année 2026 hors normes",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/meteo/infographies-inondations-canicules-secheresse-ville-par-ville-le-bilan-meteorologique-dune-annee-2026-hors-normes-eab1d872-051f-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798868741,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "L’année 2026 restera dans les annales météorologiques avec des records de température au niveau mondial, et des vagues de chaleur particulièrement marquées en France. Mais sa singularité ne s’est pas limitée aux canicules de…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYTI3ZGE5ODc5YmY0MDQ5NzVjZjY4ODBmNGFkYWRmYjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9016356dfa76f30eadb5aaeaf53c049bc563240e873e08e48df4d2fd0d4985c7"
+      },
+      {
        "title": "Tempête Éric: 550.000 foyers sont privés d'électricité en France",
        "media": "BFM",
        "url": "https://www.bfmtv.com/meteo/video-tempete-eric-550-000-foyers-sont-prives-d-electricite-en-france_VN-202701020055.html",
@@ -1678,16 +1688,6 @@ const EDITION={
        "acc": 1,
        "desc": "12 départements sont placés en vigilance orange, ce samedi 2 janvier, et deux en rouge, les Landes et la Gironde, pour pluie inondation.",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oltq8XKcF_yj2WZwRVfGf0_qAmo=/0x0:1280x720/800x0/images/Tempete-Eric-550-000-foyers-sont-prives-d-electricite-en-France-2409592.jpg"
-      },
-      {
-       "title": "Le dessin de Chaunu : 2027, année d’élection et de tempête",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-2027-annee-delection-et-de-tempete-7eae462c-060c-11f2-bd72-2a5208139050?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798865105,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Le dessinateur et caricaturiste Chaunu croque au quotidien l’actualité française et internationale pour Ouest-France. Aujourd’hui, le premier jour d’une année qui sera marquée par la présidentielle et qui débute sous le vent et…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxOWMyODQ2MTg3MDE1YWViZTQwNzI5ZTBmNmMxOTg5MTA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ace648362f77f3d9d6a634a5bfee5e1984376d80c0bb7ca12f38023485f8da3d"
       },
       {
        "title": "\"Retours de vacances très difficiles\" : la neige va tomber de plus en plus bas, la circulation perturbée en Occitanie",
@@ -1791,8 +1791,8 @@ const EDITION={
        "Tempête Éric : Gironde et Landes en vigilance rouge, 400 000 foyers sans électricité"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oltq8XKcF_yj2WZwRVfGf0_qAmo=/0x0:1280x720/800x0/images/Tempete-Eric-550-000-foyers-sont-prives-d-electricite-en-France-2409592.jpg",
-     "credit": "BFM"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYTI3ZGE5ODc5YmY0MDQ5NzVjZjY4ODBmNGFkYWRmYjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9016356dfa76f30eadb5aaeaf53c049bc563240e873e08e48df4d2fd0d4985c7",
+     "credit": "Ouest-France"
     },
     {
      "label": "Piratage de l'Assemblée",
@@ -4229,6 +4229,36 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Frappes en Iran: Donald Trump tiendra une conférence de presse ce samedi à 15 heures",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-frappes-en-iran-donald-trump-tiendra-une-conference-de-presse-ce-samedi-a-15-heures_VN-202701020058.html",
+     "at": 1798868871,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/xPXPG_hCU2tYe4ViK7cDKAYVfAw=/0x0:1280x720/800x0/images/Frappes-en-Iran-Donald-Trump-tiendra-une-conference-de-presse-ce-samedi-a-15-heures-2409595.jpg"
+    },
+    {
+     "title": "Israël, Jordanie, Koweït… L'Iran revendique une série de frappes au Moyen-Orient après l'offensive israélo-américaine",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-israel-jordanie-koweit-l-iran-revendique-une-serie-de-frappes-au-moyen-orient-apres-l-offensive-israelo-americaine_VN-202701020057.html",
+     "at": 1798868665,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/lWom9MBmCIOb5l3mNssyqelR1Mw=/0x0:1280x720/800x0/images/Israel-Jordanie-Koweit-L-Iran-revendique-une-serie-de-frappes-au-Moyen-Orient-apres-l-offensive-israelo-americaine-2409594.jpg"
+    },
+    {
+     "title": "EN DIRECT, Iran : ​les Etats-Unis et Israël bombardent massivement l’Iran, disant viser le Guide suprême et les capacités nucléaires de Téhéran",
+     "media": "Le Monde",
+     "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
+     "at": 1798868221,
+     "site": "lemonde.fr",
+     "acc": 2,
+     "desc": "L’armée américaine a dit avoir largué sur une île iranienne sa bombe conventionnelle la plus puissante. Dans un message publié sur Truth Social, Donald Trump évoque « le comportement de plus en plus effronté de l’Iran »…",
+     "img": "https://img.lemde.fr/2027/01/02/625/0/7497/3748/644/322/60/0/0dc3915_ftp-1-pgs3z72a0siw-c7aab8191f82487d8b06712c881cad0a-1-f4fe77e9aaa24a4186d2af088ab71aff.jpg"
+    },
+    {
      "title": "Guerre au Moyen-Orient : Les États-Unis et Israël frappent l’Iran, qui riposte… Le point sur la nuit",
      "media": "Ouest-France",
      "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-liran-qui-riposte-le-point-sur-la-nuit-41324512-0636-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -4245,8 +4275,8 @@ const EDITION={
      "at": 1798867982,
      "site": "lefigaro.fr",
      "acc": 2,
-     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
-     "img": "https://i.f1g.fr/media/cms/3000x1676_crop/2027/01/02/8a612baa4cff3e99c6dd77f3e755a1e0133df0496eec460132818a1d802f3def.jpg"
+     "img": "https://i.f1g.fr/media/cms/3000x1676_crop/2027/01/02/8a612baa4cff3e99c6dd77f3e755a1e0133df0496eec460132818a1d802f3def.jpg",
+     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…"
     },
     {
      "title": "Iran : les États-Unis et Israël lancent de nouvelles frappes massives",
@@ -4265,42 +4295,12 @@ const EDITION={
      "acc": 1
     },
     {
-     "title": "Frappes en Iran: Jean-Luc Mélenchon condamne la reprise des \"activités d'agressions militaires\" d'Israël et des États-Unis",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/politique/video-frappes-en-iran-jean-luc-melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-israel-et-des-etats-unis_VN-202701020052.html",
-     "at": 1798867464,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_Z-hcFHIsDPGIs0GRfLDVFFO7iQ=/0x0:1280x720/800x0/images/Frappes-en-Iran-Jean-Luc-Melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-Israel-et-des-Etats-Unis-2409590.jpg",
-     "desc": "Après une période d'accalmie, le conflit entre Washington et Téhéran vient de connaître une brusque escalade. Au cours de la nuit, les armées américaine et israélienne ont lancé une offensive aérienne massive visant des dizaines…"
-    },
-    {
      "title": "Carte interactive : où les États-Unis et Israël ont-ils frappé l’Iran ? Et quelle riposte du régime iranien",
      "media": "RTBF",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMXBqV3RLbExhbkdDa2JCbE0weDZfcDFzTFdxWERFMU1tc21pMGdFbDhUbk1tcDFWX3FaNVR0OWxRQnhsZmZWNzVRWnN4ZXdTaGNHZnBZWEN3aUF5RURoNzM4YUNodkc4QVotSGFZaWtfalZ5emkxZktaMTZZMmVjMVFfdEt2T1YwaXptVXFIVFExR0FzUF9NSmJ6YUg0bHpIeTI2VVNVNEF4NW9hOG4xbFhGMHZoOHRnQUYtWlZCcFExUTJyd0VHbG10MkRQc0lscmMzNnctZw?oc=5",
      "at": 1798867323,
      "site": "rtbf.be",
      "acc": 1
-    },
-    {
-     "title": "Frappes en Iran: une opération largement contestée par les démocrates",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-frappes-en-iran-une-operation-largement-contestee-par-les-democrates_VN-202701020051.html",
-     "at": 1798867275,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JmfbGa23pPPzlIx-RG05NQZBXV4=/0x0:1280x720/800x0/images/Frappes-en-Iran-une-operation-largement-contestee-par-les-democrates-2409589.jpg",
-     "desc": "Après une période d'accalmie, le conflit entre Washington et Téhéran vient de connaître une brusque escalade. Au cours de la nuit, les armées américaine et israélienne ont lancé une offensive aérienne massive visant des dizaines…"
-    },
-    {
-     "title": "EN DIRECT, Iran : ​les Etats-Unis et Israël bombardent massivement l’Iran, disant viser le Guide suprême et les capacités nucléaires de Téhéran",
-     "media": "Le Monde",
-     "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
-     "at": 1798867142,
-     "site": "lemonde.fr",
-     "acc": 2,
-     "img": "https://img.lemde.fr/2027/01/02/60/0/1920/960/644/322/60/0/cd4f3d1_ftp-1-eii7v0rszo3j-2027-01-02t034353z-431618510-rc23kpa5hf1o-rtrmadp-3-iran-crisis-strike.JPG",
-     "desc": "L’armée américaine a dit avoir largué sur une île iranienne sa bombe conventionnelle la plus puissante. Dans un message publié sur Truth Social, Donald Trump évoque « le comportement de plus en plus effronté de l’Iran »…"
     },
     {
      "title": "Les États-Unis et Israël lancent de nouveaux bombardements massifs contre l’Iran",
@@ -4461,8 +4461,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzJmMmVjMjI3NTg3ZmE1YWMwMGM1YzIwNjFlYTYzZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc10ba917485e6965fb8dc50564235c8393c2469228e5de1408a699dfb1fa0ad",
-   "credit": "Ouest-France"
+   "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/xPXPG_hCU2tYe4ViK7cDKAYVfAw=/0x0:1280x720/800x0/images/Frappes-en-Iran-Donald-Trump-tiendra-une-conference-de-presse-ce-samedi-a-15-heures-2409595.jpg",
+   "credit": "BFM"
   },
   "Frappes sur Cuba": {
    "onglet": "I",

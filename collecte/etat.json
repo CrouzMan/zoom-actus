@@ -1,5 +1,5 @@
 {
- "date": 1798868382,
+ "date": 1798869448,
  "flux": [
   {
    "media": "franceinfo",
@@ -12,8 +12,8 @@
    "media": "franceinfo",
    "flux": "https://www.franceinfo.fr/titres.rss",
    "resultat": "ok",
-   "articles": 30,
-   "photos": 30
+   "articles": 28,
+   "photos": 28
   },
   {
    "media": "franceinfo",
@@ -159,7 +159,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alepoint.fr%20when%3A1d",
    "resultat": "ok",
-   "articles": 40,
+   "articles": 41,
    "photos": 0
   },
   {
@@ -222,7 +222,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aici.fr%20%22Toulouse%22%20when%3A2d",
    "resultat": "ok",
-   "articles": 61,
+   "articles": 58,
    "photos": 0
   },
   {
@@ -257,7 +257,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alopinion.com%20when%3A3d",
    "resultat": "ok",
-   "articles": 32,
+   "articles": 33,
    "photos": 0
   }
  ]
