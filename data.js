@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798868321,
- "maj": 1798883718,
+ "maj": 1798885102,
  "tabs": [
   {
    "name": "International",
@@ -20,64 +20,63 @@ const EDITION={
      "reach": 31,
      "arts": [
       {
-       "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux frappes israélo-américaines",
+       "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798883617,
+       "at": 1798884827,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
        "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
       },
       {
-       "title": "Les Etats-Unis et Israël frappent à nouveau l’Iran, ce qu’il faut savoir de la reprise de la guerre",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/les-etats-unis-et-israel-frappent-a-nouveau-l-iran-ce-qu-il-faut-savoir-de-la-reprise-de-la-guerre_382208.html",
-       "at": 1798883507,
-       "site": "huffingtonpost.fr",
+       "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
+       "at": 1798884673,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution. L’Iran a riposté contre…"
+      },
+      {
+       "title": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+       "at": 1798884602,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
+       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
+      },
+      {
+       "title": "En Iran, les secouristes du Croissant-Rouge mobilisés après les frappes américano-israéliennes",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-en-iran-les-secouristes-du-croissant-rouge-mobilises-apres-les-frappes-americano-israeliennes_VN-202701020136.html",
+       "at": 1798884406,
+       "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements d’envergure contre l’Iran, qui a riposté contre plusieurs pays de la région.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/02/343/0/4118/2316/0/0/60/0/bf1d3d9_upload-1-qz2rmk3dtsoq-afp-20270102-aa-02012027-3106736-v1-highres-karbalatargetedasairstrikeshitfourr.jpg"
+       "desc": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6b6hhA8NhzO49IAOzA1_fgUpabs=/0x0:1280x720/800x0/images/En-Iran-les-secouristes-du-Croissant-Rouge-mobilises-apres-les-frappes-americano-israeliennes-2409653.jpg"
+      },
+      {
+       "title": "Frappes en Iran: Donald Trump essaie «d'inverser un rapport de force défavorable aux États-Unis et à Israël»",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-donald-trump-essaie-d-inverser-un-rapport-de-force-d%C3%A9favorable-aux-%C3%A9tats-unis-et-%C3%A0-isra%C3%ABl",
+       "at": 1798884375,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "La guerre est relancée au Moyen-Orient après les attaques israélo-américaines et la riposte de Téhéran dans la région, dans la nuit du vendredi 1er au samedi 2 janvier. Ce sont des frappes deux fois plus puissantes que celles…",
+       "img": "https://s.rfi.fr/media/display/dd5bcdd4-068e-11f2-b23b-595a5dbdf734/w:1024/p:16x9/AFP-20270102-E3TW6WF-v3-HighRes-TopshotUsIranIsraelWar.jpg"
       },
       {
        "title": "DIRECT. Frappes au Moyen-Orient : les États-Unis et Israël disent avoir visé le guide suprême ; l’Iran riposte",
        "media": "La Croix",
        "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
-       "at": 1798883181,
+       "at": 1798884272,
        "site": "la-croix.com",
        "acc": 2,
        "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements massifs contre l’Iran. Le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution ont été ciblés. L’Iran annonce avoir riposté…",
        "img": "https://i.la-croix.com/x/2027/01/02/2626342-les-etats-unis-et-israel-ont-lance-samedi-2-janvie.jpg"
-      },
-      {
-       "title": "EN DIRECT - Frappes en Iran : Israël confirme avoir visé Mojtaba Khamenei et cherche à savoir s’il est mort",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-       "at": 1798882982,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/ce024bfe67aee958fdeb008405d90644e82a7c8c12b26bbbdc3682c5c2285065.jpg"
-      },
-      {
-       "title": "DIRECT. Guerre en Iran : Donald Trump confirme la reprise des frappes, Téhéran riposte et demande une réunion d'urgence de l'ONU",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/02/direct-guerre-en-iran-donald-trump-confirme-la-reprise-des-frappes-teheran-riposte-et-demande-une-reunion-durgence-de-lonu-13728406.php",
-       "at": 1798882975,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Les États-Unis et Israël ont repris leurs frappes contre l'Iran dans la nuit du vendredi 1er au samedi 2 janvier. Téhéran a riposté en visant plusieurs pays du Moyen-Orient. Suivez l'évolution de la situation en direct.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b389519e762d55b03051dd1/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Alerte aérienne en cours en Israël après les frappes américaines et israéliennes en Iran",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-alerte-aerienne-en-cours-en-israel-apres-les-frappes-americaines-et-israeliennes-en-iran_VN-202701020120.html",
-       "at": 1798882909,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/LkqFCMkvufpKKZ_8vwoN9emfT1A=/0x0:1280x720/800x0/images/Alerte-aerienne-en-cours-en-Israel-apres-les-frappes-americaines-et-israeliennes-en-Iran-2409641.jpg"
       }
      ],
      "carte": {
@@ -160,10 +159,20 @@ const EDITION={
      "reach": 28,
      "arts": [
       {
-       "title": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon l’Kiev",
+       "title": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
+       "at": 1798883952,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "La fragile trêve du Nouvel An a pris fin en Ukraine. Si les grandes villes ukrainiennes semblent avoir été épargnées par les attaques de grande ampleur, les zones proches du front, notamment Kharkiv, n’ont pas échappé aux…",
+       "img": "https://s.france24.com/media/display/1538096a-0690-11f2-b548-dda51d11c6f2/w:1024/p:16x9/FR-20270102-084833-085056-CS.jpg"
+      },
+      {
+       "title": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
-       "at": 1798882809,
+       "at": 1798882805,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "Deuxième pause de quarante-huit heures pour les fêtes de fin d’année, ce cessez-le-feu, entré en vigueur mercredi soir, se terminait à 22 h 01 vendredi (heure de Paris). Il doit être suivi d’une troisième trêve, du 6 au 8…",
@@ -206,16 +215,6 @@ const EDITION={
        "acc": 2,
        "desc": "Revivez dans ce replay l'actualité de la guerre en Ukraine de ce vendredi 1er janvier 2026 sur LaDépêche.fr.",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b374f6f446ebf33d40b961c/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Ukraine : la trêve du Nouvel an avec la Russie terminée, alerte aux missiles à Kiev",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/ukraine-la-treve-du-nouvel-an-terminee-alerte-aux-missiles-a-kiev-20270101",
-       "at": 1798838485,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "La pause entre Moscou et Kiev, qui s'est achevée vendredi soir, avait été marquée par une baisse des attaques. Les deux camps se sont néanmoins accusés de centaines de violations, et l'Ukraine fait état de six civils tués.",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/c99e148fe0ff06af713b2f65e2e3a1a2e0fca4494c8bba091bc5449c542365f8.jpg"
       }
      ],
      "carte": {
@@ -268,8 +267,8 @@ const EDITION={
        "Ukraine : la trêve du Nouvel An tient globalement, malgré six civils tués selon Kiev"
       ]
      ],
-     "img": "https://img.lemde.fr/2027/01/01/182/0/1280/640/644/322/60/0/db58690_ftp-1-rne0jdc2n33k-afp-e3rx9wg.jpg",
-     "credit": "Le Monde"
+     "img": "https://s.france24.com/media/display/1538096a-0690-11f2-b548-dda51d11c6f2/w:1024/p:16x9/FR-20270102-084833-085056-CS.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Guerre à Gaza",
@@ -658,6 +657,16 @@ const EDITION={
      "reach": 9,
      "arts": [
       {
+       "title": "Colombie : L’armée bombarde des narcotrafiquants, au moins 31 morts… Que s’est-il passé dans la nuit du Nouvel An ?",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4273070-20270102-colombie-armee-bombarde-narcotrafiquants-moins-31-morts-passe-nuit-nouvel-an?at_medium=display&at_campaign=149",
+       "at": 1798883722,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "L’armée colombienne a mené un raid aérien contre des narcotrafiquants dans le nord du pays, ce vendredi, faisant au moins 31 morts",
+       "img": "https://img.20mn.fr/MghIAysoTYiSxZiZw8oVSCk/1200x768_un-soldat-colombien-passe-devant-des-batiments-endommages-apres-une-attaque-attribuee-au-groupe-de-guerilla-de-l-eln-utilisant-un-vehicule-equipe-d-engins-explosifs-contre-le-bataillon-no-13-de-la-custodie-generale-garcia-rovira-a-pampelune-dans-le-departement-de-norte-de-santander-en-colombie-le-1er-janvier-2027-deux-civils-ont-ete-tues-et-six-autres-ont-ete-blesses-lors-d-une-attaque-a-l-explosif-contre-une-base-militaire-attribuee-au-groupe-de-guerilla-eln-dans-le-nord-est-de-la-colombie-ont-annonce-les-autorites-locales-le-1er-janvier-2027-photo-de-schneyder-mendoza-afp"
+      },
+      {
        "title": "Colombie: au moins 31 membres d'un groupe armé tués dans un bombardement de l'armée",
        "media": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-colombie-au-moins-31-membres-d-un-groupe-arm%C3%A9-tu%C3%A9s-dans-un-bombardement-de-l-arm%C3%A9e",
@@ -704,16 +713,6 @@ const EDITION={
        "acc": 1,
        "desc": "Deux civils ont été tués et six blessés vendredi en Colombie lors de l'explosion d'un camion piégé visant une base militaire, attribuée à la guérilla de l'ELN.",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2GzLzCu2gFPx0Nf2sABlLStd03k=/0x106:2048x1258/800x0/images/Des-policiers-colombiens-participent-a-une-operation-de-securite-dans-le-district-de-Kennedy-a-Bogota-en-Colombie-le-19-decembre-2026-2409498.jpg"
-      },
-      {
-       "title": "Colombie : un attentat contre une base militaire fait deux morts, dont une fillette de 10 ans",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/colombie-un-attentat-contre-une-base-militaire-fait-deux-morts-dont-une-fillette-de-10-ans-20270101",
-       "at": 1798817483,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "L’attaque, qui a également fait six blessés, a été attribuée par les autorités de Pamplona à la guérilla de l’Armée de libération nationale (ELN).",
-       "img": "https://i.f1g.fr/media/cms/2341x1317_crop/2027/01/01/cd23239a27d4ae8376e87fcf41154b9592791903d915b0685a21812617d93457.jpg"
       }
      ],
      "carte": {
@@ -739,8 +738,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://s.rfi.fr/media/display/56e82f56-067d-11f2-a8a1-b345180e84f4/w:1024/p:16x9/2027-01-01T205329Z-134984951-RC2GQOA5IFSP-RTRMADP-3-COLOMBIA-MILITARY.jpg",
-     "credit": "RFI"
+     "img": "https://img.20mn.fr/MghIAysoTYiSxZiZw8oVSCk/1200x768_un-soldat-colombien-passe-devant-des-batiments-endommages-apres-une-attaque-attribuee-au-groupe-de-guerilla-de-l-eln-utilisant-un-vehicule-equipe-d-engins-explosifs-contre-le-bataillon-no-13-de-la-custodie-generale-garcia-rovira-a-pampelune-dans-le-departement-de-norte-de-santander-en-colombie-le-1er-janvier-2027-deux-civils-ont-ete-tues-et-six-autres-ont-ete-blesses-lors-d-une-attaque-a-l-explosif-contre-une-base-militaire-attribuee-au-groupe-de-guerilla-eln-dans-le-nord-est-de-la-colombie-ont-annonce-les-autorites-locales-le-1er-janvier-2027-photo-de-schneyder-mendoza-afp",
+     "credit": "20 Minutes"
     },
     {
      "label": "Congrès américain",
@@ -755,6 +754,16 @@ const EDITION={
      "fresh": 0,
      "reach": 15,
      "arts": [
+      {
+       "title": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s",
+       "at": 1798883784,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Donald Trump s’efforce de présenter l’offensive contre l’Iran comme un \"acte de légitime défense\". Dans un réquisitoire contre le régime iranien, le président américain accuse Téhéran de préparer des attentats contre lui-même et…",
+       "img": "https://s.france24.com/media/display/995c1b06-068f-11f2-bffa-595a5dbdf734/w:1024/p:16x9/FR-20270102-083633-084008-CS.jpg"
+      },
       {
        "title": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
        "media": "Le Figaro",
@@ -803,16 +812,6 @@ const EDITION={
        "acc": 1,
        "desc": "Désormais majoritaires au Congrès américain, qui entre en fonction dimanche, les démocrates comptent limiter les pouvoirs du président américain.",
        "img": "https://www.franceinfo.fr/pictures/Sdbxg-58CLiwn1-qy80ZQ-0Ampk/0x0:7823x4400/432x243/filters:format(jpg)/2027/01/01/6b37c5d3a45f6303171091.jpg"
-      },
-      {
-       "title": "Le Parlement le plus puissant au monde? Les pouvoirs du Congrès américain à l’épreuve de l’ère Trump",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20270101-le-parlement-le-plus-puissant-au-monde-les-pouvoirs-du-congr%C3%A8s-am%C3%A9ricain-%C3%A0-l-%C3%A9preuve-de-l-%C3%A8re-trump",
-       "at": 1798791096,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Dimanche 3 janvier, les démocrates, vainqueurs des élections de mi-mandat en novembre dernier, prendront le contrôle du Congrès. Donald Trump va donc devoir composer avec une opposition qui entend pleinement jouer son rôle face à…",
-       "img": "https://s.rfi.fr/media/display/09678cba-a780-11f1-843f-005056bfb2b6/w:1024/p:16x9/2026-09-01T200529Z-1928365357-RC2IANAB7IJN-RTRMADP-3-USA-CONGRESS-SHUTDOWN.jpg"
       }
      ],
      "carte": {
@@ -831,8 +830,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://i.f1g.fr/media/cms/2850x1604_crop/2027/01/02/938ba01a0fcaf171fabbd39f0902668fe09db663b7f0237f9d3a757ed4c8eca7.jpg",
-     "credit": "Le Figaro"
+     "img": "https://s.france24.com/media/display/995c1b06-068f-11f2-bffa-595a5dbdf734/w:1024/p:16x9/FR-20270102-083633-084008-CS.jpg",
+     "credit": "France 24"
     },
     {
      "label": "Tempêtes en Californie",
@@ -1671,20 +1670,30 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
-       "title": "Tempête Éric: \"Ça fait plus de 16 ans que je suis là, on n'a jamais vu ça\", témoigne Thierry Gouaichault, maire de La Teste-de-Buch (Gironde)",
+       "title": "Une personne âgée retrouvée morte chez elle en Gironde après le passage de la tempête Éric, le lien avec les intempéries pas établi à ce stade",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/meteo/intemperies/video-tempete-eric-ca-fait-plus-de-16-ans-que-je-suis-la-on-n-a-jamais-vu-ca-temoigne-thierry-gouaichault-maire-de-la-teste-de-buch-gironde_VN-202701020124.html",
-       "at": 1798883434,
+       "url": "https://www.bfmtv.com/police-justice/une-personne-agee-retrouvee-morte-chez-elle-en-gironde-apres-le-passage-de-la-tempete-eric-le-lien-avec-les-intemperies-pas-etabli-a-ce-stade_AD-202701020137.html",
+       "at": 1798884648,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Ce samedi 2 janvier 2027, au lendemain du passage de la tempête Éric qui a balayé la facade atlantique et une grande partie du pays, le maire de La Teste-de-Buch (Gironde), Thierry Gouaichault, a exprimé sa sidération face à…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/T6-a6_x9_5mb0xwMFx-UkStHvwk=/0x0:1280x720/800x0/images/Tempete-Eric-Ca-fait-plus-de-16-ans-que-je-suis-la-on-n-a-jamais-vu-ca-temoigne-Thierry-Gouaichault-maire-de-La-Teste-de-Buch-Gironde-2409645.jpg"
+       "desc": "Ce samedi 2 janvier, les pompiers ont découvert le corps d'une personne âgée, à son domicile dans un village de Gironde. Les circonstances du décès doivent encore être déterminées. Pour l'heure, le lien avec la tempête Éric n'est…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JluxY7FrBrc53mDZ2r9mDnO8Xnc=/0x238:4000x2488/800x0/images/-114950.jpg"
+      },
+      {
+       "title": "Tempête Éric. Annulations et retards de trains, quelques arbres couchés sur les routes … : le point dans l’est du Maine-et-Loire",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-annulations-et-retards-de-trains-quelques-arbres-couches-sur-les-routes-le-point-dans-lest-du-maine-et-loire-ed2b7c6e-068e-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798884205,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "La tempête Éric qui a traversé le Maine-et-Loire pour ce premier jour de l’année 2027 n’a occasionné que des dégâts matériels. Dans la partie est du département, le Saumurois a été légèrement impacté.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMGJiNDQwMDU0MTY5YjkyZThlZTNhNjYyMGM0YTA1ZTE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=436c5eea075bfc73ce4d5a7b86b79903cc1753feb22734c94ce5adbd1ed35106"
       },
       {
        "title": "EN DIRECT - Tempête Eric : 350.000 foyers toujours privés d’électricité ce samedi matin, selon Enedis",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102",
-       "at": 1798883402,
+       "at": 1798884182,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.",
@@ -1719,16 +1728,6 @@ const EDITION={
        "acc": 1,
        "desc": "Dans le sud-est de la France, six départements alpins demeurent en vigilance orange pour \"neige-verglas\" et \"avalanches\".",
        "img": "https://www.franceinfo.fr/pictures/Yt-Y9dBJlvegKROzOkf46txcOKc/0x625:6000x4000/432x243/filters:format(jpg)/2027/01/02/6b38a065ae3e1325268509.jpg"
-      },
-      {
-       "title": "Tempête Éric : 350 000 foyers restent toujours privés d’électricité ce samedi matin, voici les régions les plus touchées",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-350-000-foyers-restent-toujours-prives-delectricite-ce-samedi-matin-voici-les-regions-les-plus-touchees-fbca9532-068b-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798881557,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "La France comptait encore 350 000 foyers privés d’électricité samedi 2 janvier à 8h, surtout en Bourgogne-Franche-Comté, à la suite du passage de la tempête Éric, selon un nouveau bilan d’Enedis.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZjBiMmQwMmFjNTkyYmUyMjhhYjZkMTJjNzA5YWFjYWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=768a009f7f26ba360e05289d047a91556c27d973f582e8afe8d0ecfdeee8b33c"
       }
      ],
      "carte": {
@@ -1792,7 +1791,7 @@ const EDITION={
        "Tempête Éric : Gironde et Landes en vigilance rouge, 400 000 foyers sans électricité"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/T6-a6_x9_5mb0xwMFx-UkStHvwk=/0x0:1280x720/800x0/images/Tempete-Eric-Ca-fait-plus-de-16-ans-que-je-suis-la-on-n-a-jamais-vu-ca-temoigne-Thierry-Gouaichault-maire-de-La-Teste-de-Buch-Gironde-2409645.jpg",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JluxY7FrBrc53mDZ2r9mDnO8Xnc=/0x238:4000x2488/800x0/images/-114950.jpg",
      "credit": "BFM"
     },
     {
@@ -2314,7 +2313,7 @@ const EDITION={
        "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
-       "at": 1798864212,
+       "at": 1798864210,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
@@ -4227,14 +4226,122 @@ const EDITION={
    },
    "arts": [
     {
-     "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux frappes israélo-américaines",
+     "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
      "media": "franceinfo",
      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
-     "at": 1798883617,
+     "at": 1798884827,
      "site": "franceinfo.fr",
      "acc": 1,
      "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
      "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
+    },
+    {
+     "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
+     "media": "Libération",
+     "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
+     "at": 1798884673,
+     "site": "liberation.fr",
+     "acc": 2,
+     "desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution. L’Iran a riposté contre…"
+    },
+    {
+     "title": "Frappes israélo-américaines contre l’Iran : la première guerre de Gadi Eisenkot",
+     "media": "Libération",
+     "url": "https://www.liberation.fr/international/moyen-orient/frappes-israelo-americaines-contre-liran-la-premiere-guerre-de-gadi-eisenkot-20270102_IZNXEU2W6JF5ROAJDRYRUDPO44/",
+     "at": 1798884629,
+     "site": "liberation.fr",
+     "acc": 2,
+     "desc": "Les tirs de missiles iraniens se sont succédé dans la nuit de vendredi à samedi dans le ciel d’Israël, en réplique à l’offensive menée par Washington et Tel-Aviv. Le Premier ministre a préparé la population à une longue opération…"
+    },
+    {
+     "title": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+     "at": 1798884602,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
+    },
+    {
+     "title": "En Iran, les secouristes du Croissant-Rouge mobilisés après les frappes américano-israéliennes",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-en-iran-les-secouristes-du-croissant-rouge-mobilises-apres-les-frappes-americano-israeliennes_VN-202701020136.html",
+     "at": 1798884406,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6b6hhA8NhzO49IAOzA1_fgUpabs=/0x0:1280x720/800x0/images/En-Iran-les-secouristes-du-Croissant-Rouge-mobilises-apres-les-frappes-americano-israeliennes-2409653.jpg"
+    },
+    {
+     "title": "Frappes en Iran: Donald Trump essaie «d'inverser un rapport de force défavorable aux États-Unis et à Israël»",
+     "media": "RFI",
+     "url": "https://www.rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-donald-trump-essaie-d-inverser-un-rapport-de-force-d%C3%A9favorable-aux-%C3%A9tats-unis-et-%C3%A0-isra%C3%ABl",
+     "at": 1798884375,
+     "site": "rfi.fr",
+     "acc": 1,
+     "desc": "La guerre est relancée au Moyen-Orient après les attaques israélo-américaines et la riposte de Téhéran dans la région, dans la nuit du vendredi 1er au samedi 2 janvier. Ce sont des frappes deux fois plus puissantes que celles…",
+     "img": "https://s.rfi.fr/media/display/dd5bcdd4-068e-11f2-b23b-595a5dbdf734/w:1024/p:16x9/AFP-20270102-E3TW6WF-v3-HighRes-TopshotUsIranIsraelWar.jpg"
+    },
+    {
+     "title": "DIRECT. Frappes au Moyen-Orient : les États-Unis et Israël disent avoir visé le guide suprême ; l’Iran riposte",
+     "media": "La Croix",
+     "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
+     "at": 1798884272,
+     "site": "la-croix.com",
+     "acc": 2,
+     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements massifs contre l’Iran. Le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution ont été ciblés. L’Iran annonce avoir riposté…",
+     "img": "https://i.la-croix.com/x/2027/01/02/2626342-les-etats-unis-et-israel-ont-lance-samedi-2-janvie.jpg"
+    },
+    {
+     "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
+     "at": 1798884120,
+     "site": "franceinfo.fr",
+     "acc": 1,
+     "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
+     "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
+    },
+    {
+     "title": "DIRECT. Guerre en Iran : Donald Trump confirme la reprise des frappes, Téhéran riposte et demande une réunion d'urgence de l'ONU",
+     "media": "La Dépêche",
+     "url": "https://www.ladepeche.fr/2027/01/02/direct-guerre-en-iran-donald-trump-confirme-la-reprise-des-frappes-teheran-riposte-et-demande-une-reunion-durgence-de-lonu-13728406.php",
+     "at": 1798884009,
+     "site": "ladepeche.fr",
+     "acc": 2,
+     "desc": "Les États-Unis et Israël ont repris leurs frappes contre l'Iran dans la nuit du vendredi 1er au samedi 2 janvier. Téhéran a riposté en visant plusieurs pays du Moyen-Orient. Suivez l'évolution de la situation en direct.",
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b389519e762d55b03051dd1/standard/image.jpg?v=1"
+    },
+    {
+     "title": "L’Iran riposte après une nouvelle offensive des États-Unis et d’Israël",
+     "media": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-apr%C3%A8s-une-nouvelle-offensive-des-%C3%A9tats-unis-et-d-isra%C3%ABl",
+     "at": 1798883854,
+     "site": "france24.com",
+     "acc": 1,
+     "desc": "Les États-Unis et Israël ont lancé samedi une nouvelle série de bombardements d’envergure contre l’Iran. Téhéran a riposté en visant plusieurs pays de la région et promis de \"mettre à genoux\" ses ennemis. Récit d’Olivier…",
+     "img": "https://s.france24.com/media/display/cc16832a-068e-11f2-9947-59ec80bf33d0/w:1024/p:16x9/FR-20270102-090223-090436-CS.jpg"
+    },
+    {
+     "title": "DIRECT. Frappes américaines et israéliennes en Iran: Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/moyen-orient/iran/direct-guerre-en-iran-les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran_LN-202701020045.html",
+     "at": 1798883854,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dI6RXi5CuLhwK0m5sffnbwRmz1o=/0x40:768x472/800x0/images/Les-concurrents-d-Air-France-denoncent-un-contrat-qui-favoriserait-beaucoup-trop-la-compagnie-nationale-historique-2398938.jpg"
+    },
+    {
+     "title": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
+     "media": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s",
+     "at": 1798883784,
+     "site": "france24.com",
+     "acc": 1,
+     "desc": "Donald Trump s’efforce de présenter l’offensive contre l’Iran comme un \"acte de légitime défense\". Dans un réquisitoire contre le régime iranien, le président américain accuse Téhéran de préparer des attentats contre lui-même et…",
+     "img": "https://s.france24.com/media/display/995c1b06-068f-11f2-bffa-595a5dbdf734/w:1024/p:16x9/FR-20270102-083633-084008-CS.jpg"
     },
     {
      "title": "Les Etats-Unis et Israël frappent à nouveau l’Iran, ce qu’il faut savoir de la reprise de la guerre",
@@ -4243,28 +4350,8 @@ const EDITION={
      "at": 1798883507,
      "site": "huffingtonpost.fr",
      "acc": 1,
-     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements d’envergure contre l’Iran, qui a riposté contre plusieurs pays de la région.",
-     "img": "https://focus.huffingtonpost.fr/2027/01/02/343/0/4118/2316/0/0/60/0/bf1d3d9_upload-1-qz2rmk3dtsoq-afp-20270102-aa-02012027-3106736-v1-highres-karbalatargetedasairstrikeshitfourr.jpg"
-    },
-    {
-     "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux frappes israélo-américaines",
-     "media": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
-     "at": 1798883475,
-     "site": "franceinfo.fr",
-     "acc": 1,
-     "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
-     "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
-    },
-    {
-     "title": "DIRECT. Frappes au Moyen-Orient : les États-Unis et Israël disent avoir visé le guide suprême ; l’Iran riposte",
-     "media": "La Croix",
-     "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
-     "at": 1798883181,
-     "site": "la-croix.com",
-     "acc": 2,
-     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements massifs contre l’Iran. Le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution ont été ciblés. L’Iran annonce avoir riposté…",
-     "img": "https://i.la-croix.com/x/2027/01/02/2626342-les-etats-unis-et-israel-ont-lance-samedi-2-janvie.jpg"
+     "img": "https://focus.huffingtonpost.fr/2027/01/02/343/0/4118/2316/0/0/60/0/bf1d3d9_upload-1-qz2rmk3dtsoq-afp-20270102-aa-02012027-3106736-v1-highres-karbalatargetedasairstrikeshitfourr.jpg",
+     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements d’envergure contre l’Iran, qui a riposté contre plusieurs pays de la région."
     },
     {
      "title": "EN DIRECT - Frappes en Iran : Israël confirme avoir visé Mojtaba Khamenei et cherche à savoir s’il est mort",
@@ -4273,95 +4360,7 @@ const EDITION={
      "at": 1798882982,
      "site": "lefigaro.fr",
      "acc": 2,
-     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
      "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/ce024bfe67aee958fdeb008405d90644e82a7c8c12b26bbbdc3682c5c2285065.jpg"
-    },
-    {
-     "title": "DIRECT. Guerre en Iran : Donald Trump confirme la reprise des frappes, Téhéran riposte et demande une réunion d'urgence de l'ONU",
-     "media": "La Dépêche",
-     "url": "https://www.ladepeche.fr/2027/01/02/direct-guerre-en-iran-donald-trump-confirme-la-reprise-des-frappes-teheran-riposte-et-demande-une-reunion-durgence-de-lonu-13728406.php",
-     "at": 1798882975,
-     "site": "ladepeche.fr",
-     "acc": 2,
-     "desc": "Les États-Unis et Israël ont repris leurs frappes contre l'Iran dans la nuit du vendredi 1er au samedi 2 janvier. Téhéran a riposté en visant plusieurs pays du Moyen-Orient. Suivez l'évolution de la situation en direct.",
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b389519e762d55b03051dd1/standard/image.jpg?v=1"
-    },
-    {
-     "title": "Alerte aérienne en cours en Israël après les frappes américaines et israéliennes en Iran",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-alerte-aerienne-en-cours-en-israel-apres-les-frappes-americaines-et-israeliennes-en-iran_VN-202701020120.html",
-     "at": 1798882909,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "desc": "Les États-Unis et Israël ont frappé l'Iran tôt samedi matin, avec des explosions entendues à Machhad, Téhéran et Ispahan. Donald Trump a confirmé l'opération, de même que l'armée israélienne. Les forces armées iraniennes ont…",
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/LkqFCMkvufpKKZ_8vwoN9emfT1A=/0x0:1280x720/800x0/images/Alerte-aerienne-en-cours-en-Israel-apres-les-frappes-americaines-et-israeliennes-en-Iran-2409641.jpg"
-    },
-    {
-     "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
-     "media": "Libération",
-     "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
-     "at": 1798882883,
-     "site": "liberation.fr",
-     "acc": 2,
-     "desc": "Trump et Eisenkot ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. L’Iran a riposté contre…"
-    },
-    {
-     "title": "La Chine « condamne » les frappes contre l’Iran",
-     "media": "L'Humanité",
-     "url": "https://www.humanite.fr/-/-/la-chine-condamne-les-frappes-contre-liran",
-     "at": 1798882804,
-     "site": "humanite.fr",
-     "acc": 2,
-     "desc": "Le ministère des Affaires étrangères chinois a fait part de sa condamnation des frappes menées par les États-Unis et Israël contre l’Iran, dans un communiqué publié en ligne. « La Chine s’oppose à ces actions et les condamne…",
-     "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
-    },
-    {
-     "title": "EN DIRECT - Guerre au Moyen-Orient : deux blessés en Israël, les ambassades américaines à Riyad et Bagdad frappées par des drones",
-     "media": "TF1 Info",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcUFxckdldEJfLWJacVdacEx1WUt3cnYtVEZUWUpPRWg5RWZrQjJCekpvX3d3bzFNNXVnQmYtVXZuNVRCWm5KdkRHcG04TEFrX1JaQy0tZUczODRoeXRIQmNnTEt4VTZmUHRLVFp3X211b3dqUlBKZzVZeGdZRVh2Zy1RR3RmRTB4WFVNVDZUWTh3OXN5c1lmdnhFc0dsRk5uTnItd0pLdWtyWFlPaWw5ZmlQalp0SVktbVhPTlU4bFkxQTNDa3dSaDgxMkV3Nm9sRW1pdHBxeml5VllWbkVtQTUxOVFrSlBvaFlZbVU0T0FYc2FjX1d1cUFwUQ?oc=5",
-     "at": 1798882468,
-     "site": "tf1info.fr",
-     "acc": 1
-    },
-    {
-     "title": "Guerre en Iran : nouvelles frappes américaines et israéliennes, riposte de Téhéran, accusation de complot... ce que l'on sait de la reprise des hostilités",
-     "media": "La Dépêche",
-     "url": "https://www.ladepeche.fr/2027/01/02/guerre-en-iran-nouvelles-frappes-americaines-et-israeliennes-riposte-de-teheran-accusation-de-complot-ce-que-lon-sait-de-la-reprise-des-hostilites-13728465.php",
-     "at": 1798882431,
-     "site": "ladepeche.fr",
-     "acc": 2,
-     "desc": "Les États-Unis et Israël ont lancé une nouvelle offensive contre l'Iran dans la nuit de vendredi 1er au samedi 2 janvier, après plusieurs mois de négociations au point mort. Téhéran a riposté en visant plusieurs pays...",
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b38c451b4608d01980da0ae/standard/image.jpg?v=1"
-    },
-    {
-     "title": "« La mère de toutes les bombes »… C’est quoi la bombe GBU-43, utilisée par les Etats-Unis sur l’Iran ?",
-     "media": "20 Minutes",
-     "url": "https://www.20minutes.fr/monde/etats-unis/4273066-20270102-mere-toutes-bombes-quoi-bombe-gbu-43-utilisee-etats-unis-iran?at_medium=display&at_campaign=149",
-     "at": 1798882152,
-     "site": "20minutes.fr",
-     "acc": 1,
-     "desc": "L’armée américaine a confirmé avoir largué sa plus puissante bombe conventionnelle sur une île iranienne. Mais de quoi s’agit-il ?",
-     "img": "https://img.20mn.fr/HsqFGYQFRTOwoL9K8umaCik/1200x768_cette-photo-fournie-par-la-base-aerienne-d-eglin-montre-la-bombe-gbu-43-b-massive-ordnance-air-blast-le-pentagone-affirme-que-les-forces-americaines-en-afghanistan-ont-largue-la-plus-grosse-bombe-non-nucleaire-de-l-armee-sur-une-cible-de-l-etat-islamique-en-afghanistan-un-porte-parole-du-pentagone-a-declare-qu-il-s-agissait-de-la-toute-premiere-utilisation-au-combat-de-la-bombe-connue-sous-le-nom-de-gbu-43-qui-contient-selon-lui-11-tonnes-d-explosifs-l-armee-de-l-air-l-appelle-la-bombe-massive-ordnance-air-blast-d-apres-son-acronyme-elle-a-ete-surnommee-la-mere-de-toutes-les-bombes-base-aerienne-d-eglin-via-ap-wx106-08aad6b858384f23b492b7d34fe4ce5f-94a89756ac9447fa99-ap-donne-acces-a-cette-photo-distribuee-publiquement-fournie-par-la-base-aerienne-d-eglin-credit-obligatoire-1704132001"
-    },
-    {
-     "title": "Trump dit vouloir “la victoire” en Iran, mais qu’est-ce que cela signifie ?",
-     "media": "Courrier international",
-     "url": "https://www.courrierinternational.com/article/vu-des-etats-unis-trump-dit-vouloir-la-victoire-en-iran-mais-qu-est-ce-que-cela-signifie_299313",
-     "at": 1798881981,
-     "site": "courrierinternational.com",
-     "acc": 2,
-     "desc": "Le président des États-Unis a parlé au “New York Times” après les nouveaux bombardements qui ont visé l’Iran dans la nuit du 1er au 2 janvier. C’est lui qui serait à l’initiative de cette reprise de la guerre à grande échelle…",
-     "img": "https://focus.courrierinternational.com/2027/01/02/0/0/3300/2200/644/0/60/0/e67e821_ftp-1-xquydgg121di-us-somalia-remittances-1.JPG"
-    },
-    {
-     "title": "Mélenchon, Tondelier et Roussel dénoncent les frappes sur l’Iran et l’agenda politique de Trump",
-     "media": "L'Humanité",
-     "url": "https://www.humanite.fr/-/-/melenchon-tondelier-et-roussel-denoncent-les-frappes-sur-liran-et-lagenda-politique-de-trump",
-     "at": 1798881806,
-     "site": "humanite.fr",
-     "acc": 2,
-     "desc": "Une partie de la gauche française a dénoncé les frappes américano-israéliennes sur l'Iran. Dans un post sur X, Jean-Luc Mélenchon, le leader de la France Insoumise, a écrit : « USA et Israël reprennent leurs activités…",
-     "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
     }
    ],
    "voisins": [
@@ -4404,20 +4403,20 @@ const EDITION={
      "texte": "Une coalition menée par Riyad affronte les houthistes du Yémen. L'Arabie saoudite les accuse désormais de poser des mines en mer Rouge, selon Ouest-France.",
      "arts": [
       {
-       "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux frappes israélo-américaines",
+       "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798883617,
+       "at": 1798884827,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
        "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
       },
       {
-       "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux frappes israélo-américaines",
+       "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
-       "at": 1798883475,
+       "at": 1798884120,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
@@ -4444,8 +4443,8 @@ const EDITION={
        "at": 1798871782,
        "site": "huffingtonpost.fr",
        "acc": 1,
-       "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg"
+       "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg",
+       "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté."
       },
       {
        "title": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
@@ -4601,8 +4600,8 @@ const EDITION={
      "at": 1798876812,
      "site": "la-croix.com",
      "acc": 2,
-     "desc": "Nicolas Senèze, notre ancien correspondant à Rome, revient sur certaines réactions américaines après l’appel de Léon XIV au « respect de la souveraineté » et à « éviter toute forme de violence » après les frappes américaines sur…",
-     "img": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg"
+     "img": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg",
+     "desc": "Nicolas Senèze, notre ancien correspondant à Rome, revient sur certaines réactions américaines après l’appel de Léon XIV au « respect de la souveraineté » et à « éviter toute forme de violence » après les frappes américaines sur…"
     },
     {
      "title": "Après Cuba, les États-Unis lancent des frappes d’envergure contre l’Iran avec Israël",
@@ -4611,8 +4610,8 @@ const EDITION={
      "at": 1798871782,
      "site": "huffingtonpost.fr",
      "acc": 1,
-     "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté.",
-     "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg"
+     "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg",
+     "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté."
     },
     {
      "title": "Frappes américaines à Cuba : depuis Nouméa, Enrique s'inquiète pour sa famille et son pays",
