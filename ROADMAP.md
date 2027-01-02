@@ -1,6 +1,6 @@
 # Feuille de route de Zoom Actus
 
-Version actuelle : v3.2 (2 janvier 2027).
+Version actuelle : v3.3 (2 janvier 2027).
 
 ## Actus
 - [ ] Éditions des jours précédents
@@ -26,6 +26,7 @@ Version actuelle : v3.2 (2 janvier 2027).
 - Réglage « animations réduites » (l'application suit déjà celui de l'iPhone)
 
 ## Déjà fait
+- v3.3 : carte du vent (rafales et direction), cartes en pause par défaut, Europe accessible par un bouton sur la carte
 - v3.2 : carte de pluie détaillée autour de la ville, 24 heures par quart d'heure, renouvelée chaque heure
 - v3.1 : bouton « Carte » (pays, villes, communes, quartiers), fonds gardés sur le téléphone, visite guidée plus réactive avec une vraie fin
 - v3.0 : version grand public. Boutons réservés au propriétaire, mode test, visite guidée à faire soi-même, une des quotidiens régionaux pour toutes les villes, « Tout marquer lu » complet, vitesse de lecture à quatre choix, bas de page corrigé quand Safari agrandit la page

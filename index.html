@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-version="3.2" data-id="__ID__"><head><meta charset="utf-8">
+<html lang="fr" data-version="3.3" data-id="__ID__"><head><meta charset="utf-8">
 <script>try{const m=JSON.parse(localStorage.getItem("zoom-actu"));if(m.look?m.look==="light"||m.look==="auto"&&matchMedia("(prefers-color-scheme:light)").matches:m.light)document.documentElement.classList.add("light")}catch{}</script>
 <title>Zoom Actus</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -270,6 +270,8 @@ h3{font-weight:700;font-size:16px;margin:17px 0 8px}
 .coche{display:grid;place-items:center;width:66px;height:66px;margin:4px auto 0;border-radius:50%;background:#fff;color:#12694a}.bulle.la .coche{animation:coche .6s var(--spring) .12s both}@keyframes coche{0%{transform:scale(.3);opacity:0}}
 .bravo{position:absolute;left:0;right:0;bottom:calc(26px + env(safe-area-inset-bottom,0px));width:max-content;margin:auto;padding:9px 18px;border-radius:99px;background:#c9f5d4;color:#0c4a22;font-weight:700;font-size:17px;box-shadow:0 6px 22px #0008;opacity:0;transform:translateY(10px);transition:opacity .2s,transform .3s var(--spring)}.bravo.la{opacity:1;transform:none}
 /* pluie détaillée autour de la ville */
+.bvue{position:absolute;right:10px;bottom:10px;height:38px;padding:0 15px;border-radius:99px;background:var(--deep);color:#fff;font-size:15px;font-weight:600}.bvue::after{content:"";position:absolute;inset:-6px}.bvue[hidden]{display:none}
+.region .cadre>*{position:absolute;inset:0;width:100%;height:100%}.region .cadre>svg:first-child{position:relative;height:auto}.region .cadre>p{inset:auto;width:auto;height:auto}.region .cadre>.quand{left:10px;bottom:10px}.region .cadre>.ici{left:10px;top:10px}.region .cadre>.bvue{inset:auto 10px 10px auto;width:auto;height:38px}
 .vues{grid-template-columns:1fr 1fr;margin:0 0 10px}.vues[hidden]{display:none}
 .region .riv{fill:none;stroke:#4a6a92;stroke-width:1.300}.region .depts{fill:none;stroke:#8d97ac80;stroke-width:.7}.region .front{stroke-width:1.300}.light .region .riv{stroke:#a9cbe8}.light .region .depts{stroke:#8b93a380}
 .region.carte .cadre text{font-size:13px;font-weight:600;stroke-width:3px}.region.carte .cadre text.g{font-size:16px;font-weight:800}

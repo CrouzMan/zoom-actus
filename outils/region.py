@@ -1,6 +1,7 @@
 """Carte de pluie détaillée autour de la ville : prévisions AROME HD (Météo-France, maille d'environ 1,5 km) publiées par Open-Meteo (CC BY 4.0).
 Un quart d'heure entre deux images : calculées telles quelles pour les 6 premières heures, puis déduites des images horaires en suivant le déplacement des pluies.
-Écrit dans le dossier donné region.json (cadre, fond, villes) et region-0.webp, region-1.webp... (rouge : pluie, vert : neige)."""
+Écrit dans le dossier donné region.json (cadre, fond, villes), les planches region-<heure>-0.webp, -1.webp... (rouge : pluie, vert : neige)
+et region-<heure>-v.webp pour le vent, une image par heure (rouge et vert : direction et force, bleu : rafales)."""
 import json,sys,os,math,datetime,urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np,cv2
@@ -56,6 +57,15 @@ def images(C,maint):
         if not d: break
         R.append((t,d))
     return R,rq,rh
+def vent(C,deb):
+    """Vent à 10 m et rafales, en km/h par pas de 1 (direction) ou 2 (rafales), un point sur deux."""
+    rh,Th=info("");h=datetime.timedelta(hours=1);deb=deb.replace(minute=0);T=[t for t in Th if deb<=t<=deb+(DUREE+1)*h and t>rh]
+    with ThreadPoolExecutor(8) as ex: K=list(ex.map(lambda t:lit("",rh,t,C,["wind_u_component_10m","wind_v_component_10m","wind_gusts_10m"]),T))
+    l,m=L//2,H//2;c=6;P=np.zeros((m*LIG,l*c,3),"uint8")
+    for i,(u,v,g) in enumerate(K[:c*LIG]):
+        y,x=i//c*m,i%c*l;u,v,g=[cv2.resize(z*3.6,(l,m),interpolation=cv2.INTER_AREA) for z in(u,v,g)]
+        P[y:y+m,x:x+l]=np.dstack([np.clip(np.round(u)+128,0,255),np.clip(np.round(v)+128,0,255),np.clip(np.round(g/2)*2,0,254)]).astype("uint8")
+    return P,dict(debut=int(T[0].timestamp()),pas=3600,n=min(len(K),c*LIG),l=l,h=m,col=c,lig=LIG,run=int(rh.timestamp()))
 def fond(C,nom):
     O,b,h=C;P=lambda lo,la:((lo-O)*100,(h-merc(la))*100);j=json.load(open(os.path.join(ICI,"france.json")));D={}
     def trace(Z,ferme):
@@ -76,7 +86,7 @@ def fond(C,nom):
         return s
     M=[l for p in lieux.MONDE["pays"] for l in lieux.anneaux(lieux.MONDE,p)];D=dict(terre=trace(M,1),dep=trace(j["dep"],1),riv=trace(j["riv"],0))
     # villes : les plus grandes d'abord, sans chevauchement
-    c=P(ville.V["lon"],ville.V["lat"]);B=[(c[0]-10,c[1]-14,c[0]+len(nom)*9+14,c[1]+14),(0,0,225,48),(0,H-54,215,H)];N=[];vu=[c]
+    c=P(ville.V["lon"],ville.V["lat"]);B=[(c[0]-10,c[1]-14,c[0]+len(nom)*9+14,c[1]+14),(0,0,225,48),(0,H-54,150,H),(L-130,H-60,L,H)];N=[];vu=[c]
     for v in j["villes"]+[[v[0],v[2],v[3]] for v in lieux.VILLES if v[1]!="FRA" and -10<v[3]<15 and 35<v[2]<56]:
         x,y=P(v[2],v[1]);w=len(v[0])*6.8+9
         # une banlieue s'efface devant sa grande ville, même hors du cadre
@@ -98,6 +108,9 @@ if __name__=="__main__":
         for i,(t,(p,n)) in enumerate(R[k:k+G]):
             y,x=i//COL*H,i%COL*L;z=np.round(niveau(p)*NIV);P[y:y+H,x:x+L,0]=z*6;P[y:y+H,x:x+L,1]=np.where((n>.5)&(z>0),255,0)
         Image.fromarray(P).save(os.path.join(out,f"region-{int(R[0][0].timestamp())}-{k//G}.webp"),lossless=True,quality=90,method=5)
-    O,b,h=C
-    json.dump(dict(debut=int(R[0][0].timestamp()),pas=900,n=len(R),l=L,h=H,col=COL,lig=LIG,ouest=O,haut=round(h,4),seuil=SEUIL,maxi=MAXI,pas6=6*NIV,run=int(rq.timestamp()),run2=int(rh.timestamp()),ville=V["nom"],**fond(C,V["nom"])),open(os.path.join(out,"region.json"),"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
+    O,b,h=C;dv=None
+    try:
+        P,dv=vent(C,R[0][0]);Image.fromarray(P).save(os.path.join(out,f"region-{int(R[0][0].timestamp())}-v.webp"),lossless=True,quality=90,method=5)
+    except Exception as e: print("Vent indisponible :",e)
+    json.dump(dict(vent=dv,debut=int(R[0][0].timestamp()),pas=900,n=len(R),l=L,h=H,col=COL,lig=LIG,ouest=O,haut=round(h,4),seuil=SEUIL,maxi=MAXI,pas6=6*NIV,run=int(rq.timestamp()),run2=int(rh.timestamp()),ville=V["nom"],**fond(C,V["nom"])),open(os.path.join(out,"region.json"),"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
     print(len(R),"images",[os.path.getsize(os.path.join(out,f))//1024 for f in sorted(os.listdir(out)) if f.startswith("region")],"Ko")

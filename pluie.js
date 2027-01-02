@@ -17,8 +17,8 @@ function trace(){
  if(!F)return;const i=Math.min(D.n-1,Math.floor(pos)),j=Math.min(D.n-1,i+1),f=pos-i,A=F[i],B=F[j],o=out.data;
  for(let k=0,q=0;k<A.length;k++,q+=4){const v=(A[k]+(B[k]-A[k])*f|0)*4;o[q]=LUT[v];o[q+1]=LUT[v+1];o[q+2]=LUT[v+2];o[q+3]=LUT[v+3]}
  cx.putImageData(out,0,0);
- const t=(D.debut+Math.round(pos)*3600)*1e3,h=Math.round((t-Date.now())/36e5),d=new Date(t);
- qd.textContent=(h<=0?'Maintenant':`Dans ${h} heure${h>1?'s':''}`)+` · ${d.toLocaleDateString('fr-FR',{timeZone:'Europe/Paris',weekday:'short'})} ${+d.toLocaleString('sv-SE',{timeZone:'Europe/Paris'}).slice(11,13)} h`;
+ const d=new Date((D.debut+Math.round(pos)*3600)*1e3),P={timeZone:'Europe/Paris'},J=x=>x.toLocaleDateString('fr-FR',P);
+ qd.textContent=(J(d)===J(new Date())?'':d.toLocaleDateString('fr-FR',{...P,weekday:'short'})+' ')+`${+d.toLocaleString('sv-SE',P).slice(11,13)} h`;
  sl.value=pos;sl.style.setProperty('--p',(pos-min)/((D.n-1-min)||1)*100+'%')}
 function boucle(n){raf=0;if(!play||!vis||!F)return;if(n-last>45){const dt=Math.min(120,n-last);last=n;pos+=dt/480;if(pos>D.n-1+2)pos=min;const p=pos;pos=Math.min(p,D.n-1);trace();pos=p}raf=requestAnimationFrame(boucle)}
 function lance(x){play=x;bt.innerHTML=x?'<svg width="16" height="16" viewBox="0 0 16 16"><path fill="currentColor" d="M3 2h4v12H3zm6 0h4v12H9z"/></svg>':'<svg width="16" height="16" viewBox="0 0 16 16"><path fill="currentColor" d="M4 2l10 6-10 6z"/></svg>';bt.setAttribute('aria-label',x?'Pause':'Lecture');if(x&&!raf){last=performance.now();raf=requestAnimationFrame(boucle)}}
@@ -27,7 +27,7 @@ async function charge(){
  try{const r=await fetch('pluie.json',{cache:'no-cache'});if(!r.ok)throw 0;const d=await r.json();if(D&&D.debut===d.debut){trace();return}
   const im=new Image();im.src=`pluie.png?${d.debut}`;await im.decode();const c=document.createElement('canvas');c.width=L;c.height=H;const x=c.getContext('2d',{willReadFrequently:true}),N=[];
   for(let i=0;i<d.n;i++){x.drawImage(im,0,-i*H);const z=x.getImageData(0,0,L,H).data,g=new Uint8Array(L*H);for(let k=0;k<g.length;k++)g[k]=z[k*4];N.push(g)}
-  D=d;F=N;min=Math.max(0,Math.min(D.n-2,Math.floor((Date.now()/1e3-D.debut)/3600)));pos=min;sl.min=min;sl.max=D.n-1;att.hidden=true;trace();lance(!matchMedia('(prefers-reduced-motion:reduce)').matches)}
+  D=d;F=N;min=Math.max(0,Math.min(D.n-2,Math.floor((Date.now()/1e3-D.debut)/3600)));pos=min;sl.min=min;sl.max=D.n-1;att.hidden=true;trace();lance(false)}
  catch{lu=0;if(!F){att.hidden=false;att.textContent='La carte est indisponible pour le moment.'}}}
 bt.onclick=()=>{if(F)lance(!play)};
 sl.oninput=()=>{lance(false);pos=+sl.value;trace()};
