@@ -4,14 +4,10 @@
   "titre": "Iran : au moins 25 morts après la reprise des bombardements, toute la région touchée",
   "resume": "Dans la nuit du 1er au 2 janvier, les États-Unis et Israël ont lancé une **offensive aérienne conjointe** contre l'Iran. Elle a fait au moins **25 morts**, selon la télévision d'État. Le sort du **guide suprême** Mojtaba Khamenei, pris pour cible, est inconnu. L'Iran riposte contre Israël et des pays du Golfe. La guerre a commencé le 28 février 2026 et connaissait une accalmie depuis quelques mois.",
   "decor": "mer",
-  "maj": 1798886196,
+  "maj": 1798887046,
   "motif": "frappe.*\\biran|\\biran.*frappe|bombard.*\\biran|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran|riposte|missiles)|(trump|guerre|médiation).*\\biran\\b|iran.*explosions|mère de toutes les bombes|air france suspend",
   "requete": "Iran frappes États-Unis Israël riposte Téhéran",
   "faits": [
-   [
-    "2026-12-29",
-    "Trois pétroliers sont touchés par des mines dans le détroit, annoncent les Gardiens de la révolution"
-   ],
    [
     "2026-12-29",
     "Téhéran confirme avoir reçu une offre américaine de négociations directes"
@@ -47,10 +43,14 @@
    [
     "2027-01-02",
     "Les Gardiens de la révolution interdisent aux pétroliers d'accoster aux terminaux du golfe Persique"
+   ],
+   [
+    "2027-01-02",
+    "L'armée américaine confirme avoir largué la bombe GBU-43, sa plus puissante arme non nucléaire, sur une île iranienne"
    ]
   ],
   "suite": [
-   "Le sort du guide suprême Mojtaba Khamenei, visé par les frappes",
+   "Le sort du guide suprême Mojtaba Khamenei : Donald Trump dit attendre une certitude sous 24 à 48 heures",
    "2 janvier : Donald Trump doit s'exprimer à 15 heures, heure de Paris, selon Les Echos",
    "À partir du 3 janvier : le Congrès à majorité démocrate, qui prépare un texte pour mettre fin à la guerre"
   ],
@@ -141,7 +141,7 @@
   "titre": "Cuba admet avoir fabriqué des drones « défensifs » sur les sites bombardés",
   "resume": "Les États-Unis ont bombardé lundi 28 décembre le **port de La Havane**. Vendredi, Cuba a reconnu qu'elle y fabriquait des **drones**, à usage uniquement « défensif ». Le renseignement américain confirme ce programme, **sans menace imminente** selon Le Figaro. Donald Trump, lui, veut réactiver une loi anticommuniste de 1954 et n'exclut pas de frapper encore.",
   "decor": "ville",
-  "maj": 1798886196,
+  "maj": 1798887046,
   "motif": "\\bcuba|cubain|la havane|díaz-canel|diaz-canel",
   "requete": "frappes américaines Cuba La Havane",
   "chiffres": [
@@ -180,10 +180,6 @@
    ],
    [
     "2026-12-30",
-    "Miguel Díaz-Canel refuse de « s'agenouiller devant l'empire »"
-   ],
-   [
-    "2026-12-30",
     "CNN révèle que la CIA jugeait les drones cubains incapables d'atteindre les États-Unis"
    ],
    [
@@ -201,6 +197,10 @@
    [
     "2027-01-01",
     "Cuba montre à la presse un entrepôt touché et reconnaît y avoir produit des engins aériens et navals"
+   ],
+   [
+    "2027-01-02",
+    "Des organisations de défense des droits humains comptent au moins sept opposants arrêtés depuis l'attaque"
    ]
   ],
   "comprendre": [
@@ -245,7 +245,7 @@
   "suite": [
    "3 janvier : le nouveau Congrès américain, à majorité démocrate, prend ses fonctions",
    "Les discussions annoncées par Donald Trump, dont le contenu reste flou",
-   "Le sort des opposants cubains toujours détenus au secret"
+   "Le sort des opposants arrêtés, qui craignent un durcissement de la répression, selon RFI"
   ],
   "voisins": [
    {
