@@ -1,14 +1,99 @@
 {
-"date": 1798885778,
+"date": 1798886244,
 "ville": "31555",
 "articles": [
+{
+"titre": "Toulouse - Angers, Ligue 1, match en direct le 02/01/2027",
+"media": "L'Équipe",
+"zone": "T",
+"date": 1798886207,
+"lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEh0YWdNYWMzaUFxeGhweDZhR3NLUzQzcDFxQTF1LTVlRUFjajZFbDZMdnc1V2ZHVGo4V2cxMW5oeUNZTHRHM1Fsd25GNHl2NlZ3UGYyNEhaSlZQVGlnRHBNNUJDOUtOM0MtOUtDdWZZN3JqZTJFX2VjaDZ1UnRxRllGampRb2JQRDhmc2Q5bXJKLVdy?oc=5",
+"google": true
+},
 {
 "titre": "Bayonne - Toulouse, Top 14 2026-2027, match en direct le 02-01-2027",
 "media": "L'Équipe",
 "zone": "T",
-"date": 1798885758,
+"date": 1798886181,
 "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMUNWNFlHdkFPWnZaOVk2X2JKV3BTUmVIRDI1SFFDUEw1eVhDTVh5eUh2UklMMVZjOWNsWkdGNnUtMFRGWVVTczlVMmZJOVBoMGdUTnUwZDczRDhOOHNORV9ralk0X1dQX2xqYTR5WDJNcUtiMHAtX1VNYmllUGpaeVByUUdFVHE2OHp5WVV4UQ?oc=5",
 "google": true
+},
+{
+"titre": "Un bébé de 8 mois, hospitalisé en réanimation après l’ingestion d’une pilule d’ecstasy",
+"media": "Le Parisien",
+"zone": "F",
+"date": 1798886108,
+"lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVW9tcV9ZWXdBb3VoM3VZT083T1dBR1g1YWxxRHloQ3BtZVc3ckNwaTJneG02QVhjYmFVTnNuN1RiRVJQWVBlVGtpVEFVQldhemM2UXllMXVJOVBoTHk5SExvcTd4SlEwa0RDYVZHdlpmNldkMDBPT3RFWU43TWJCd3ZrTzVDMEZNWWVDWl9GLW1mLWo1d2dxbUtXeGhid2FvTnk4NHZyVUlaN0JBWGFHX2ZuZXNKYm80N29YUzFucEtIbmF4eUlvdlhLc1BlMnVoelhqbFlsT3RyYVRvazBNempMQUxZYXFLVmp6Vm1VWXFsU1RpT1E?oc=5",
+"google": true
+},
+{
+"titre": "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798886042,
+"lien": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
+"google": false,
+"desc": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi.",
+"img": "https://i.f1g.fr/media/cms/orig/2027/01/02/0ab0a6b1b43e960aa73c5b23c7ebf383aea38cb15df06ba3ab21ecf10e4f8d6f.JPG"
+},
+{
+"titre": "Seulement 6% des sacs à moins de 1.500 euros: Louis Vuitton est-il devenu trop cher pour convaincre la clientèle qui achète du luxe pour la première fois?",
+"media": "BFM",
+"zone": "",
+"date": 1798886040,
+"lien": "https://www.bfmtv.com/luxe/seulement-6-des-sacs-a-moins-de-1-500-euros-louis-vuitton-est-il-devenu-trop-cher-pour-convaincre-la-clientele-qui-achete-du-luxe-pour-la-premiere-fois_AN-202701020141.html",
+"google": false,
+"desc": "Trop cher Louis Vuitton ? La question agite les spécialistes du luxe, alors que le marché traverse une période morose. Avec des sacs à main de taille standard proposés à partir de 1.550 euros, la maison se coupe d’une partie de sa clientèle. Parallèlement, la demande ralentit et certains modèles de la griffe se revendent jusqu’à 40 % en dessous de leur prix en boutique. Pour les analystes, cette s",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/BoJjkE4JQ_nhfGhAjSxGDQk3Lck=/4x96:1796x1104/800x0/images/Atelier-Louis-Vuitton-France-2115739.jpg"
+},
+{
+"titre": "Gironde : une personne âgée retrouvée morte chez elle, après une nuit d'inondations liée à la tempête Éric",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798885949,
+"lien": "https://www.lefigaro.fr/faits-divers/gironde-une-personne-agee-retrouvee-morte-chez-elle-apres-une-nuit-d-inondations-liee-a-la-tempete-eric-20270102",
+"google": false,
+"desc": "La personne décédée, âgée de 80 à 85, a été retrouvée à son domicile par les sapeurs-pompiers. À ce stade, les circonstances de sa mort restent inconnues, et les autorités ne savent pas encore si elle est liée aux inondations.",
+"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/b50c69b8722e78b0596125fe617f9d28b63866ee6b4a4dc1e6b7ee58e171ab90.jpg"
+},
+{
+"titre": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
+"media": "franceinfo",
+"zone": "I",
+"date": 1798885926,
+"lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
+"google": false,
+"desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
+"img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
+},
+{
+"titre": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798885862,
+"lien": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+"google": false,
+"desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite",
+"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
+},
+{
+"titre": "« Singin’ in the Rain » au Lido : une comédie musicale joyeuse qui manque parfois un peu de relief",
+"media": "L'Humanité",
+"zone": "",
+"date": 1798885860,
+"lien": "https://www.humanite.fr/culture-et-savoir/comedie-musicale/singin-in-the-rain-au-lido-une-comedie-musicale-joyeuse-qui-manque-parfois-un-peu-de-relief",
+"google": false,
+"desc": "Dernière production de la célèbre salle parisienne, cette adaptation du film \"Chantons sous la pluie\" séduit, sans toutefois parvenir à égaler la qualité des spectacles précédents.",
+"img": "https://www.humanite.fr/wp-content/uploads/2026/12/SITR5_ValentinFolliet.jpg?w=1200"
+},
+{
+"titre": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
+"media": "Libération",
+"zone": "",
+"date": 1798885751,
+"lien": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
+"google": false,
+"desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution. L’Iran a riposté contre plusieurs pays de la région et promet de «mettre à genoux» ses ennemis."
 },
 {
 "titre": "DIRECT. Frappes au Moyen-Orient : les États-Unis accusent l’Iran de projets meurtriers, Téhéran dément",
@@ -41,6 +126,14 @@
 "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/1630c0e65a7113377f680513aae7a589cef2b44af5983b14e55c13a2ffb3bea6.jpg"
 },
 {
+"titre": "Vidéo - Tempête Éric : un arbre de 15 mètres s'abat sur plusieurs voitures à Toulouse",
+"media": "www.autonews.fr",
+"zone": "T",
+"date": 1798885680,
+"lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3ZWVkZVb0Y0VXlaMEVubjBNdEN3ZE5XcEx2eDZvSUFYLU5MM2NJaTYxT2M1QWNPY0tOMVF2ZVZoVVh3UUFsUmx5UzFndXNlck1NakVQaWpIUUhESk8teXZEY0dFMENsZ1BLV1pLZW1zTFZ4N1F2U056SW95eFhuRlUwcHFhbzJXa0RSNDduNzdMQmtVb3VpcjVlbWwwNGV4cjFneExnQ3dYYjVPR3JSNUwyX2NPVEk?oc=5",
+"google": true
+},
+{
 "titre": "DIRECT. Frappes américaines et israéliennes en Iran: l'État hébreu assure avoir visé de \"nombreux dirigeants\" iraniens dont le guide suprême",
 "media": "BFM",
 "zone": "I",
@@ -67,12 +160,14 @@
 ]
 },
 {
-"titre": "Toulouse - Angers, Ligue 1, match en direct le 02/01/2027",
-"media": "L'Équipe",
-"zone": "T",
-"date": 1798885663,
-"lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEh0YWdNYWMzaUFxeGhweDZhR3NLUzQzcDFxQTF1LTVlRUFjajZFbDZMdnc1V2ZHVGo4V2cxMW5oeUNZTHRHM1Fsd25GNHl2NlZ3UGYyNEhaSlZQVGlnRHBNNUJDOUtOM0MtOUtDdWZZN3JqZTJFX2VjaDZ1UnRxRllGampRb2JQRDhmc2Q5bXJKLVdy?oc=5",
-"google": true
+"titre": "Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis",
+"media": "franceinfo",
+"zone": "F",
+"date": 1798885658,
+"lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
+"google": false,
+"desc": "Les Landes et la Gironde ne sont plus en vigilance rouge et sont rétrogradés en vigilance orange \"pluie-inondation\".",
+"img": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg"
 },
 {
 "titre": "Ils voulaient fêter le Nouvel An à Marrakech, ils l’ont passé bloqués dans l’avion",
@@ -83,26 +178,6 @@
 "google": false,
 "desc": "Un vol Air France reliant Paris à Marrakech a dû faire demi-tour jeudi soir après le déclenchement d’une alarme concernant une porte de la cabine, rapporte « Le Parisien »",
 "img": "https://img.20mn.fr/BYhFSvagTB6WA09OWqv_Uyk/1200x768_avion-de-ravitaillement-mrtt-phenix-pegase-26-une-nouvelle-projection-de-puissance-aerospatiale-du-8-septembre-au-15-octobre-2026-l-armee-de-l-air-et-de-l-espace-francaise-aae-menera-la-mission-pegase-26-la-septieme-edition-d-un-exercice-de-projection-aerienne-a-longue-portee-ce-nouveau-deploiement-suivra-un-itineraire-sans-precedent-reliant-l-arctique-a-l-indo-pacifique-avant-d-atteindre-le-proche-et-le-moyen-orient-pegase-26-permettra-de-renforcer-l-etat-de-preparation-operationnelle-de-l-aae-et-de-confirmer-sa-capacite-a-deployer-rapidement-une-force-aerienne-credible-sur-des-theatres-eloignes-trois-cents-membres-d-equipage-quatre-avions-rafale-trois-phenix-mrtt-et-deux-a400m-atlas-parcourront-plus-de-40-000-km-autour-du-monde-a-istres-dans-le-sud-de-la-france-le-8-septembre-2026-pegase-26-nouvelle-projection-de-la-puissance-aerospatiale-du-8-septembre-au-15-octobre-2026-l-armee-de-l-air-et-de-l-espace-aae-menera-la-mission-pegase-26-7e-edition-d-une-projection-aerienne-de-longue-portee-ce-nouveau-deploiement-empruntera-un-itineraire-inedit-dependant-de-l-arctique-a-l-indopacifique-avant-de-rejoindre-le-proche-et-le-moyen-orient-pegase-26-contribuera-au-renforcement-de-la-preparation-operationnelle-de-l-aae-et-confirmera-sa-capacite-a-deployer-rapidement-une-force-aerienne-credible-sur-des-theatres-eloignes-300-aviateurs-quatre-rafale-trois-mrtt-phenix-et-deux-a400m-atlas-traverseront-plus-de-40-000-km-autour-du-globe-a-istres-le-mardi-8-septembre-2026-alain-robert-1j6a0544-credit-alain-robert-sipa-2609101128"
-},
-{
-"titre": "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798885445,
-"lien": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
-"google": false,
-"desc": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi.",
-"img": "https://i.f1g.fr/media/cms/3000x1688_crop/2027/01/02/0ad969dc4d1ec5578567366f07b62fcacf8061e398b88f70497faadef562279c.jpg"
-},
-{
-"titre": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798885442,
-"lien": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-"google": false,
-"desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite",
-"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
 },
 {
 "titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
@@ -214,15 +289,6 @@
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZDY2Y2EyODJiYzc1ZmFjY2JkN2Q3MDEzZDYwYzUyYzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=848bb782d292551c479bd3a12b9fe3ab9f6a4d861e16eebd67f450f8f781a730"
 },
 {
-"titre": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
-"media": "Libération",
-"zone": "",
-"date": 1798885111,
-"lien": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
-"google": false,
-"desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution. L’Iran a riposté contre plusieurs pays de la région et promet de «mettre à genoux» ses ennemis."
-},
-{
 "titre": "Frappes américaines et israéliennes en Iran: Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
 "media": "BFM",
 "zone": "",
@@ -250,16 +316,6 @@
 "lien": "https://www.liberation.fr/culture/livres/les-enfants-perdus-de-neyef-ruines-skate-et-bande-20270102_NLUGC5STZRDMHIXV7MIRNE7Y4E/",
 "google": false,
 "desc": "Une variation sur «Peter Pan» dans un monde post-apocalyptique."
-},
-{
-"titre": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
-"media": "franceinfo",
-"zone": "I",
-"date": 1798884917,
-"lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
-"google": false,
-"desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
-"img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
 },
 {
 "titre": "Comment le Venezuela a été remodelé après l'arrestation spectaculaire de Maduro par les Etats-Unis",
@@ -435,12 +491,12 @@
 "20 Minutes"
 ],
 [
-"\"C'est de pire en pire\" : après de nouvelles frappes américaines et israéliennes en Iran, les villes d'Israël sous la menace des missiles iraniens",
+"Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu",
 "franceinfo"
 ],
 [
-"«Mère de toutes les bombes», guide suprême ciblé, pays du Golfe touchés : le récit de la nuit où la guerre en Iran a redémarré",
-"Le Figaro"
+"Frappes israélo-américaines contre l’Iran : la première guerre de Gadi Eisenkot",
+"Libération"
 ]
 ]
 },
@@ -600,20 +656,20 @@
 "google": true,
 "groupe": [
 [
-"VIDÉO. Tempête Éric en Gironde : inquiétude sur les petits cours d’eau, un blessé grave, 6 500 foyers sans électricité… Le point ce vendredi soir à la préfecture",
-"Sud Ouest"
-],
-[
-"Tempête Eric : plus de 500 arbres tombés sur les rails, les trains encore perturbés samedi",
-"Le Figaro"
+"Rafales à 177km/h au Markstein chutes d'arbres et coupures d'électricité... la tempête Éric a soufflé sur la région",
+"L'Alsace"
 ],
 [
 "Gironde : une personne âgée retrouvée morte chez elle, après une nuit d’inondations",
 "Le Parisien"
 ],
 [
-"Rafales à 177km/h au Markstein chutes d'arbres et coupures d'électricité... la tempête Éric a soufflé sur la région",
-"L'Alsace"
+"Tempête Éric : « L’eau monte très vite », des personnes secourues dans la nuit, des routes coupées… Le point ce samedi en Dordogne",
+"Sud Ouest"
+],
+[
+"Tempête Eric : le Tarn et le Tarn-et-Garonne à leur tour placés en vigilance orange aux crues, les départements alpins en alerte pour neige, verglas et avalanches",
+"franceinfo"
 ]
 ]
 },
@@ -646,6 +702,16 @@
 "google": false,
 "desc": "Rompre la solitude, passer un bon moment et espérer une année 2027 bien meilleure que celle qui vient de se clore, un millier de convives et 120 enfants ont passée la nuit de Saint-Sylvestre au réveillon de l’amitié au parc des expositions d’Angers.",
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMWYxY2NlMTllMDUwZjFjZTFjYzA3YzE2MGVlMzdhZGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8e00fdf1f14570355f495d9093d91f7852288a68cc4f9ad7d1ea663159ca3fdd"
+},
+{
+"titre": "Collision spectaculaire à Valdurenque : une voiture finit sur le toit dans un fossé inondé, le couple miraculé échappe au pire",
+"media": "La Dépêche",
+"zone": "T",
+"date": 1798883622,
+"lien": "https://www.ladepeche.fr/2027/01/02/collision-spectaculaire-a-valdurenque-une-voiture-finit-sur-le-toit-dans-un-fosse-inonde-le-couple-miracule-echappe-au-pire-13728496.php",
+"google": false,
+"desc": "Plus de peur que de mal, mais une sacrée frayeur. Ce samedi 2 janvier, deux véhicules sont entrés en collision à la sortie de Valdurenque dans le Tarn. L’un d’eux, à bord duquel se trouvait un couple, a terminé sa...",
+"img": "https://images.ladepeche.fr/api/v1/images/view/6b38c8e8e8f8b4273607bee2/standard/image.jpg?v=1"
 },
 {
 "titre": "L'Iran massivement bombardé par les États-Unis et Israël",
@@ -686,6 +752,32 @@
 "google": false,
 "desc": "Ce samedi 2 janvier 2027, au lendemain du passage de la tempête Éric qui a balayé la facade atlantique et une grande partie du pays, le maire de La Teste-de-Buch (Gironde), Thierry Gouaichault, a exprimé sa sidération face à l'ampleur des phénomènes observés sur sa commune.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/T6-a6_x9_5mb0xwMFx-UkStHvwk=/0x0:1280x720/800x0/images/Tempete-Eric-Ca-fait-plus-de-16-ans-que-je-suis-la-on-n-a-jamais-vu-ca-temoigne-Thierry-Gouaichault-maire-de-La-Teste-de-Buch-Gironde-2409645.jpg"
+},
+{
+"titre": "En direct Guerre au Moyen-Orient : Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
+"media": "CNews",
+"zone": "I",
+"date": 1798883405,
+"lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON3ZWLVBSNHZPcGJHdUd0M3I3Zlc1bXJRWFpXV3ZJb3NZeHZpRC03N2tibG1UT2V1NTlyeGhMVkc0VzYxelBqR0hiWVdaeTZ6eTlpWkpkLVpyREdxRTBHRVpLd2MwbVBoNWNVeEJSM2NRbmxQYXp2MzFoY3JCeFIyUXg5YkFZUU1kb0l3TE90NlRZRlkzc3NvbGhubk4xZmZOYlhjMkJWWGxGR19NUW1Vel9kX19HNmFwcmc?oc=5",
+"google": true,
+"groupe": [
+[
+"British Airways, Lufthansa et maintenant Air France: les bombardements au Moyen-Orient paralysent le trafic aérien international",
+"BFM"
+],
+[
+"Reprise du conflit au Moyen-Orient : les frappes sur l’Iran ont une première répercussion en Belgique",
+"RTL Info"
+],
+[
+"Ils devaient rejoindre les Maldives : un avion d'Air France parti de Paris est dérouté en Égypte",
+"Actu.fr"
+],
+[
+"Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
+"Le Figaro"
+]
+]
 },
 {
 "titre": "Piratages des banques et des transports dopés à l’IA, cybersécurité : 2027 sera-t-elle vraiment l’année de tous les dangers ?",
@@ -830,7 +922,7 @@
 "date": 1798882804,
 "lien": "https://www.humanite.fr/-/-/la-chine-condamne-les-frappes-contre-liran",
 "google": false,
-"desc": "Le ministère des Affaires étrangères chinois a fait part de sa condamnation des frappes menées par les États-Unis et Israël contre l’Iran, dans un communiqué publié en ligne. « La Chine s’oppose à ces actions et les condamne. L’expérience a montré à maintes reprises que les moyens militaires ne permettaient pas de résoudre les problèmes ». Le pays…",
+"desc": "Le ministère des Affaires étrangères chinois a fait part de sa condamnation des frappes menées par les États-Unis et Israël contre l’Iran, dans un communiqué publié en ligne. « La Chine s’oppose à ces actions et les condamne. L’expérience a montré à maintes reprises que les moyens militaires ne permettaient pas de résoudre les problèmes ». Sur le…",
 "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
 },
 {
@@ -1146,7 +1238,7 @@
 "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG"
 },
 {
-"titre": "EN DIRECT, Iran : représailles iraniennes, réactions politiques en cascade, vols annulés... les bombardements israélo-américains secouent tout le Moyen-Orient",
+"titre": "EN DIRECT, Iran : représailles iraniennes, réactions politiques en cascade, vols annulés… les bombardements israélo-américains secouent tout le Moyen-Orient",
 "media": "Le Monde",
 "zone": "I",
 "date": 1798881604,
@@ -1484,12 +1576,12 @@
 "Le Point"
 ],
 [
-"Présidentielle 2027 : vers un retrait de Bruno Retailleau ?",
-"Orange Actualités"
-],
-[
 "« David Lisnard a nettement creusé l’écart dans les sondages » : le vice-président des Républicains lâche Bruno Retailleau",
 "Le Dauphiné Libéré"
+],
+[
+"Présidentielle 2027 : vers un retrait de Bruno Retailleau ?",
+"Orange Actualités"
 ],
 [
 "Présidentielle 2027 : \"Je me suis trompé...\" Pourquoi Bruno Retailleau pourrait bientôt annoncer le retrait de sa candidature",
@@ -1594,16 +1686,6 @@
 "lien": "https://www.liberation.fr/economie/medias/liberation-pourquoi-le-prix-de-notre-journal-papier-augmente-en-2027-20270102_5BXALBX5RZB55DKH3T3S2FXGI4/",
 "google": false,
 "desc": "Face à la progression de l’IA qui utilise notre travail sans compensation et à la hausse de nos coûts de production, nous sommes contraints d’augmenter le prix de vente en kiosques de notre quotidien, ainsi que de l’édition week-end. Nous espérons vous voir nombreux à nos côtés pour cette nouvelle année aux enjeux cruciaux."
-},
-{
-"titre": "Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis",
-"media": "franceinfo",
-"zone": "F",
-"date": 1798879411,
-"lien": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
-"google": false,
-"desc": "Les Landes et la Gironde ne sont plus en vigilance rouge et passent en vigilance orange \"pluie-inondation\".",
-"img": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg"
 },
 {
 "titre": "Guerre en Ukraine: fin de la fragile trêve du Nouvel An",
@@ -1718,6 +1800,32 @@
 "lien": "https://www.liberation.fr/politique/elections/annulations-de-victoires-lfi-aux-municipales-dans-le-rhone-lintrigant-cas-de-la-ville-de-saint-fons-20270102_H577EP27IZEWTHIMM6DC3VSOVA/",
 "google": false,
 "desc": "Dans plusieurs communes près de Lyon, les insoumis ont vu leurs élections annulées par la justice administrative. Dans l’une d’elles, des éléments auxquels «Libération» a eu accès appuient l’hypothèse d’une «manœuvre électorale» de la mairie en place au moment du scrutin."
+},
+{
+"titre": "Explosion dans l’Oise à la Saint-Sylvestre : le « feu de joie » de Montataire, tradition à haut risque maintenue malgré les mises en garde",
+"media": "Le Parisien",
+"zone": "F",
+"date": 1798878600,
+"lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNQkE0dnEyTDFFcE9JTUhLLU5qRXJ6S0owYURNQ2w1bDVWWE1lM0U4M29WNjcxVE9LeGhEdGhjOUU3eXpHcTdWSzFwaTRiUGJ4WEFBNG5QT1Z3Z2prTDJhMEdyZjRIOGF4ak43RklwMm1rYThOSFRfMlo2dFRLd1NVVkNSOG1qUF8zcC1WcmlianoyLVl3alRMbFRtRDhlUkREUTdNS0JCUXNTYjQ4bW5QczJ1SldNWFZWRU9LY29UVE1DVGc0RjhsV2VZUU16Qk1OUk1zN0hlVkpSTTRhUmNuLTFBNVV4NFJhMEFRQ1ZHZ2N6Q2NyMEhkd2J2dUtEX0dnRlg0TjQtRF9obkltaGNjTnRrNjNPZmJBendpSlF3OGl3ek9pZUlCVlQtWllmN3c?oc=5",
+"google": true,
+"groupe": [
+[
+"\"C'était atroce\" : une vingtaine de blessés lors d'un traditionnel feu du Nouvel An dans l'Oise",
+"Orange Actualités"
+],
+[
+"Dans l’Oise à Montataire, ce que l’on sait de cette violente explosion lors d’un feu de Nouvel An",
+"Le HuffPost"
+],
+[
+"\"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
+"franceinfo"
+],
+[
+"Ce que l’on sait de la terrible déflagration dans l’Oise lors du Nouvel An",
+"20 Minutes"
+]
+]
 },
 {
 "titre": "Bayonne – Toulouse : à quelle heure et sur quelle chaîne suivre le match du Top 14 ?",
@@ -2407,12 +2515,12 @@
 "Sud Ouest"
 ],
 [
-"Pro-israélien, ultra-modéré... Qui est Hakeem Jeffries, le futur président de la Chambre des représentants des États-Unis",
-"L'Humanité"
-],
-[
 "Ces six dossiers que les démocrates vont mettre directement sur la table avec le basculement du Congrès",
 "Le HuffPost"
+],
+[
+"Pro-israélien, ultra-modéré... Qui est Hakeem Jeffries, le futur président de la Chambre des représentants des États-Unis",
+"L'Humanité"
 ]
 ]
 },
@@ -2577,8 +2685,8 @@
 "Selectra"
 ],
 [
-"Stade Brestois - OM. Retour d’Ajorque, prime à la paire Tousart-Lloris… Les compositions probables de ce match de gala",
-"Ouest-France"
+"OM : Grégory Lorenzi, le directeur sportif marseillais avance à pas de velours",
+"La Provence"
 ]
 ]
 },
@@ -3161,16 +3269,16 @@
 "Le Monde.fr"
 ],
 [
-"VIDÉO. Tempête Éric en Gironde : inquiétude sur les petits cours d’eau, un blessé grave, 6 500 foyers sans électricité… Le point ce vendredi soir à la préfecture",
-"Sud Ouest"
-],
-[
-"Tempête Eric : plus de 500 arbres tombés sur les rails, les trains encore perturbés samedi",
-"Le Figaro"
+"Rafales à 177km/h au Markstein chutes d'arbres et coupures d'électricité... la tempête Éric a soufflé sur la région",
+"L'Alsace"
 ],
 [
 "Gironde : une personne âgée retrouvée morte chez elle, après une nuit d’inondations",
 "Le Parisien"
+],
+[
+"Tempête Éric : « L’eau monte très vite », des personnes secourues dans la nuit, des routes coupées… Le point ce samedi en Dordogne",
+"Sud Ouest"
 ]
 ]
 },
@@ -3249,20 +3357,20 @@
 "google": true,
 "groupe": [
 [
-"Vigilance rouge pluie-inondation : la Ville de Bordeaux active le Plan Communal de Sauvegarde",
-"Site officiel de la ville de Bordeaux"
+"Tempête Éric en Gironde : 58 routes restent fermées, 84 sont inondées",
+"Sud Ouest"
 ],
 [
 "Tempête Éric : une personne âgée décède chez elle dans une commune inondée, 13 départements toujours en orange",
 "Orange Actualités"
 ],
 [
-"Tempête Éric en Gironde : 58 routes restent fermées, 84 sont inondées",
-"Sud Ouest"
-],
-[
 "Une personne âgée retrouvée morte chez elle en Gironde après le passage de la tempête Éric, le lien avec les intempéries pas établi à ce stade",
 "BFM"
+],
+[
+"Tempête Éric : une personne retrouvée morte chez elle dans un village frappé de plein fouet par les inondations",
+"L’Écho Républicain"
 ]
 ]
 },
@@ -3301,6 +3409,14 @@
 "zone": "T",
 "date": 1798870262,
 "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSG11Nm1zQ2FPWGVwblNycVlWeHpSY1R0OEV0RmZLTnI0NFZGSy1ZY0Q1RDE3NDFGWjNMb1l1TEpIbmpVYUNoYWtqbGpJQlpRM0hCcXRsb0tNVGZfZUlrQ0U4ajA2UERCTDdDQnFnVHRKdHdlc1I1RlFXekJGLXluekVtNXJPQTJlaGt0YVVab0FKTGhqM1pldFFB?oc=5",
+"google": true
+},
+{
+"titre": "En juin, quatre étudiants suisses posent 200 m² de laine de mouton sur un glacier : trois mois plus tard, elle a protégé la glace aussi bien qu’une bâche synthétique",
+"media": "Futura, le média qui explore le monde",
+"zone": "I",
+"date": 1798869960,
+"lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPelVSOUplZzlDemZ0V3BLc0k2ekVpN211UUtyZndoZFB0Y3Y0SmgyeG9yTXlnclVBS1ZCNWg1bVZIY0Q3cXhsVjkzdV9SR3ozVkZfUWxpRGZuTTZ3SjNzOVZ2X1g5VHpYUTUwSEFUa1FqV3Q1aVZJbll6MGhFdC1wM1lnSFdUR1F2dlJOclBjZVZxNGpNd1QyT3dVc1RmMENxc3JhUzc1Z2hwa3MtQlQzS3lxSzg0RnAwWGNjUTV2UDh0NnVlUHBOdXhJQXJ0NjhvZEZtQ1huOGY5anpLQkVrdXhPM1RWd3NtSnZkNDFKZnRzUFJyWkFxRjFYRmJ0Q296alBhTEdlSFFRM0o1S2YweVgwbC1mdWVGVTNpXzZB?oc=5",
 "google": true
 },
 {
@@ -3518,8 +3634,8 @@
 "Le HuffPost"
 ],
 [
-"« Il déteste être l’antihéros »… Que va faire Trump face aux démocrates ?",
-"20 Minutes"
+"Cuba, Iran… Le nouveau Congrès démocrate pourra-t-il empêcher Donald Trump de bombarder à sa guise",
+"Le Parisien"
 ]
 ]
 },
@@ -3570,8 +3686,8 @@
 "Le Figaro"
 ],
 [
-"Ukraine : 16 civils tués malgré le cessez-le-feu du Nouvel An",
-"Euronews.com"
+"En Ukraine, la fragile trêve du Nouvel An a pris fin",
+"Yahoo Actualités"
 ]
 ]
 },
@@ -3712,7 +3828,7 @@
 "Sports.fr"
 ],
 [
-"Biathlon. À quelle heure et sur quelle chaîne suivre le relais féminin de la Coupe du monde à Pokljuka ?",
+"DIRECT. Biathlon : le relais hommes lance la manche de Coupe du monde en Slovénie à Pokljuka, suivez le live",
 "Ouest-France"
 ]
 ]
@@ -4007,8 +4123,8 @@
 "Télé-Loisirs"
 ],
 [
-"Muriel Robin, 71 ans : \"Je me couche tôt, je me lève tôt, je mange et je bois très sainement. Je lis, je fais du sport, je cuisine\"",
-"Grazia"
+"LOL, qui rit sort : Muriel Robin \"bousillée\" et au sol, a été sauvée par une magnétiseuse",
+"Yahoo Actualités"
 ]
 ]
 },
@@ -5708,6 +5824,16 @@
 "img": "https://s.france24.com/media/display/aa12add4-065d-11f2-9c03-dda51d11c6f2/w:1024/p:16x9/a374971bdcc44edcf992ae0544764751107e0bfa.jpg"
 },
 {
+"titre": "Les États-Unis et Israël frappent à nouveau l'Iran, Téhéran riposte",
+"media": "France 24",
+"zone": "I",
+"date": 1798849216,
+"lien": "https://www.france24.com/fr/moyen-orient/20270102-les-%C3%A9tats-unis-et-isra%C3%ABl-frappent-%C3%A0-nouveau-l-iran-t%C3%A9h%C3%A9ran-riposte",
+"google": false,
+"desc": "La guerre au Moyen-Orient, qui connaissait une accalmie ces derniers mois, a été relancée samedi avec des frappes israélo-américaines massives contre l'Iran, qui a riposté contre Israël et plusieurs pays du Golfe.",
+"img": "https://s.france24.com/media/display/aa12add4-065d-11f2-9c03-dda51d11c6f2/w:1024/p:16x9/a374971bdcc44edcf992ae0544764751107e0bfa.jpg"
+},
+{
 "titre": "Traversée, un spectacle en famille au Théâtre de la Cité à Toulouse",
 "media": "jds.fr",
 "zone": "T",
@@ -6324,8 +6450,8 @@
 "Le Figaro"
 ],
 [
-"Ukraine : 16 civils tués malgré le cessez-le-feu du Nouvel An",
-"Euronews.com"
+"En Ukraine, la fragile trêve du Nouvel An a pris fin",
+"Yahoo Actualités"
 ]
 ]
 },
@@ -7642,20 +7768,20 @@
 "google": true,
 "groupe": [
 [
-"Les systèmes informatiques de Michelin touchés par une cyberattaque",
-"Orange Actualités"
+"Le groupe promet de tout \"mettre en oeuvre pour limiter les conséquences\": Michelin fait face à un \"incident de cybersécurité\" depuis le début de semaine",
+"BFM"
 ],
 [
 "Michelin victime d'un incident de cybersécurité...",
 "Fortuneo"
 ],
 [
-"Les systèmes informatiques de Michelin victimes d’une cyberattaque",
-"maville.com"
-],
-[
 "Michelin connaît à son tour une cyberattaque",
 "Les Echos"
+],
+[
+"Encooore un ! Les systèmes informatiques de Michelin touchés par une cyberattaque",
+"20 Minutes"
 ]
 ]
 },
@@ -8526,16 +8652,16 @@
 "Europe 1"
 ],
 [
-"«Vous avez droit à la vérité, vous avez droit à la justice», assure le président suisse aux proches des victimes de Crans-Montana",
-"Le Figaro"
+"\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
+"franceinfo"
 ],
 [
 "« On ne le voit plus » : à Crans-Montana, l’insaisissable Monsieur Féraud, à la fois maire de la ville et prévenu",
 "Le Parisien"
 ],
 [
-"\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
-"franceinfo"
+"Incendie meurtrier de Crans-Montana : un an après, où en est l’enquête ?",
+"Le Point"
 ]
 ]
 },
@@ -9454,16 +9580,16 @@
 "Le Monde.fr"
 ],
 [
+"Cuba: après la frappe américaine, les opposants craignent un durcissement de la répression",
+"RFI"
+],
+[
 "Privatisations massives, mines... USA Today révèle une partie des vraies raisons de l'attaque contre Cuba",
 "L'Humanité"
 ],
 [
 "Les agences de renseignement américaines ont informé le Congrès du danger des drones cubains, sans pouvoir évaluer l'imminence d'une menace",
 "BFM"
-],
-[
-"Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
-"Le Figaro"
 ]
 ]
 },
@@ -10389,7 +10515,7 @@
 "groupe": [
 [
 "Retour du chômage, boom des agents IA, assurances plus chères : ce que nous réserve l'économie en 2027",
-"L'Express"
+"Orange Actualités"
 ],
 [
 "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
@@ -10400,8 +10526,8 @@
 "Le Point"
 ],
 [
-"Présidentielle 2027 : les candidats présentent leurs voeux pour la nouvelle année",
-"Orange Actualités"
+"En 2027, et si on croyait en nous ?",
+"L'Usine Nouvelle"
 ]
 ]
 },
@@ -11339,20 +11465,20 @@
 "google": true,
 "groupe": [
 [
+"Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+"Le Monde.fr"
+],
+[
+"Cuba: après la frappe américaine, les opposants craignent un durcissement de la répression",
+"RFI"
+],
+[
 "Privatisations massives, mines... USA Today révèle une partie des vraies raisons de l'attaque contre Cuba",
 "L'Humanité"
 ],
 [
 "Les agences de renseignement américaines ont informé le Congrès du danger des drones cubains, sans pouvoir évaluer l'imminence d'une menace",
 "BFM"
-],
-[
-"Ce que la CIA savait sur les drones cubains avant que Donald Trump n’ordonne les frappes",
-"Le HuffPost"
-],
-[
-"« Il n’y a plus rien à Cuba » : le pays du bio fragilisé par l’offensive de Trump",
-"Reporterre, le média de l'écologie"
 ]
 ]
 },
@@ -12875,6 +13001,32 @@
 "google": true
 },
 {
+"titre": "La France à l'heure du déclassement : le procès en impuissance de l'Etat, un « Gulliver enchaîné » sommé d'agir toujours plus",
+"media": "Le Monde.fr",
+"zone": "F",
+"date": 1798815607,
+"lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPaGFXSGMwMTBPaUJSbG9zTURMTWptOGJvLVJVMl9MVHV1VTlMV2JxS0NSckhYd1ViamxIY1BpMTJXdUZuS3M3YzUxaVlYandiYkRBMWpOMDFBMVFtUlE4SXVTUUdLWlVzbHE3c3BYeTdWY0dSN0hEdGxOYnEzbXdmSVVtRlRUaXQ2YmhkSXhacVoxSlNTOGp1UXo5LXdCVDZwcnIwN1dRUHplcmtDTHpkOGRJczlrTFhfTlZFaklGRWFLSEhJdUJXQThKb19nMGQ2eFVjRHE4Q0YtZ3RxU0N0Tzh0UDFxblR3bUVHbjJnaXloeUg1UUNVM0hYY2czNFB6VGtqOUN0Vk1vMm5NOFdnaFNqd2pIbWVYb1E?oc=5",
+"google": true,
+"groupe": [
+[
+"La France à l’heure du déclassement : le logement, pierre angulaire du sentiment de relégation",
+"Le Monde.fr"
+],
+[
+"L'amélioration de la compétitivité de la recherche française passera par sa réorganisation",
+"Hospimedia"
+],
+[
+"Présidentielle 2027 : la peur du déclassement pèse sur le débat",
+"Dosya Haber"
+],
+[
+"Recherche en France : le recul des publications ravive le débat sur les budgets",
+"Traders Union"
+]
+]
+},
+{
 "titre": "Des cassenoix venus de Sibérie envahissent les forêts et les villes de Pologne",
 "media": "Euronews",
 "zone": "I",
@@ -13585,16 +13737,16 @@
 "franceinfo"
 ],
 [
-"\"Ils ont fait la fête et tout saccagé\" : trou au plafond, canapé détruit... Un logement loué pour le Nouvel An saccagé par une centaine de jeunes dans les Yvelines",
-"RTL"
-],
-[
-"\"Ils ont arraché les portes, les radiateurs\" : une maison dans les Yvelines saccagée par 150 fêtards lors du Nouvel An",
-"TF1 Info"
+"Nouvel An : une maison en location de courte durée saccagée par une centaine de personnes dans les Yvelines",
+"Orange Actualités"
 ],
 [
 "«Trous dans les murs», invités volés, «porte arrachée»… Dans les Yvelines, une maison louée pour le réveillon est retrouvée saccagée",
 "Le Figaro"
+],
+[
+"\"Ils ont fait la fête et tout saccagé\" : trou au plafond, canapé détruit... Un logement loué pour le Nouvel An saccagé par une centaine de jeunes dans les Yvelines",
+"RTL"
 ]
 ]
 },
@@ -18739,12 +18891,12 @@
 "Midi Libre"
 ],
 [
-"« On ne peut pas imaginer la douleur de ses parents » : le pilote Sébastien Loeb appelle à se mobiliser pour retrouver le jeune Luka Gaugein",
-"Le Parisien"
-],
-[
 "\"S'il nous voit, qu'il nous appelle\": le message du père de Luka à son fils disparu depuis le 12 décembre",
 "BFM"
+],
+[
+"« On ne peut pas imaginer la douleur de ses parents » : le pilote Sébastien Loeb appelle à se mobiliser pour retrouver le jeune Luka Gaugein",
+"Le Parisien"
 ],
 [
 "«Mon fils n’est pas mort, je le sens au fond de mes tripes» : trois semaines après la mystérieuse disparition de Luka Gaugein, son père garde espoir",
@@ -18887,12 +19039,12 @@
 "20 Minutes"
 ],
 [
-"2027, une année riche en anniversaires pour le jeu vidéo : Final Fantasy, Zelda, Mario et bien d'autres à l'honneur",
-"Nintendo-Town"
-],
-[
 "Les sorties jeux vidéo qui vont rythmer janvier 2027",
 "IGN France"
+],
+[
+"Les jeux vidéo les plus attendus de 2027 : PC, PS5, Switch 2, Xbox, une année exceptionnelle",
+"JeuxVideo.com"
 ]
 ]
 },
@@ -19577,8 +19729,8 @@
 "재경일보"
 ],
 [
-"Elon Musk à la fête du Nouvel An à Mar-a-Lago avec son fils X et Shivon Zilis",
-"Periskopi"
+"Trump et Elon Musk réunis au réveillon de Mar-a-Lago",
+"KarloBag.eu"
 ]
 ]
 },
@@ -23485,16 +23637,16 @@
 "franceinfo"
 ],
 [
+"Ni doré ni argenté : en Italie, cette couleur s'invite sur les tables du 31 décembre pour placer la nouvelle année sous le signe de la chance",
+"Le Journal de la Maison"
+],
+[
 "Réveillon du Nouvel An : Traditions italiennes que nous avons fait découvrir au monde entier",
 "italiani.it"
 ],
 [
 "Ni champagne ni raisins : en Italie, un simple plat de lentilles est censé porter bonheur pour les douze mois à venir",
 "Mon Jardin ma maison"
-],
-[
-"Pourquoi les Français sont invités à manger des lentilles le 1er jour de janvier ?",
-"Marmiton"
 ]
 ]
 },
@@ -27363,20 +27515,20 @@
 "google": true,
 "groupe": [
 [
-"Isère. Tempête Eric : circulation dense en Oisans, un domaine skiable fermé",
+"Tempête Eric : \"On ne peut pas accepter que des véhicules soient en travers sur nos routes\"...Le président de la région Rhône Alpes citrique le \"manque d'anticipation\" des automobilistes",
+"France 3 Régions"
+],
+[
+"En direct Météo. Tempête Éric dans les Alpes du Sud : la descente des stations s'annonce chaotique en raison d'un cumul de neige important, le risque avalanche est élevé",
 "Le Dauphiné Libéré"
-],
-[
-"Tempête Eric : de fortes chutes de neige ont recouvert Valberg, des voyageurs bloqués près d’Entraunes, la route est fermée",
-"Nice-Matin"
-],
-[
-"Jusqu’à 10 cm de neige et trois cols fermés : la circulation se complique sur les hauteurs du Puy-de-Dôme ce samedi",
-"La Montagne"
 ],
 [
 "Météo. Des chutes de neige attendues dans le Rhône cette nuit, le département placé en vigilance jaune",
 "Le Progrès"
+],
+[
+"Jusqu’à 10 cm de neige et trois cols fermés : la circulation se complique sur les hauteurs du Puy-de-Dôme ce samedi",
+"La Montagne"
 ]
 ]
 },
@@ -42426,25 +42578,7 @@
 "zone": "I",
 "date": 1798706961,
 "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSXUtSC03Y0RWMEszNm5UQTlINXRtak1JUFI2RnZ0eVJtZzFsaFZDbmZlSUFNNmtCVjNFNWdVc0xyUWUyUTJIQng5LVdMSnNVM2NmTXJkRExqSkdvdDNNS0tacFBrbjdJMlJldGlieFJUOHBvVzQ5U2Q3Rlg5UFdrNGkxMGRZOTNNUUE0NlgwU0ZCdl9KRFlGdE1UXzFQWGhkU3FMbEw2THJ1UWFaVG1kaldDTWZyNXZ2dU5Icjl5bXNtZF9xSUI2cnBwaV9yb0lnT0pBN1RjNkR4ZkEzYm8xblYtQk01NEVhUklzY3N4U1h2VS1QMEhSWA?oc=5",
-"google": true,
-"groupe": [
-[
-"Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
-"franceinfo"
-],
-[
-"Donald Trump oppose son véto à la protection des sites amérindiens",
-"L'Humanité"
-],
-[
-"Le Parlement le plus puissant au monde? Les pouvoirs du Congrès américain à l’épreuve de l’ère Trump",
-"RFI"
-],
-[
-"Restreindre l'action militaire à Cuba, affaire Epstein... Le nouveau Congrès à majorité démocrate compte donner du fil à retordre à Donald Trump",
-"Europe 1"
-]
-]
+"google": true
 },
 {
 "titre": "«Au revoir Alexandre!» Alexandre Buccianti, notre correspondant au Caire depuis 41 ans, prend sa retraite",
@@ -62252,210 +62386,6 @@
 "google": false,
 "desc": "Selon un contenu viral, le pays du soleil levant a adopté une série de lois anti-islam. C’est totalement faux",
 "img": "https://img.20mn.fr/K18fRG8ET32WHQqGHDj3TSk/1200x768_hyogo-japon"
-},
-{
-"titre": "Cinéma : avec 189,8 millions d’entrées en France, 2026 établit la meilleure fréquentation en salles depuis le Covid",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798626966,
-"lien": "https://www.lefigaro.fr/cinema/cinema-avec-189-8-millions-d-entrees-en-france-2026-etablit-la-meilleure-frequentation-en-salles-depuis-le-covid-20261230",
-"google": false,
-"desc": "Portées par des blockbusters comme Spider-Man et L’Odyssée cet été, ainsi que par les productions françaises, les salles de cinéma voient leur fréquentation progresser de 18,5 % par rapport à 2025.",
-"img": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/1287d2a6a3de009906c7d5dfef0e7fa402d8af961e62db303ed441e5081c79b2.jpg"
-},
-{
-"titre": "\"Il faut réfléchir\": la France n'exclut pas l’interception de missiles russes dans le ciel ukrainien, la Russie évoque une \"démarche hautement conflictuelle\"",
-"media": "BFM",
-"zone": "",
-"date": 1798626954,
-"lien": "https://www.bfmtv.com/economie/entreprises/defense/il-faut-reflechir-la-france-n-exclut-pas-l-interception-de-missiles-russes-dans-le-ciel-ukrainien-la-russie-evoque-une-demarche-hautement-conflictuelle_AV-202612300264.html",
-"google": false,
-"desc": "Dans un entretien au Figaro ce mardi, le général Jérôme Bellanger, chef d’état-major de l’armée de l’air et de l’espace, a évoqué la possibilité pour la France d'intercepter des missiles russes dans le ciel ukrainien.",
-"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SjnPjjsmWD4TawhzLaWZ2ElSkU8=/0x106:2048x1258/800x0/images/Le-chef-d-etat-major-de-l-armee-de-l-air-et-de-l-espace-general-Jerome-Bellanger-le-12-janvier-2026-2408669.jpg"
-},
-{
-"titre": "\"Il faut réfléchir\": la France n'exclut pas l’interception de missiles russes dans le ciel ukrainien, la Russie évoque une \"démarche hautement conflictuelle\"",
-"media": "BFM",
-"zone": "F",
-"date": 1798626954,
-"lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQX1A0d3pqZEl5WTlNTUhscHllY053UG8zdE9xdnNnaERabkdDUlR5U1dMa05RZkViSWF3VGlOcjZGNVRNcTJUV2szZEpBcVl6ZUVrSmRpWEptbHZ3S1oweTFBYWZBMjM3b21aZVNRZXZUemZ2eGpjNE4tc1NBa2hrb0tVODNkYkMxZlVYUmNUMEt2VXlKa0NlSlZpSGJvS1V0VFJ3R21kX3UxZkw3Zm9OUHp4Xy1pS3RPMXlLNU55TWVuc1FVdEMtc1YwOVFNbDJYQy1kQ3lqMk81Q2d5U2lSSzl4SkM4SEgzc2FOa1k0ZC15VGdPZ1JJQkFVX3ZpTlFWLUVROFg4MzloYTJXaVFIMTRJUFdCY1VSWXZqTy01amhaSFREa3lnYThaU3lMWUh3TnpEbHdDN0JlX3ZERV9xcE5HYTZhUQ?oc=5",
-"google": true,
-"groupe": [
-[
-"La France prête à réfléchir à l’interception de missiles russes dans le ciel ukrainien",
-"Le Figaro"
-],
-[
-"La France pourrait intercepter des missiles russes dans le ciel ukrainien",
-"20 Minutes"
-],
-[
-"Pour protéger l’Otan, le général Bellanger plaide pour l’interception des missiles russes au-dessus de l’Ukraine",
-"Zone Militaire"
-],
-[
-"Guerre en Ukraine : « Il faut réfléchir », la France n’exclut pas d’intercepter dans le ciel ukrainien des missiles russes qui menaceraient l’Otan",
-"Le Parisien"
-]
-]
-},
-{
-"titre": "Incendie de Crans-Montana : ce que le drame a changé en France pour les établissements de nuit",
-"media": "La Croix",
-"zone": "",
-"date": 1798626947,
-"lien": "https://www.la-croix.com/societe/incendie-de-crans-montana-ce-que-le-drame-a-change-en-france-pour-les-etablissements-de-nuit-20261230",
-"google": false,
-"desc": "L’incendie du bar Le Constellation à Crans-Montana, en Suisse, avait fait 41 morts dans la nuit du Nouvel An 2026. Un drame qui a conduit à renforcer le contrôle des normes de sécurité imposées aux établissements festifs en France.",
-"img": "https://i.la-croix.com/x/2026/12/30/2621232-des-portraits-de-victimes-accroches-sur-la-devantu.jpg"
-},
-{
-"titre": "Formé au Bayern, première grosse blessure, fan de Del Piero… 5 choses à savoir sur Kenan Yildiz, l’ailier de la Juventus dans le viseur du PSG",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798626911,
-"lien": "https://www.lefigaro.fr/sports/football/forme-au-bayern-premiere-grosse-blessure-fan-de-del-piero-5-choses-a-savoir-sur-kenan-yildiz-l-ailier-de-la-juventus-dans-le-viseur-du-psg-20261230",
-"google": false,
-"desc": "PORTRAIT - Courtisé par le Paris Saint-Germain à l’approche du mercato hivernal, Kenan Yildiz, 21 ans, est l’un de ces jeunes talents qui font parler d’eux en Europe.",
-"img": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/30/228faaab87e97df9b3d0cff727feaaf6e4aeec7f9fb93759956821572ab419bd.jpg"
-},
-{
-"titre": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
-"media": "France 24",
-"zone": "I",
-"date": 1798626784,
-"lien": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
-"google": false,
-"desc": "La Turquie a confirmé, mercredi, avoir renoncé à son système de défense antimissile russe S-400, dont l'achat en 2017 avait provoqué la colère de Washington. En représailles, les États-Unis avaient exclu Ankara du programme d'avions de combat F-35 et lui avaient imposé des sanctions.",
-"img": "https://s.france24.com/media/display/c32c6906-043a-11f2-b396-59ec80bf33d0/w:1024/p:16x9/AP26364303778597.jpg"
-},
-{
-"titre": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
-"media": "France 24",
-"zone": "I",
-"date": 1798626784,
-"lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMmNJS2otbUhmZ0RfS1dwcXhQTTR4RFJSalZmYk1QRkxCT0FaYUlsSENDb096MFVGNzVCSldLOHR5cFZnMnRZVGVkX3ZTemEwSjV3Rl8wYTd5dk5WSGZMSHplU3o4Q0pLd1dKa2pLTHlDQjhHQkVkVlVMbTBLUTFFd0xGTmwyejVvdE1UTi16RVNqXzZ6RklyMnlnNHUtbkdJS1g1cmtQd09xWTk4Y1duNVp4R0xaQkFZcEZqUmVFRE5zb3R3NUhLYURWMl81ZXc5WHN5di1DOA?oc=5",
-"google": true,
-"groupe": [
-[
-"Turquie : les systèmes russes de défense aérienne S-400 ont quitté le pays",
-"Le Figaro"
-],
-[
-"Pourquoi l'abandon des systèmes antimissiles russes par la Turquie ouvre la voie aux F-35 américains",
-"Les Echos"
-],
-[
-"Comment la cession par la Turquie de ses systèmes de défense russes S-400 pourrait redéfinir ses relations ave",
-"Boursorama"
-],
-[
-"La Turquie enlève ses systèmes russes de défense pour plaire à Washington",
-"20 Minutes"
-]
-]
-},
-{
-"titre": "Assurance : une nouvelle garantie contre les émeutes entre en vigueur au 1er janvier, certaines compagnies comme la Macif envisagent d'augmenter les cotisations",
-"media": "La Dépêche",
-"zone": "",
-"date": 1798626743,
-"lien": "https://www.ladepeche.fr/2026/12/30/assurance-une-nouvelle-garantie-contre-les-emeutes-entre-en-vigueur-au-1er-janvier-certains-assureurs-comme-la-macif-envisagent-daugmenter-les-13724995.php",
-"google": false,
-"desc": "À partir du 1er janvier 2027, les assurances devront couvrir les dégâts provoqués par les émeutes, qu'il s'agisse de voitures, de logements ou de commerces. Une nouvelle garantie accompagnée d'un fonds public, financé...",
-"img": "https://images.ladepeche.fr/api/v1/images/view/6b34d54b806ed161fd02063c/standard/image.jpg?v=9"
-},
-{
-"titre": "Grâce notamment à « De Gaulle » et au « Marsupilami », le cinéma a retrouvé ses couleurs d’avant Covid",
-"media": "Le HuffPost",
-"zone": "",
-"date": 1798626732,
-"lien": "https://www.huffingtonpost.fr/culture/article/grace-notamment-a-de-gaulle-et-au-marsupilami-le-cinema-a-retrouve-ses-couleurs-d-avant-covid_380492.html",
-"google": false,
-"desc": "La fréquentation des salles de cinéma a explosé cette année. Et il n’y a pas qu’aux blockbusters qu’elle le doit.",
-"img": "https://focus.huffingtonpost.fr/2026/02/05/0/154/1372/772/0/0/60/0/4e131fd_upload-1-axluriqbcqdk-marsu.png"
-},
-{
-"titre": "Prostitution de mineures : un proxénète présumé de 61 ans et son ex-compagne, agente de l'ASE, jugés en 2027 à Montauban",
-"media": "L'Opinion Indépendante",
-"zone": "T",
-"date": 1798626720,
-"lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSnkwV1ZyejVKcXNzdk5HQjdqWWhUbEo2YTdhY2RLOEtsN3RXdVJneVBnNHFOZnBVLU1FaXUtVHYwc3hkWGFkV3g3YllXdEFzSU9kc0hhenlObUZfRC1sdVczUWxrVVdVQWYtX0I1bnlteXhVckhGQ25SWHdfSGV6N09MUS14SGZIZ0d2T1l4YkFJODNaSUotazZOVlhDaUQ1QzhtTEZRWGoyaVJiSldPWThBTjl2MjkzSmNJbHozWnRDamotRERRUjhNbWdITl8wUWFSbEh6VG14VUhSOUZpREo2U2l0ZGk3VmRzZF9qcGV3U0HSAfgBQVVfeXFMTTVVdUZlZ05uVGVFUEZLdEdyWklZZF84R2pUMGRoODdPQ0FEaFFTU1dnb1ZzcVFwR1dVY1dtSUtIakg2QXRrWmRxUDg3Zk5EUVVIRVNjRzJNWGs4Z1Ixa2trR2RydFgxSE43OWJhZTVvOThVeU9YSFF5SHFpdUZzcy02cHNDTy1ONWJTN0JNcUZsYWhpbkFNSXVVQXZQUmpZMmJPYjF4LXFIU2tNWXBTa1pnd2FjUmVWUnJuYnd0TWlrT182SGxGV3V3bEd3SzZqdG05ZmZRNE5tVjdFU00xZWpVT1Y0UHZrS3Q4R3VzRnpBdTkzTzJYNkI?oc=5",
-"google": true
-},
-{
-"titre": "États-Unis : des pluies torrentielles inondent les routes et l’aéroport de San Francisco",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798626677,
-"lien": "https://www.lefigaro.fr/international/etats-unis-des-pluies-torrentielles-inondent-les-routes-et-l-aeroport-de-san-francisco-20261230",
-"google": false,
-"desc": "VIDÉO - La Californie fait face à de violentes tempêtes, notamment dans la baie de San Francisco qui connaît d’importantes inondations. L’État le plus peuplé des États-Unis connaît un hiver difficile sur le plan météorologique accentué par les conditions d’El Niño.",
-"img": "https://i.f1g.fr/media/cms/617x343_crop/2026/12/30/3b444e625edee402b67e37f979920eb325d7af1ba7266cb8418276ea31f452e8.png"
-},
-{
-"titre": "États-Unis : des pluies torrentielles inondent les routes et l’aéroport de San Francisco",
-"media": "Le Figaro",
-"zone": "I",
-"date": 1798626676,
-"lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUpVdjZTOF85Z05XNEMtVFhWbXhIX3VKWEg4R05hTkJmd3ZhR0J0dlB5TERvYzZrZHozUFVwZFFNZXIxektCRXJZZHU5Nlh2UWh1RFIySFRFa3RJcEtrTFQ2czA4d3NTeW0zUi1mZlJGSnVxNUo4aHV4ckR2VlZBeHFlbEItWHU4NWVNYWtKRktITkY3ZHB3Sm9NaDduNVR1MGYzZ2hIc0ZxQW0zOEdFX2RwTklCVWRISTlRVFNHNWlwekhFWUdLNDd6Q0Iwdw?oc=5",
-"google": true,
-"groupe": [
-[
-"La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An",
-"Le Monde.fr"
-],
-[
-"Inondations, chutes de neige, vent... De violentes tempêtes touchent la Californie",
-"BFM"
-],
-[
-"Une violente tempête menace 60 millions d’Américains sur la côte Est",
-"20 Minutes"
-],
-[
-"PG&E se prépare à la tempête hivernale en Californie avec le déploiement de 4 000 employés",
-"Zonebourse Suisse"
-]
-]
-},
-{
-"titre": "Les 17 nouveaux hôtels et hébergements les plus excitants dans le monde en 2027",
-"media": "Euronews",
-"zone": "I",
-"date": 1798626650,
-"lien": "https://fr.euronews.com/2026/12/30/les-17-nouveaux-hotels-et-hebergements-les-plus-excitants-dans-le-monde-en-2027",
-"google": false,
-"desc": "Un complexe hôtelier inspiré des dinosaures, une île brésilienne exclusive et un camp de luxe sur les salines de Bolivie figurent parmi les ouvertures d'hôtels et d'hébergements les plus attendues au monde en 2027."
-},
-{
-"titre": "Guillaume Allègre, économiste : « La social-démocratie est moins un compromis qu’une double exigence »",
-"media": "Le Monde",
-"zone": "F",
-"date": 1798626611,
-"lien": "https://www.lemonde.fr/idees/article/2026/12/30/guillaume-allegre-economiste-la-social-democratie-est-moins-un-compromis-qu-une-double-exigence_6826575_3232.html",
-"google": false,
-"desc": "La contrepartie la plus juste à l’acceptation de l’économie de marché passe par un partage des ressources et des richesses qui donne également leur chance aux moins nantis, rappelle le spécialiste de protection sociale et de fiscalité, dans une tribune au « Monde ».",
-"img": "https://img.lemde.fr/2026/02/25/124/0/1500/750/644/322/60/0/7777502_upload-1-gfclbpystwg6-frame-829.jpg"
-},
-{
-"titre": "Victor Wembanyama haut en couture : le basketteur cité parmi les célébrités les mieux habillées du monde",
-"media": "Libération",
-"zone": "",
-"date": 1798626600,
-"lien": "https://www.liberation.fr/lifestyle/mode/victor-wembanyama-haut-en-couture-le-basketteur-cite-parmi-les-celebrites-les-mieux-habillees-du-monde-20261230_ZTMKSYC7QNE33PRZKSG5ZUSB5A/",
-"google": false,
-"desc": "Consacré par la presse américaine, le joueur français des San Antonio Spurs impose sa dégaine singulière et s’affirme comme l’un des nouveaux visages de la mode masculine."
-},
-{
-"titre": "Cryptomonnaies : 7 milliards de dollars volés en 2026 par des pirates nord-coréens",
-"media": "L'Humanité",
-"zone": "",
-"date": 1798626600,
-"lien": "https://www.humanite.fr/monde/coree-du-nord/cryptomonnaies-7-milliards-de-dollars-voles-en-2026-par-des-pirates-nord-coreens",
-"google": false,
-"desc": "D'après le renseignement sud-coréen, la Corée du Nord a dérobé un montant record en 2026, essentiellement lors du piratage de Binance en octobre.",
-"img": "https://www.humanite.fr/wp-content/uploads/2026/12/binance.jpg?w=1200"
 }
 ]
 }

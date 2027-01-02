@@ -88,5 +88,11 @@
   "lien": "https://commons.wikimedia.org/wiki/File:Place_de_Verdun,_Tarbes,_Hautes-Pyr%C3%A9n%C3%A9es,_France.jpg",
   "illus": 1
  },
- "Comminges": null
+ "Comminges": null,
+ "Saint-Béat": {
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Saint-B%C3%A9at_village_%281%29.JPG/960px-Saint-B%C3%A9at_village_%281%29.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Père Igor, CC BY-SA 3.0, Wikimedia Commons",
+  "lien": "https://commons.wikimedia.org/wiki/File:Saint-B%C3%A9at_village_(1).JPG",
+  "illus": 1
+ }
 }

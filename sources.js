@@ -28,6 +28,10 @@ const SOURCES=[
 "actu17.fr"
 ],
 [
+"Actualite.cd",
+"actualite.cd"
+],
+[
 "Actualités Tunisie Focus",
 "tunisiefocus.com"
 ],
@@ -66,10 +70,6 @@ const SOURCES=[
 [
 "L'Automobile Magazine",
 "automobile-magazine.fr"
-],
-[
-"Autonews",
-"autonews.fr"
 ],
 [
 "BFM",
@@ -168,6 +168,10 @@ const SOURCES=[
 "dhnet.be"
 ],
 [
+"DNE Africa",
+"africa.dailynewsegypt.com"
+],
+[
 "La Dépêche",
 "ladepeche.fr"
 ],
@@ -234,6 +238,10 @@ const SOURCES=[
 [
 "franceinfo",
 "franceinfo.fr"
+],
+[
+"Le français facile avec RFI",
+"francaisfacile.rfi.fr"
 ],
 [
 "French Breaches",
@@ -632,6 +640,14 @@ const SOURCES=[
 "fr.tradingview.com"
 ],
 [
+"Le Tribunal du Net",
+"letribunaldunet.fr"
+],
+[
+"La Tribune",
+"latribune.fr"
+],
+[
 "TRT Français",
 "trtfrancais.com"
 ],
@@ -644,6 +660,10 @@ const SOURCES=[
 "information.tv5monde.com"
 ],
 [
+"La Télé",
+"latele.ch"
+],
+[
 "Univers-Simu.com",
 "univers-simu.com"
 ],
@@ -654,6 +674,10 @@ const SOURCES=[
 [
 "Le Vif",
 "levif.be"
+],
+[
+"www.autonews.fr",
+"autonews.fr"
 ],
 [
 "Xinhua - french",
