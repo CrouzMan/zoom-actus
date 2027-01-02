@@ -1,5 +1,5 @@
 {
- "date": 1798886326,
+ "date": 1798886844,
  "flux": [
   {
    "media": "franceinfo",
@@ -61,8 +61,8 @@
    "media": "Le Figaro",
    "flux": "https://www.lefigaro.fr/rss/figaro_international.xml",
    "resultat": "ok",
-   "articles": 18,
-   "photos": 18
+   "articles": 19,
+   "photos": 19
   },
   {
    "media": "Libération",
@@ -159,7 +159,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alepoint.fr%20when%3A1d",
    "resultat": "ok",
-   "articles": 38,
+   "articles": 39,
    "photos": 0
   },
   {
@@ -180,7 +180,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
-   "articles": 70,
+   "articles": 68,
    "photos": 0
   },
   {
@@ -195,7 +195,7 @@
    "flux": "https://www.ladepeche.fr/rss.xml",
    "resultat": "ok",
    "articles": 100,
-   "photos": 99
+   "photos": 100
   },
   {
    "media": "Google Actualités",
@@ -206,23 +206,23 @@
   },
   {
    "media": "Google Actualités",
-   "flux": "https://news.google.com/rss/headlines/section/geo/Toulouse?hl=fr&gl=FR&ceid=FR:fr",
+   "flux": "https://news.google.com/rss/headlines/section/geo/Auzielle?hl=fr&gl=FR&ceid=FR:fr",
    "resultat": "ok",
    "articles": 70,
    "photos": 0
   },
   {
    "media": "Google Actualités",
-   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=intitle%3A%22Toulouse%22%20when%3A2d",
+   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=intitle%3A%22Auzielle%22%20when%3A2d",
    "resultat": "ok",
-   "articles": 100,
+   "articles": 1,
    "photos": 0
   },
   {
    "media": "Google Actualités",
-   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aici.fr%20%22Toulouse%22%20when%3A2d",
+   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aici.fr%20%22Auzielle%22%20when%3A2d",
    "resultat": "ok",
-   "articles": 50,
+   "articles": 0,
    "photos": 0
   },
   {
@@ -234,31 +234,17 @@
   },
   {
    "media": "Actu.fr",
-   "flux": "https://actu.fr/toulouse/rss.xml",
-   "resultat": "ok",
-   "articles": 20,
-   "photos": 20
+   "flux": "https://actu.fr/auzielle/rss.xml",
+   "resultat": "HTTP 404",
+   "articles": 0,
+   "photos": 0
   },
   {
    "media": "France 3 Régions",
-   "flux": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/rss",
-   "resultat": "ok",
-   "articles": 14,
-   "photos": 14
-  },
-  {
-   "media": "Le Journal Toulousain",
-   "flux": "https://www.lejournaltoulousain.fr/feed/",
+   "flux": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/auzielle/rss",
    "resultat": "ok",
    "articles": 10,
-   "photos": 0
-  },
-  {
-   "media": "Google Actualités",
-   "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Alopinion.com%20when%3A3d",
-   "resultat": "ok",
-   "articles": 31,
-   "photos": 0
+   "photos": 10
   }
  ]
 }

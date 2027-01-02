@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798886196,
- "maj": 1798886331,
+ "maj": 1798886847,
  "tabs": [
   {
    "name": "International",
@@ -20,63 +20,63 @@ const EDITION={
      "reach": 63,
      "arts": [
       {
-       "title": "Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
-       "at": 1798886297,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump.",
-       "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG"
-      },
-      {
-       "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798885751,
-       "site": "franceinfo.fr",
+       "title": "Frappes en Iran : qu’est-ce que la GBU-43, cette « mère de toutes les bombes » utilisée par les États-Unis ?",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/video/frappes-en-iran-qu-est-ce-que-la-gbu-43-cette-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis_382143.html",
+       "at": 1798886824,
+       "site": "huffingtonpost.fr",
        "acc": 1,
-       "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
-       "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
+       "desc": "Cette bombe est l’arme non nucléaire la plus puissante de l’arsenal américain. Elle n’avait été utilisée qu’une seule fois jusqu’à présent.",
+       "img": "https://focus.huffingtonpost.fr/2027/01/02/130/0/4600/2587/0/0/60/0/c2e9e3a_upload-1-f1zlbgz8cm9k-afp-20270102-e3tw6wf-v3-highres-topshotusiranisraelwar.jpg"
       },
       {
-       "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
-       "at": 1798885751,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution. L’Iran a riposté contre…"
+       "title": "Nouvelle escalade au Moyen-Orient après les frappes israélo-américaines et la riposte iranienne",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-nouvelle-escalade-au-moyen-orient-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-et-la-riposte-iranienne",
+       "at": 1798886742,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Les États-Unis et Israël ont lancé une nouvelle offensive contre l’Iran, visant notamment le sommet du régime iranien, tandis que Téhéran mène une riposte d’ampleur dans la région. Après la \"guerre des 40 jours\" de février 2026…",
+       "img": "https://s.france24.com/media/display/9fba5e0e-0699-11f2-a9a4-b345180e84f4/w:1024/p:16x9/capture-7648dda0.jpg"
       },
       {
        "title": "DIRECT. Frappes au Moyen-Orient : les États-Unis accusent l’Iran de projets meurtriers, Téhéran dément",
        "media": "La Croix",
        "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
-       "at": 1798885742,
+       "at": 1798886710,
        "site": "la-croix.com",
        "acc": 2,
        "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements contre l’Iran, accusant le pays de préparer des assassinats de responsables américains et des attaques chimiques. Les Gardiens de la révolution ont rejeté ces…",
        "img": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg"
       },
       {
-       "title": "DIRECT. Guerre en Iran : Donald Trump confirme la reprise des frappes, Téhéran riposte et demande une réunion d'urgence de l'ONU",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/02/direct-guerre-en-iran-donald-trump-confirme-la-reprise-des-frappes-teheran-riposte-et-demande-une-reunion-durgence-de-lonu-13728406.php",
-       "at": 1798885354,
-       "site": "ladepeche.fr",
+       "title": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+       "at": 1798886642,
+       "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "Les États-Unis et Israël ont repris leurs frappes contre l'Iran dans la nuit du vendredi 1er au samedi 2 janvier. Téhéran a riposté en visant plusieurs pays du Moyen-Orient. Suivez l'évolution de la situation en direct.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b389519e762d55b03051dd1/standard/image.jpg?v=1"
+       "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
+       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
       },
       {
-       "title": "Les Etats-Unis et Israël frappent à nouveau l’Iran, ce qu’il faut savoir de la reprise de la guerre",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/les-etats-unis-et-israel-frappent-a-nouveau-l-iran-ce-qu-il-faut-savoir-de-la-reprise-de-la-guerre_382208.html",
-       "at": 1798885224,
-       "site": "huffingtonpost.fr",
+       "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
+       "at": 1798886494,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution. L’Iran a riposté contre…"
+      },
+      {
+       "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798885926,
+       "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements d’envergure contre l’Iran, qui a riposté contre plusieurs pays de la région.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/02/343/0/4118/2316/0/0/60/0/bf1d3d9_upload-1-qz2rmk3dtsoq-afp-20270102-aa-02012027-3106736-v1-highres-karbalatargetedasairstrikeshitfourr.jpg"
+       "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
+       "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
       }
      ],
      "carte": {
@@ -142,8 +142,8 @@ const EDITION={
        "L'Iran et les États-Unis démentent toute action militaire après des explosions inexpliquées"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG",
-     "credit": "Le Figaro"
+     "img": "https://focus.huffingtonpost.fr/2027/01/02/130/0/4600/2587/0/0/60/0/c2e9e3a_upload-1-f1zlbgz8cm9k-afp-20270102-e3tw6wf-v3-highres-topshotusiranisraelwar.jpg",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Vols au Moyen-Orient",
@@ -209,12 +209,12 @@ const EDITION={
        "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
       },
       {
-       "title": "DIRECT. Guerre au Moyen-Orient : Israël a visé Mojtaba Khamenei et cherche à savoir s’il est mort, riposte de Téhéran sur ses voisins, nombreux vols suspendus... Le point ce samedi",
-       "media": "Sud Ouest",
-       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOSGlGWUpPWk0xRVNadmVjY2xCbG83T0o3TlBXbFhlRGItTzB5eEloc3lXYWhZR184N1Rsang5Slc1bGk2MHMyUDhtdExLNEM2OWQ1M20tajVfcDFRUUFuOWt1bTZRcmdGZ0NnVmtjSE1HaE5VX252ZFYyUTJTVTdpOElDUFhJTnBZU0ctNFZNVWIxb29hUzJYZE5wOUl5cFlVdm0wM3ViNGplemZkbWZHeG1udm8ya2lmTUVNMFE3OEs4aXlFd1BSWVg3YlhIVDlqR1d6UHd2OUkta1I4dzB1YzRZWUtidDZoZEpCTTY4YzR0VUVkU0Rkam9IQ1RUY3BPOEVYLVJ5Q2hSZW1vSXMtSXZxb1pUUmFJSHRIYlBsT0dMSm5mM3FTektFNjhOZi1UdVVsZWYxQUxuUHVieEVxemRYT3V4VXZCSmZzVVlGTEV6N1J2SWVtcm5TMTVONTViOTkzem1wWkVXSVctZEVneg?oc=5",
-       "at": 1798884800,
-       "site": "sudouest.fr",
-       "acc": 2
+       "title": "EN DIRECT - Guerre au Moyen-Orient : Air France suspend ses vols en partance et à destination de plusieurs pays de la région",
+       "media": "RTL",
+       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVHhJekcxdjBYS1pDNm1aenpFOFdaTkdMYWJ6VFhqaTU4QWZoNzhkdU9xM1U4WlY0QWRQMkZBc1dkcjVSNXBCeFE4c2xzSkZZaDlhaFRLYkxtZVNSNlBoOTNLR0pfS1MwMk5zUEtQNndJUnZzLV85eVdmazg2V3RSNE9HM0RTRnZyRV9yTDhTcTFkQ2ZNVkt0alYzeXJrWmYtTlhxV2J6S2N5MWhTN3hrc2J6QmlvbXQwM0NiUnhqejNCUkxRWGNmRmZLR3g5NFJNRThNNnoyNDg5TW84ZFZwamR3Wng1TzZVRm1aUlUwOGZYMC1lVW16Nm9wMA?oc=5",
+       "at": 1798886404,
+       "site": "rtl.fr",
+       "acc": 1
       }
      ],
      "carte": {
@@ -505,6 +505,35 @@ const EDITION={
      "reach": 30,
      "arts": [
       {
+       "title": "Après Cuba, les États-Unis lancent des frappes d’envergure contre l’Iran avec Israël",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/video/apres-cuba-les-etats-unis-lancent-des-frappes-d-envergure-contre-l-iran-avec-israel_382109.html",
+       "at": 1798886709,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté.",
+       "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg"
+      },
+      {
+       "title": "Cuba affirme que les drones visés par les frappes américaines étaient défensifs",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2027/01/02/cuba-affirme-que-les-drones-vises-par-les-frappes-americaines-etaient-defensifs",
+       "at": 1798886323,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "Trump a averti que les États-Unis \"pourraient aller jusqu'au bout\" à Cuba, suggérant une possible action pour renverser le gouvernement de l'île."
+      },
+      {
+       "title": "Cuba: après la frappe américaine, les opposants craignent un durcissement de la répression",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
+       "at": 1798885596,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Au moins sept opposants ont été arrêtés à Cuba depuis la frappe américaine du 28 décembre, selon des organisations de défense des droits humains. Sous pression de Washington, le pouvoir cubain cherche également à contenir toute…",
+       "img": "https://s.rfi.fr/media/display/bbc0bb46-0696-11f2-b7d4-59ec80bf33d0/w:1024/p:16x9/AP26365699949549.jpg"
+      },
+      {
        "title": "Cuba, fil rouge entre le Vatican et les États-Unis",
        "media": "La Croix",
        "url": "https://www.la-croix.com/religion/cuba-fil-rouge-entre-le-vatican-et-les-etats-unis-20270101",
@@ -513,26 +542,6 @@ const EDITION={
        "acc": 2,
        "desc": "Nicolas Senèze, notre ancien correspondant à Rome, revient sur certaines réactions américaines après l’appel de Léon XIV au « respect de la souveraineté » et à « éviter toute forme de violence » après les frappes américaines sur…",
        "img": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg"
-      },
-      {
-       "title": "Après Cuba, les États-Unis lancent des frappes d’envergure contre l’Iran avec Israël",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/video/apres-cuba-les-etats-unis-lancent-des-frappes-d-envergure-contre-l-iran-avec-israel_382109.html",
-       "at": 1798871782,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg"
-      },
-      {
-       "title": "Donald Trump exhume une vieille loi anti-communiste contre la gauche américaine qui défend Cuba",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-donald-trump-exhume-une-vieille-loi-anti-communiste-contre-la-gauche-am%C3%A9ricaine-qui-d%C3%A9fend-cuba",
-       "at": 1798828727,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Le président américain n'a pas hésité à déterrer une vieille loi de 1954, de l'époque de la fin du Maccarthysme, pour s'en prendre aux figures de l'aile gauche du Parti démocrate. Ces dernières avaient dénoncé la frappe ordonnée…",
-       "img": "https://s.rfi.fr/media/display/53b01ee4-0609-11f2-ac5d-dda51d11c6f2/w:1024/p:16x9/AP26362561897708.jpg"
       },
       {
        "title": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
@@ -553,15 +562,6 @@ const EDITION={
        "acc": 2,
        "desc": "Trois jours après les bombardements américains sur La Havane, certains adversaires du régime communiste espèrent que Washington ira jusqu’à provoquer sa chute. D’autres, victimes de la répression, refusent de voir le sort de leur…",
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBjZTM5NjdlNTdlZjYyYWVmNTQ4MjA4YmFiMjg2ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=855077c23593f5fcf1cfdb990413390cddc2906a48f3c031e2cc715be41eadb5"
-      },
-      {
-       "title": "Bombardements des Etats-Unis sur La Havane : Cuba reconnaît la fabrication de drones «défensifs» dans les installations touchées",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/",
-       "at": 1798824130,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Lors d’une visite ouverte à la presse d’un entrepôt frappé par Washington, un militaire cubain a expliqué ce vendredi que son pays y fabriquait des engins «aériens» et «navals» à vocation uniquement «défensive»."
       }
      ],
      "carte": {
@@ -621,8 +621,8 @@ const EDITION={
        "Cuba : Donald Trump réactive une loi de 1954 contre les communistes après les frappes"
       ]
      ],
-     "img": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg",
-     "credit": "La Croix"
+     "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg",
+     "credit": "Le HuffPost"
     },
     {
      "label": "Colombie",
@@ -1657,24 +1657,34 @@ const EDITION={
      "reach": 53,
      "arts": [
       {
-       "title": "Gironde : une personne âgée retrouvée morte chez elle, après une nuit d'inondations liée à la tempête Éric",
+       "title": "EN DIRECT - Tempête Eric : 350.000 foyers toujours privés d’électricité ce samedi matin, selon Enedis",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/faits-divers/gironde-une-personne-agee-retrouvee-morte-chez-elle-apres-une-nuit-d-inondations-liee-a-la-tempete-eric-20270102",
-       "at": 1798885949,
+       "url": "https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102",
+       "at": 1798886463,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "La personne décédée, âgée de 80 à 85, a été retrouvée à son domicile par les sapeurs-pompiers. À ce stade, les circonstances de sa mort restent inconnues, et les autorités ne savent pas encore si elle est liée aux inondations.",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/b50c69b8722e78b0596125fe617f9d28b63866ee6b4a4dc1e6b7ee58e171ab90.jpg"
+       "desc": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.",
+       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/1630c0e65a7113377f680513aae7a589cef2b44af5983b14e55c13a2ffb3bea6.jpg"
       },
       {
        "title": "Tempête Eric : 350 000 foyers privés d'électricité en France à 8 heures, annonce Enedis",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html#xtor=RSS-3-[lestitres]",
-       "at": 1798885658,
+       "at": 1798886177,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "Les Landes et la Gironde ne sont plus en vigilance rouge et sont rétrogradés en vigilance orange \"pluie-inondation\".",
        "img": "https://www.franceinfo.fr/pictures/zeK_29HUpPjuUJgUIa7sm4l2Y48/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38a93dcc7c8683598986.jpg"
+      },
+      {
+       "title": "Tempête Eric : trains annulés ou retardés, foyers privés d'électricité, routes coupées, le Centre-Val de Loire encore marqué au lendemain des rafales de vent",
+       "media": "France 3 Régions",
+       "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/tempete-eric-trains-annules-ou-retardes-foyers-prives-d-electricite-routes-coupees-le-centre-val-de-loire-encore-marque-au-lendemain-des-rafales-de-vent-3474335.html",
+       "at": 1798885507,
+       "site": "france3-regions.franceinfo.fr",
+       "acc": 1,
+       "desc": "Au lendemain du passage de la tempête Eric en Centre-Val de Loire, des arbres tombés, fils électriques arrachés ou encore toitures endommagées témoignent de la violence des vents. Des records ont été battus, et les conséquences…",
+       "img": "https://france3-regions.franceinfo.fr/image/eTpxT5YK8NyKS0jYrHBXPcLS5xY/930x620/filters:format(webp)/regions/2027/01/02/6b38cd2ac1c68473470677.jpg"
       },
       {
        "title": "Une personne âgée retrouvée morte chez elle en Gironde après le passage de la tempête Éric, le lien avec les intempéries pas établi à ce stade",
@@ -1705,16 +1715,6 @@ const EDITION={
        "acc": 2,
        "desc": "Au lendemain du passage de la tempête Éric, qui a fait cinq blessés en France, treize départements restent en vigilance orange ce samedi 2 janvier. Suivez en direct l’évolution de la situation et les conséquences des...",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b38a8efa1e9f835780fed4a/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Les effets de la tempête Éric continuent à se faire sentir dans ces 13 départements",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/les-effets-de-la-tempete-eric-continuent-a-se-faire-sentir-dans-ces-13-departements_382142.html",
-       "at": 1798882326,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "La vigilance rouge puis orange dans les Landes et la Gironde a été levée, mais la Corse et les Alpes restent sous surveillance.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/02/355/248/1606/903/0/0/60/0/3252b8a_upload-1-0pyot8grf4jm-votre-texte-de-paragraphe-5.jpg"
       }
      ],
      "carte": {
@@ -1778,7 +1778,7 @@ const EDITION={
        "Tempête Éric : Gironde et Landes en vigilance rouge, 400 000 foyers sans électricité"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/b50c69b8722e78b0596125fe617f9d28b63866ee6b4a4dc1e6b7ee58e171ab90.jpg",
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/1630c0e65a7113377f680513aae7a589cef2b44af5983b14e55c13a2ffb3bea6.jpg",
      "credit": "Le Figaro"
     },
     {
@@ -1792,6 +1792,16 @@ const EDITION={
      "fresh": 1,
      "reach": 9,
      "arts": [
+      {
+       "title": "Un pompier meurt dans un incendie à Longwy, en Lorraine",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/faits-divers/incendie/un-pompier-meurt-dans-un-incendie-a-longwy-en-lorraine-4a936140-0695-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798886381,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Un sapeur-pompier de 29 ans est décédé dans la nuit de vendredi 1er à samedi 2 janvier à Longwy (Meurthe-et-Moselle) lors d’une intervention dans un petit immeuble en feu. Un autre pompier, 28 ans, a été grièvement blessé.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMDU3N2NkMjg2YzJhMmZiZWI5OGM2M2QwZmU5NWU1NjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3a8edb4382101063757c4b78d3c5bb047a459fac6529266e5d38cb9ab606e183"
+      },
       {
        "title": "Meurthe-et-Moselle : un sapeur-pompier de 25 ans meurt dans l’incendie d’une pharmacie",
        "media": "Le Figaro",
@@ -1839,14 +1849,6 @@ const EDITION={
        "at": 1798884780,
        "site": "rtl.fr",
        "acc": 1
-      },
-      {
-       "title": "Meurthe-et-Moselle : « Il accomplissait son devoir », un sapeur-pompier de 29 ans perd tragiquement la vie dans un violent incendie à Longwy",
-       "media": "Le Parisien",
-       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOa2JzOVp5WVRrMkptRnVjWmY3clJYdjZTZ1owUU5vcnBiSl9wT3JjUkhQR25JWXlfMi0xaGFkV2Z5ZkFoUWh4WlhvZXJlLTIxY3hnUXdSbEhFNU1rQ1E3d0dHWUNkMHZDaGRHcThlOEJhaENXclhCNWpQRUtQd290cHhDWk54RHhpQXY4MHJneEtKNnN4a2tWMFRVWlRybTYxVHh4SzFzczJobjBoN1VXQXZIejdUbFVMVG5uSV9MNWJEZ2ZFREFhbi0tb2ZvbzNvRUNmOFhPeVNSLVN2TkhDVHd5a0hIeWxtX3NBSXg0WTl3LUhKWmUzNEhnWW4wQ2hPUzFGR3Nqd0hZOWhpMWhWS0ZxZG9STDFhenJwMkhmazJmeEw5bjVhVHpQMGRFS3JSUkVDMmpaYmFBdw?oc=5",
-       "at": 1798884182,
-       "site": "leparisien.fr",
-       "acc": 2
       }
      ],
      "carte": {
@@ -1872,8 +1874,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://i.f1g.fr/media/cms/3000x2003_crop/2027/01/02/354959a0a22a4cdfb4617d71f1221dca014d72ff16fb9c1ecc9cefb1b6f193f6.jpg",
-     "credit": "Le Figaro"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMDU3N2NkMjg2YzJhMmZiZWI5OGM2M2QwZmU5NWU1NjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3a8edb4382101063757c4b78d3c5bb047a459fac6529266e5d38cb9ab606e183",
+     "credit": "Ouest-France"
     },
     {
      "label": "Piratage de l'Assemblée",
@@ -2534,6 +2536,14 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cpP3vzmXVdS_n8iAl2mOGRczoiA=/0x0:1280x720/800x0/images/Les-jeunes-britanniques-nes-apres-2008-ne-peuvent-plus-acheter-de-cigarettes-depuis-ce-1er-janvier-2409550.jpg"
       },
       {
+       "title": "Caution, cartes bancaires, dépassements… Le service VélôToulouse fait évoluer ses conditions d'utilisation en 2027 : voici ce qui change",
+       "media": "La Dépêche",
+       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbEVTSkpHU2lHYXZmVzhNMHNpa1lVY1kzZUpVQ2ZJOXM5QXVPRHROMFhYV1hRYnpzQWsza0tzVEU3V1NqTkI4V01zRG9RSHk3ZF95S3ZJbFF3UjAxWmd5M252MlpjT3dBMWtpQkVIV3N5TW9QcDNtVjR2MnJpNm1nNVRYOC0zSko0LVF6MXdtcjZiWl9mUFhMZ2h6UnRvOFF3cVdENGdqYXRRMkxNNFJtSlJabzYzNjlodHBBVmJPTW1ubVU1VnZiWlY0RkVOMk4xMThhOWRwYzhndVcxT0pWNjlHZGtNRk16ODNlZVNhTnBSenZZb215TkZUeDdtTzlzbjJveFZubXFvS1k?oc=5",
+       "at": 1798867260,
+       "site": "ladepeche.fr",
+       "acc": 2
+      },
+      {
        "title": "Antidopage : ce qui change en 2027 avec le nouveau code mondial",
        "media": "La Croix",
        "url": "https://www.la-croix.com/sport/antidopage-ce-qui-change-en-2027-avec-le-nouveau-code-mondial-20270101",
@@ -2551,16 +2561,6 @@ const EDITION={
        "site": "fr.euronews.com",
        "acc": 1,
        "desc": "En 2025, le Royaume-Uni comptait environ 4,9 millions de fumeurs adultes, soit près de 10 % de la population, selon l'Office for National Statistics (ONS)."
-      },
-      {
-       "title": "Smic, prix du gaz, cadmium… Ce qui change au 1er janvier 2027",
-       "media": "L'Humanité",
-       "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
-       "at": 1798843023,
-       "site": "humanite.fr",
-       "acc": 2,
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200",
-       "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…"
       }
      ],
      "neuf": [
@@ -3208,10 +3208,12 @@ const EDITION={
       {
        "title": "Tempête Éric : la vigilance orange aux pluies et inondations est maintenue dans le nord de la région Midi-Pyrénées",
        "media": "France 3 Régions",
-       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOc29YdHNTT2NoaDJNMXVMN0dSYmdtU1dUdTRTdFNDS3VmNmgycjBnVmdQVkx5eWZyYktoRGYxSklSenNsdExrVVprRGl6TW5PLUgzUE5ZMXY2QVJOVGpBT0I3VXhiQWFIeldJSjBnR18yWFdRQ1pxbUxaRlA4dFRDQmVxS2lKeW5rOUpLbHZCNUk2ZTNuRHQyY2tPS0lsc2Fua0Q5QkhObkdXQzVHc1hTTlVqT0JwMmRRd2xRTVp2NHBjTFVQdjhsMU91bGJQSTBRODVOT0Y5b21mTDA0SzN3RlJwNTZUZ3hSbnRTQUlkU214eWJjcFF5NHo3TU5zY2hWaUdsYjJtd0kzaHJfTGotUG93?oc=5",
+       "url": "https://france3-regions.franceinfo.fr/occitanie/lot/cahors/tempete-eric-la-vigilance-orange-aux-pluies-et-inondations-est-maintenue-dans-le-nord-de-la-region-midi-pyrenees-3474362.html",
        "at": 1798885355,
        "site": "france3-regions.franceinfo.fr",
-       "acc": 1
+       "acc": 1,
+       "desc": "Quelques routes coupées, des crues dans le Lot et dans le Tarn-et-Garonne : les pluies ont généré des cumuls importants et malgré l'arrêt progressif des précipitations, le pic de crue est attendu en fin de journée en aval de la…",
+       "img": "https://france3-regions.franceinfo.fr/image/ssKXMTv_E18tp2-xguiSzfpMTRs/930x620/filters:format(webp)/regions/2027/01/02/6b38cd9d24f8a320591253.png"
       },
       {
        "title": "Intempéries en Lot-et-Garonne : des communes inondées, une vingtaine de personnes évacuées et des routes coupées",
@@ -3293,13 +3295,20 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b37b69ef190e70518091581/standard/image.jpg?v=1"
       },
       {
+       "title": "Fusillade mortelle dans la Drôme : trois jeunes Toulousains recrutés \"via une messagerie cryptée\"",
+       "media": "L'Opinion Indépendante",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNWdOOGxUNDhYNmV0RXZ0dTMtSnRZZy03aks0bTNxQkhyOHNUejlfMGY2U3hocDkzaU95aHZCSnZORVNpaVlfR0EwVk1qNjQ5dHpoeWdteTkwb1ZsQm90cEJFendWSmpRZnNzblpwVGRXLWdMTGNRSTJ2YmhtbFpFbmM4NmZvZ2g1N24zNks4dXFJUnRwTDF0Z3dycFN5WlNCbnpZTk8tRXJpWjZQRmJRSk1LNFFVcW5OTWxkdXN5M0Q3VkQ4dTd30gHMAUFVX3lxTFByS3lFbW5qYXctVDM3bU9PWTdmTFR1T3F0RFJwNzY1WTEyUWRRTmFKUkZfbGRtaXZXRUswYnBkZDZCdnBLWjNYWE00NFYxcXhmS25PMUJQMXpsVGNxLU1tZFo1bm5xcENJajBrMS1lQzB4MXdNdWFDYV9pQnBIY1cwY2RQNmxQbUptbVpYWWxPbzJTd3k4WGpfMnZ2ZTVoOUhBekctbS1xekRsbVNSZzZYMzZLaFdaYUstNjJQaG1xVmF3cFZDZVFxcHBKOA?oc=5",
+       "at": 1798712100,
+       "site": "lopinion.com",
+       "acc": 1
+      },
+      {
        "title": "Trois jeunes homme originaires de Toulouse mis en examen pour avoir tué un père de famille sur fond de narcotrafic",
        "media": "Actu.fr",
        "url": "https://actu.fr/occitanie/toulouse_31555/trois-jeunes-homme-originaires-de-toulouse-mis-en-examen-pour-avoir-tue-un-pere-de-famille-sur-fond-de-narcotrafic_65235912.html",
        "at": 1798708241,
        "site": "actu.fr",
        "acc": 0,
-       "desc": "Trois jeunes originaires de Toulouse ont été mis en examen et placés en détention provisoire, ce mercredi 30 décembre 2026, pour avoir ouvert tué un père de famille à Valence.",
        "img": "https://static.actu.fr/uploads/2026/12/02c7d826d43b6f5c7d826d43bb9c7dv-1024x557.jpg"
       },
       {
@@ -3309,16 +3318,7 @@ const EDITION={
        "at": 1798705055,
        "site": "france3-regions.franceinfo.fr",
        "acc": 1,
-       "desc": "Trois hommes originaires de Toulouse et âgés de 18 à 21 ans ont été mis en examen et placés en détention provisoire pour avoir tué le 27 décembre 2026 un père de famille dans un quartier de Valence (Drôme) en proie au…",
        "img": "https://france3-regions.franceinfo.fr/image/6JuJmCLHu_VP35CBiUcJUPOM3ZQ/930x620/filters:format(webp)/regions/2026/12/31/6b360ad018bfa419419139.jpg"
-      },
-      {
-       "title": "Fusillade mortelle dans la Drôme : trois jeunes Toulousains recrutés \"via une messagerie cryptée\"",
-       "media": "L'Opinion Indépendante",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNWdOOGxUNDhYNmV0RXZ0dTMtSnRZZy03aks0bTNxQkhyOHNUejlfMGY2U3hocDkzaU95aHZCSnZORVNpaVlfR0EwVk1qNjQ5dHpoeWdteTkwb1ZsQm90cEJFendWSmpRZnNzblpwVGRXLWdMTGNRSTJ2YmhtbFpFbmM4NmZvZ2g1N24zNks4dXFJUnRwTDF0Z3dycFN5WlNCbnpZTk8tRXJpWjZQRmJRSk1LNFFVcW5OTWxkdXN5M0Q3VkQ4dTd30gHMAUFVX3lxTFByS3lFbW5qYXctVDM3bU9PWTdmTFR1T3F0RFJwNzY1WTEyUWRRTmFKUkZfbGRtaXZXRUswYnBkZDZCdnBLWjNYWE00NFYxcXhmS25PMUJQMXpsVGNxLU1tZFo1bm5xcENJajBrMS1lQzB4MXdNdWFDYV9pQnBIY1cwY2RQNmxQbUptbVpYWWxPbzJTd3k4WGpfMnZ2ZTVoOUhBekctbS1xekRsbVNSZzZYMzZLaFdaYUstNjJQaG1xVmF3cFZDZVFxcHBKOA?oc=5",
-       "at": 1798712100,
-       "site": "lopinion.com",
-       "acc": 1
       },
       {
        "title": "Narcotrafic à Valence : un père de famille tué dans une rafale de balles destinées à \"intimider la population\"",
@@ -3377,16 +3377,6 @@ const EDITION={
      "reach": 5,
      "arts": [
       {
-       "title": "L'incendie survenu lors du réveillon serait d'origine criminelle",
-       "media": "France 3 Régions",
-       "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/l-incendie-survenu-lors-du-reveillon-serait-d-origine-criminelle-3474197.html",
-       "at": 1798819368,
-       "site": "france3-regions.franceinfo.fr",
-       "acc": 1,
-       "desc": "Un violent incendie s'est déclaré lors du réveillon du 31 décembre 2026 dans un immeuble du quartier Matabiau à Toulouse (Haute-Garonne). Deux hommes ont été hospitalisés et un autre a été interpellé et placé en garde à vue…",
-       "img": "https://france3-regions.franceinfo.fr/image/xjE_VzQUR_LvnvcTDNEO7nWj4sk/930x620/filters:format(webp)/regions/2027/01/01/6b37ca338d14d615606618.jpg"
-      },
-      {
        "title": "\"Il criait 'Dieu va tous vous brûler !'\" L'incendie qui a ravagé un immeuble et fait deux blessés, à Toulouse, serait d'origine criminelle : un homme interpellé",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/il-criait-dieu-va-tous-vous-bruler-lincendie-qui-a-ravage-un-immeuble-et-fait-deux-blesses-a-toulouse-serait-dorigine-criminelle-un-homme-interpelle-13727196.php",
@@ -3397,14 +3387,13 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b377d2be028a379380f1a5a/standard/image.jpg?v=1"
       },
       {
-       "title": "Nuit du réveillon à Toulouse : un important incendie ravage un immeuble du centre-ville, deux personnes hospitalisées",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/nuit-du-reveillon-a-toulouse-un-important-incendie-ravage-un-immeuble-du-centre-ville-deux-personnes-hospitalisees_65239557.html",
-       "at": 1798792336,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Un important incendie a ravagé une 200 m² de surface dans un immeuble, à Toulouse, ce jeudi 31 décembre vers 20h. Deux personnes ont été transportées au CHU de Purpan.",
-       "img": "https://static.actu.fr/uploads/2026/12/7b4f9c9cb5986df4f9c9cb598045f9v-1-1024x557.jpg"
+       "title": "L'incendie survenu lors du réveillon serait d'origine criminelle",
+       "media": "France 3 Régions",
+       "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/l-incendie-survenu-lors-du-reveillon-serait-d-origine-criminelle-3474197.html",
+       "at": 1798819368,
+       "site": "france3-regions.franceinfo.fr",
+       "acc": 1,
+       "img": "https://france3-regions.franceinfo.fr/image/xjE_VzQUR_LvnvcTDNEO7nWj4sk/930x620/filters:format(webp)/regions/2027/01/01/6b37ca338d14d615606618.jpg"
       },
       {
        "title": "Un incendie ravage un immeuble à Toulouse pendant la soirée du réveillon : un homme placé en garde à vue",
@@ -3413,6 +3402,15 @@ const EDITION={
        "at": 1798796815,
        "site": "ici.fr",
        "acc": 1
+      },
+      {
+       "title": "Nuit du réveillon à Toulouse : un important incendie ravage un immeuble du centre-ville, deux personnes hospitalisées",
+       "media": "Actu.fr",
+       "url": "https://actu.fr/occitanie/toulouse_31555/nuit-du-reveillon-a-toulouse-un-important-incendie-ravage-un-immeuble-du-centre-ville-deux-personnes-hospitalisees_65239557.html",
+       "at": 1798792336,
+       "site": "actu.fr",
+       "acc": 0,
+       "img": "https://static.actu.fr/uploads/2026/12/7b4f9c9cb5986df4f9c9cb598045f9v-1-1024x557.jpg"
       },
       {
        "title": "Toulouse : deux Algériens sans-papiers sauvent trois membres d’une famille d’un incendie",
@@ -3442,8 +3440,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://france3-regions.franceinfo.fr/image/xjE_VzQUR_LvnvcTDNEO7nWj4sk/930x620/filters:format(webp)/regions/2027/01/01/6b37ca338d14d615606618.jpg",
-     "credit": "France 3 Régions"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b377d2be028a379380f1a5a/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Neige en Occitanie",
@@ -3471,7 +3469,6 @@ const EDITION={
        "at": 1798863361,
        "site": "actu.fr",
        "acc": 0,
-       "desc": "La limite pluie-neige doit s'abaisser en Occitanie samedi 2 janvier 2027. \"Des retours de vacances très difficiles attendus samedi en montagne\", prévient Météo Pyrénées.",
        "img": "https://static.actu.fr/uploads/2027/01/circulation-difficile-rouen-neige-960x640-1-1024x557.jpg"
       },
       {
@@ -3570,7 +3567,6 @@ const EDITION={
        "at": 1798881098,
        "site": "actu.fr",
        "acc": 0,
-       "desc": "La bagarre a dégénéré dans le centre de Toulouse ce vendredi 1er janvier 2027. Un homme de 21 ans a été blessé par arme blanche et pris en charge par les secours dans la soirée.",
        "img": "https://static.actu.fr/uploads/2024/09/police-nuit-toulouse-gl2-1024x557.jpg"
       }
      ],
@@ -3608,13 +3604,20 @@ const EDITION={
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b3801f5bb094e888f09893c/standard/image.jpg?v=1"
       },
       {
+       "title": "Un arbre s'effondre sur une voiture à Toulouse : la circulation coupée avenue Jules Julien",
+       "media": "ICI",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMWNRLVRfbDd2Z3FtN2pnR2NWcTMzOXdWbEdOdk1LdUxJRjFUb1RTYXg5Z0NvY19DdVdodVZVZWpyTjQ3N0x4RzJoZjNNa2xRakNtYjlmd3VzNkpyVU9kdWh5QVJVc0J2ejVhWlA1X3A1bHF0b0t3bDV5SjFtam55V09PS281Rk9VNmI5OU1reDJ6ek13VS1yOXVXRDh5NllvTWdEZDJOOHRlN08zMEdCcGtGeUZaUElXdk8zZU9LWTQ3LXZwTENSckhKRS1QZWZCM1pFTm5qSGZPdWVORU4wdWdIa2xkdw?oc=5",
+       "at": 1798827769,
+       "site": "ici.fr",
+       "acc": 1
+      },
+      {
        "title": "Tempête Eric. Un arbre s'abat sur plusieurs voitures : aucun blessé n'est à déplorer",
        "media": "France 3 Régions",
        "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/tempete-eric-un-arbre-s-abat-sur-plusieurs-voitures-aucun-blesse-n-est-a-deplorer-3474287.html",
        "at": 1798827424,
        "site": "france3-regions.franceinfo.fr",
        "acc": 1,
-       "desc": "Vers 17h ce vendredi 1e janvier 2027, un arbre s'est abattu sur plusieurs véhicules sur une route fréquentée de Toulouse. Heureusement la circulation n'était pas dense en ce jour férié. Aucun blessé n'est à déplorer.",
        "img": "https://france3-regions.franceinfo.fr/image/n-MU5nL_bi8BxWu8bVNDzIymaz4/930x620/filters:format(webp)/regions/2027/01/01/6b37eb14dcb88511886782.jpg"
       },
       {
@@ -3624,16 +3627,7 @@ const EDITION={
        "at": 1798826311,
        "site": "actu.fr",
        "acc": 0,
-       "desc": "Un arbre d’une quinzaine de mètres, déraciné par la tempête Eric, a chuté sur la route, avenue Jules-Julien, à Toulouse, ce vendredi 1er janvier à 17h, écrasant deux voitures.",
        "img": "https://static.actu.fr/uploads/2027/01/screenshot-20270101-1851232-censored-1024x557.jpg"
-      },
-      {
-       "title": "Un arbre s'effondre sur une voiture à Toulouse : la circulation coupée avenue Jules Julien",
-       "media": "ICI",
-       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMWNRLVRfbDd2Z3FtN2pnR2NWcTMzOXdWbEdOdk1LdUxJRjFUb1RTYXg5Z0NvY19DdVdodVZVZWpyTjQ3N0x4RzJoZjNNa2xRakNtYjlmd3VzNkpyVU9kdWh5QVJVc0J2ejVhWlA1X3A1bHF0b0t3bDV5SjFtam55V09PS281Rk9VNmI5OU1reDJ6ek13VS1yOXVXRDh5NllvTWdEZDJOOHRlN08zMEdCcGtGeUZaUElXdk8zZU9LWTQ3LXZwTENSckhKRS1QZWZCM1pFTm5qSGZPdWVORU4wdWdIa2xkdw?oc=5",
-       "at": 1798827769,
-       "site": "ici.fr",
-       "acc": 1
       },
       {
        "title": "Vidéo - Tempête Éric : un arbre de 15 mètres s'abat sur plusieurs voitures à Toulouse",
@@ -3687,7 +3681,6 @@ const EDITION={
        "at": 1798802956,
        "site": "actu.fr",
        "acc": 0,
-       "desc": "Après une soirée tranquille, l’activité du 15 a explosé après minuit en Haute-Garonne. Le directeur du Samu 31, Vincent Bounes, pointe des dossiers très souvent liés à l'alcool.",
        "img": "https://static.actu.fr/uploads/2026/08/e6c1be1601796cac1be160179aec1bv-1024x557.jpg"
       },
       {
@@ -3704,8 +3697,7 @@ const EDITION={
        "url": "https://www.lejournaltoulousain.fr/occitanie/haute-garonne/actualites-haute-garonne/impossible-gerer-directeur-samu-haute-garonne-tire-sonnette-alarme-408448/",
        "at": 1798704480,
        "site": "lejournaltoulousain.fr",
-       "acc": 1,
-       "desc": "Le directeur du Samu de Haute-Garonne, Vincent Bounes, alerte sur la saturation du 15 et les difficultés d’accès aux soins. Il réclame davantage de moyens et une réorganisation des urgences pour mieux répartir les prises en…"
+       "acc": 1
       },
       {
        "title": "Accident de la route, chute, AVC : Immersion avec le SAMU de Toulouse - 100 jours avec les secours le jeudi 7 janvier à 22h30 sur RMC Story - CeSoirTV",
@@ -3858,16 +3850,6 @@ const EDITION={
      "reach": 3,
      "arts": [
       {
-       "title": "Fusillades le soir du réveillon à Toulouse : un mineur blessé par balle au fessier, une porte criblée d'impacts",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/fusillades-le-soir-du-reveillon-a-toulouse-un-mineur-blesse-par-balle-au-fessier-une-porte-criblee-d-impacts_65239837.html",
-       "at": 1798805630,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Pour le réveillon du jeudi 31 décembre à Toulouse, un mineur a été blessé par balle à Bellefontaine avant que d'autres tirs ne surviennent vers 2h. Deux enquêtes ont été ouvertes.",
-       "img": "https://static.actu.fr/uploads/2026/09/bc967c60cd28611a67c60cd2825a67v-1024x557.jpg"
-      },
-      {
        "title": "Nouvelles fusillades à Toulouse : cinq balles dans la porte chez un homme, une ogive dans la fenêtre d'une mère de famille durant la nuit du réveillon",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/nouvelles-fusillades-a-toulouse-cinq-balles-dans-la-porte-chez-un-homme-une-ogive-dans-la-fenetre-dune-mere-de-famille-durant-la-nuit-du-reveillon-13727121.php",
@@ -3876,6 +3858,15 @@ const EDITION={
        "acc": 2,
        "desc": "Le quartier Bellefontaine, à Toulouse, a été le théâtre de deux fusillades distinctes lors du passage à la nouvelle année. Une femme a découvert un trou de 2 cm dans la fenêtre de son balcon vers 21 heures, tandis...",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b37763107b71fcd0100d280/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Fusillades le soir du réveillon à Toulouse : un mineur blessé par balle au fessier, une porte criblée d'impacts",
+       "media": "Actu.fr",
+       "url": "https://actu.fr/occitanie/toulouse_31555/fusillades-le-soir-du-reveillon-a-toulouse-un-mineur-blesse-par-balle-au-fessier-une-porte-criblee-d-impacts_65239837.html",
+       "at": 1798805630,
+       "site": "actu.fr",
+       "acc": 0,
+       "img": "https://static.actu.fr/uploads/2026/09/bc967c60cd28611a67c60cd2825a67v-1024x557.jpg"
       },
       {
        "title": "Saint-Sylvestre à Toulouse : des tirs à Bellefontaine, un blessé léger, une porte d'habitation criblée de balles",
@@ -3906,8 +3897,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://static.actu.fr/uploads/2026/09/bc967c60cd28611a67c60cd2825a67v-1024x557.jpg",
-     "credit": "Actu.fr"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b37763107b71fcd0100d280/standard/image.jpg?v=1",
+     "credit": "La Dépêche"
     },
     {
      "label": "Boom des centenaires",
@@ -3949,15 +3940,6 @@ const EDITION={
        "acc": 1
       },
       {
-       "title": "La nouvelle doyenne des Français vit dans ce village de l’Aude et a 113 ans",
-       "media": "Le Journal Toulousain",
-       "url": "https://www.lejournaltoulousain.fr/occitanie/aude/aude-actualites/nouvelle-doyenne-francais-vit-village-aude-113-ans-408407/",
-       "at": 1798639541,
-       "site": "lejournaltoulousain.fr",
-       "acc": 1,
-       "desc": "À 113 ans, Marie-Louise Bresson, résidente d’un Ehpad de Montréal-d’Aude, devient la doyenne des Français. Ancienne institutrice ayant vécu à Toulouse et Perpignan, elle succède à Madeleine Della Monica, décédée à 114 ans. À…"
-      },
-      {
        "title": "Elle \"prend la vie comme elle vient\": Marie-Louise Bresson devient à 113 ans la doyenne des Français",
        "media": "BFM",
        "url": "https://www.bfmtv.com/societe/elle-prend-la-vie-comme-elle-vient-marie-louis-bresson-devient-a-113-ans-la-doyenne-des-francais_AN-202612300307.html",
@@ -3966,6 +3948,14 @@ const EDITION={
        "acc": 1,
        "desc": "Ancienne institutrice désormais résidente d'un Ehpad dans l'Aude, Marie-Louis Bresson est devenue à 113 ans la doyenne des Français, après la mort de sa prédécesseure Madeleine Dellamonica. Son secret? \"Prendre la vie comme elle…",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/FRThHt9BD707oDcR3HupoJ9gwvk=/0x66:1280x786/800x0/images/Mains-de-personne-agee-illustration-1427010.jpg"
+      },
+      {
+       "title": "La nouvelle doyenne des Français vit dans ce village de l’Aude et a 113 ans",
+       "media": "Le Journal Toulousain",
+       "url": "https://www.lejournaltoulousain.fr/occitanie/aude/aude-actualites/nouvelle-doyenne-francais-vit-village-aude-113-ans-408407/",
+       "at": 1798639541,
+       "site": "lejournaltoulousain.fr",
+       "acc": 1
       }
      ],
      "neuf": [
@@ -4133,7 +4123,7 @@ const EDITION={
  ],
  "ville": {
   "nom": "Toulouse",
-  "code": "31555"
+  "code": ""
  },
  "dossiers": {
   "Iran et États-Unis": {
@@ -4271,24 +4261,109 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Frappes en Iran : qu’est-ce que la GBU-43, cette « mère de toutes les bombes » utilisée par les États-Unis ?",
+     "media": "Le HuffPost",
+     "url": "https://www.huffingtonpost.fr/international/video/frappes-en-iran-qu-est-ce-que-la-gbu-43-cette-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis_382143.html",
+     "at": 1798886824,
+     "site": "huffingtonpost.fr",
+     "acc": 1,
+     "desc": "Cette bombe est l’arme non nucléaire la plus puissante de l’arsenal américain. Elle n’avait été utilisée qu’une seule fois jusqu’à présent.",
+     "img": "https://focus.huffingtonpost.fr/2027/01/02/130/0/4600/2587/0/0/60/0/c2e9e3a_upload-1-f1zlbgz8cm9k-afp-20270102-e3tw6wf-v3-highres-topshotusiranisraelwar.jpg"
+    },
+    {
+     "title": "Nouvelle escalade au Moyen-Orient après les frappes israélo-américaines et la riposte iranienne",
+     "media": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-nouvelle-escalade-au-moyen-orient-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-et-la-riposte-iranienne",
+     "at": 1798886742,
+     "site": "france24.com",
+     "acc": 1,
+     "desc": "Les États-Unis et Israël ont lancé une nouvelle offensive contre l’Iran, visant notamment le sommet du régime iranien, tandis que Téhéran mène une riposte d’ampleur dans la région. Après la \"guerre des 40 jours\" de février 2026…",
+     "img": "https://s.france24.com/media/display/9fba5e0e-0699-11f2-a9a4-b345180e84f4/w:1024/p:16x9/capture-7648dda0.jpg"
+    },
+    {
+     "title": "DIRECT. Frappes au Moyen-Orient : les États-Unis accusent l’Iran de projets meurtriers, Téhéran dément",
+     "media": "La Croix",
+     "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
+     "at": 1798886710,
+     "site": "la-croix.com",
+     "acc": 2,
+     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements contre l’Iran, accusant le pays de préparer des assassinats de responsables américains et des attaques chimiques. Les Gardiens de la révolution ont rejeté ces…",
+     "img": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg"
+    },
+    {
+     "title": "Après Cuba, les États-Unis lancent des frappes d’envergure contre l’Iran avec Israël",
+     "media": "Le HuffPost",
+     "url": "https://www.huffingtonpost.fr/international/video/apres-cuba-les-etats-unis-lancent-des-frappes-d-envergure-contre-l-iran-avec-israel_382109.html",
+     "at": 1798886709,
+     "site": "huffingtonpost.fr",
+     "acc": 1,
+     "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté.",
+     "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg"
+    },
+    {
+     "title": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+     "at": 1798886642,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
+    },
+    {
+     "title": "GBU-43/B : qu'est-ce que la \"mère de toutes les bombes\" utilisée en Iran ?",
+     "media": "France 24",
+     "url": "https://www.france24.com/fr/moyen-orient/20270102-gbu-43-mere-toutes-bombes-utilisee-trump-frapper-iran",
+     "at": 1798886524,
+     "site": "france24.com",
+     "acc": 1,
+     "desc": "Pesant près de dix tonnes et capable de provoquer des destructions majeures dans un rayon d'environ 150 mètres, la GBU-43/B est la plus grosse bombe non nucléaire de l'arsenal américain. Larguée samedi contre une île iranienne…",
+     "img": "https://s.france24.com/media/display/e6118002-0695-11f2-b69f-b345180e84f4/w:1024/p:16x9/AFP-20260201-STK109888M-v1-HighRes-AMassiveOrdnanceAirBlastMoabWeaponIsPrepared.jpg"
+    },
+    {
+     "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
+     "media": "Libération",
+     "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
+     "at": 1798886494,
+     "site": "liberation.fr",
+     "acc": 2,
+     "desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution. L’Iran a riposté contre…"
+    },
+    {
+     "title": "« Ils ne peuvent pas grand-chose » : après l’attaque en Iran, l’impuissance des démocrates face à Trump",
+     "media": "Le Point",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZTdMQjRtVHlRbzN6UnNqbjlXLWtpMTRoWGpCWF9nNWhlMndvV1c4T21hYkREZHcxQ2pMOGVrQ1Z5dm1jWXhYUnR1WjE4b2lRQ2tid201VFB2SGc2aDJTQzFrZGhVdHIwRXBTam1LTDYxUXpmTlJOemxfSTlnUGM2MXBsQ3ZoZWtOYV84OVRqQTN5dTNZWWtmV3NvVmVEWEpwU1hucHMzZFcxM3JQZEJVdzFMTXAzSkRqejNhWEo4RFh5T2lQeDNHc2NfSkJ2aElVN0pkRkg0RGZack85OUVzeGN2aEVJUQ?oc=5",
+     "at": 1798886426,
+     "site": "lepoint.fr",
+     "acc": 2
+    },
+    {
+     "title": "EN DIRECT - Guerre au Moyen-Orient : Air France suspend ses vols en partance et à destination de plusieurs pays de la région",
+     "media": "RTL",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVHhJekcxdjBYS1pDNm1aenpFOFdaTkdMYWJ6VFhqaTU4QWZoNzhkdU9xM1U4WlY0QWRQMkZBc1dkcjVSNXBCeFE4c2xzSkZZaDlhaFRLYkxtZVNSNlBoOTNLR0pfS1MwMk5zUEtQNndJUnZzLV85eVdmazg2V3RSNE9HM0RTRnZyRV9yTDhTcTFkQ2ZNVkt0alYzeXJrWmYtTlhxV2J6S2N5MWhTN3hrc2J6QmlvbXQwM0NiUnhqejNCUkxRWGNmRmZLR3g5NFJNRThNNnoyNDg5TW84ZFZwamR3Wng1TzZVRm1aUlUwOGZYMC1lVW16Nm9wMA?oc=5",
+     "at": 1798886404,
+     "site": "rtl.fr",
+     "acc": 1
+    },
+    {
+     "title": "DIRECT - Trump relance la guerre en Iran : le sort du Guide suprême Mojtaba Khamenei inconnu",
+     "media": "Les Echos",
+     "url": "https://www.lesechos.fr/monde/afrique-moyen-orient/direct-trump-relance-la-guerre-en-iran-les-derniers-evenements-2270042",
+     "at": 1798886364,
+     "site": "lesechos.fr",
+     "acc": 2,
+     "desc": "Des frappes américaines et israéliennes ciblent des hauts responsables du régime iranien et des infrastructures civiles et militaires. Téhéran a répondu et deux ambassades américaines au Moyen-Orient auraient été touchées, à Ryad…",
+     "img": "https://media.lesechos.com/api/v1/images/view/6b38bd5efd78d79fff000911/640x360/0220270069448-web-tete.jpg"
+    },
+    {
      "title": "Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran",
      "media": "Le Figaro",
      "url": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
      "at": 1798886297,
      "site": "lefigaro.fr",
      "acc": 2,
-     "desc": "L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump.",
-     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG"
-    },
-    {
-     "title": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-     "at": 1798886222,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
+     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG",
+     "desc": "L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump."
     },
     {
      "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
@@ -4301,35 +4376,6 @@ const EDITION={
      "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties."
     },
     {
-     "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
-     "media": "Libération",
-     "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
-     "at": 1798885751,
-     "site": "liberation.fr",
-     "acc": 2,
-     "desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution. L’Iran a riposté contre…"
-    },
-    {
-     "title": "DIRECT. Frappes au Moyen-Orient : les États-Unis accusent l’Iran de projets meurtriers, Téhéran dément",
-     "media": "La Croix",
-     "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
-     "at": 1798885742,
-     "site": "la-croix.com",
-     "acc": 2,
-     "img": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg",
-     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements contre l’Iran, accusant le pays de préparer des assassinats de responsables américains et des attaques chimiques. Les Gardiens de la révolution ont rejeté ces…"
-    },
-    {
-     "title": "DIRECT - Trump relance la guerre en Iran : le sort du Guide suprême Mojtaba Khamenei inconnu",
-     "media": "Les Echos",
-     "url": "https://www.lesechos.fr/monde/afrique-moyen-orient/direct-trump-relance-la-guerre-en-iran-les-derniers-evenements-2270042",
-     "at": 1798885698,
-     "site": "lesechos.fr",
-     "acc": 2,
-     "img": "https://media.lesechos.com/api/v1/images/view/6b38bd5efd78d79fff000911/640x360/0220270069448-web-tete.jpg",
-     "desc": "Des frappes américaines et israéliennes ciblent des hauts responsables du régime iranien et des infrastructures civiles et militaires. Téhéran a répondu et deux ambassades américaines au Moyen-Orient auraient été touchées, à Ryad…"
-    },
-    {
      "title": "DIRECT. Frappes américaines et israéliennes en Iran: l'État hébreu assure avoir visé de \"nombreux dirigeants\" iraniens dont le guide suprême",
      "media": "BFM",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOclVrSU5LZlVLRzJYZm9RMF9kSURUeHVKOG9CRTBPNFY5SWIwZmt4UnA4VGJSUEJuZUVySXFia1NHNE5nYWJzcmlqVl9WYnBsZGhtd2wyUi1MUVVBaXYyUFNGVE5zUnNVWjJPVkxmcV95SlRuUGZHenlCWm0zY2FlV0laeHNteWNIN08yVVdVWHhfSkpIOFR2T3J0c0VMVG00WkJISHA1WFR6dU43REVwZXR6dFZYTGpzZzNtSExHUnRlUXB3R2Nvc3FBUWhFSG1RZzdvSW0tcTNHT2hCRWlUVHR1ZTZ6Mi1fcUJxQmFEelJyc3c4ZXdkT2ZneHU0U1N1a1pXWVN1aDM?oc=5",
@@ -4338,69 +4384,12 @@ const EDITION={
      "acc": 1
     },
     {
-     "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
-     "media": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-%5Bmonde%5D",
-     "at": 1798885395,
-     "site": "franceinfo.fr",
-     "acc": 1,
-     "img": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg",
-     "desc": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse l'Iran d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". L'Iran a répliqué en lançant des missiles et des drones…"
-    },
-    {
-     "title": "DIRECT. Guerre en Iran : Donald Trump confirme la reprise des frappes, Téhéran riposte et demande une réunion d'urgence de l'ONU",
-     "media": "La Dépêche",
-     "url": "https://www.ladepeche.fr/2027/01/02/direct-guerre-en-iran-donald-trump-confirme-la-reprise-des-frappes-teheran-riposte-et-demande-une-reunion-durgence-de-lonu-13728406.php",
-     "at": 1798885354,
-     "site": "ladepeche.fr",
-     "acc": 2,
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b389519e762d55b03051dd1/standard/image.jpg?v=1",
-     "desc": "Les États-Unis et Israël ont repris leurs frappes contre l'Iran dans la nuit du vendredi 1er au samedi 2 janvier. Téhéran a riposté en visant plusieurs pays du Moyen-Orient. Suivez l'évolution de la situation en direct."
-    },
-    {
-     "title": "Frappes contre l’Iran : Air France, Lufthansa et British Airways suspendent leurs vols au Moyen-Orient",
-     "media": "La Tribune",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSTI3XzE4QmNteFRIb25hdUc0cnlQNXlZUTQzdmZQeFFzNlc1OVAxZEJPblV1b0hEZUxkYnRRUDJJbHNGcVdjT1NLTGNoNFR6cWhCby05dlE4T19neFhWdHFMQ24yeDc0TFJCd1ktRmtveVczTTlRWFZVeFhHRDdRU2E1Rk9Hem5fZXBtbVBsTTlLS3IwX0pOZ1ZYdWZYbTN0eXA3dzcxbFZTRDF1Y1AyX1p6OFhOVzQ2SlpFTjhCNlJVOWVRWGxiSng1eWg4RTl2QXJhdW8wLXd2Zko1OHRfNHdQUkVLa21NM3FJdWtXWQ?oc=5",
-     "at": 1798885348,
-     "site": "latribune.fr",
+     "title": "DIRECT- Guerre au Moyen-Orient : l'Iran menace de perturber durablement la sécurité du commerce dans la région",
+     "media": "Le Télégramme",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYmdsejk1d1FQcy1KX0lwbTU0UWVxOEhUQWFOSEZIaUJsdzI0ZGtuZEZ3WEFJM1g3cW1nUENDMnpPdFFLS2QtY3laQ3JnYzFpU0RKcWE3SmV3eTZEcXBqT0w3MlFnN3ZzbHNCQ1E0MWlWU2l0VVBXVFAzTWVoYy0yTDdEWEFBeE9CNy1XUWpaZ1NocU83U2p5UGRXLVhyQkl2Ty1MUkJDRGVkZmVXN0d0TXgxZzhjekMtdjNXenEzQ0Q0WElkZ0FiVkVLNDBRSkE?oc=5",
+     "at": 1798885651,
+     "site": "",
      "acc": 2
-    },
-    {
-     "title": "Les Etats-Unis et Israël frappent à nouveau l’Iran, ce qu’il faut savoir de la reprise de la guerre",
-     "media": "Le HuffPost",
-     "url": "https://www.huffingtonpost.fr/international/article/les-etats-unis-et-israel-frappent-a-nouveau-l-iran-ce-qu-il-faut-savoir-de-la-reprise-de-la-guerre_382208.html",
-     "at": 1798885224,
-     "site": "huffingtonpost.fr",
-     "acc": 1,
-     "img": "https://focus.huffingtonpost.fr/2027/01/02/343/0/4118/2316/0/0/60/0/bf1d3d9_upload-1-qz2rmk3dtsoq-afp-20270102-aa-02012027-3106736-v1-highres-karbalatargetedasairstrikeshitfourr.jpg",
-     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements d’envergure contre l’Iran, qui a riposté contre plusieurs pays de la région."
-    },
-    {
-     "title": "Frappes américaines et israéliennes en Iran: Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-frappes-americaines-et-israeliennes-en-iran-air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_VN-202701020140.html",
-     "at": 1798885043,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cQ4V6Hqf9GujubkTrafvKyOni6o=/0x0:1280x720/800x0/images/Frappes-americaines-et-israeliennes-en-Iran-Air-France-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-Moyen-Orient-2409655.jpg",
-     "desc": "La compagnie Air France a annoncé samedi la suspension de ses vols en partance ou à destination de Dubaï, Tel-Aviv, Beyrouth et Riyad après les frappes américano-israéliennes sur l'Iran."
-    },
-    {
-     "title": "DIRECT. Guerre au Moyen-Orient : Israël a visé Mojtaba Khamenei et cherche à savoir s’il est mort, riposte de Téhéran sur ses voisins, nombreux vols suspendus... Le point ce samedi",
-     "media": "Sud Ouest",
-     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOSGlGWUpPWk0xRVNadmVjY2xCbG83T0o3TlBXbFhlRGItTzB5eEloc3lXYWhZR184N1Rsang5Slc1bGk2MHMyUDhtdExLNEM2OWQ1M20tajVfcDFRUUFuOWt1bTZRcmdGZ0NnVmtjSE1HaE5VX252ZFYyUTJTVTdpOElDUFhJTnBZU0ctNFZNVWIxb29hUzJYZE5wOUl5cFlVdm0wM3ViNGplemZkbWZHeG1udm8ya2lmTUVNMFE3OEs4aXlFd1BSWVg3YlhIVDlqR1d6UHd2OUkta1I4dzB1YzRZWUtidDZoZEpCTTY4YzR0VUVkU0Rkam9IQ1RUY3BPOEVYLVJ5Q2hSZW1vSXMtSXZxb1pUUmFJSHRIYlBsT0dMSm5mM3FTektFNjhOZi1UdVVsZWYxQUxuUHVieEVxemRYT3V4VXZCSmZzVVlGTEV6N1J2SWVtcm5TMTVONTViOTkzem1wWkVXSVctZEVneg?oc=5",
-     "at": 1798884800,
-     "site": "sudouest.fr",
-     "acc": 2
-    },
-    {
-     "title": "Frappes israélo-américaines contre l’Iran : la première guerre de Gadi Eisenkot",
-     "media": "Libération",
-     "url": "https://www.liberation.fr/international/moyen-orient/frappes-israelo-americaines-contre-liran-la-premiere-guerre-de-gadi-eisenkot-20270102_IZNXEU2W6JF5ROAJDRYRUDPO44/",
-     "at": 1798884629,
-     "site": "liberation.fr",
-     "acc": 2,
-     "desc": "Les tirs de missiles iraniens se sont succédé dans la nuit de vendredi à samedi dans le ciel d’Israël, en réplique à l’offensive menée par Washington et Tel-Aviv. Le Premier ministre a préparé la population à une longue opération…"
     }
    ],
    "voisins": [
@@ -4477,34 +4466,37 @@ const EDITION={
      "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
      "arts": [
       {
+       "title": "Après Cuba, les États-Unis lancent des frappes d’envergure contre l’Iran avec Israël",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/video/apres-cuba-les-etats-unis-lancent-des-frappes-d-envergure-contre-l-iran-avec-israel_382109.html",
+       "at": 1798886709,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté.",
+       "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg"
+      },
+      {
+       "title": "Cuba affirme que les drones visés par les frappes américaines étaient défensifs",
+       "media": "Euronews",
+       "url": "https://fr.euronews.com/2027/01/02/cuba-affirme-que-les-drones-vises-par-les-frappes-americaines-etaient-defensifs",
+       "at": 1798886323,
+       "site": "fr.euronews.com",
+       "acc": 1,
+       "desc": "Trump a averti que les États-Unis \"pourraient aller jusqu'au bout\" à Cuba, suggérant une possible action pour renverser le gouvernement de l'île."
+      },
+      {
        "title": "Cuba reconnaît l’existence d’un programme de drones militaires après les frappes américaines",
        "media": "21News",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVA3MFNjSDM2VVdaNFVubzh4MWt2NFBUejgzNzgyaE5PSWhWSEN2Z3J0cmh1M2JrbmtIYmpvTzhPRHctUXVQNjF2Tk1XTnMtVk9FVjVLWTNzRjl1OVh3MU9sVTZpNE5DaWFDNkxaaWVNZmhlWm85LTZBZlJvUWdKU1BMRkhrM3drN1N3ODVaUXFJTWNxRU1CUzcyYXNyV01LVmdEZWJDXzVNSVBlaENlMFB0SQ?oc=5",
        "at": 1798884060,
        "site": "21news.be",
        "acc": 0
-      },
-      {
-       "title": "Etats-Unis : des élus démocrates préparent une procédure de destitution de Donald Trump après les frappes contre l'Iran et Cuba",
-       "media": "Actualités Tunisie Focus",
-       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOelNXQVZ6djItRE5Xa1ZNUThKVkE3VnkyckhmTzEwV2JUdUo4azVlV3MtUUhUM2JtQ3g1dzVIWEl4U0ZvYjZteU1MVmpTWnI0bEdocUpEUEZydkRUc0NSdWIxNzRJRkctd0FuS1hGN0VYbjkzckR0dF9fcE80WmluX01Wdl8tOC04cDQ0Y0FaQUZUWmlwbVpUU3lxTV83VHc3dlNGUFFGUkpJWFFMT096bWV1VVdQUXI2TXNfOWNHcldTQUhWZG8tbzdNMm5PZmJRTTRVb2NPSEl2LXdsR3BfZGFCZ3B2R3dPcVh3VVdaQmFhUDQ5UXNteWVSNkIxODZB?oc=5",
-       "at": 1798881798,
-       "site": "tunisiefocus.com",
-       "acc": 0
-      },
-      {
-       "title": "Cuba, Iran… Le nouveau Congrès démocrate pourra-t-il empêcher Donald Trump de bombarder à sa guise",
-       "media": "Le Parisien",
-       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOWNTZnhiMUpTZ2NHTUdBZUpHMVBIUTdIeHhBVnRiVlEwSmcxa00zOWxoaGpMbWJ4S3paRlYtM01URE9UV1c5R1lkdlhrbFVfb0taZ3U5RVJRajFlR2NVYXdDODBrbTNvc2xyUDlfUTRncXd6UHdBOXEwUWxpQVB6Z2o3ejFrcVRWdkRBbjRMVGd2REZZVTVkdEZvU0NwaXRNYXJ4d3Z6RzBYaWV2QUVHem9MUGJ5RHhjSTQ5UExYUHkyQzZ2YkEtRFhhaTFnTDkxODdKQnpwaXVyQ0Q3djd0dFI2Vk1kOW0tLXlhYm9TdUpHeUNFZi1EakdCS3JsbUZneTMtYy02N1JxZw?oc=5",
-       "at": 1798873200,
-       "site": "leparisien.fr",
-       "acc": 2
       }
      ]
     }
    ],
-   "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG",
-   "credit": "Le Figaro"
+   "img": "https://focus.huffingtonpost.fr/2027/01/02/130/0/4600/2587/0/0/60/0/c2e9e3a_upload-1-f1zlbgz8cm9k-afp-20270102-e3tw6wf-v3-highres-topshotusiranisraelwar.jpg",
+   "credit": "Le HuffPost"
   },
   "Frappes sur Cuba": {
    "onglet": "I",
@@ -4630,6 +4622,35 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Après Cuba, les États-Unis lancent des frappes d’envergure contre l’Iran avec Israël",
+     "media": "Le HuffPost",
+     "url": "https://www.huffingtonpost.fr/international/video/apres-cuba-les-etats-unis-lancent-des-frappes-d-envergure-contre-l-iran-avec-israel_382109.html",
+     "at": 1798886709,
+     "site": "huffingtonpost.fr",
+     "acc": 1,
+     "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté.",
+     "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg"
+    },
+    {
+     "title": "Cuba affirme que les drones visés par les frappes américaines étaient défensifs",
+     "media": "Euronews",
+     "url": "https://fr.euronews.com/2027/01/02/cuba-affirme-que-les-drones-vises-par-les-frappes-americaines-etaient-defensifs",
+     "at": 1798886323,
+     "site": "fr.euronews.com",
+     "acc": 1,
+     "desc": "Trump a averti que les États-Unis \"pourraient aller jusqu'au bout\" à Cuba, suggérant une possible action pour renverser le gouvernement de l'île."
+    },
+    {
+     "title": "Cuba: après la frappe américaine, les opposants craignent un durcissement de la répression",
+     "media": "RFI",
+     "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
+     "at": 1798885596,
+     "site": "rfi.fr",
+     "acc": 1,
+     "desc": "Au moins sept opposants ont été arrêtés à Cuba depuis la frappe américaine du 28 décembre, selon des organisations de défense des droits humains. Sous pression de Washington, le pouvoir cubain cherche également à contenir toute…",
+     "img": "https://s.rfi.fr/media/display/bbc0bb46-0696-11f2-b7d4-59ec80bf33d0/w:1024/p:16x9/AP26365699949549.jpg"
+    },
+    {
      "title": "Cuba reconnaît l’existence d’un programme de drones militaires après les frappes américaines",
      "media": "21News",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVA3MFNjSDM2VVdaNFVubzh4MWt2NFBUejgzNzgyaE5PSWhWSEN2Z3J0cmh1M2JrbmtIYmpvTzhPRHctUXVQNjF2Tk1XTnMtVk9FVjVLWTNzRjl1OVh3MU9sVTZpNE5DaWFDNkxaaWVNZmhlWm85LTZBZlJvUWdKU1BMRkhrM3drN1N3ODVaUXFJTWNxRU1CUzcyYXNyV01LVmdEZWJDXzVNSVBlaENlMFB0SQ?oc=5",
@@ -4646,16 +4667,6 @@ const EDITION={
      "acc": 2,
      "img": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg",
      "desc": "Nicolas Senèze, notre ancien correspondant à Rome, revient sur certaines réactions américaines après l’appel de Léon XIV au « respect de la souveraineté » et à « éviter toute forme de violence » après les frappes américaines sur…"
-    },
-    {
-     "title": "Après Cuba, les États-Unis lancent des frappes d’envergure contre l’Iran avec Israël",
-     "media": "Le HuffPost",
-     "url": "https://www.huffingtonpost.fr/international/video/apres-cuba-les-etats-unis-lancent-des-frappes-d-envergure-contre-l-iran-avec-israel_382109.html",
-     "at": 1798871782,
-     "site": "huffingtonpost.fr",
-     "acc": 1,
-     "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg",
-     "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté."
     },
     {
      "title": "Cuba : à Nantes (Loire-Atlantique), 13 partis et syndicats appellent à manifester",
@@ -4732,24 +4743,6 @@ const EDITION={
      "acc": 1,
      "img": "https://s.rfi.fr/media/display/53b01ee4-0609-11f2-ac5d-dda51d11c6f2/w:1024/p:16x9/AP26362561897708.jpg",
      "desc": "Le président américain n'a pas hésité à déterrer une vieille loi de 1954, de l'époque de la fin du Maccarthysme, pour s'en prendre aux figures de l'aile gauche du Parti démocrate. Ces dernières avaient dénoncé la frappe ordonnée…"
-    },
-    {
-     "title": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
-     "at": 1798828319,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg",
-     "desc": "Le renseignement américain confirme l’existence de ce programme, sans toutefois faire état d’une menace imminente pour les États-Unis."
-    },
-    {
-     "title": "Frappes américaines à Cuba: l'inquiétude des habitants / La Lituanie prend la tête du Conseil de l'Union européenne / Belgique: Bruxelles bannit les trottinettes en libre-service...",
-     "media": "Le français facile avec RFI",
-     "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPRG1iNng3UVVhUHRPeGxQUXhTNFFoTGlpU0hJdU1mYTdqdThrYmtCaWRkSXhFYlRxTDRfd0FjZ01zeUItWXBJekZfNWVSZjNYMGNYem1UcThPNV8yN1RXQU5qaEVXdDhVU2FLSzNPaTJSNG9hR2wxV0lhUWVYeGtZM242UkVoY1FpbUdITi1OZlh5OWIyVXVxcWI3d3pCRnVYSHJRNjZGNUhLWHRqY2lka0VpUElRYW5NTnVWazNJcXpDM2k3UFdteXMyOTB2eHJUanFqeGRHU29SMVota0VHdUFFVUlwUE1nVWFTUVhaMWVwR29mTFd6U2xRRG8tdlVlaXJRckJVRktvZnZKQUd1T2hBNi1Zdjc5am5IQ1laMVdqbzRtbl81el9ZYUlBbW5ZOFY3SU9uSUFVMVFxbHdRY2lLTmdSYThJT0Y1WVBKc2JEUXZtUzN5YU5OSUxleXJ2QUNjcVY1VlJkUXoyNG9ZODRnX010U0JFTUNUdnRyVFlGQnVKdmcwWGdLbGphVENVQ1E?oc=5",
-     "at": 1798825884,
-     "site": "francaisfacile.rfi.fr",
-     "acc": 0
     }
    ],
    "voisins": [
@@ -4757,6 +4750,16 @@ const EDITION={
      "nom": "L'opposition cubaine",
      "texte": "Affaiblis par la prison et l'exil, les opposants défendent des lignes diverses et ne sont associés à aucune négociation, selon Mediapart et Libération.",
      "arts": [
+      {
+       "title": "Cuba: après la frappe américaine, les opposants craignent un durcissement de la répression",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
+       "at": 1798885596,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Au moins sept opposants ont été arrêtés à Cuba depuis la frappe américaine du 28 décembre, selon des organisations de défense des droits humains. Sous pression de Washington, le pouvoir cubain cherche également à contenir toute…",
+       "img": "https://s.rfi.fr/media/display/bbc0bb46-0696-11f2-b7d4-59ec80bf33d0/w:1024/p:16x9/AP26365699949549.jpg"
+      },
       {
        "title": "Au Venezuela, un an après la chute de Maduro, dissidents et exilés prennent le chemin du retour",
        "media": "Libération",
@@ -4775,16 +4778,6 @@ const EDITION={
        "acc": 2,
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBjZTM5NjdlNTdlZjYyYWVmNTQ4MjA4YmFiMjg2ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=855077c23593f5fcf1cfdb990413390cddc2906a48f3c031e2cc715be41eadb5",
        "desc": "Trois jours après les bombardements américains sur La Havane, certains adversaires du régime communiste espèrent que Washington ira jusqu’à provoquer sa chute. D’autres, victimes de la répression, refusent de voir le sort de leur…"
-      },
-      {
-       "title": "Arrêté après l’attaque américaine à Cuba, Manuel Cuesta, figure de l’opposition, a été libéré",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/arrete-apres-l-attaque-americaine-a-cuba-manuel-cuesta-figure-de-l-opposition-a-ete-libere_381549.html",
-       "at": 1798746174,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "img": "https://focus.huffingtonpost.fr/2026/12/31/244/0/3500/1968/0/0/60/0/a985528_upload-1-d6jrc3f3k1hs-afp-20261229-e3kx49e-v1-highres-filescubausconflictdissident.jpg",
-       "desc": "Figure de la dissidence cubaine, il a été libéré moyennant une amende et une assignation à résidence. Au moins sept autres opposants ont été arrêtés."
       }
      ]
     },
@@ -4857,8 +4850,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg",
-   "credit": "La Croix"
+   "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg",
+   "credit": "Le HuffPost"
   }
  },
  "audio": {
