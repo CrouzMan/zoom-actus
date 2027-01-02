@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798821497,
- "maj": 1798862686,
+ "maj": 1798868045,
  "tabs": [
   {
    "name": "International",
@@ -149,14 +149,34 @@ const EDITION={
      "reach": 65,
      "arts": [
       {
-       "title": "EN DIRECT - Frappes en Iran : Trump confirme que le guide suprême iranien, Mojtaba Khamenei, a été ciblé, nouvelles explosions à Téhéran",
+       "title": "Guerre au Moyen-Orient : Les États-Unis et Israël frappent l’Iran, qui riposte… Le point sur la nuit",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-liran-qui-riposte-le-point-sur-la-nuit-41324512-0636-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798868029,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Nouvelles frappes américaine et israélienne sur l’Iran et riposte de Téhéran dans la région, au moins 18 morts à Gaza… Le point sur la nuit du 1er au 2 janvier 2027.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzJmMmVjMjI3NTg3ZmE1YWMwMGM1YzIwNjFlYTYzZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc10ba917485e6965fb8dc50564235c8393c2469228e5de1408a699dfb1fa0ad"
+      },
+      {
+       "title": "EN DIRECT - Bombardements en Iran : les frappes vont durer «encore longtemps» selon Trump, alerte aux missiles en Israël",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-       "at": 1798862582,
+       "at": 1798867503,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/6d259ff6d427be2bf0e5c2ac62f3740d2bf5fb4268b781cb1d1f10bcbfecff92.jpg"
+       "img": "https://i.f1g.fr/media/cms/3000x1676_crop/2027/01/02/8a612baa4cff3e99c6dd77f3e755a1e0133df0496eec460132818a1d802f3def.jpg"
+      },
+      {
+       "title": "Frappes en Iran: Jean-Luc Mélenchon condamne la reprise des \"activités d'agressions militaires\" d'Israël et des États-Unis",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/politique/video-frappes-en-iran-jean-luc-melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-israel-et-des-etats-unis_VN-202701020052.html",
+       "at": 1798867464,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Après une période d'accalmie, le conflit entre Washington et Téhéran vient de connaître une brusque escalade. Au cours de la nuit, les armées américaine et israélienne ont lancé une offensive aérienne massive visant des dizaines…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_Z-hcFHIsDPGIs0GRfLDVFFO7iQ=/0x0:1280x720/800x0/images/Frappes-en-Iran-Jean-Luc-Melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-Israel-et-des-Etats-Unis-2409590.jpg"
       },
       {
        "title": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
@@ -169,16 +189,6 @@ const EDITION={
        "img": "https://s.france24.com/media/display/64a292fc-064c-11f2-b734-dda51d11c6f2/w:1024/p:16x9/NW332026-O-01-20270102-01.jpg"
       },
       {
-       "title": "Les États-Unis et Israël frappent l’Iran, de nombreuses explosions entendues dans plusieurs villes dont Téhéran",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/les-etats-unis-et-israel-frappent-liran-de-nombreuses-explosions-entendues-dans-plusieurs-villes-dont-teheran-36865e1c-0638-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798851593,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Les États-Unis et Israël ont lancé tôt samedi 2 janvier une nouvelle série de bombardements contre l’Iran, où plusieurs explosions ont été entendues à Téhéran et dans plusieurs autres villes.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMjBmZmJmMjY2YjZhMzFlM2FkM2RlNjRjNDk2MWU2MTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8ccf454cce3b70d12cb5405c03c98d52560e55e7c0ba8eee81e5bbe108fa506c"
-      },
-      {
        "title": "EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Trump annonce une offensive de longue durée contre l’Iran...",
        "media": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique?at_medium=display&at_campaign=149",
@@ -187,16 +197,6 @@ const EDITION={
        "acc": 1,
        "desc": "Suivez toute l'actualité du conflit au Moyen-Orient en ce samedi 2 janvier après les nouvelles attaques menées par les Etats-Unis et Israël contre l'Iran",
        "img": "https://img.20mn.fr/f1wOwwEkSXqz6nfTiV2zLyk/1200x768_le-president-donald-trump-prend-la-parole-lors-de-la-signature-d-un-projet-de-loi-sur-les-anciens-combattants-a-mar-a-lago-le-lundi-28-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flpu529-26362601682897-2612281744"
-      },
-      {
-       "title": "Guerre au Moyen-Orient : les États-Unis et Israël frappent l'Iran selon des médias américains",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-l-iran-selon-des-medias-americains_VN-202701010387.html",
-       "at": 1798845369,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Selon plusieurs médias américains, dont le New York Post et Axios, il s’agit d’une opération des forces armées américaines et israéliennes. Ces frappes interviennent après une réunion entre Donald Trump et son équipe de sécurité…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dss6atPdeVEAZijpXbzKXWAkMf4=/0x0:1280x720/800x0/images/Guerre-au-Moyen-Orient-les-Etats-Unis-et-Israel-frappent-l-Iran-selon-des-medias-americains-2409578.jpg"
       },
       {
        "title": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
@@ -255,8 +255,8 @@ const EDITION={
        "L'Iran se dit « prêt » à la guerre, Donald Trump étudie de nouvelles frappes"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/6d259ff6d427be2bf0e5c2ac62f3740d2bf5fb4268b781cb1d1f10bcbfecff92.jpg",
-     "credit": "Le Figaro"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzJmMmVjMjI3NTg3ZmE1YWMwMGM1YzIwNjFlYTYzZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc10ba917485e6965fb8dc50564235c8393c2469228e5de1408a699dfb1fa0ad",
+     "credit": "Ouest-France"
     },
     {
      "label": "Guerre en Ukraine",
@@ -271,6 +271,15 @@ const EDITION={
      "fresh": 0,
      "reach": 44,
      "arts": [
+      {
+       "title": "Xi Jinping, Ukraine, Gaza, Louie Pérez : les informations de la nuit",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-xi-jinping-ukraine-gaza-louie-perez-les-informations-de-la-nuit_299280",
+       "at": 1798864204,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "img": "https://focus.courrierinternational.com/2026/12/31/0/0/5382/3588/644/0/60/0/fbb8472_ftp-1-iewl9ahh2mto-afp-e3q29mm.jpg"
+      },
       {
        "title": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
        "media": "Le Monde",
@@ -320,16 +329,6 @@ const EDITION={
        "acc": 1,
        "desc": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce vendredi, alors que le conflit rentre dans sa cinquième année, les deux pays s’accusent de ne pas respecter la trêve du Nouvel An et l’Europe arrête le GNL…",
        "img": "https://img.20mn.fr/CsRj91I5Qwqp1cLpEoxW-Ck/1200x768_cette-photo-prise-le-9-avril-2026-au-terminal-gazier-engie-de-montoir-de-bretagne-montre-le-methanier-gaz-naturel-liquefie-yakov-gakkel-le-navire-de-la-societe-russe-yamal-lng-navigue-sous-pavillon-des-bahamas-le-methanier-yakov-gakkel-provenait-du-port-russe-de-sabetta-et-livrait-du-gnl-a-la-societe-energetique-francaise-engie-a-montoir-de-bretagne-dans-l-ouest-de-la-france-salom-gomis-r004-credit-sebastien-salom-gomis-sipa-2604131254"
-      },
-      {
-       "title": "Guerre en Ukraine : six civils tués pendant la trêve… Le bilan du vendredi 1er janvier",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1773-point-conflit-ukrainien-poutine-aujourdhui-20270101",
-       "at": 1798820794,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Les violations de Moscou lors du cessez-le-feu de Nouvel An ont fait six morts. Les Russes n’ont quasiment pas progressé en 2026 sur le territoire ukrainien. Retrouvez l’actualité de la guerre en Ukraine de ce vendredi 1er…",
-       "img": "https://i.la-croix.com/x/2027/01/01/2625881-des-agents-municipaux-deblayent-les-debris-pres-d-.jpg"
       }
      ],
      "carte": {
@@ -385,8 +384,8 @@ const EDITION={
        "Un enfant tué à Kharkiv en pleine trêve, Kiev et Moscou s'accusent de la violer"
       ]
      ],
-     "img": "https://img.lemde.fr/2027/01/01/473/0/5680/2840/644/322/60/0/b490462_ftp-1-br3c1genc5p2-afp-e3ta8km.jpg",
-     "credit": "Le Monde"
+     "img": "https://focus.courrierinternational.com/2026/12/31/0/0/5382/3588/644/0/60/0/fbb8472_ftp-1-iewl9ahh2mto-afp-e3q29mm.jpg",
+     "credit": "Courrier international"
     },
     {
      "label": "Guerre à Gaza",
@@ -401,6 +400,15 @@ const EDITION={
      "fresh": 0,
      "reach": 13,
      "arts": [
+      {
+       "title": "Xi Jinping, Ukraine, Gaza, Louie Pérez : les informations de la nuit",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-xi-jinping-ukraine-gaza-louie-perez-les-informations-de-la-nuit_299280",
+       "at": 1798864204,
+       "site": "courrierinternational.com",
+       "acc": 2,
+       "img": "https://focus.courrierinternational.com/2026/12/31/0/0/5382/3588/644/0/60/0/fbb8472_ftp-1-iewl9ahh2mto-afp-e3q29mm.jpg"
+      },
       {
        "title": "Dès le premier jour de 2027, les frappes israéliennes font 18 morts à Gaza, dont deux enfants",
        "media": "Le HuffPost",
@@ -449,16 +457,6 @@ const EDITION={
        "acc": 1,
        "desc": "Au moins 18 personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et des tirs israéliens dans la bande de Gaza.",
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ltlt9lXXp2m2JjTaU7JeF6zKnzA=/0x0:2048x1152/800x0/images/Bombardements-Gaza-2348912.jpg"
-      },
-      {
-       "title": "A Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798812077,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "\"Les gens étaient en train de célébrer l'année 2027, pendant que nous la marquions dans le sang\", a déclaré un membre d'une famille endeuillée.",
-       "img": "https://www.franceinfo.fr/pictures/O95TDxdPawYtHRXsKchRDwnjzqo/0x482:8192x5090/432x243/filters:format(jpg)/2027/01/01/6b37ade6c07f1891918826.jpg"
       }
      ],
      "carte": {
@@ -1627,24 +1625,34 @@ const EDITION={
      "reach": 47,
      "arts": [
       {
-       "title": "La Californie passe le jour de l’An sous une puissante tempête, alimentée par El Niño",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/etats-unis/la-californie-passe-le-nouvel-an-sous-une-puissante-tempete-alimentee-par-el-nino-66f56b3e-0650-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798856590,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "La Californie passe le Nouvel An sous des pluies torrentielles vendredi, provoquées par une puissante tempête alimentée par El Niño qui engendre inondations, glissements de terrain et tornades autour de Los Angeles.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzU1ZWZhMzEyNTRlOWM3OWQwN2YyNmM2MDFjNDAwNjA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a7ee28c1d3ef89d7566588adba85a210d06d187660e8686b21386a635c712311"
-      },
-      {
-       "title": "Tempête : 17 departement en orange, 2 en rouge – 01/01",
+       "title": "Tempête Éric: la Gironde et les Landes restent en vigilance rouge pluie-inondations",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-tempete-17-departement-en-orange-2-en-rouge-01-01_VN-202701010386.html",
-       "at": 1798844371,
+       "url": "https://www.bfmtv.com/meteo/video-tempete-eric-la-gironde-et-les-landes-restent-en-vigilance-rouge-pluie-inondations_VN-202701020054.html",
+       "at": 1798867827,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Chaque week-end, Julie Hammett vous accompagne de 21h à 00h dans BFM Grand Soir.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3PyjHC3STMtMo1Pu-YErinTjTFo=/0x0:1280x720/800x0/images/Tempete-17-departement-en-orange-2-en-rouge-01-01-2409576.jpg"
+       "desc": "La montée des eaux inquiète en Nouvelle-Aquitaine. Deux départements sont placés en vigilance rouge pluie-inondation: les Landes et la Gironde. L'évolution de la situation reste très incertaine, plusieurs cours d'eau ont déjà…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2w88sYH_8uCmc-m2cjQ8ukxYY8o=/0x0:1280x720/800x0/images/Tempete-Eric-la-Gironde-et-les-Landes-restent-en-vigilance-rouge-pluie-inondations-2409591.jpg"
+      },
+      {
+       "title": "Le dessin de Chaunu : 2027, année d’élection et de tempête",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/medias/ouest-france/chaunu/le-dessin-de-chaunu-2027-annee-delection-et-de-tempete-7eae462c-060c-11f2-bd72-2a5208139050?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798865105,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Le dessinateur et caricaturiste Chaunu croque au quotidien l’actualité française et internationale pour Ouest-France. Aujourd’hui, le premier jour d’une année qui sera marquée par la présidentielle et qui débute sous le vent et…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxOWMyODQ2MTg3MDE1YWViZTQwNzI5ZTBmNmMxOTg5MTA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ace648362f77f3d9d6a634a5bfee5e1984376d80c0bb7ca12f38023485f8da3d"
+      },
+      {
+       "title": "\"Retours de vacances très difficiles\" : la neige va tomber de plus en plus bas, la circulation perturbée en Occitanie",
+       "media": "Actu.fr",
+       "url": "https://actu.fr/occitanie/toulouse_31555/retours-de-vacances-tres-difficiles-la-neige-va-tomber-de-plus-en-plus-bas-la-circulation-perturbee-en-occitanie_65240412.html",
+       "at": 1798863361,
+       "site": "actu.fr",
+       "acc": 0,
+       "desc": "La limite pluie-neige doit s'abaisser en Occitanie samedi 2 janvier 2027. \"Des retours de vacances très difficiles attendus samedi en montagne\", prévient Météo Pyrénées.",
+       "img": "https://static.actu.fr/uploads/2027/01/circulation-difficile-rouen-neige-960x640-1-1024x557.jpg"
       },
       {
        "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
@@ -1675,16 +1683,6 @@ const EDITION={
        "acc": 2,
        "desc": "Revivez dans ce replay les dernières informations de ce jeudi 31 décembre liées à la tempête Eric sur LaDepeche.fr.",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b377141984accdeca021298/standard/image.png?v=1"
-      },
-      {
-       "title": "Tempête Éric : d'intenses chutes de neige en Savoie, la circulation très perturbée",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/meteo/neige/tempete-eric-d-intenses-chutes-de-neige-en-savoie_8352860.html#xtor=RSS-3-%5Bfrance%5D",
-       "at": 1798837456,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "La neige est tombée en abondance dans les Alpes lors du passage de la tempête Éric : jusqu'à un mètre a été mesuré localement. La circulation a été très compliquée dans l'après-midi du 1er janvier pour les vacanciers, qui ont…",
-       "img": "https://www.franceinfo.fr/pictures/DXfphq9fs9-S71zauFJ546f98Xs/0x115:1318x856/432x243/filters:format(jpg)/2027/01/01/6b3806fc0b68a615398338.png"
       }
      ],
      "carte": {
@@ -1744,7 +1742,7 @@ const EDITION={
        "Tempête Éric : 63 départements en vigilance orange vendredi, des trains à l'arrêt"
       ]
      ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3PyjHC3STMtMo1Pu-YErinTjTFo=/0x0:1280x720/800x0/images/Tempete-17-departement-en-orange-2-en-rouge-01-01-2409576.jpg",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2w88sYH_8uCmc-m2cjQ8ukxYY8o=/0x0:1280x720/800x0/images/Tempete-Eric-la-Gironde-et-les-Landes-restent-en-vigilance-rouge-pluie-inondations-2409591.jpg",
      "credit": "BFM"
     },
     {
@@ -2650,14 +2648,14 @@ const EDITION={
      "reach": 62,
      "arts": [
       {
-       "title": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+       "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
        "media": "Le Monde",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
-       "at": 1798740080,
+       "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+       "at": 1798864212,
        "site": "lemonde.fr",
        "acc": 2,
-       "desc": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du…",
-       "img": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg"
+       "desc": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
+       "img": "https://img.lemde.fr/2026/12/16/1013/0/1665/832/644/322/60/0/09dba59_upload-1-ttathvbrpfru-jmug261216013.jpg"
       },
       {
        "title": "Budget 2027 : l’État n’aidera plus directement les Régions à former plus d’infirmiers et d’infirmières",
@@ -2729,7 +2727,7 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://img.lemde.fr/2026/12/17/656/0/8000/4000/644/322/60/0/86dce02_upload-1-hlkqn9tsvc3w-jmug261216003.jpg",
+     "img": "https://img.lemde.fr/2026/12/16/1013/0/1665/832/644/322/60/0/09dba59_upload-1-ttathvbrpfru-jmug261216013.jpg",
      "credit": "Le Monde"
     },
     {
@@ -3354,6 +3352,14 @@ const EDITION={
        "img": "https://static.actu.fr/uploads/2026/08/e6c1be1601796cac1be160179aec1bv-1024x557.jpg"
       },
       {
+       "title": "Samu de Haute-Garonne : record d'appels et tensions aux urgences en période de crise",
+       "media": "actu-locale.fr",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzZmNkNBVXNqblIteWNxbjZKdVNrODFiQjhKQ0ppYURwc05JZlB1dWU5Qmh4RUhzZjFGdGZuSmM2blRpdW1GaWIzRG0tejc0QTlSUEtZT2ZEeGNhc3VnRjluMUZUTzZtRG5BdEFvVDRHX25wU2RZYjlxR2NCeE1kZ0tLVnhrNHh1YWpCY01ZZmpCc2J3RHhKQmFISkU5QVpjUVZNYTJGb3VWTmZXNmNxdkUxMA?oc=5",
+       "at": 1798866038,
+       "site": "actu-locale.fr",
+       "acc": 0
+      },
+      {
        "title": "« C’est impossible à gérer » : le directeur du Samu de Haute-Garonne tire la sonnette d’alarme",
        "media": "Le Journal Toulousain",
        "url": "https://www.lejournaltoulousain.fr/occitanie/haute-garonne/actualites-haute-garonne/impossible-gerer-directeur-samu-haute-garonne-tire-sonnette-alarme-408448/",
@@ -3377,14 +3383,6 @@ const EDITION={
        "at": 1798622400,
        "site": "lopinion.com",
        "acc": 1
-      },
-      {
-       "title": "Samu de Haute-Garonne : un record de 2 445 appels en 24 heures le 26 décembre 2026",
-       "media": "actu-locale.fr",
-       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUm44bEhmWTl0OXRCU0t4NU5yOGpkNk9JZkdId0l6Y3ZaS25LZEdrTkZIUFBFV2NCWkFFTDMtZWRvSVhmNEVwWGxSZnI4cWJaOUpvMmtNamwxTUxpUzVaUUE0UUM3NzM1STZfQmFpOWxNRXdEUlMxQU95Y3N3WEZMU3psaG9FcEo4S3RScTQtNURQdEVEVGs4ZUxidVFDa1lrNE5DYjJuSTdhVlNlNWhQRjBIZEprN3Y2eER2eFdGcEFBTE5jZG9IMlp3Q0JmX3RnekN1U3FFMEIxaXFPdmZXUmdwX0xkdWpEcm03SkZ2VnBuaUNJRUpKUmJtZVJaSk1ad3BaeVE2UTl5RWloU0ZIamRFWG4zckdha2tiV2VNU1RGckhJSXc?oc=5",
-       "at": 1798643450,
-       "site": "actu-locale.fr",
-       "acc": 0
       }
      ],
      "neuf": [
@@ -3439,6 +3437,16 @@ const EDITION={
      "reach": 7,
      "arts": [
       {
+       "title": "\"Retours de vacances très difficiles\" : la neige va tomber de plus en plus bas, la circulation perturbée en Occitanie",
+       "media": "Actu.fr",
+       "url": "https://actu.fr/occitanie/toulouse_31555/retours-de-vacances-tres-difficiles-la-neige-va-tomber-de-plus-en-plus-bas-la-circulation-perturbee-en-occitanie_65240412.html",
+       "at": 1798863361,
+       "site": "actu.fr",
+       "acc": 0,
+       "desc": "La limite pluie-neige doit s'abaisser en Occitanie samedi 2 janvier 2027. \"Des retours de vacances très difficiles attendus samedi en montagne\", prévient Météo Pyrénées.",
+       "img": "https://static.actu.fr/uploads/2027/01/circulation-difficile-rouen-neige-960x640-1-1024x557.jpg"
+      },
+      {
        "title": "VIDEO. Tempête Eric : \"à une minute près je me faisais écraser\"… petit miracle en ce premier jour de l'année à Toulouse après la chute d'un arbre sur deux voitures",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/video-tempete-eric-a-une-minute-pres-je-me-faisais-ecraser-petit-miracle-en-ce-premier-jour-de-lannee-a-toulouse-apres-la-chute-dun-arbre-sur-deux-13727520.php",
@@ -3447,16 +3455,6 @@ const EDITION={
        "acc": 2,
        "desc": "Ce vendredi 1er janvier, vers 17 heures, un tilleul s'est écrasé sur deux voitures stationnées sur l'avenue Jules-Julien à Toulouse, une artère habituellement très fréquentée à cette heure-ci. Aucune personne n'a été...",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b3801f5bb094e888f09893c/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Tempête Éric : un arbre d'environ 15 m tombe en plein milieu d'une avenue de Toulouse, des voitures écrasées",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/tempete-eric-un-arbre-d-environ-15-m-tombe-en-plein-milieu-d-une-avenue-de-toulouse-des-voitures-ecrasees_65240284.html",
-       "at": 1798826311,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Un arbre d’une quinzaine de mètres, déraciné par la tempête Eric, a chuté sur la route, avenue Jules-Julien, à Toulouse, ce vendredi 1er janvier à 17h, écrasant deux voitures.",
-       "img": "https://static.actu.fr/uploads/2027/01/screenshot-20270101-1851232-censored-1024x557.jpg"
       },
       {
        "title": "Retard des rames Oxygène sur la ligne Paris-Limoges-Toulouse: \"Il faut un plan B\" dit le président d'Urgence Ligne POLT",
@@ -3515,8 +3513,8 @@ const EDITION={
        "La neige tombe dès 1 000 mètres en Occitanie, la circulation se complique"
       ]
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3801f5bb094e888f09893c/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "img": "https://static.actu.fr/uploads/2027/01/circulation-difficile-rouen-neige-960x640-1-1024x557.jpg",
+     "credit": "Actu.fr"
     },
     {
      "label": "Nouvel An",
@@ -3605,7 +3603,7 @@ const EDITION={
        "Métro toute la nuit et manifestations encadrées : le Nouvel An à Toulouse"
       ]
      ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34d6bdc2ef02ca3a002f62/standard/image.jpg?v=1",
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3801f5bb094e888f09893c/standard/image.jpg?v=1",
      "credit": "La Dépêche"
     },
     {
@@ -4051,14 +4049,74 @@ const EDITION={
    },
    "arts": [
     {
-     "title": "EN DIRECT - Frappes en Iran : Trump confirme que le guide suprême iranien, Mojtaba Khamenei, a été ciblé, nouvelles explosions à Téhéran",
+     "title": "Guerre au Moyen-Orient : Les États-Unis et Israël frappent l’Iran, qui riposte… Le point sur la nuit",
+     "media": "Ouest-France",
+     "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-liran-qui-riposte-le-point-sur-la-nuit-41324512-0636-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "at": 1798868029,
+     "site": "ouest-france.fr",
+     "acc": 2,
+     "desc": "Nouvelles frappes américaine et israélienne sur l’Iran et riposte de Téhéran dans la région, au moins 18 morts à Gaza… Le point sur la nuit du 1er au 2 janvier 2027.",
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzJmMmVjMjI3NTg3ZmE1YWMwMGM1YzIwNjFlYTYzZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc10ba917485e6965fb8dc50564235c8393c2469228e5de1408a699dfb1fa0ad"
+    },
+    {
+     "title": "EN DIRECT - Bombardements en Iran : les frappes vont durer «encore longtemps» selon Trump, alerte aux missiles en Israël",
      "media": "Le Figaro",
      "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-     "at": 1798862582,
+     "at": 1798867503,
      "site": "lefigaro.fr",
      "acc": 2,
      "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/6d259ff6d427be2bf0e5c2ac62f3740d2bf5fb4268b781cb1d1f10bcbfecff92.jpg"
+     "img": "https://i.f1g.fr/media/cms/3000x1676_crop/2027/01/02/8a612baa4cff3e99c6dd77f3e755a1e0133df0496eec460132818a1d802f3def.jpg"
+    },
+    {
+     "title": "Frappes en Iran: Jean-Luc Mélenchon condamne la reprise des \"activités d'agressions militaires\" d'Israël et des États-Unis",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/politique/video-frappes-en-iran-jean-luc-melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-israel-et-des-etats-unis_VN-202701020052.html",
+     "at": 1798867464,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Après une période d'accalmie, le conflit entre Washington et Téhéran vient de connaître une brusque escalade. Au cours de la nuit, les armées américaine et israélienne ont lancé une offensive aérienne massive visant des dizaines…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_Z-hcFHIsDPGIs0GRfLDVFFO7iQ=/0x0:1280x720/800x0/images/Frappes-en-Iran-Jean-Luc-Melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-Israel-et-des-Etats-Unis-2409590.jpg"
+    },
+    {
+     "title": "Frappes en Iran: une opération largement contestée par les démocrates",
+     "media": "BFM",
+     "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-frappes-en-iran-une-operation-largement-contestee-par-les-democrates_VN-202701020051.html",
+     "at": 1798867275,
+     "site": "bfmtv.com",
+     "acc": 1,
+     "desc": "Après une période d'accalmie, le conflit entre Washington et Téhéran vient de connaître une brusque escalade. Au cours de la nuit, les armées américaine et israélienne ont lancé une offensive aérienne massive visant des dizaines…",
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JmfbGa23pPPzlIx-RG05NQZBXV4=/0x0:1280x720/800x0/images/Frappes-en-Iran-une-operation-largement-contestee-par-les-democrates-2409589.jpg"
+    },
+    {
+     "title": "EN DIRECT, Iran : ​les Etats-Unis et Israël bombardent massivement l’Iran, disant viser le Guide suprême et les capacités nucléaires de Téhéran",
+     "media": "Le Monde",
+     "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
+     "at": 1798867142,
+     "site": "lemonde.fr",
+     "acc": 2,
+     "desc": "L’armée américaine a dit avoir largué sur une île iranienne sa bombe conventionnelle la plus puissante. Dans un message publié sur Truth Social, Donald Trump évoque « le comportement de plus en plus effronté de l’Iran »…",
+     "img": "https://img.lemde.fr/2027/01/02/60/0/1920/960/644/322/60/0/cd4f3d1_ftp-1-eii7v0rszo3j-2027-01-02t034353z-431618510-rc23kpa5hf1o-rtrmadp-3-iran-crisis-strike.JPG"
+    },
+    {
+     "title": "«Mère de toutes les bombes», guide suprême ciblé, pays du Golfe touchés : le récit de la nuit où la guerre en Iran a redémarré",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/mere-de-toutes-les-bombes-guide-supreme-cible-pays-du-golfe-touches-le-recit-de-la-nuit-ou-la-guerre-en-iran-a-redemarre-20270102",
+     "at": 1798866417,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "Les États-Unis et Israël ont lancé l’opération «True Alliance» avec des bombardements massifs contre l’Iran dans la nuit de vendredi à samedi. Le régime a répliqué en ciblant tous les pays de la région.",
+     "img": "https://i.f1g.fr/media/cms/3000x1685_crop/2027/01/02/2c41d6a3c5daecd111da3f59e62ef89f908ba61c980d282bd914921cbbe8f1fe.jpg"
+    },
+    {
+     "title": "Les États-Unis et Israël lancent une attaque conjointe contre l’Iran, “ravivant une guerre coûteuse”",
+     "media": "Courrier international",
+     "url": "https://www.courrierinternational.com/article/moyen-orient-les-etats-unis-et-israel-lancent-une-attaque-conjointe-contre-l-iran-ravivant-une-guerre-couteuse_299247",
+     "at": 1798864650,
+     "site": "courrierinternational.com",
+     "acc": 2,
+     "desc": "Après des mois de tensions et d’échecs diplomatiques, les États-Unis et Israël ont lancé une nouvelle offensive contre Téhéran, dernier acte d’un conflit impopulaire, comme le souligne une partie de la presse. La république…",
+     "img": "https://focus.courrierinternational.com/2027/01/01/0/0/6000/4000/644/0/60/0/e61b6bf_ftp-1-we2fxwlrrk7o-2027-01-01t234452z-1544281257-rc2zjpafx6sz-rtrmadp-3-iran-crisis-usa.JPG"
     },
     {
      "title": "EN DIRECT, Iran : ​Donald Trump annonce que les Etats-Unis ont bombardé massivement l’Iran pour « éradiquer » les gardiens de la révolution ; Israël confirme une opération « conjointe »",
@@ -4067,18 +4125,8 @@ const EDITION={
      "at": 1798862064,
      "site": "lemonde.fr",
      "acc": 2,
-     "desc": "Les frappes visent les capacités nucléaires et militaires de l’Iran, a dit le premier ministre israélien, Gadi Eisenkot. Dans un message publié sur Truth Social, le président américain évoque « la conduite de plus en plus…",
-     "img": "https://img.lemde.fr/2027/01/02/500/0/6000/3000/644/322/60/0/2bdedb5_ftp-1-jwwxqqvbi0vj-1abe1ff2ee7c4c2386dff2f588c7ca28-0-4159d4cdbecc45b2be74275faf61ba6c.jpg"
-    },
-    {
-     "title": "Qui était Saïd Jalili, ancien négociateur du nucléaire iranien, tué dans les frappes américano-israéliennes ?",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/qui-etait-said-jalili-ancien-negociateur-du-nucleaire-iranien-tue-dans-les-frappes-americano-israeliennes-20270102",
-     "at": 1798858337,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "desc": "Figure de l’aile ultraconservatrice du régime iranien, cet homme de 61 ans représentait le guide suprême Mojtaba Khamenei au sein de la plus haute instance sécuritaire du pays.",
-     "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/02/2b197ffc6a0c2e36a44d88341ee1ec57d448b914c1bfad4a3699d0e3c9e3ec1f.jpg"
+     "img": "https://img.lemde.fr/2027/01/02/500/0/6000/3000/644/322/60/0/2bdedb5_ftp-1-jwwxqqvbi0vj-1abe1ff2ee7c4c2386dff2f588c7ca28-0-4159d4cdbecc45b2be74275faf61ba6c.jpg",
+     "desc": "Les frappes visent les capacités nucléaires et militaires de l’Iran, a dit le premier ministre israélien, Gadi Eisenkot. Dans un message publié sur Truth Social, le président américain évoque « la conduite de plus en plus…"
     },
     {
      "title": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
@@ -4087,8 +4135,8 @@ const EDITION={
      "at": 1798854484,
      "site": "france24.com",
      "acc": 1,
-     "desc": "Pour justifier les frappes en Iran, \"Donald Trump ne parle plus seulement du nucléaire iranien\", relève Matthieu Mabin, correspondant pour France 24 à Washington, qui décrypte la communication de Donald Trump sur son réseau…",
-     "img": "https://s.france24.com/media/display/64a292fc-064c-11f2-b734-dda51d11c6f2/w:1024/p:16x9/NW332026-O-01-20270102-01.jpg"
+     "img": "https://s.france24.com/media/display/64a292fc-064c-11f2-b734-dda51d11c6f2/w:1024/p:16x9/NW332026-O-01-20270102-01.jpg",
+     "desc": "Pour justifier les frappes en Iran, \"Donald Trump ne parle plus seulement du nucléaire iranien\", relève Matthieu Mabin, correspondant pour France 24 à Washington, qui décrypte la communication de Donald Trump sur son réseau…"
     },
     {
      "title": "Les États-Unis et Israël frappent l’Iran, de nombreuses explosions entendues dans plusieurs villes dont Téhéran",
@@ -4097,8 +4145,8 @@ const EDITION={
      "at": 1798851593,
      "site": "ouest-france.fr",
      "acc": 2,
-     "desc": "Les États-Unis et Israël ont lancé tôt samedi 2 janvier une nouvelle série de bombardements contre l’Iran, où plusieurs explosions ont été entendues à Téhéran et dans plusieurs autres villes.",
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMjBmZmJmMjY2YjZhMzFlM2FkM2RlNjRjNDk2MWU2MTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8ccf454cce3b70d12cb5405c03c98d52560e55e7c0ba8eee81e5bbe108fa506c"
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMjBmZmJmMjY2YjZhMzFlM2FkM2RlNjRjNDk2MWU2MTM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8ccf454cce3b70d12cb5405c03c98d52560e55e7c0ba8eee81e5bbe108fa506c",
+     "desc": "Les États-Unis et Israël ont lancé tôt samedi 2 janvier une nouvelle série de bombardements contre l’Iran, où plusieurs explosions ont été entendues à Téhéran et dans plusieurs autres villes."
     },
     {
      "title": "🔴 En direct : les États-Unis et Israël frappent à nouveau l'Iran, Téhéran réplique",
@@ -4107,8 +4155,8 @@ const EDITION={
      "at": 1798849807,
      "site": "france24.com",
      "acc": 1,
-     "desc": "Les États-Unis et Israël ont lancé tôt samedi une série de bombardements contre l'Iran, une attaque \"rarement vue dans l'ère militaire moderne\", selon Donald Trump. Il a affirmé au New York Times que les États-Unis avaient, entre…",
-     "img": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg"
+     "img": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
+     "desc": "Les États-Unis et Israël ont lancé tôt samedi une série de bombardements contre l'Iran, une attaque \"rarement vue dans l'ère militaire moderne\", selon Donald Trump. Il a affirmé au New York Times que les États-Unis avaient, entre…"
     },
     {
      "title": "EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Trump annonce une offensive de longue durée contre l’Iran...",
@@ -4117,8 +4165,8 @@ const EDITION={
      "at": 1798847722,
      "site": "20minutes.fr",
      "acc": 1,
-     "desc": "Suivez toute l'actualité du conflit au Moyen-Orient en ce samedi 2 janvier après les nouvelles attaques menées par les Etats-Unis et Israël contre l'Iran",
-     "img": "https://img.20mn.fr/f1wOwwEkSXqz6nfTiV2zLyk/1200x768_le-president-donald-trump-prend-la-parole-lors-de-la-signature-d-un-projet-de-loi-sur-les-anciens-combattants-a-mar-a-lago-le-lundi-28-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flpu529-26362601682897-2612281744"
+     "img": "https://img.20mn.fr/f1wOwwEkSXqz6nfTiV2zLyk/1200x768_le-president-donald-trump-prend-la-parole-lors-de-la-signature-d-un-projet-de-loi-sur-les-anciens-combattants-a-mar-a-lago-le-lundi-28-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flpu529-26362601682897-2612281744",
+     "desc": "Suivez toute l'actualité du conflit au Moyen-Orient en ce samedi 2 janvier après les nouvelles attaques menées par les Etats-Unis et Israël contre l'Iran"
     },
     {
      "title": "« J’avais le devoir absolu d’agir » : Donald Trump et Israël lancent une vaste offensive contre l’Iran",
@@ -4135,54 +4183,8 @@ const EDITION={
      "at": 1798845972,
      "site": "20minutes.fr",
      "acc": 1,
-     "desc": "Les Etats-Unis et Israël ont lancé de nouvelles frappes contre l’Iran. Des explosions ont été entendues à Téhéran, Machhad et Ispahan dans la nuit de vendredi à samedi",
-     "img": "https://img.20mn.fr/GTEIS1LpT8mNTSVW0-SyvSk/1200x768_des-panaches-d-epaisse-fumee-noire-s-elevent-des-reservoirs-des-depots-de-petrole-apres-des-frappes-aeriennes-nocturnes-qui-auraient-ete-menees-par-israel-avec-le-soutien-des-etats-unis-au-nord-ouest-de-teheran-en-iran-le-dimanche-8-mars-2026-les-attaques-ont-touche-plusieurs-installations-de-stockage-de-carburant-et-sites-de-distribution-de-petrole-dans-et-autour-de-la-capitale-provoquant-de-grands-incendies-visibles-dans-toute-la-ville-et-perturbant-certaines-parties-du-reseau-d-approvisionnement-en-carburant-les-autorites-iraniennes-ont-indique-que-plusieurs-installations-avaient-ete-endommagees-et-qu-au-moins-quatre-travailleurs-avaient-ete-tues-alors-que-les-equipes-de-secours-s-efforcaient-de-maitriser-les-incendies-farnood-sipa-24728-credit-farnood-sipa-2603090827"
-    },
-    {
-     "title": "Guerre au Moyen-Orient : les États-Unis et Israël frappent l'Iran selon des médias américains",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-l-iran-selon-des-medias-americains_VN-202701010387.html",
-     "at": 1798845369,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "desc": "Selon plusieurs médias américains, dont le New York Post et Axios, il s’agit d’une opération des forces armées américaines et israéliennes. Ces frappes interviennent après une réunion entre Donald Trump et son équipe de sécurité…",
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dss6atPdeVEAZijpXbzKXWAkMf4=/0x0:1280x720/800x0/images/Guerre-au-Moyen-Orient-les-Etats-Unis-et-Israel-frappent-l-Iran-selon-des-medias-americains-2409578.jpg"
-    },
-    {
-     "title": "DIRECT - Les États-Unis et Israël frappent l'Iran, Téhéran riposte en ciblant l'État hébreu et les pays du Golfe",
-     "media": "RFI",
-     "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
-     "at": 1798844502,
-     "site": "rfi.fr",
-     "acc": 1,
-     "desc": "Des explosions ont été entendues dans les villes iraniennes de Téhéran, Machhad et Ispahan dans la nuit du vendredi 1er au samedi 2 janvier. Les États-Unis et Israël ont ensuite confirmé mener des frappes conjointes contre la…",
-     "img": "https://s.rfi.fr/media/display/7df9e83e-0644-11f2-9e27-dda51d11c6f2/w:1024/p:16x9/GUERRE-ISRAEL-IRAN-MISSILES.jpg"
-    },
-    {
-     "title": "Guerre en Iran: les États-Unis et Israël ont mené des frappes contre plusieurs cibles du pays",
-     "media": "BFM",
-     "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-guerre-en-iran-les-etats-unis-et-israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays_VN-202701010385.html",
-     "at": 1798844331,
-     "site": "bfmtv.com",
-     "acc": 1,
-     "desc": "Selon plusieurs médias américains, dont le New York Post et Axios, il s'agit d'une opération des forces armées américaines et israéliennes. Ces frappes interviennent après une réunion entre Donald Trump et son équipe de sécurité…",
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oJT_N0l6bwCCtRVKxWC8mFogxgg=/0x0:1280x720/800x0/images/Guerre-en-Iran-les-Etats-Unis-et-Israel-ont-mene-des-frappes-contre-plusieurs-cibles-du-pays-2409575.jpg"
-    },
-    {
-     "title": "Explosions à Téhéran, riposte sur Tel-Aviv… Ce que l’on sait des nouvelles frappes des États-Unis et d’Israël en Iran",
-     "media": "Le Parisien",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU2xzcG1OYmlUTGQzaUZvQ2JITmhVQ3dNSUk0TTh1Yl95MDRMeU0tVHBKRzk2QkZvdmQ3N09XV3FhamZRZms2VkhKRUlkNGZ0eHlaT25HYUk2QkJUNFlQVjFyaENfamRWSHpyamRyU2FCSDNiRlRaSGZ5eDB4bmxTWDhXb0FMZ05ZdUt5TDhkczJvdEUyWTd6RWt4OHdVbU1RVk5JaDNXVlEycWUxYW1qbE1iNnVIZDBfM2ZDY1lJakVCQmtkSFY4eWtHVmhzMG5tdnp3?oc=5",
-     "at": 1798843863,
-     "site": "leparisien.fr",
-     "acc": 2
-    },
-    {
-     "title": "Guerre au Moyen-Orient : les États-Unis menacent l’Iran de nouvelles frappes, le Royaume-Uni annonce le retrait de son personnel diplomatique à Téhéran",
-     "media": "Sud Ouest",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZFRfY3daWFpaWHA1LXdBVm5YVk9CblVWZXlOcDhpc3JxcWRBVkJjX0ZqZzRTcVVQdzNWTm5QNjBuNHctUHdWcURraTFBRWZHQmxHNjVMSWFoZy1qbmpwZDNrM1ZFWEIzOFhOMDdTcWtEVmRZcEtRSGpWVWtjVWpyS0o3Mm9ETmZoUm94V0hLNFl1b2pjRm1aX3FWQjFZRVk5SUpYV2RzcGxOUXU1dFpXVXlEZXJYa3VQdDc1WFAxRzQzbWZXZ3A0TndjU0dBR1UxX0FqZ1ZBT3NiOVB4N3VOVTFSUVJCV0VMOWU2VzRpU3RLaGVwdDBLN2Y0YTlrdHBjYkZ6VUJMRDREdWM3TG1SMk5EZWFuWWlwbEhRRHpkWWloZDdVLUZSc1Y1bG8?oc=5",
-     "at": 1798838225,
-     "site": "sudouest.fr",
-     "acc": 2
+     "img": "https://img.20mn.fr/GTEIS1LpT8mNTSVW0-SyvSk/1200x768_des-panaches-d-epaisse-fumee-noire-s-elevent-des-reservoirs-des-depots-de-petrole-apres-des-frappes-aeriennes-nocturnes-qui-auraient-ete-menees-par-israel-avec-le-soutien-des-etats-unis-au-nord-ouest-de-teheran-en-iran-le-dimanche-8-mars-2026-les-attaques-ont-touche-plusieurs-installations-de-stockage-de-carburant-et-sites-de-distribution-de-petrole-dans-et-autour-de-la-capitale-provoquant-de-grands-incendies-visibles-dans-toute-la-ville-et-perturbant-certaines-parties-du-reseau-d-approvisionnement-en-carburant-les-autorites-iraniennes-ont-indique-que-plusieurs-installations-avaient-ete-endommagees-et-qu-au-moins-quatre-travailleurs-avaient-ete-tues-alors-que-les-equipes-de-secours-s-efforcaient-de-maitriser-les-incendies-farnood-sipa-24728-credit-farnood-sipa-2603090827",
+     "desc": "Les Etats-Unis et Israël ont lancé de nouvelles frappes contre l’Iran. Des explosions ont été entendues à Téhéran, Machhad et Ispahan dans la nuit de vendredi à samedi"
     }
    ],
    "voisins": [
@@ -4291,8 +4293,8 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/6d259ff6d427be2bf0e5c2ac62f3740d2bf5fb4268b781cb1d1f10bcbfecff92.jpg",
-   "credit": "Le Figaro"
+   "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzJmMmVjMjI3NTg3ZmE1YWMwMGM1YzIwNjFlYTYzZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc10ba917485e6965fb8dc50564235c8393c2469228e5de1408a699dfb1fa0ad",
+   "credit": "Ouest-France"
   },
   "Frappes sur Cuba": {
    "onglet": "I",
