@@ -1,17 +1,13 @@
 {
  "Iran et États-Unis": {
   "onglet": "I",
-  "titre": "Guerre en Iran : Washington et Téhéran démentent toute action après des explosions",
-  "resume": "Les États-Unis et Israël sont en guerre contre l'Iran **depuis février**. Les principales opérations sont suspendues depuis plusieurs mois, mais la **médiation piétine** et des navires sont visés autour du détroit d'Ormuz. Donald Trump a discuté mercredi d'une reprise des bombardements. Des **explosions inexpliquées** au Nouvel An ont conduit les deux pays à démentir toute action militaire.",
+  "titre": "Guerre en Iran : Washington et Israël relancent des bombardements massifs, Téhéran riposte",
+  "resume": "Dans la nuit du 1er au 2 janvier, les États-Unis et Israël ont lancé une **offensive aérienne conjointe** contre l'Iran. Donald Trump dit avoir visé le **guide suprême** Mojtaba Khamenei, dont le sort n'est pas précisé. L'Iran a tiré sur **Israël et des pays du Golfe**. La guerre, commencée fin février 2026, était presque suspendue depuis plusieurs mois. Aucun bilan humain n'est connu.",
   "decor": "mer",
-  "maj": 1798821497,
-  "motif": "frappes.*\\biran|\\biran.*frappes|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran)|(trump|guerre|médiation).*\\biran\\b|iran.*explosions",
-  "requete": "Iran États-Unis Trump frappes OR Ormuz OR négociations",
+  "maj": 1798868321,
+  "motif": "frappe.*\\biran|\\biran.*frappe|bombard.*\\biran|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran|riposte|missiles)|(trump|guerre|médiation).*\\biran\\b|iran.*explosions|mère de toutes les bombes",
+  "requete": "Iran frappes États-Unis Israël riposte Téhéran",
   "faits": [
-   [
-    "2026-12-28",
-    "Un méthanier qatarien est touché par un drone dans la zone du détroit d'Ormuz"
-   ],
    [
     "2026-12-29",
     "Trois pétroliers sont touchés par des mines dans le détroit, annoncent les Gardiens de la révolution"
@@ -19,10 +15,6 @@
    [
     "2026-12-29",
     "Téhéran confirme avoir reçu une offre américaine de négociations directes"
-   ],
-   [
-    "2026-12-30",
-    "Le New York Times publie une enquête attribuant la mort de 400 civils iraniens à des frappes israéliennes"
    ],
    [
     "2026-12-30",
@@ -37,21 +29,26 @@
     "L'Iran se dit « prêt » à une reprise de la guerre et affirme que 13 navires ont heurté des mines en deux nuits"
    ],
    [
-    "2026-12-31",
-    "Donald Trump déclare qu'il n'y a « rien d'imminent », mais que Téhéran « se comporte mal »"
-   ],
-   [
-    "2027-01-01",
-    "Téhéran dément avoir fourni des drones et des armes à Cuba, comme l'affirme Washington"
-   ],
-   [
     "2027-01-01",
     "Washington et Téhéran démentent toute activité militaire après des explosions non identifiées"
+   ],
+   [
+    "2027-01-02",
+    "Les États-Unis et Israël lancent une offensive massive, avec des explosions à Téhéran, Machhad et Ispahan"
+   ],
+   [
+    "2027-01-02",
+    "Téhéran revendique des tirs sur Israël, le Koweït, les Émirats, le Qatar et l'Arabie saoudite"
+   ],
+   [
+    "2027-01-02",
+    "Le Figaro annonce la mort de Saïd Jalili, représentant du guide suprême et ancien négociateur du nucléaire"
    ]
   ],
   "suite": [
-   "3 janvier : le nouveau Congrès, à majorité démocrate, prend ses fonctions et veut mettre fin à la guerre, selon Courrier international",
-   "La décision de Donald Trump sur d'éventuelles nouvelles frappes"
+   "Le sort du guide suprême Mojtaba Khamenei, visé par les frappes",
+   "3 janvier : le nouveau Congrès américain, à majorité démocrate, prend ses fonctions",
+   "La semaine prochaine : un texte démocrate pour mettre fin à la guerre, à la Chambre des représentants"
   ],
   "voisins": [
    {
@@ -75,14 +72,14 @@
   ],
   "chiffres": [
    {
+    "valeur": "27 provinces",
+    "texte": "iraniennes au moins visées dans la nuit du 1er au 2 janvier",
+    "source": "CNews"
+   },
+   {
     "valeur": "44 navires",
     "texte": "attaqués en décembre près du détroit d'Ormuz, un record",
     "source": "Les Echos"
-   },
-   {
-    "valeur": "400 civils",
-    "texte": "iraniens tués par des frappes israéliennes, selon une enquête",
-    "source": "New York Times"
    },
    {
     "valeur": "+48 %",
@@ -92,35 +89,45 @@
   ],
   "comprendre": [
    {
-    "question": "Pourquoi de nouvelles frappes ?",
-    "texte": "La médiation piétine et les attaques de navires se multiplient autour du détroit d'Ormuz. Donald Trump étudie donc une reprise des bombardements, qu'il avait écartée fin décembre. Il assure toutefois que rien n'est imminent.",
-    "source": "D'après Courrier international, franceinfo et Le Figaro"
+    "question": "Pourquoi la guerre reprend-elle maintenant ?",
+    "texte": "Donald Trump accuse Téhéran de projets d'assassinat et d'attentats, d'armes chimiques et d'attaques contre des navires. L'offensive survient moins de 48 heures avant l'arrivée d'un Congrès à majorité démocrate, qui veut mettre fin à la guerre. Le Figaro y voit un geste de défi.",
+    "source": "D'après France 24 et Le Figaro"
    },
    {
-    "question": "Qu'est-ce que ça change ailleurs ?",
-    "texte": "Les navires continuent de circuler, mais par des itinéraires alternatifs. La crainte de nouvelles frappes a fait bondir le prix du pétrole jeudi, et 2027 démarre sur une nouvelle hausse.",
-    "source": "D'après Les Echos, Euronews et franceinfo"
+    "question": "Que visent les frappes ?",
+    "texte": "Israël dit viser les capacités nucléaires et militaires de l'Iran. Donald Trump affirme que le guide suprême et le chef des Gardiens de la révolution étaient aussi ciblés. Il menace d'« anéantir » le secteur de l'énergie iranien en cas de riposte.",
+    "source": "D'après Le Monde, France 24 et Libération"
+   },
+   {
+    "question": "Le conflit peut-il s'étendre ?",
+    "texte": "La riposte iranienne touche déjà plusieurs pays du Golfe. Le chercheur David Khalfa juge réel le risque d'une extension géographique. Autour du détroit d'Ormuz, des navires étaient déjà attaqués avant cette reprise.",
+    "source": "D'après Le Figaro et Les Echos"
    }
   ],
   "positions": [
    {
-    "nom": "Washington",
-    "texte": "Donald Trump a discuté d'une reprise des bombardements. Il dit que rien n'est imminent, mais que Téhéran « se comporte mal ».",
-    "source": "D'après Le Figaro et Courrier international"
+    "nom": "Donald Trump",
+    "texte": "Il dit avoir eu « le devoir absolu d'agir » et prévient que les frappes dureront « encore longtemps ».",
+    "source": "D'après Le Point et Le Figaro"
    },
    {
     "nom": "Téhéran",
-    "texte": "Le ministre Abbas Araghchi dit son pays « prêt » et promet de riposter à « toute nouvelle agression ».",
-    "source": "D'après France 24 et franceinfo"
+    "texte": "L'Iran jure de « mettre à genoux » ses ennemis et demande une réunion d'urgence du Conseil de sécurité de l'ONU.",
+    "source": "D'après France 24 et BFM"
+   },
+   {
+    "nom": "Les démocrates américains",
+    "texte": "Leurs chefs au Congrès réclament la fin « immédiate » de la guerre et préparent un texte contraignant.",
+    "source": "D'après Le Figaro"
    }
   ]
  },
  "Frappes sur Cuba": {
   "onglet": "I",
-  "titre": "Cuba : après les frappes, Donald Trump réactive une loi anticommuniste de 1954",
-  "resume": "Les États-Unis ont bombardé lundi 28 décembre le **port de La Havane**. Jeudi, Donald Trump a remis en vigueur une **loi de 1954** contre les communistes, pour viser les personnes liées au régime cubain. Il **n'exclut pas** de frapper encore. L'ancien président Raul Castro assure que l'île surmontera « tous les obstacles », et le président Miguel Díaz-Canel juge possible un dialogue.",
+  "titre": "Cuba admet avoir fabriqué des drones « défensifs » sur les sites bombardés",
+  "resume": "Les États-Unis ont bombardé lundi 28 décembre le **port de La Havane**. Vendredi, Cuba a reconnu qu'elle y fabriquait des **drones**, à usage uniquement « défensif ». Le renseignement américain confirme ce programme, **sans menace imminente** selon Le Figaro. Donald Trump, lui, veut réactiver une loi anticommuniste de 1954 et n'exclut pas de frapper encore.",
   "decor": "ville",
-  "maj": 1798821497,
+  "maj": 1798868321,
   "motif": "\\bcuba|cubain|la havane|díaz-canel|diaz-canel",
   "requete": "frappes américaines Cuba La Havane",
   "chiffres": [
@@ -135,9 +142,9 @@
     "source": "Mediaterranee"
    },
    {
-    "valeur": "1961",
-    "texte": "la précédente attaque américaine directe, à la baie des Cochons",
-    "source": "France 24"
+    "valeur": "20 à 30 drones",
+    "texte": "aériens en fabrication sur le site frappé, selon un responsable cubain",
+    "source": "Le Monde"
    }
   ],
   "faits": [
@@ -167,10 +174,6 @@
    ],
    [
     "2026-12-31",
-    "L'ambassade américaine suggère à ses ressortissants d'envisager de quitter l'île"
-   ],
-   [
-    "2026-12-31",
     "Donald Trump dit s'attendre à ce que la famille Castro quitte l'île"
    ],
    [
@@ -180,13 +183,17 @@
    [
     "2026-12-31",
     "Donald Trump signe un décret qui réactive une loi anticommuniste de 1954"
+   ],
+   [
+    "2027-01-01",
+    "Cuba montre à la presse un entrepôt touché et reconnaît y avoir produit des engins aériens et navals"
    ]
   ],
   "comprendre": [
    {
     "question": "Pourquoi Washington a-t-il frappé ?",
-    "texte": "L'administration Trump invoque des drones et des missiles menaçant son territoire. Mais une évaluation de la CIA, citée par CNN, juge ces drones incapables d'atteindre le continent américain. La presse évoque aussi des intérêts économiques, comme le nickel, le cobalt et le tourisme.",
-    "source": "D'après Le Figaro et franceinfo"
+    "texte": "L'administration Trump invoque des drones menaçant son territoire. Cuba reconnaît en fabriquer, mais les dit défensifs. Le renseignement américain n'a pas établi de menace imminente, et la CIA juge ces drones incapables d'atteindre le continent, selon CNN.",
+    "source": "D'après Le Figaro, BFM et Le HuffPost"
    },
    {
     "question": "Qui décide vraiment à Cuba ?",
