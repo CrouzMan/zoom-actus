@@ -1,11 +1,11 @@
 {
  "Iran et États-Unis": {
   "onglet": "I",
-  "titre": "Guerre en Iran : Washington et Israël relancent des bombardements massifs, Téhéran riposte",
-  "resume": "Dans la nuit du 1er au 2 janvier, les États-Unis et Israël ont lancé une **offensive aérienne conjointe** contre l'Iran. Donald Trump dit avoir visé le **guide suprême** Mojtaba Khamenei, dont le sort n'est pas précisé. L'Iran a tiré sur **Israël et des pays du Golfe**. La guerre, commencée fin février 2026, était presque suspendue depuis plusieurs mois. Aucun bilan humain n'est connu.",
+  "titre": "Iran : au moins 25 morts après la reprise des bombardements, toute la région touchée",
+  "resume": "Dans la nuit du 1er au 2 janvier, les États-Unis et Israël ont lancé une **offensive aérienne conjointe** contre l'Iran. Elle a fait au moins **25 morts**, selon la télévision d'État. Le sort du **guide suprême** Mojtaba Khamenei, pris pour cible, est inconnu. L'Iran riposte contre Israël et des pays du Golfe. La guerre a commencé le 28 février 2026 et connaissait une accalmie depuis quelques mois.",
   "decor": "mer",
-  "maj": 1798868321,
-  "motif": "frappe.*\\biran|\\biran.*frappe|bombard.*\\biran|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran|riposte|missiles)|(trump|guerre|médiation).*\\biran\\b|iran.*explosions|mère de toutes les bombes",
+  "maj": 1798886196,
+  "motif": "frappe.*\\biran|\\biran.*frappe|bombard.*\\biran|ormuz|guerre au moyen-orient|\\biran\\b.*(trump|états-unis|guerre|médiation|téhéran|riposte|missiles)|(trump|guerre|médiation).*\\biran\\b|iran.*explosions|mère de toutes les bombes|air france suspend",
   "requete": "Iran frappes États-Unis Israël riposte Téhéran",
   "faits": [
    [
@@ -15,10 +15,6 @@
    [
     "2026-12-29",
     "Téhéran confirme avoir reçu une offre américaine de négociations directes"
-   ],
-   [
-    "2026-12-30",
-    "Donald Trump réunit ses conseillers en Floride pour examiner de nouvelles frappes"
    ],
    [
     "2026-12-30",
@@ -43,12 +39,20 @@
    [
     "2027-01-02",
     "Le Figaro annonce la mort de Saïd Jalili, représentant du guide suprême et ancien négociateur du nucléaire"
+   ],
+   [
+    "2027-01-02",
+    "Des drones frappent les ambassades américaines de Riyad et de Bagdad"
+   ],
+   [
+    "2027-01-02",
+    "Les Gardiens de la révolution interdisent aux pétroliers d'accoster aux terminaux du golfe Persique"
    ]
   ],
   "suite": [
    "Le sort du guide suprême Mojtaba Khamenei, visé par les frappes",
-   "3 janvier : le nouveau Congrès américain, à majorité démocrate, prend ses fonctions",
-   "La semaine prochaine : un texte démocrate pour mettre fin à la guerre, à la Chambre des représentants"
+   "2 janvier : Donald Trump doit s'exprimer à 15 heures, heure de Paris, selon Les Echos",
+   "À partir du 3 janvier : le Congrès à majorité démocrate, qui prépare un texte pour mettre fin à la guerre"
   ],
   "voisins": [
    {
@@ -72,9 +76,14 @@
   ],
   "chiffres": [
    {
+    "valeur": "25 morts",
+    "texte": "au moins en Iran, premier bilan de la télévision d'État samedi",
+    "source": "L'Humanité"
+   },
+   {
     "valeur": "27 provinces",
-    "texte": "iraniennes au moins visées dans la nuit du 1er au 2 janvier",
-    "source": "CNews"
+    "texte": "iraniennes sur 31 visées dans la nuit, selon le Croissant-Rouge",
+    "source": "L'Humanité"
    },
    {
     "valeur": "44 navires",
@@ -99,9 +108,9 @@
     "source": "D'après Le Monde, France 24 et Libération"
    },
    {
-    "question": "Le conflit peut-il s'étendre ?",
-    "texte": "La riposte iranienne touche déjà plusieurs pays du Golfe. Le chercheur David Khalfa juge réel le risque d'une extension géographique. Autour du détroit d'Ormuz, des navires étaient déjà attaqués avant cette reprise.",
-    "source": "D'après Le Figaro et Les Echos"
+    "question": "Quelles conséquences hors d'Iran ?",
+    "texte": "Des tirs iraniens touchent le Golfe, et un homme a été tué à Dubaï. Air France, British Airways et Lufthansa annulent des vols vers la région. Les prix des carburants risquent aussi de remonter : les premiers effets sont attendus lundi 4 janvier, selon BFM.",
+    "source": "D'après franceinfo et BFM"
    }
   ],
   "positions": [
@@ -112,13 +121,18 @@
    },
    {
     "nom": "Téhéran",
-    "texte": "L'Iran jure de « mettre à genoux » ses ennemis et demande une réunion d'urgence du Conseil de sécurité de l'ONU.",
-    "source": "D'après France 24 et BFM"
+    "texte": "L'Iran dément les projets d'assassinat et les armes chimiques dont Washington l'accuse, et demande une réunion d'urgence de l'ONU.",
+    "source": "D'après Le Figaro et L'Humanité"
    },
    {
     "nom": "Les démocrates américains",
     "texte": "Leurs chefs au Congrès réclament la fin « immédiate » de la guerre et préparent un texte contraignant.",
     "source": "D'après Le Figaro"
+   },
+   {
+    "nom": "Pékin",
+    "texte": "La Chine condamne les frappes et estime que les moyens militaires ne permettent pas de résoudre les problèmes.",
+    "source": "D'après L'Humanité"
    }
   ]
  },
@@ -127,7 +141,7 @@
   "titre": "Cuba admet avoir fabriqué des drones « défensifs » sur les sites bombardés",
   "resume": "Les États-Unis ont bombardé lundi 28 décembre le **port de La Havane**. Vendredi, Cuba a reconnu qu'elle y fabriquait des **drones**, à usage uniquement « défensif ». Le renseignement américain confirme ce programme, **sans menace imminente** selon Le Figaro. Donald Trump, lui, veut réactiver une loi anticommuniste de 1954 et n'exclut pas de frapper encore.",
   "decor": "ville",
-  "maj": 1798868321,
+  "maj": 1798886196,
   "motif": "\\bcuba|cubain|la havane|díaz-canel|diaz-canel",
   "requete": "frappes américaines Cuba La Havane",
   "chiffres": [

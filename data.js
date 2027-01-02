@@ -1,84 +1,79 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
- "at": 1798868321,
- "maj": 1798885782,
+ "at": 1798886196,
+ "maj": 1798886196,
  "tabs": [
   {
    "name": "International",
    "themes": [
     {
      "label": "Iran et États-Unis",
-     "lead": "Les États-Unis et Israël bombardent massivement l'Iran, qui riposte dans la région",
-     "sum": "La guerre a repris dans la nuit de vendredi à samedi, avec des explosions à **Téhéran, Machhad et Ispahan**. Donald Trump dit avoir visé le **guide suprême** Mojtaba Khamenei, dont le sort n'est pas précisé. L'Iran a répliqué en tirant sur **Israël et des pays du Golfe**. Aucun bilan humain n'est connu. Le président américain invoque le comportement « de plus en plus effronté » de Téhéran.",
+     "lead": "Iran : au moins 25 morts dans les bombardements américains et israéliens",
+     "sum": "Ce bilan, donné samedi par la **télévision d'État iranienne**, concerne l'offensive lancée dans la nuit par les États-Unis et Israël. Le sort du **guide suprême** Mojtaba Khamenei, visé par les frappes, reste inconnu. L'Iran riposte contre **Israël et des pays du Golfe**. Donald Trump accuse Téhéran de préparer des assassinats et des armes chimiques. L'Iran dément, et rien n'a été vérifié de manière indépendante.",
      "pts": [
-      "Le haut responsable **Saïd Jalili**, ancien négociateur du nucléaire, a été tué, selon Le Figaro.",
-      "L'armée américaine a utilisé sa **bombe conventionnelle la plus puissante** sur une île iranienne.",
-      "Les frappes vont durer « encore longtemps », selon Donald Trump. Les démocrates veulent y **mettre fin par une loi**."
+      "Les **ambassades américaines** de Riyad et de Bagdad ont été frappées par des drones, selon TF1.",
+      "Un homme a été tué à **Dubaï** par des débris de missile, et deux personnes sont blessées en Israël.",
+      "L'Iran menace de viser tout **pétrolier** se ravitaillant dans le Golfe à partir de samedi 14 h 30, heure de Paris."
      ],
      "scene": "mer",
      "fresh": 0,
-     "reach": 31,
+     "reach": 63,
      "arts": [
       {
-       "title": "DIRECT. Frappes au Moyen-Orient : les États-Unis accusent l’Iran de projets meurtriers, Téhéran dément",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
-       "at": 1798885742,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements contre l’Iran, accusant le pays de préparer des assassinats de responsables américains et des attaques chimiques. Les Gardiens de la révolution ont rejeté ces…",
-       "img": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg"
-      },
-      {
-       "title": "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
-       "at": 1798885445,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi.",
-       "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2027/01/02/0ad969dc4d1ec5578567366f07b62fcacf8061e398b88f70497faadef562279c.jpg"
-      },
-      {
-       "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+       "title": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798885395,
+       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798870925,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse l'Iran d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". L'Iran a répliqué en lançant des missiles et des drones…",
-       "img": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg"
+       "desc": "Ces nouvelles frappes d'envergure surviennent près d'un an après le début de la guerre déclenchée par les Américains et les Israéliens fin février.",
+       "img": "https://www.franceinfo.fr/pictures/p2pZYL4T-5OH7ce38Gfo8vLKwxk/0x218:4200x2581/432x243/filters:format(jpg)/2027/01/02/6b38974960634642627460.jpg"
       },
       {
-       "title": "DIRECT. Guerre en Iran : Donald Trump confirme la reprise des frappes, Téhéran riposte et demande une réunion d'urgence de l'ONU",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/02/direct-guerre-en-iran-donald-trump-confirme-la-reprise-des-frappes-teheran-riposte-et-demande-une-reunion-durgence-de-lonu-13728406.php",
-       "at": 1798885354,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Les États-Unis et Israël ont repris leurs frappes contre l'Iran dans la nuit du vendredi 1er au samedi 2 janvier. Téhéran a riposté en visant plusieurs pays du Moyen-Orient. Suivez l'évolution de la situation en direct.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b389519e762d55b03051dd1/standard/image.jpg?v=1"
+       "title": "DIRECT - Trump relance la guerre en Iran : les derniers événements",
+       "media": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd1B2SE14aVM2UTFqZ2hPWWRLQ2UxRlp5bC1sc2w4X25wazlSV1A0SlVmbEk4VFRnYnFPZjA2QWVUOFRKYVM2WmdJOW1sTFRWaG4zNmxuUW9qOHFHTmJRbi1lbmk5RTFRR1FPM0ZRSmo3eEhuVVNkUWRpUlZZRVZ1LWp2MlI2M1J0cDNuNnZnaHFGa1VxTHFKdW41ZlYzYnZjakpYczJ6YzRaZHIyWGswUVJLeEJpT1VDcW5nUnBn?oc=5",
+       "at": 1798880568,
+       "site": "lesechos.fr",
+       "acc": 2
       },
       {
-       "title": "Les Etats-Unis et Israël frappent à nouveau l’Iran, ce qu’il faut savoir de la reprise de la guerre",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/les-etats-unis-et-israel-frappent-a-nouveau-l-iran-ce-qu-il-faut-savoir-de-la-reprise-de-la-guerre_382208.html",
-       "at": 1798885224,
-       "site": "huffingtonpost.fr",
+       "title": "DIRECT. Frappes au Moyen-Orient : les États-Unis et Israël disent avoir visé le guide suprême ; l’Iran riposte",
+       "media": "La Croix",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTmxtVU5oNDlDYzJGQTE3V2RyUktEUk5qR2xnUUFUQ294LWRHdWlIZUQtcHJFWG5DODkwb294Vm9VVWVONXhKWGNvY1AxUk5VZWFYVkhKRTNlaExSWElsVzgzcDZGa2NCeW4ydHZsTC1kd2taa3BURlowNjFydlFHVU44RndhRnR1dW5tSGZyV3V5MGl3R2laV0FTcDVDbk5naXRlM1U4QjEtZlNZMHhfbjI1Y202QVY0Nk1TOURlUk1IQzRHZm9BclpzME5FUDBoZy1wZjA5VGtlRUJpeXV1OVFBNEY?oc=5",
+       "at": 1798881073,
+       "site": "la-croix.com",
+       "acc": 2
+      },
+      {
+       "title": "Les Etats-Unis et Israël bombardent à nouveau l'Iran, qui riposte dans la région",
+       "media": "L'Express",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYXoteW1BUEs1M3RDVGpTTHdTQ0pYdXFfamVEN3Nic1RpU0o0VFpPaUhqR2xURy1IZ0huQWZkbmxQbDZBRktoWmZRRG5fMFNIRlg4UGVLdWVrWjVXb1pQTEtiQkpOZGlXaTA4X2ZRTEs0Yldtdzc5eC13MzlkbC1uV3RPSUw4eWhiTEFwZnptdlhHeGNxRF95eWZQRmQwSzBBQW9hRElCQUFjbU5sTEYyVlcxb0lPanh0Yy1CU3kwTU5yOTNYRUctSHcxN0dZSFdPaHFCTEVHZS1FUXdaRVR6RW9fMDFxOHJQaUM5dlg4cw?oc=5",
+       "at": 1798876808,
+       "site": "lexpress.fr",
+       "acc": 2
+      },
+      {
+       "title": "Frappes en Iran: Donald Trump essaie «d'inverser un rapport de force défavorable aux États-Unis et à Israël",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-donald-trump-essaie-d-inverser-un-rapport-de-force-d%C3%A9favorable-aux-%C3%A9tats-unis-et-%C3%A0-isra%C3%ABl",
+       "at": 1798884375,
+       "site": "rfi.fr",
        "acc": 1,
-       "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements d’envergure contre l’Iran, qui a riposté contre plusieurs pays de la région.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/02/343/0/4118/2316/0/0/60/0/bf1d3d9_upload-1-qz2rmk3dtsoq-afp-20270102-aa-02012027-3106736-v1-highres-karbalatargetedasairstrikeshitfourr.jpg"
+       "desc": "La guerre est relancée au Moyen-Orient après les attaques israélo-américaines et la riposte de Téhéran dans la région, dans la nuit du vendredi 1er au samedi 2 janvier. Ce sont des frappes deux fois plus puissantes que celles…",
+       "img": "https://s.rfi.fr/media/display/dd5bcdd4-068e-11f2-b23b-595a5dbdf734/w:1024/p:16x9/AFP-20270102-E3TW6WF-v3-HighRes-TopshotUsIranIsraelWar.jpg"
       },
       {
-       "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/",
-       "at": 1798885111,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Washington et Tel-Aviv ont lancé ce samedi 2 janvier une nouvelle série de bombardements massifs contre Téhéran, avec notamment pour cibles Mojtaba Khamenei ainsi que le chef des Gardiens de la révolution. L’Iran a riposté contre…"
+       "title": "Ce que l’on sait de la reprise des frappes américaines et israéliennes contre l’Iran",
+       "media": "Le HuffPost",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVkhqd1U4V3ROQ1hCU29ENVVNNWNKYkQwdzlOVWk1SVRuWkd4Sm0wRXJHSl94bThDQTUwbWtHVHZQc3N3eWMtNm1SbndMT010MVpRcGhJY0ZGR2tJT1hJdHVVbmJMTy1yTE1UY0FqaDZXZ0k1V0c3V0pJTE1ERHJLSXdYRmNDX0N0M3BVYWdqSnBSajMtbDc4WUhzeGhlODNDMGVlN3BvZENNd1VjWUJrWVBfXzBVc2VZeXFSRFhDM04wajN0NUNJMGg2bDNtYW5IUHZ5N25SX2ZKMnZfU1NlOC1hZ1hxY2YzZERiM0dGS0RjVUth?oc=5",
+       "at": 1798883091,
+       "site": "huffingtonpost.fr",
+       "acc": 1
       }
      ],
+     "img": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg",
+     "credit": "La Croix",
      "carte": {
       "p": [
        "IRN",
@@ -100,10 +95,6 @@ const EDITION={
      },
      "neuf": [
       [
-       1798735030,
-       "Au moins 44 navires ont été attaqués en décembre près du détroit d'Ormuz, un record"
-      ],
-      [
        1798740420,
        "Le nouveau Congrès démocrate, en place le 3 janvier, veut mettre fin à la guerre, selon Courrier international"
       ],
@@ -122,6 +113,10 @@ const EDITION={
       [
        1798868321,
        "Après des mois d'accalmie, Washington et Israël lancent une offensive de longue durée et l'Iran réplique par des missiles"
+      ],
+      [
+       1798886196,
+       "Un premier bilan est connu, et l'Iran menace désormais les pétroliers qui se ravitaillent dans le Golfe"
       ]
      ],
      "fil": [
@@ -141,82 +136,160 @@ const EDITION={
        1798821497,
        "L'Iran et les États-Unis démentent toute action militaire après des explosions inexpliquées"
       ]
+     ]
+    },
+    {
+     "label": "Vols au Moyen-Orient",
+     "lead": "Air France suspend ses vols vers Dubaï, Tel-Aviv, Beyrouth et Riyad",
+     "sum": "La compagnie l'a annoncé samedi, après la reprise des **bombardements contre l'Iran** et la riposte de Téhéran dans la région. **British Airways et Lufthansa** annulent aussi des vols. Toutes invoquent la sécurité. Plusieurs pays ont fermé leur espace aérien, ce qui provoque des **dizaines d'annulations** et de déroutements.",
+     "pts": [
+      "La suspension court **jusqu'au 4 janvier** inclus pour Dubaï, Tel-Aviv et Beyrouth, selon le site de Jean-Marc Morandini.",
+      "L'**Irak** ferme son ciel pendant 24 heures.",
+      "La **Syrie** suspend pour 24 heures les vols à l'aéroport de Damas."
      ],
-     "img": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg",
-     "credit": "La Croix"
+     "scene": "avion",
+     "fresh": 1,
+     "reach": 6,
+     "arts": [
+      {
+       "title": "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
+       "at": 1798885445,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi.",
+       "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2027/01/02/0ad969dc4d1ec5578567366f07b62fcacf8061e398b88f70497faadef562279c.jpg"
+      },
+      {
+       "title": "Frappes américaines et israéliennes en Iran: Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-frappes-americaines-et-israeliennes-en-iran-air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_VN-202701020140.html",
+       "at": 1798885043,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "La compagnie Air France a annoncé samedi la suspension de ses vols en partance ou à destination de Dubaï, Tel-Aviv, Beyrouth et Riyad après les frappes américano-israéliennes sur l'Iran.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cQ4V6Hqf9GujubkTrafvKyOni6o=/0x0:1280x720/800x0/images/Frappes-americaines-et-israeliennes-en-Iran-Air-France-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-Moyen-Orient-2409655.jpg"
+      },
+      {
+       "title": "DIRECT. Guerre au Moyen-Orient : Israël a visé Mojtaba Khamenei et cherche à savoir s’il est mort, riposte de Téhéran sur ses voisins, nombreux vols suspendus... Le point ce samedi",
+       "media": "Sud Ouest",
+       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOSGlGWUpPWk0xRVNadmVjY2xCbG83T0o3TlBXbFhlRGItTzB5eEloc3lXYWhZR184N1Rsang5Slc1bGk2MHMyUDhtdExLNEM2OWQ1M20tajVfcDFRUUFuOWt1bTZRcmdGZ0NnVmtjSE1HaE5VX252ZFYyUTJTVTdpOElDUFhJTnBZU0ctNFZNVWIxb29hUzJYZE5wOUl5cFlVdm0wM3ViNGplemZkbWZHeG1udm8ya2lmTUVNMFE3OEs4aXlFd1BSWVg3YlhIVDlqR1d6UHd2OUkta1I4dzB1YzRZWUtidDZoZEpCTTY4YzR0VUVkU0Rkam9IQ1RUY3BPOEVYLVJ5Q2hSZW1vSXMtSXZxb1pUUmFJSHRIYlBsT0dMSm5mM3FTektFNjhOZi1UdVVsZWYxQUxuUHVieEVxemRYT3V4VXZCSmZzVVlGTEV6N1J2SWVtcm5TMTVONTViOTkzem1wWkVXSVctZEVneg?oc=5",
+       "at": 1798884800,
+       "site": "sudouest.fr",
+       "acc": 2
+      },
+      {
+       "title": "En direct Guerre en Iran : Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
+       "media": "Europe 1",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQVZhZHhvTXFENGNsMGdjMHMtdGwxZTZyV1hWUVZvREFDVUcwSUx1NXE5Y0pfUFY2RmpyREdiRDlUa0xMa3ljbzduNF9RU0cwWjdmYm1OazM0bzBEYldtWEZjY2FLZG5CV09NWjJIV2t5VTZFbTdvWmcwYjVRWWhlbEcwQnFhU0kwRmNoa1RJOWRPdFBQSGRXbXh0VTRkWURSS2ZKZEhyOXZYa1FfaGVlOU5iQm1VendsLUxuMHNCRnVnLS10QUphVElmakc1cVVWd3c3NDExMkt1bEJnYURBZzhWaU9FNEtjSjFfNzdPNi03QQ?oc=5",
+       "at": 1798884323,
+       "site": "europe1.fr",
+       "acc": 1
+      },
+      {
+       "title": "URGENT - Air France suspend ses vols vers et en provenance de Dubaï, Tel-Aviv et Beyrouth jusqu’au 4 janvier inclus alors que de nombreux Français sont actuellement en vacances dans la région à l’occasion des fêtes de fin d’année",
+       "media": "Jean-Marc Morandini",
+       "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPU1Z2VUFwM3lBV0xTam14bFFyY3RadUFSMXlPdEJTZE9NMlYyQXdZZjRRVlRJeGJfOVRZenRwV0plc2Rwd0pwQ2JJeEF1cm5tcmxpczZtOVRTVHRoYkVWNlNlU2V0MmpMc1pRODB5dzVUSTlCYVc2c1lTaUJldjA5Zk5OVGV3aHpQSHNpZG9sS1NuSEpxN3hIamsyRFVfZWVoRnN2cGR4SG02SmxxNFZSY2Z4STQzMlU1UXFCNThob2wweTkweWo3X1lGbnZ3MzFvcFFid19Gc3oyZm1OSkIxZGVqS2tKY0pmWEE1a3ZjUkQyUFNJZHZ0MzBTZDdBaXJaTTk2RWVyNWI4UFNiT19MVUh1a1Mza2xFMlYxdU5CLWNUa0I0dHV1UlNMRjYwRmQ1eVRSYmRSQ200azVIdWdmUG9DLTU2V0dvcGItNU1iTGk0bnRka0NidmJfMUxEcEROdmVseHVBRzZENzVURlBuLXNKRXdGRzQ3RGdOWlJ6cmRQcUhQRE0wTEVNd0lZTGIwM1E?oc=5",
+       "at": 1798884433,
+       "site": "jeanmarcmorandini.com",
+       "acc": 0
+      },
+      {
+       "title": "Depuis la France, quelles compagnies volent encore vers le Moyen-Orient ?",
+       "media": "Mediaterranee",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHZUNnVMTzNYOGdlQVFOWmxWVWFBeEFlaGI5T1dsT3U1MnlDN3NsUEs5WGxiaHc5SHk2T2k3T2VOU0NsSmI2eEloSGl1ZVFGbDlxMWZ1cXJlQlNuM2VsOHhncURaME1wWjFhd0V3S1N1LXJWdVJRb0tXUF83cHFNWjJYTXlhcDBFNXFWTFBDaHlCM2FONWpuWXp6NGZjZ3NpUVdBZ0J0a21tY3Y1S3UzLVJzSQ?oc=5",
+       "at": 1798880944,
+       "site": "mediaterranee.com",
+       "acc": 1
+      }
+     ],
+     "carte": {
+      "p": [
+       "ARE",
+       "ISR",
+       "LBN",
+       "SAU"
+      ]
+     },
+     "neuf": [
+      [
+       1798886164,
+       "Air France suspend ses vols vers Dubaï, Tel-Aviv, Beyrouth et Riyad"
+      ],
+      [
+       1798886196,
+       "Air France rejoint British Airways et Lufthansa, qui annulent aussi des vols vers la région"
+      ]
+     ],
+     "fil": []
     },
     {
      "label": "Guerre en Ukraine",
-     "lead": "Ukraine : la trêve du Nouvel An est terminée, alerte aux missiles à Kiev",
-     "sum": "Ce cessez-le-feu de 48 heures entre la Russie et l'Ukraine s'est achevé **vendredi à 22 h 01**, heure de Paris. Une **alerte aux missiles** a ensuite été déclenchée dans la capitale ukrainienne. La pause avait fait baisser les attaques, mais les deux camps s'accusent de centaines de violations. Kiev affirme que **six civils** ont été tués pendant ces deux jours.",
+     "lead": "Ukraine : Kiev recense près de 10 000 violations russes pendant la trêve",
+     "sum": "Ce cessez-le-feu du Nouvel An s'est achevé **vendredi à 22 h 01**, heure de Paris, après 48 heures. Les grandes villes semblent épargnées par les attaques massives, mais pas les zones proches du front, comme la région de **Kharkiv**. Le bilan varie selon les médias : six civils tués pour France 24, **seize** pour RFI et Euronews. Moscou accuse de son côté l'Ukraine de plus de 4 000 violations.",
      "pts": [
-      "Une autre trêve est prévue du **6 au 8 janvier**.",
-      "Kiev sort d'intenses bombardements qui l'ont plongée **dans le noir**, raconte Le Monde.",
+      "Une **troisième trêve** est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "**44 personnes** ont aussi été blessées pendant la pause, selon Kiev.",
       "La guerre approche de son **cinquième anniversaire**."
      ],
      "scene": "paix",
      "fresh": 0,
-     "reach": 28,
+     "reach": 9,
      "arts": [
       {
-       "title": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
-       "at": 1798883952,
-       "site": "france24.com",
+       "title": "Guerre en Ukraine: la trêve du Nouvel An avec la Russie est terminée, alerte aux missiles à Kiev",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-treve-du-nouvel-an-avec-la-russie-est-terminee-alerte-aux-missiles-a-kiev_AD-202701010362.html",
+       "at": 1798838115,
+       "site": "bfmtv.com",
        "acc": 1,
-       "desc": "La fragile trêve du Nouvel An a pris fin en Ukraine. Si les grandes villes ukrainiennes semblent avoir été épargnées par les attaques de grande ampleur, les zones proches du front, notamment Kharkiv, n’ont pas échappé aux…",
-       "img": "https://s.france24.com/media/display/1538096a-0690-11f2-b548-dda51d11c6f2/w:1024/p:16x9/FR-20270102-084833-085056-CS.jpg"
+       "desc": "Le cessez-le-feu du Nouvel An entre Moscou et Kiev s'est achevé vendredi 1er janvier, après avoir été marqué par une baisse des attaques malgré des accusations mutuelles de centaines de violations qui, selon l'Ukraine, ont…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/U89vSl0rkcOIgbXw-CKW_xRKCXw=/0x106:2048x1258/800x0/images/Une-femme-prend-en-photo-un-sapin-de-Noel-sur-la-place-Sainte-Sophie-la-veille-du-Nouvel-An-a-Kiev-en-Ukraine-le-31-decembre-2026-2409556.jpg"
       },
       {
-       "title": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
-       "at": 1798882805,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Deuxième pause de quarante-huit heures pour les fêtes de fin d’année, ce cessez-le-feu, entré en vigueur mercredi soir, se terminait à 22 h 01 vendredi (heure de Paris). Il doit être suivi d’une troisième trêve, du 6 au 8…",
-       "img": "https://img.lemde.fr/2027/01/01/182/0/1280/640/644/322/60/0/db58690_ftp-1-rne0jdc2n33k-afp-e3rx9wg.jpg"
+       "title": "Guerre en Ukraine : la trêve du Nouvel An terminée, 16 civils tués selon Kiev… Le point sur la nuit",
+       "media": "Ouest-France",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWDRWdHBqYnI3YTJlVkk4Q2F1Nk1ZcUd4cEJGV2I1dHhkZWgycF9aWHNlSnZnRXB2ZHlBdUdmdE1nNGNwR0RiSG9LR2hCdHUta0hXN3V2bWpDLWxXczU0OUJsY3JGbnpWbUpTUlBDODJRNjE0Zk9TTHlrQVU2b3ZIYXF3R3pKVnMwTGVROC1BQVVkZVBTNXdwWkdSZjRHOXFCemVYZDFoSERXN015OGdIQmtPZzRyZDQxbU9EUVRpa0NIMDBTYmFPWnZZRE4xVlZ0NkdnR1NYVEpSbGRtYzlCVWZPemRzbnpURUp0d2FXelVBWC1QMExQQjdOYm04dkJJUFNzVU1n?oc=5",
+       "at": 1798869698,
+       "site": "ouest-france.fr",
+       "acc": 2
       },
       {
-       "title": "Guerre en Ukraine: fin de la fragile trêve du Nouvel An",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20270102-en-ukraine-la-fragile-tr%C3%AAve-du-nouvel-an-a-pris-fin",
-       "at": 1798879189,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "La trêve du Nouvel An entre Moscou et Kiev a pris fin vendredi soir, les deux camps s'accusant mutuellement de violations du cessez-le-feu le long de la ligne de front. Kiev fait état d'au moins 16 civils tués et de 44 blessés…",
-       "img": "https://s.rfi.fr/media/display/e0b083f0-0687-11f2-a2b9-595a5dbdf734/w:1024/p:16x9/AP26365635715387.jpg"
+       "title": "Guerre en Ukraine : la Russie accuse Kiev d’avoir violé la trêve de Nouvel An avec des attaques de drones et d’artillerie",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeHZtcmlnOVAwUFZqSDlMcEJob1Z5YTdYZ3NYX2xZa083U1RCU3Y5eHUxdmpuOXpRSDJ2TGx6MzJwUl8yVmF6NlRPM0JkbjNLZ3hZSGp6V2lMZUJiLW1nQ3JNd2N1LXE3Z1hGLVFFUmI0UnNTS0drdUNpN2pxbE1raUhUUU9ISFl0SFdBNjIwQ2RyWV9LazJfVU95aU9vT2NZcTdHaU9aSGw1SWtzRFdsVENPR2lUR3ZvR09VdXBSSGRkNU5BaGsyVmloOFNIdlZkNVRvSTA4dW9CUmxQMzFNZWx0a0FyM3N0ai1kb2pmVmJ6Z3I0cEpRa2VYZXQ5RE41eGxMZVNxRXc0ZG1RUldfN3dWNDIxOU5KcUlSYm13OF90eDdXOExUMk9mSzRhZnJP?oc=5",
+       "at": 1798710922,
+       "site": "leparisien.fr",
+       "acc": 2
       },
       {
-       "title": "Ukraine : 16 civils tués malgré le cessez-le-feu du Nouvel An",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/02/ukraine-16-civils-tues-malgre-le-cessez-le-feu-du-nouvel-an",
-       "at": 1798878335,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Moscou a aussi accusé les forces ukrainiennes d’avoir violé le cessez-le-feu plus de 4 000 fois. Une troisième trêve doit avoir lieu entre le 6 et le 8 janvier pour couvrir Noël orthodoxe."
+       "title": "Guerre en Ukraine : la trêve du Nouvel An terminée, 16 civils tués selon Kiev… Le point sur la nuit",
+       "media": "maville.com",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObWxTYW9NS3hVSXRHU2VIdXFlXzJUdkg3U3NRLXBNWEgtMWVuR2EyQzJsZFhDZm9ES2MwUW9EVmNGd3cyTU1rUGxzdzZPQVV1dnF3dUhUS2hMMUphUVBUOEpmTE5TeUt6LVZKN0lqbDc4MVVNbWk4RzlJLVZWSHZkZTgzMzRjTllzNmkya2d2UThlb2szLS04aTNBdUNkNDlvdDRjenMzRDU2UWpXVHNEOUtNdTdxakp4c0gyZlg2M0pQSXdZN2dCb0hHQ0JqTXAwWjNFRUxxZ3pua2haS09WaHB4eDBlWG5WNE9vR3MzOHctRXg0?oc=5",
+       "at": 1798873260,
+       "site": "cherbourg.maville.com",
+       "acc": 0
       },
       {
-       "title": "Xi Jinping, Ukraine, Gaza, Louie Pérez : les informations de la nuit",
-       "media": "Courrier international",
-       "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-xi-jinping-ukraine-gaza-louie-perez-les-informations-de-la-nuit_299280",
-       "at": 1798864204,
-       "site": "courrierinternational.com",
-       "acc": 2,
-       "img": "https://focus.courrierinternational.com/2026/12/31/0/0/5382/3588/644/0/60/0/fbb8472_ftp-1-iewl9ahh2mto-afp-e3q29mm.jpg"
+       "title": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front",
+       "media": "Yahoo Actualités",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZVExWlFvaGFyX3BFZzFJN2VfT25DWlZmS05lbEFLQlRHS0c0WFdzVDg1RjVqUGw4RW9PMmIwWWpNWWF4OTdqSzhoNjhtQ3g5MFZhSEYtYlNiN1EwbVZxSC1wZEJnVkRCb0xrQzUtMTNKanA1SW1HNU9ibnV1d2RaUmxn?oc=5",
+       "at": 1798811596,
+       "site": "fr.news.yahoo.com",
+       "acc": 0
       },
       {
-       "title": "REPLAY. Guerre en Ukraine : fin de la trêve du Nouvel An entre Moscou et Kiev, des alertes aux missiles dans la capitale ukrainienne",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/direct-guerre-en-ukraine-le-pays-tient-la-ligne-de-front-libere-son-territoire-et-deviendra-un-pays-membre-de-lunion-europeenne-affirme-volodymyr-13727103.php",
-       "at": 1798839949,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Revivez dans ce replay l'actualité de la guerre en Ukraine de ce vendredi 1er janvier 2026 sur LaDépêche.fr.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b374f6f446ebf33d40b961c/standard/image.jpg?v=1"
+       "title": "Guerre en Ukraine : Kiev accuse Moscou d’avoir rompu la trêve du Nouvel-An, six civils tués affirme l’armée",
+       "media": "RTBF",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0hqNDBzM0NFOHU3b1ZVcXZmS1ZrM3NkckFfUnhOM0xYdkVkRUp1MGtfV3cyT3VaZVo2aEFTU2stamhjb2I2SVNiT3VlWHc5Rk1mNTRQX3M2UzlfQmJYRHE5MWd1ZWVXQlFESnhiWjJBeXp1YVpNRS1vUXJxOTJKR2FUUEdpSHVRYW4yM0JOQWhsbFc1cE02MU8tQnU5dFpGU2IwejhXeXJjLTFQOVFzR2NrVzYxT1ZrTGRXUUd3MnEyUnRpZkNlTC1EWlVGdnJvelRZT0JfaE4?oc=5",
+       "at": 1798883683,
+       "site": "rtbf.be",
+       "acc": 1
       }
      ],
+     "img": "https://s.france24.com/media/display/1538096a-0690-11f2-b548-dda51d11c6f2/w:1024/p:16x9/FR-20270102-084833-085056-CS.jpg",
+     "credit": "France 24",
      "carte": {
       "p": [
        "UKR",
@@ -224,10 +297,6 @@ const EDITION={
       ]
      },
      "neuf": [
-      [
-       1798735030,
-       "Deux frappes de drones russes ont touché Kharkiv jeudi et tué un enfant"
-      ],
       [
        1798742933,
        "Une troisième et dernière trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe, selon Le Monde"
@@ -247,6 +316,10 @@ const EDITION={
       [
        1798868321,
        "La trêve de 48 heures a pris fin vendredi soir et une alerte aux missiles a suivi à Kiev"
+      ],
+      [
+       1798886196,
+       "Le bilan de la trêve s'alourdit : seize civils tués et 44 blessés, selon RFI et Euronews"
       ]
      ],
      "fil": [
@@ -266,9 +339,7 @@ const EDITION={
        1798821497,
        "Ukraine : la trêve du Nouvel An tient globalement, malgré six civils tués selon Kiev"
       ]
-     ],
-     "img": "https://s.france24.com/media/display/1538096a-0690-11f2-b548-dda51d11c6f2/w:1024/p:16x9/FR-20270102-084833-085056-CS.jpg",
-     "credit": "France 24"
+     ]
     },
     {
      "label": "Guerre à Gaza",
@@ -281,41 +352,13 @@ const EDITION={
      ],
      "scene": "aide",
      "fresh": 0,
-     "reach": 17,
+     "reach": 18,
      "arts": [
-      {
-       "title": "Frappes meurtrières sur Gaza : Tsahal dit avoir visé le Hamas",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/02/frappes-meurtrieres-sur-gaza-tsahal-dit-avoir-vise-le-hamas",
-       "at": 1798874691,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Le jour de l’An a été le jour le plus meurtrier à Gaza depuis que le Premier ministre Gadi Eisenkot a succédé à Benjamin Netanyahu. Sa coalition, soutenue par le parti israélien Liste arabe unie, promet de demander des comptes…"
-      },
-      {
-       "title": "Xi Jinping, Ukraine, Gaza, Louie Pérez : les informations de la nuit",
-       "media": "Courrier international",
-       "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-xi-jinping-ukraine-gaza-louie-perez-les-informations-de-la-nuit_299280",
-       "at": 1798864204,
-       "site": "courrierinternational.com",
-       "acc": 2,
-       "img": "https://focus.courrierinternational.com/2026/12/31/0/0/5382/3588/644/0/60/0/fbb8472_ftp-1-iewl9ahh2mto-afp-e3q29mm.jpg"
-      },
-      {
-       "title": "Dès le premier jour de 2027, les frappes israéliennes font 18 morts à Gaza, dont deux enfants",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/des-le-premier-jour-de-2027-les-frappes-israeliennes-font-18-morts-a-gaza-dont-deux-enfants_382043.html",
-       "at": 1798832706,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Il s’agit du bilan quotidien le plus lourd enregistré à Gaza depuis l’arrivée au pouvoir du Premier ministre Gadi Eisenkot.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/01/53/0/1024/576/0/0/60/0/28be533_upload-1-xm8anqjmspij-afp-20270101-aa-01012027-3105898-v1-midres-sevenpalestinianskilledinisraeliatta.jpg"
-      },
       {
        "title": "Gaza : 18 morts dont deux enfants dans les pires frappes israéliennes depuis l’arrivée au pouvoir d’Eisenkot",
        "media": "Libération",
        "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/",
-       "at": 1798830158,
+       "at": 1798830120,
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025."
@@ -327,20 +370,48 @@ const EDITION={
        "at": 1798868029,
        "site": "ouest-france.fr",
        "acc": 2,
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzJmMmVjMjI3NTg3ZmE1YWMwMGM1YzIwNjFlYTYzZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc10ba917485e6965fb8dc50564235c8393c2469228e5de1408a699dfb1fa0ad",
-       "desc": "Nouvelles frappes américaine et israélienne sur l’Iran et riposte de Téhéran dans la région, au moins 18 morts à Gaza… Le point sur la nuit du 1er au 2 janvier 2027."
+       "desc": "Nouvelles frappes américaine et israélienne sur l’Iran et riposte de Téhéran dans la région, au moins 18 morts à Gaza… Le point sur la nuit du 1er au 2 janvier 2027.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzJmMmVjMjI3NTg3ZmE1YWMwMGM1YzIwNjFlYTYzZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc10ba917485e6965fb8dc50564235c8393c2469228e5de1408a699dfb1fa0ad"
       },
       {
-       "title": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/gaza-15-morts-dont-deux-enfants-dans-des-frappes-israeliennes-secours-20270101",
-       "at": 1798815162,
-       "site": "la-croix.com",
+       "title": "A Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798811183,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "\"Les gens étaient en train de célébrer l'année 2027, pendant que nous la marquions dans le sang\", a déclaré un membre d'une famille endeuillée.",
+       "img": "https://www.franceinfo.fr/pictures/O95TDxdPawYtHRXsKchRDwnjzqo/0x482:8192x5090/432x243/filters:format(jpg)/2027/01/01/6b37ade6c07f1891918826.jpg"
+      },
+      {
+       "title": "A Gaza, au moins 18 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
+       "at": 1798791040,
+       "site": "lemonde.fr",
        "acc": 2,
-       "desc": "Quinze personnes dont deux enfants ont péri vendredi 1er janvier dans des frappes israéliennes à Gaza, selon la Défense civile.",
-       "img": "https://i.la-croix.com/x/2027/01/01/2625988-un-jeune-palestinien-reconforte-lors-des-funeraill.jpg"
+       "desc": "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.",
+       "img": "https://img.lemde.fr/2027/01/01/37/0/3511/1755/644/322/60/0/d69907e_ftp-1-kfrzdbe5m4ep-afp-e3rq3cu.jpg"
+      },
+      {
+       "title": "Gaza : au moins 18 morts dans des frappes israéliennes, le plus lourd bilan sous Eisenkot",
+       "media": "lecourrier.vn",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQW9yWmJ1ci03d0o3RUxHcFZIR2RZaUxJaUpyWXphbGhpUDlEVUk3SzBIbUU5RVE3Q2d1TVdveWN3VTRmWnpiSUxmQXhWZTVjdXN3TC1MQnctWGtkQnRkV1lzbE13YzVqRjlLa3BWMWVmN1FVWGtMLWlxdU13VnNnTHV6OXkxdlNUbFVnckZvWW16TXY0Z19YLTdBb0IzdkVUaFpBbENBYnBtaVpOY00zNm12RjRfT3R5ektqdkh3?oc=5",
+       "at": 1798876800,
+       "site": "lecourrier.vn",
+       "acc": 0
+      },
+      {
+       "title": "Gaza : au moins 18 morts dont quatre enfants dans des frappes israéliennes",
+       "media": "Yahoo Actualités",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lamZISUg3UHVobUhrM21mcmtTYV9nMGpuRzhVd09CbXpsdmloS2JiY2hlVWpnT0hyOWRPZjhZa2pIWS1LVnNRcUZPaHlSSHY5bzJaUDAxbVpmX3d1VkxoMGRGRGxVcUgzaGlNMWNBVkxkT1JEbTVFcg?oc=5",
+       "at": 1798835341,
+       "site": "fr.news.yahoo.com",
+       "acc": 0
       }
      ],
+     "img": "https://focus.courrierinternational.com/2026/12/31/0/0/5382/3588/644/0/60/0/fbb8472_ftp-1-iewl9ahh2mto-afp-e3q29mm.jpg",
+     "credit": "Courrier international",
      "carte": {
       "p": [
        "PSX",
@@ -393,9 +464,7 @@ const EDITION={
        1798821497,
        "Gaza : quinze morts, dont deux enfants, dans des frappes et des tirs israéliens"
       ]
-     ],
-     "img": "https://focus.courrierinternational.com/2026/12/31/0/0/5382/3588/644/0/60/0/fbb8472_ftp-1-iewl9ahh2mto-afp-e3q29mm.jpg",
-     "credit": "Courrier international"
+     ]
     },
     {
      "label": "Frappes sur Cuba",
@@ -408,68 +477,64 @@ const EDITION={
      ],
      "scene": "ville",
      "fresh": 0,
-     "reach": 30,
+     "reach": 21,
      "arts": [
-      {
-       "title": "Cuba, fil rouge entre le Vatican et les États-Unis",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/religion/cuba-fil-rouge-entre-le-vatican-et-les-etats-unis-20270101",
-       "at": 1798876812,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Nicolas Senèze, notre ancien correspondant à Rome, revient sur certaines réactions américaines après l’appel de Léon XIV au « respect de la souveraineté » et à « éviter toute forme de violence » après les frappes américaines sur…",
-       "img": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg"
-      },
-      {
-       "title": "Après Cuba, les États-Unis lancent des frappes d’envergure contre l’Iran avec Israël",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/video/apres-cuba-les-etats-unis-lancent-des-frappes-d-envergure-contre-l-iran-avec-israel_382109.html",
-       "at": 1798871782,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg"
-      },
-      {
-       "title": "Donald Trump exhume une vieille loi anti-communiste contre la gauche américaine qui défend Cuba",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-donald-trump-exhume-une-vieille-loi-anti-communiste-contre-la-gauche-am%C3%A9ricaine-qui-d%C3%A9fend-cuba",
-       "at": 1798828727,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Le président américain n'a pas hésité à déterrer une vieille loi de 1954, de l'époque de la fin du Maccarthysme, pour s'en prendre aux figures de l'aile gauche du Parti démocrate. Ces dernières avaient dénoncé la frappe ordonnée…",
-       "img": "https://s.rfi.fr/media/display/53b01ee4-0609-11f2-ac5d-dda51d11c6f2/w:1024/p:16x9/AP26362561897708.jpg"
-      },
-      {
-       "title": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
-       "at": 1798828319,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le renseignement américain confirme l’existence de ce programme, sans toutefois faire état d’une menace imminente pour les États-Unis.",
-       "img": "https://i.f1g.fr/media/cms/2850x1603_crop/2027/01/01/fb324f132ecd60dde340ecc2834e1e6989b695ec4cac6818ed4d6ed010770461.jpg"
-      },
-      {
-       "title": "REPORTAGE. « Ils ne lâcheront le pouvoir que par la force » : à Cuba, les opposants au régime divisés sur l’intervention des États-Unis",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/reportage-ils-ne-lacheront-le-pouvoir-que-par-la-force-a-cuba-les-opposants-au-regime-divises-sur-lintervention-des-etats-unis-650e1284-05bb-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798824622,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Trois jours après les bombardements américains sur La Havane, certains adversaires du régime communiste espèrent que Washington ira jusqu’à provoquer sa chute. D’autres, victimes de la répression, refusent de voir le sort de leur…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBjZTM5NjdlNTdlZjYyYWVmNTQ4MjA4YmFiMjg2ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=855077c23593f5fcf1cfdb990413390cddc2906a48f3c031e2cc715be41eadb5"
-      },
       {
        "title": "Bombardements des Etats-Unis sur La Havane : Cuba reconnaît la fabrication de drones «défensifs» dans les installations touchées",
        "media": "Libération",
        "url": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/",
-       "at": 1798824130,
+       "at": 1798824195,
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Lors d’une visite ouverte à la presse d’un entrepôt frappé par Washington, un militaire cubain a expliqué ce vendredi que son pays y fabriquait des engins «aériens» et «navals» à vocation uniquement «défensive»."
+      },
+      {
+       "title": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+       "at": 1798822385,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a affirmé le capitaine Lazaro Hernandez Gomez, directeur de l’entreprise militaire…",
+       "img": "https://img.lemde.fr/2027/01/01/458/0/5500/2750/644/322/60/0/2c9ec4c_ftp-1-15uam8yfawvc-2027-01-01t160403z-1719910466-rc2sjpa1pa02-rtrmadp-3-cuba-crisis.JPG"
+      },
+      {
+       "title": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798822588,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "\"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse.",
+       "img": "https://www.franceinfo.fr/pictures/NWKvgUdN8TJeq-ENgalf5XojH8w/0x0:4267x2400/432x243/filters:format(jpg)/2027/01/01/6b37da7a0fe3c679637504.jpg"
+      },
+      {
+       "title": "Cuba reconnaît la fabrication de drones « pour la défense du pays »",
+       "media": "Le Point",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWnM5MGU0UzJQRzNZd1Y5UThTc0RlWW0wazZsMUY4SWRFVUYzeXRTZDEwY2FCT0xlTTNIVDNhNGItbl8ydFhxcUszRVQxQ3ZBRFpDT1FYMUhfWV9qXzI5MW9XQzlxZVRiY3M5aTRBOXV4ZVR1N0JVeW8zd0NudjBjMVFVYm9qU3BxY004X2Y2TjlCSjg1UlQtMDNkSVZZRWxoenJHLVYtZTg4Ri1jekQ0UzBTOEdiVUpCelllT0NrRldnMzhDWHVDYlkwenV6OXdu?oc=5",
+       "at": 1798839145,
+       "site": "lepoint.fr",
+       "acc": 2
+      },
+      {
+       "title": "Cuba reconnaît la fabrication de drones « défensifs » sur les installations bombardées par les États-Unis",
+       "media": "Sud Ouest",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaDRBaFpTeXhNZzM5a3o0RkhfTGZ2YkJENWoxVDMzRjhJWUtXMnlEWmFGcHhaMWZUQjZVd2lNR1B5VWl2eW55cklZM0xFLV95ekVLS0M0SGZfSS1wcTRYZnFXWlNrSzA4a0IxaXI5QURtaXFfMDl3WWRiWkN4LURsVklUNWllM3hpSWNoLW9lMW5VYlYtR21FaHRjQmhwRlhUZTd5bmx0aEZfaWdJYnBFQ3RGT3o5NkdFNGVNdVZFbkFxUG9QOUtwNkFsd1BMWTBKaUdMQmVTb1FWSFBPSjBFVVowRUlKTXM?oc=5",
+       "at": 1798822584,
+       "site": "sudouest.fr",
+       "acc": 2
+      },
+      {
+       "title": "Cuba admet avoir fabriqué des drones défensifs dans les installations bombardées",
+       "media": "France 24",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbFNrUHVNSW4yZkxQanNvbXdqeDZQTkM5Y01pdnl4VHJVVXNlTlFzTnZQb1FPVHppak53TXRzdnJEbUhMRFZWVG5GN2hQZnlabEFJR1RxZXFXVDZyR0RUQmE3aWRLWGEyYXFlcnRJczdvd1ZqVmstVEdha0M1ejFlOTBndDdFYUZTTFlXT052SlFDNmhwZnNvTGdXMXpiQ3dqYTdvQTlHVjlxYVZOcHQ4d2hRVk9CRHZwT1lraTdHYzRaOUJQTUN4VW1YYi1QNzZHZ3dXVzVKUlNtOUVpWTIzRHliVkZtbGlYblNF?oc=5",
+       "at": 1798792543,
+       "site": "france24.com",
+       "acc": 1
       }
      ],
+     "img": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg",
+     "credit": "La Croix",
      "carte": {
       "p": [
        "CUB",
@@ -526,9 +591,193 @@ const EDITION={
        1798821497,
        "Cuba : Donald Trump réactive une loi de 1954 contre les communistes après les frappes"
       ]
+     ]
+    },
+    {
+     "label": "Colombie",
+     "lead": "Colombie : au moins 31 morts dans un bombardement contre des narcotrafiquants",
+     "sum": "L'armée a frappé vendredi un groupe armé dans le **nord du pays**. Ce bilan provisoire est donné par le président **Abelardo de la Espriella**, qui a autorisé et revendiqué l'opération. Le même jour, un **camion piégé** a explosé devant une base militaire à Pamplona. L'attentat a tué deux civils, dont une fillette de 10 ans.",
+     "pts": [
+      "Le président, arrivé au pouvoir en août, a promis de **sévir contre les trafiquants**. Donald Trump le soutient.",
+      "Malgré cette offensive, les violences sont en **forte recrudescence**, selon RFI.",
+      "L'attentat a aussi fait six blessés. Les autorités l'attribuent à la **guérilla de l'ELN**."
      ],
-     "img": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg",
-     "credit": "La Croix"
+     "scene": "ville",
+     "fresh": 0,
+     "reach": 6,
+     "arts": [
+      {
+       "title": "En Colombie, au moins 29 morts dans un bombardement de l’armée contre des narcotrafiquants",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/colombie/en-colombie-au-moins-29-morts-dans-un-bombardement-de-larmee-contre-des-narcotrafiquants-81cfbf8c-064a-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798855191,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Un bombardement de l’armée contre un groupe de narcotrafiquants dans le nord de la Colombie a fait au moins 29 morts vendredi 1er janvier, selon un bilan provisoire du président Abelardo de la Espriella.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBlMTE1NzEyNTJkNmJlN2M5ZjNlMjg2MGZlMTY0MGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=24fab3cef9dd64631410baaea6ed4c0529a3d623647777eddfb3d48c9178f619"
+      },
+      {
+       "title": "Colombie : 29 morts dans un bombardement de l'armée contre des narcotrafiquants",
+       "media": "CNews",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOEIwYjJ2THVSY3VhbjZrTEdUSHZsNDI5WDVaYzJfWUhOVVBtSXBCSl9nY0JtbnNNT3BFMWdBdEFzQzNZQ3BiVEZZUDZvNFJneVNObF9Pd0MwUGZnNWQ0WHhkNDZ4UGg4aEk3b1NNMVdKblhCM1NCMVpSWDU3cTM4emZsLWprM0YwS0RtLThYR3MtNnlZdG03N0dMdC1oc0VodThXVUxCTTNnOFZMTzFQcExydFI?oc=5",
+       "at": 1798835515,
+       "site": "cnews.fr",
+       "acc": 1
+      },
+      {
+       "title": "Colombie : 29 morts dans un bombardement contre des narcotrafiquants par l’armée",
+       "media": "Le Télégramme",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQzRjZkVpUE5mUTR5TkpuSFRGbmIxUnB4WXVKN2RhLW1NTnl3MFAtR05qWWI1WW5IRTEzdVlOUXBtdXQyRHYtVUh4T0QzWlFFaWNoak13MzBkM3cxeEE4NElwWTJQVkQzM0I1SlVFLU5OZU1maExqRjNxMkJmd2VLbnNGR083Q3czMXAwenBzdXlVYzZHa1J4cml1R0QzRmczbWlEeEhyYWY5RGtnVFZLWGZRM3Frb2p0ZnhlbjlGT2Q?oc=5",
+       "at": 1798829089,
+       "site": "letelegramme.fr",
+       "acc": 2
+      },
+      {
+       "title": "En Colombie, au moins 29 morts dans un bombardement de l’armée contre des narcotrafiquants",
+       "media": "maville.com",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdEFvVl9mX3VqZ1dNTG1fY2VBd01aSUxvNk9DalQ4TzB1RU9xOXpSVE9pME1lTUNtRjRRRzBfZVdqWldhRlNaLW1BVjJVemZncmR1U3NkRktpcFVyWmY4V3ROZ2tMUGRtYUFOZnZiSEYwYlBNSXpTWDNBaVc2S2tzeXo5a1RkLWVqTlJiQmlJVUZaSzEycHdZd00yNEtiYUxHRGZjcWFYbWZCNVNsYmRBR2pFVWIyZjM3MFdmanE4cEhFMUdlam1wSUI0VWR2MjNacWRPdWZTWWhQMFFHdG5DMXZBSWNrT0NMbXc?oc=5",
+       "at": 1798858740,
+       "site": "tourcoing.maville.com",
+       "acc": 0
+      },
+      {
+       "title": "Colombie: 29 morts dans un bombardement contre des narcotrafiquants",
+       "media": "L'essentiel",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDNtUGpRazB1Uk0wck5PR1JWckZlMTJ5SlQ4QzNaZDBFTTJ4MzFIWW9fSjRiZHd6SkttZzBrZXpTbnVpalkza3NUYzM3aWpxN1QtUzdPVXlPcTllRjRJNEhRcWdwR1JSYmlYR3Z0TFIxanEtWFljYmk1ZURsZmZ1MThxRnVHY0Q1SUFPMThqMUhMWlpIeTdxbGxrekpPMmY4VTRNVWVxR1BwOW5KWi0yUw?oc=5",
+       "at": 1798828771,
+       "site": "lessentiel.lu",
+       "acc": 0
+      },
+      {
+       "title": "Colombie : 29 morts dans un bombardement contre des narcotrafiquants par l'armée",
+       "media": "La Libre.be",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVEo1dS1ydFVad05kX1VxbUtSVE84dGxVcW55QldKdHplYVY2R3ROSWEzMzMtZEtjSmNacjZ3emxCUlAwRXNjTFNJOGpQV3VIWU5qaHR4YUdrSnZycm14NXZsNlo5bXhGU0kzVmQycllFYWg0ZXYwbFVsOWM3bDA3QUlMNUQ0UFFEa1pVaWFkMV9id21fbEg5clRjRXFPbUpDb19vNWhoVE9lM2dvVmdQZ1Zxa01GbXZ2WkdZY01ERDJUZU5jT1pGeFRXaEI5emhZREt3YlNuWTR1UWdIX0pJRmw2R0tCMExNbkx5UUI0Yw?oc=5",
+       "at": 1798830840,
+       "site": "lalibre.be",
+       "acc": 0
+      }
+     ],
+     "img": "https://img.20mn.fr/MghIAysoTYiSxZiZw8oVSCk/1200x768_un-soldat-colombien-passe-devant-des-batiments-endommages-apres-une-attaque-attribuee-au-groupe-de-guerilla-de-l-eln-utilisant-un-vehicule-equipe-d-engins-explosifs-contre-le-bataillon-no-13-de-la-custodie-generale-garcia-rovira-a-pampelune-dans-le-departement-de-norte-de-santander-en-colombie-le-1er-janvier-2027-deux-civils-ont-ete-tues-et-six-autres-ont-ete-blesses-lors-d-une-attaque-a-l-explosif-contre-une-base-militaire-attribuee-au-groupe-de-guerilla-eln-dans-le-nord-est-de-la-colombie-ont-annonce-les-autorites-locales-le-1er-janvier-2027-photo-de-schneyder-mendoza-afp",
+     "credit": "20 Minutes",
+     "carte": {
+      "p": [
+       "COL"
+      ],
+      "v": [
+       [
+        "Pamplona",
+        7.38,
+        -72.65
+       ]
+      ]
+     },
+     "neuf": [
+      [
+       1798868255,
+       "Colombie : au moins 29 morts dans un bombardement contre des narcotrafiquants"
+      ],
+      [
+       1798868321,
+       "L'armée colombienne bombarde un groupe de narcotrafiquants le jour même d'un attentat contre une base"
+      ],
+      [
+       1798886196,
+       "Le bilan passe de 29 à au moins 31 morts"
+      ]
+     ],
+     "fil": []
+    },
+    {
+     "label": "Congrès américain",
+     "lead": "États-Unis : les démocrates prennent dimanche le contrôle du Congrès",
+     "sum": "Forts de leur victoire aux élections de mi-mandat, ils seront majoritaires **dès le 3 janvier** au Sénat et à la Chambre des représentants. Ils préparent des **enquêtes** sur les conflits d'intérêts et les abus de pouvoir de l'administration Trump, selon Libération. La guerre en Iran, relancée moins de 48 heures avant, devient leur **premier bras de fer** avec le président.",
+     "pts": [
+      "Leur chef à la Chambre, Hakeem Jeffries, annonce un **texte contraignant** contre la guerre en Iran la semaine prochaine.",
+      "Au Sénat, Chuck Schumer réclame la fin **« immédiate »** du conflit.",
+      "La Maison Blanche organise déjà sa **riposte**, selon Libération."
+     ],
+     "scene": "parl",
+     "fresh": 0,
+     "reach": 20,
+     "arts": [
+      {
+       "title": "Ces six dossiers que les démocrates vont mettre sur la table avec le basculement du Congrès",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/article/ces-six-dossiers-que-les-democrates-vont-mettre-sur-la-table-avec-le-basculement-du-congres_375351.html",
+       "at": 1798872307,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Affaire Epstein, guerre en Iran, enrichissement de Trump… Les démocrates ont promis une offensive législative éclair au Congrès après leur victoire aux midterms.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/16/0/0/6581/3701/0/0/60/0/6c163cf_upload-1-w05pmivvyrwi-afp-20261118-d7wc4af-v2-highres-776589142.jpg"
+      },
+      {
+       "title": "Au Congrès, les démocrates prêts à sortir les griffes contre l’administration Trump",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/au-congres-les-democrates-prets-a-sortir-les-griffes-contre-ladministration-trump-20270102_7Q3QGABFPJDBTMYS26SPFKCX6Y/",
+       "at": 1798866000,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Forts de leur majorité dans les deux chambres, les démocrates préparent une vaste offensive parlementaire pour enquêter sur les conflits d’intérêts et les abus de pouvoir du gouvernement Maga. La Maison Blanche organise déjà sa…"
+      },
+      {
+       "title": "Cuba, Iran… Le nouveau Congrès démocrate pourra-t-il empêcher Donald Trump de bombarder à sa guise",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOWNTZnhiMUpTZ2NHTUdBZUpHMVBIUTdIeHhBVnRiVlEwSmcxa00zOWxoaGpMbWJ4S3paRlYtM01URE9UV1c5R1lkdlhrbFVfb0taZ3U5RVJRajFlR2NVYXdDODBrbTNvc2xyUDlfUTRncXd6UHdBOXEwUWxpQVB6Z2o3ejFrcVRWdkRBbjRMVGd2REZZVTVkdEZvU0NwaXRNYXJ4d3Z6RzBYaWV2QUVHem9MUGJ5RHhjSTQ5UExYUHkyQzZ2YkEtRFhhaTFnTDkxODdKQnpwaXVyQ0Q3djd0dFI2Vk1kOW0tLXlhYm9TdUpHeUNFZi1EakdCS3JsbUZneTMtYy02N1JxZw?oc=5",
+       "at": 1798873200,
+       "site": "leparisien.fr",
+       "acc": 2
+      },
+      {
+       "title": "« Il déteste être l’antihéros »… Que va faire Trump face aux démocrates ?",
+       "media": "20 Minutes",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeWdzZzNmakFHaG9hdGxDdXdUX1NWaE4ya1dNU1RNMGE1YVlJckV6cnZmWi1SaUhQQU9JbVpHcmtnTGZxWUctSFpaTGJXSUl4ak5xRy13eV9UVVl1V1BWODBjb3NubjdMUndQOUszeXRKVUF1ZUxWUUxvcFFxUzFpNGY3V29jMDRva2hlZndCeUM2ZkJxeGJsVGxQRE93eWdtODZiT0lzbnNQU01zRVlkSWNGTm42QWpFblBndDZaTm9ORmFSaDRLQnFYWUxkaG9IU2JFRENhZVk1UU9BYVNFUDBBeXM?oc=5",
+       "at": 1798875120,
+       "site": "20minutes.fr",
+       "acc": 1
+      },
+      {
+       "title": "Congrès des États-Unis : quels sont les cinq priorités de la nouvelle majorité démocrate",
+       "media": "L'Humanité",
+       "url": "https://www.humanite.fr/monde/democrates/congres-des-etats-unis-quels-sont-les-cinq-priorites-de-la-nouvelle-majorite-democrate",
+       "at": 1798873200,
+       "site": "humanite.fr",
+       "acc": 2,
+       "desc": "Après une débâcle historique des républicains en novembre, le nouveau Congrès entre en fonction ce dimanche 3 janvier. Le mandat des électeurs est clair : il faut apporter du changement.",
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p10-USA_JEU.jpg?w=1200"
+      },
+      {
+       "title": "Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html#xtor=RSS-3-%5Bmonde%5D",
+       "at": 1798821095,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Désormais majoritaires au Congrès américain, qui entre en fonction dimanche, les démocrates comptent limiter les pouvoirs du président américain.",
+       "img": "https://www.franceinfo.fr/pictures/Sdbxg-58CLiwn1-qy80ZQ-0Ampk/0x0:7823x4400/432x243/filters:format(jpg)/2027/01/01/6b37c5d3a45f6303171091.jpg"
+      }
+     ],
+     "img": "https://s.france24.com/media/display/995c1b06-068f-11f2-bffa-595a5dbdf734/w:1024/p:16x9/FR-20270102-083633-084008-CS.jpg",
+     "credit": "France 24",
+     "carte": {
+      "p": [
+       "USA"
+      ]
+     },
+     "neuf": [
+      [
+       1798868255,
+       "États-Unis : les démocrates prennent dimanche le contrôle du Congrès"
+      ],
+      [
+       1798868321,
+       "Les démocrates annoncent un texte contre la guerre en Iran dès la semaine prochaine"
+      ],
+      [
+       1798886196,
+       "Affaire Epstein, guerre en Iran : les démocrates promettent une offensive législative éclair"
+      ]
+     ],
+     "fil": []
     },
     {
      "label": "Avalanche au Cachemire",
@@ -541,67 +790,44 @@ const EDITION={
      ],
      "scene": "mont",
      "fresh": 0,
-     "reach": 12,
+     "reach": 4,
      "arts": [
-      {
-       "title": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
-       "at": 1798827556,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus…",
-       "img": "https://img.lemde.fr/2027/01/01/261/0/4160/2080/644/322/60/0/3f8e500_ftp-1-czs4d82qngdv-2027-01-01t170347z-861978146-rc2sjpax6x69-rtrmadp-3-asia-weather-india.JPG"
-      },
       {
        "title": "«Plusieurs villages ont été coupés du monde» : une avalanche dans le Cachemire indien fait au moins 72 morts et 10 disparus",
        "media": "Libération",
        "url": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/",
-       "at": 1798826195,
+       "at": 1798793880,
        "site": "liberation.fr",
        "acc": 2,
        "desc": "La région connaît depuis le 25 décembre sa pire tempête hivernale du dernier demi-siècle, avec des chutes de neige et des précipitations record. En raison d’une coupure des moyens de communication, les autorités n’ont été…"
       },
       {
-       "title": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
-       "at": 1798821374,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Les recherches continuent pour retrouver d'éventuels survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 72 morts, alors que dix personnes sont toujours portées…",
-       "img": "https://s.france24.com/media/display/75dc1912-0601-11f2-9326-dda51d11c6f2/w:1024/p:16x9/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg"
+       "title": "Avalanches dans le Cachemire indien : au moins 72 morts et 10 disparus",
+       "media": "Europe 1",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0d1QXdGM18wN0tQWURkYzJiSUFrME5pQXhBcmNTd3hia0lhbmkydFJaeDJxMGtJdnI3WDBlMFNzaHRubmNoaXBLLVBfUlNmeUxKdVY1YXhhMURQUkNkVmJaYmd1N1VRaXJIOHpXb0tVLThGMjBzNHVMVElWZEhabHRBQVVRXy1tRkx1ZjhyczFxeTkzMGxYRnh6NG5aazM5ZmJWTXlaYWllRXpKN3FjWW81dw?oc=5",
+       "at": 1798838640,
+       "site": "europe1.fr",
+       "acc": 1
       },
       {
-       "title": "Avalanche au Cachemire : des habitants ont dû creuser seuls pour sauver leurs voisins",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/01/avalanche-au-cachemire-des-habitants-ont-du-creuser-seuls-pour-sauver-leurs-voisins",
-       "at": 1798803949,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "L'avalanche a frappé dimanche le village de GG Sheikh, dans la vallée de Gurez, ensevelissant des maisons et coupant toute communication avec la localité. Les autorités n'ont été alertées que quatre jours plus tard, après qu'un…"
+       "title": "Inde : 72 morts dans les avalanches du Cachemire, les secours se poursuivent dans l’Himalaya",
+       "media": "Libnanews",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONFZadXI5dW92enl2OWdhaFROOThIaGVJQnlNQlJTbFVCeXQxUm1oZVJQTHNvMlhvcXBxQ2paSEFTUUtZcDZ1aUJPWGk2ZzIxV0hrSldINkl0bkU2dFlIV1VfQUhzeEVLSlpWMy1aQVVDRWliVGpROEZ1b21CYXVfLXJCQXRQTXBmeWFYclZXWjBCMWpYOC04S0xYYjJLQUwtdTdBeU1fOFJiRy01LWlkTw?oc=5",
+       "at": 1798829724,
+       "site": "libnanews.com",
+       "acc": 0
       },
       {
-       "title": "Cachemire indien : le bilan passe à 31 morts et 26 disparus dans une avalanche",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/cachemire-indien-28-morts-et-plus-de-60-disparus-dans-une-avalanche-20261231",
-       "at": 1798791057,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Au Cachemire sous administration indienne, les autorités locales ont confirmé jeudi 31 décembre au moins 31 morts et 26 disparus après une avalanche sur un village. Une catastrophe survenue dans le contexte d’une tempête…",
-       "img": "https://i.la-croix.com/x/2026/12/31/2625409-des-hommes-deblayent-la-neige-dans-la-capitale-d-e.jpg"
-      },
-      {
-       "title": "Inde: une avalanche dans la région du Cachemire fait de nombreux morts, des dizaines de personnes portées disparues",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261231-inde-une-avalanche-dans-la-r%C3%A9gion-du-cachemire-fait-de-nombreux-morts-des-dizaines-de-personnes-port%C3%A9es-disparues",
-       "at": 1798731878,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Au moins 28 personnes sont mortes et 60 autres sont portées disparues après une puissante avalanche survenue dans le village de Gurez, au Cachemire sous administration indienne, a annoncé jeudi 31 décembre le chef adjoint de…",
-       "img": "https://s.rfi.fr/media/display/0d8ea742-0531-11f2-b606-dda51d11c6f2/w:1024/p:16x9/2026-12-31T095949Z-165608527-RC2XIPAQD297-RTRMADP-3-ASIA-WEATHER-INDIA.jpg"
+       "title": "Cachemire indien : les avalanches font au moins 72 morts, dix personnes toujours portées disparues",
+       "media": "Tunisie Numérique",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZldjcXZyYnNCYmhWZWZ6QWU2XzZNV2lCS0lHcFktekFoU1pCMDhrMmtnZ3ItMGxrM2M5WHhSYXNxaUJIb2NlRjlmc0g2WlNHUXlXRXV6SHAwMzFNbG1uUUh3ZmVEaWJSNHgwM1ZRS192dVRSZmxtaTZCTGNUc0FLREN3?oc=5",
+       "at": 1798832700,
+       "site": "tunisienumerique.com",
+       "acc": 0
       }
      ],
+     "img": "https://img.lemde.fr/2027/01/01/261/0/4160/2080/644/322/60/0/3f8e500_ftp-1-czs4d82qngdv-2027-01-01t170347z-861978146-rc2sjpax6x69-rtrmadp-3-asia-weather-india.JPG",
+     "credit": "Le Monde",
      "carte": {
       "p": [
        "IND"
@@ -641,197 +867,388 @@ const EDITION={
        1798821497,
        "Avalanche au Cachemire indien : 31 morts et 26 disparus, selon les autorités locales"
       ]
-     ],
-     "img": "https://img.lemde.fr/2027/01/01/261/0/4160/2080/644/322/60/0/3f8e500_ftp-1-czs4d82qngdv-2027-01-01t170347z-861978146-rc2sjpax6x69-rtrmadp-3-asia-weather-india.JPG",
-     "credit": "Le Monde"
+     ]
     },
     {
-     "label": "Colombie",
-     "lead": "Colombie : au moins 29 morts dans un bombardement contre des narcotrafiquants",
-     "sum": "L'armée a frappé vendredi un groupe armé dans le **nord du pays**. Ce bilan provisoire est donné par le président **Abelardo de la Espriella**, qui a autorisé et revendiqué l'opération. Le même jour, un **camion piégé** a explosé devant une base militaire à Pamplona. L'attentat a tué deux civils, dont une fillette de 10 ans.",
+     "label": "Venezuela",
+     "lead": "Venezuela : un an après la capture de Maduro, un pays sous tutelle américaine",
+     "sum": "Des commandos américains avaient arrêté le président **Nicolás Maduro** dans la nuit du 2 au 3 janvier 2026. Son ancienne vice-présidente, **Delcy Rodríguez**, dirige désormais le pays. Des opposants et des exilés commencent à rentrer, raconte Libération. Ils retrouvent la **peur de la répression** et de grandes difficultés économiques.",
      "pts": [
-      "L'attentat a aussi fait six blessés. Les autorités l'attribuent à la **guérilla de l'ELN**."
+      "« On vit comme des pauvres dans un **pays de riches** », témoigne un habitant auprès de RFI.",
+      "Les Vénézuéliens réclament des **élections**, selon Boursorama."
      ],
      "scene": "ville",
-     "fresh": 1,
-     "reach": 9,
-     "arts": [
-      {
-       "title": "Colombie : L’armée bombarde des narcotrafiquants, au moins 31 morts… Que s’est-il passé dans la nuit du Nouvel An ?",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4273070-20270102-colombie-armee-bombarde-narcotrafiquants-moins-31-morts-passe-nuit-nouvel-an?at_medium=display&at_campaign=149",
-       "at": 1798883722,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "L’armée colombienne a mené un raid aérien contre des narcotrafiquants dans le nord du pays, ce vendredi, faisant au moins 31 morts",
-       "img": "https://img.20mn.fr/MghIAysoTYiSxZiZw8oVSCk/1200x768_un-soldat-colombien-passe-devant-des-batiments-endommages-apres-une-attaque-attribuee-au-groupe-de-guerilla-de-l-eln-utilisant-un-vehicule-equipe-d-engins-explosifs-contre-le-bataillon-no-13-de-la-custodie-generale-garcia-rovira-a-pampelune-dans-le-departement-de-norte-de-santander-en-colombie-le-1er-janvier-2027-deux-civils-ont-ete-tues-et-six-autres-ont-ete-blesses-lors-d-une-attaque-a-l-explosif-contre-une-base-militaire-attribuee-au-groupe-de-guerilla-eln-dans-le-nord-est-de-la-colombie-ont-annonce-les-autorites-locales-le-1er-janvier-2027-photo-de-schneyder-mendoza-afp"
-      },
-      {
-       "title": "Colombie: au moins 31 membres d'un groupe armé tués dans un bombardement de l'armée",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-colombie-au-moins-31-membres-d-un-groupe-arm%C3%A9-tu%C3%A9s-dans-un-bombardement-de-l-arm%C3%A9e",
-       "at": 1798874853,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Le président colombien d'extrême droite, Abelardo de la Espriella, a annoncé vendredi 1er janvier la mort d'au moins 31 membres d'un groupe armé lors d'un bombardement de l'armée dans le nord du pays. Malgré l'offensive militaire…",
-       "img": "https://s.rfi.fr/media/display/56e82f56-067d-11f2-a8a1-b345180e84f4/w:1024/p:16x9/2027-01-01T205329Z-134984951-RC2GQOA5IFSP-RTRMADP-3-COLOMBIA-MILITARY.jpg"
-      },
-      {
-       "title": "Colombie : 31 morts dans une frappe de l'armée contre un groupe de trafiquants de drogue",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/02/colombie-31-morts-dans-une-frappe-de-larmee-contre-un-groupe-de-trafiquants-de-drogue",
-       "at": 1798873907,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Le président colombien Abelardo De La Espriella s'est engagé, depuis son arrivée au pouvoir en août, à sévir contre les trafiquants de drogue et a reçu le soutien du président américain Donald Trump."
-      },
-      {
-       "title": "En Colombie, au moins 29 morts dans un bombardement de l’armée contre des narcotrafiquants",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/colombie/en-colombie-au-moins-29-morts-dans-un-bombardement-de-larmee-contre-des-narcotrafiquants-81cfbf8c-064a-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798855191,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Un bombardement de l’armée contre un groupe de narcotrafiquants dans le nord de la Colombie a fait au moins 29 morts vendredi 1er janvier, selon un bilan provisoire du président Abelardo de la Espriella.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBlMTE1NzEyNTJkNmJlN2M5ZjNlMjg2MGZlMTY0MGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=24fab3cef9dd64631410baaea6ed4c0529a3d623647777eddfb3d48c9178f619"
-      },
-      {
-       "title": "Colombie : au moins 29 tuées dans un bombardement autorisé par le président contre des narcotrafiquants",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/colombie-au-moins-29-tuees-dans-un-bombardement-autorise-par-le-president-contre-des-narcotrafiquants-20270101_4AFKLDCSHNF5ROXFKIJLYOQV2M/",
-       "at": 1798830973,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Abelardo de la Espriella, le dirigeant d’extrême droite du pays, a fièrement revendiqué ce vendredi 1er janvier des frappes contre un groupe paramilitaire. Deux civils avaient été tués plus tôt dans la journée dans un attentat."
-      },
-      {
-       "title": "Un attentat contre une base militaire en Colombie fait deux morts et six blessés",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/amerique-latine/colombie/un-attentat-contre-une-base-militaire-en-colombie-fait-deux-morts-et-six-blesses_AD-202701010272.html",
-       "at": 1798818222,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Deux civils ont été tués et six blessés vendredi en Colombie lors de l'explosion d'un camion piégé visant une base militaire, attribuée à la guérilla de l'ELN.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2GzLzCu2gFPx0Nf2sABlLStd03k=/0x106:2048x1258/800x0/images/Des-policiers-colombiens-participent-a-une-operation-de-securite-dans-le-district-de-Kennedy-a-Bogota-en-Colombie-le-19-decembre-2026-2409498.jpg"
-      }
-     ],
-     "carte": {
-      "p": [
-       "COL"
-      ],
-      "v": [
-       [
-        "Pamplona",
-        7.38,
-        -72.65
-       ]
-      ]
-     },
-     "neuf": [
-      [
-       1798868255,
-       "Colombie : au moins 29 morts dans un bombardement contre des narcotrafiquants"
-      ],
-      [
-       1798868321,
-       "L'armée colombienne bombarde un groupe de narcotrafiquants le jour même d'un attentat contre une base"
-      ]
-     ],
-     "fil": [],
-     "img": "https://img.20mn.fr/MghIAysoTYiSxZiZw8oVSCk/1200x768_un-soldat-colombien-passe-devant-des-batiments-endommages-apres-une-attaque-attribuee-au-groupe-de-guerilla-de-l-eln-utilisant-un-vehicule-equipe-d-engins-explosifs-contre-le-bataillon-no-13-de-la-custodie-generale-garcia-rovira-a-pampelune-dans-le-departement-de-norte-de-santander-en-colombie-le-1er-janvier-2027-deux-civils-ont-ete-tues-et-six-autres-ont-ete-blesses-lors-d-une-attaque-a-l-explosif-contre-une-base-militaire-attribuee-au-groupe-de-guerilla-eln-dans-le-nord-est-de-la-colombie-ont-annonce-les-autorites-locales-le-1er-janvier-2027-photo-de-schneyder-mendoza-afp",
-     "credit": "20 Minutes"
-    },
-    {
-     "label": "Congrès américain",
-     "lead": "États-Unis : les démocrates prennent dimanche le contrôle du Congrès",
-     "sum": "Forts de leur victoire aux élections de mi-mandat, ils seront majoritaires **dès le 3 janvier** au Sénat et à la Chambre des représentants. Ils préparent des **enquêtes** sur les conflits d'intérêts et les abus de pouvoir de l'administration Trump, selon Libération. La guerre en Iran, relancée moins de 48 heures avant, devient leur **premier bras de fer** avec le président.",
-     "pts": [
-      "Leur chef à la Chambre, Hakeem Jeffries, annonce un **texte contraignant** contre la guerre en Iran la semaine prochaine.",
-      "Au Sénat, Chuck Schumer réclame la fin **« immédiate »** du conflit.",
-      "La Maison Blanche organise déjà sa **riposte**, selon Libération."
-     ],
-     "scene": "parl",
      "fresh": 0,
      "reach": 15,
      "arts": [
       {
-       "title": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s",
-       "at": 1798883784,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Donald Trump s’efforce de présenter l’offensive contre l’Iran comme un \"acte de légitime défense\". Dans un réquisitoire contre le régime iranien, le président américain accuse Téhéran de préparer des attentats contre lui-même et…",
-       "img": "https://s.france24.com/media/display/995c1b06-068f-11f2-bffa-595a5dbdf734/w:1024/p:16x9/FR-20270102-083633-084008-CS.jpg"
-      },
-      {
-       "title": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102",
-       "at": 1798877902,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "RÉCIT - La reprise des bombardements, moins de quarante-huit heures avant que le Congrès ne passe sous le contrôle d’une majorité démocrate, est un geste de défi du président américain à ses adversaires.",
-       "img": "https://i.f1g.fr/media/cms/2850x1604_crop/2027/01/02/938ba01a0fcaf171fabbd39f0902668fe09db663b7f0237f9d3a757ed4c8eca7.jpg"
-      },
-      {
-       "title": "Congrès des États-Unis : quels sont les cinq priorités de la nouvelle majorité démocrate",
-       "media": "L'Humanité",
-       "url": "https://www.humanite.fr/monde/democrates/congres-des-etats-unis-quels-sont-les-cinq-priorites-de-la-nouvelle-majorite-democrate",
-       "at": 1798873200,
-       "site": "humanite.fr",
-       "acc": 2,
-       "desc": "Après une débâcle historique des républicains en novembre, le nouveau Congrès entre en fonction ce dimanche 3 janvier. Le mandat des électeurs est clair : il faut apporter du changement.",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/p10-USA_JEU.jpg?w=1200"
-      },
-      {
-       "title": "Ces six dossiers que les démocrates vont mettre sur la table avec le basculement du Congrès",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/ces-six-dossiers-que-les-democrates-vont-mettre-sur-la-table-avec-le-basculement-du-congres_375351.html",
-       "at": 1798872523,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Affaire Epstein, guerre en Iran, enrichissement de Trump… Les démocrates ont promis une offensive législative éclair au Congrès après leur victoire aux midterms.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/16/0/0/6581/3701/0/0/60/0/6c163cf_upload-1-w05pmivvyrwi-afp-20261118-d7wc4af-v2-highres-776589142.jpg"
-      },
-      {
-       "title": "Au Congrès, les démocrates prêts à sortir les griffes contre l’administration Trump",
+       "title": "Au Venezuela, un an après la chute de Maduro, dissidents et exilés prennent le chemin du retour",
        "media": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/au-congres-les-democrates-prets-a-sortir-les-griffes-contre-ladministration-trump-20270102_7Q3QGABFPJDBTMYS26SPFKCX6Y/",
-       "at": 1798866000,
+       "url": "https://www.liberation.fr/international/amerique/au-venezuela-un-an-apres-la-chute-de-maduro-dissidents-et-exiles-prennent-le-chemin-du-retour-20270102_UJFQUSGNVZDLVDEB7H5ZJQ4WZM/",
+       "at": 1798875728,
        "site": "liberation.fr",
        "acc": 2,
-       "desc": "Forts de leur majorité dans les deux chambres, les démocrates préparent une vaste offensive parlementaire pour enquêter sur les conflits d’intérêts et les abus de pouvoir du gouvernement Maga. La Maison Blanche organise déjà sa…"
+       "desc": "Un an après la chute de Nicolás Maduro, les Vénézuéliens qui ont choisi de rentrer découvrent un pays sous tutelle américaine, où la peur de la répression et les difficultés économiques persistent. L’opération contre Cuba en…"
       },
       {
-       "title": "Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798821095,
-       "site": "franceinfo.fr",
+       "title": "Comment le Venezuela a été remodelé après l'arrestation spectaculaire de Maduro par les Etats-Unis",
+       "media": "Les Echos",
+       "url": "https://www.lesechos.fr/monde/ameriques/comment-le-venezuela-a-ete-remodele-apres-larrestation-spectaculaire-de-maduro-par-les-etats-unis-2270047",
+       "at": 1798884909,
+       "site": "lesechos.fr",
+       "acc": 2,
+       "desc": "Après l'arrestation du président vénézuélien par un commando américain le 3 janvier 2026, le Venezuela a ouvert une nouvelle phase politique et économique. Après des décennies de dictature, le pays tente de se reconstruire.",
+       "img": "https://media.lesechos.com/api/v1/images/view/6b38ce3747352741d30852fc/640x360/022057786322-web-tete.jpg"
+      },
+      {
+       "title": "Venezuela, un an après la chute de Maduro: «On vit comme des pauvres dans un pays de riches»",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20270101-venezuela-un-an-apr%C3%A8s-la-chute-de-maduro-on-vit-comme-des-pauvres-dans-un-pays-de-riches",
+       "at": 1798844520,
+       "site": "rfi.fr",
        "acc": 1,
-       "desc": "Désormais majoritaires au Congrès américain, qui entre en fonction dimanche, les démocrates comptent limiter les pouvoirs du président américain.",
-       "img": "https://www.franceinfo.fr/pictures/Sdbxg-58CLiwn1-qy80ZQ-0Ampk/0x0:7823x4400/432x243/filters:format(jpg)/2027/01/01/6b37c5d3a45f6303171091.jpg"
+       "desc": "Cela fait presqu'un an que Nicolas Maduro ne gouverne plus le Venezuela. Dans la nuit du 2 au 3 janvier 2026, il était capturé par des troupes d'élite américaines. Une opération spectaculaire et l'espoir pour des millions de…",
+       "img": "https://s.rfi.fr/media/display/eaecb7c4-062f-11f2-8b4a-b345180e84f4/w:1024/p:16x9/AP26008512494458.jpg"
+      },
+      {
+       "title": "Frappes sur Cuba : Donald Trump peut-il appliquer la même recette qu'au Venezuela ?",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappe-cuba-trump-peut-appliquer-m%C3%AAme-recette-venezuela",
+       "at": 1798646121,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Après avoir imposé une transition politique au Venezuela dans la foulée de l'enlèvement de Nicolas Maduro, les États-Unis pourront-ils faire de même à Cuba après les frappes sur la Havane ? Pour les experts interrogés par France…",
+       "img": "https://s.france24.com/media/display/8088e21c-045a-11f2-a03b-c96e65c7c051/w:1024/p:16x9/AFP-20261228-E3J48GR-v1-HighRes-776612799.jpg"
+      },
+      {
+       "title": "Un an après la chute de Maduro, les Vénézuéliens veulent des élections... et joindre les deux bouts",
+       "media": "Bourse Direct",
+       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVlJGd2lmanM0Y05GaGlfMUNzWDA1djN3THg1bENOc09lZE81NzMtQnIteWNldGtDWTFTRm5taXRmWFNmQ3RoRWt6NmZObnViWFB6UG1rZGpPcWh2QWZuTXZpSFVLLU5jOHJINEhRWmQ5aHFBZGRtTEdteEZwZnl5bGVNUHVFTFd2UjBreEVWdUpZYXlXaGF0QXJOamtmVlRWdjF3ekdVR2NJMW1wYmtxd3QwRlFLX0dMSkMtcnR2bHRvMEJyNHpGZ1AzWHphaGd2UktuVzQyMURhRF9SQXRMQmR2NDNhSjhDZnpya0FadXBBMXlLeklZVUcwRWxyeHgyNVloZjZ1UVpmU3l4emNWcGYtdmZPZmdyZlEzbWFKaw?oc=5",
+       "at": 1798869120,
+       "site": "boursedirect.fr",
+       "acc": 0
+      },
+      {
+       "title": "Un an après l’intervention américaine, où en est le Venezuela?",
+       "media": "Le Devoir",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLTRfaGVBZVA2LWVkQ252UjYydHBoZHpQTWV1TDJ1TnZxYVFQUFNOOTkzbjRPU2tBeTNiSURwdVA0TTcwZHlIOUhrVUczRzI2NVBfeFNpYzdSMEdnNVZaNTY5aXpPOTllV0liTFdHSUJKam5mYlJpUnZNS1MxaG5JWk1Tel9TMFJrNVYxY0pYUWo5OTFPa3ZZdTNvUHBpMTg?oc=5",
+       "at": 1798693200,
+       "site": "ledevoir.com",
+       "acc": 2
       }
      ],
      "carte": {
       "p": [
+       "VEN",
        "USA"
       ]
      },
      "neuf": [
       [
-       1798868255,
-       "États-Unis : les démocrates prennent dimanche le contrôle du Congrès"
+       1798886164,
+       "Venezuela : un an après la capture de Maduro, un pays sous tutelle américaine"
+      ],
+      [
+       1798886196,
+       "Un an après l'arrestation du président, des exilés rentrent et découvrent un quotidien toujours difficile"
+      ]
+     ],
+     "fil": []
+    },
+    {
+     "label": "Trêve en RDC",
+     "lead": "RDC : la trêve d'un mois déjà fragilisée, les rebelles du FRN dénoncent des attaques",
+     "sum": "Le **Front pour la refondation de la nation** dit avoir été attaqué vendredi, quelques heures après l'entrée en vigueur de la « pause humanitaire ». Elle avait débuté jeudi soir dans **l'est du pays**. Cet accord avec le gouvernement doit permettre d'acheminer l'aide aux civils. La plupart des observateurs **doutent de son efficacité**, selon RFI.",
+     "pts": [
+      "Le FRN est **soutenu par le Rwanda**, rappelle France 24.",
+      "La trêve a été négociée avec la **médiation du Qatar** et des États-Unis. Elle est renouvelable."
+     ],
+     "scene": "paix",
+     "fresh": 0,
+     "reach": 24,
+     "arts": [
+      {
+       "title": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
+       "at": 1798841954,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Dans l'est de la RDC, les rebelles du Front pour la refondation de la nation (FRN) ont dénoncé, vendredi 1er janvier, des attaques subies quelques heures seulement après l'entrée en vigueur de la « pause humanitaire » d'un mois…",
+       "img": "https://s.rfi.fr/media/display/3c8cd65a-13f2-11ea-8cf5-005056bf7c53/w:1024/p:16x9/Uvira-RDC_0.jpg"
+      },
+      {
+       "title": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
+       "at": 1798757692,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs ».",
+       "img": "https://img.lemde.fr/2026/12/08/655/0/6000/3000/644/322/60/0/d9d22fd_ftp-1-76dmnfwhrezo-2026-12-08t191728z-181867074-rc2k3pateoha-rtrmadp-3-congo-security.JPG"
+      },
+      {
+       "title": "Journal de l'Afrique - RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+       "at": 1798840657,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Dans l'est de la République démocratique du Congo, les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda, ont signé un accord de « pause humanitaire » d’un mois renouvelable.. Cet accord a été négocié sous la…",
+       "img": "https://s.france24.com/media/display/e235612c-0629-11f2-ab24-c96e65c7c051/w:1024/p:16x9/DN00025231-VOD-00062291-01.jpg"
+      },
+      {
+       "title": "Est de la RDC: pour l’UE, la trêve humanitaire doit se traduire par le silence des armes et le passage des convois humanitaires",
+       "media": "Actualite.cd",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWW0wM0Z4TWVrN0stZldaTXVxMk93NXpuM1hobHNZVFJlMWFjemd3MDVaa0NSMTFha3F4TE5hZ1VZTnBrY1lYQzBoRTZMakZEdGctWERxN2VUT0tveVRlUFhIVlE1RXQtMy14N3pGclN3RVZSaFJ2cXF4UUZybF9reXRxaFM4NVlsd05RWHpMM0VGdm9GQ05qMlFXZUt0WGJDUHhqTExlTXFqOW1CY3BqMWlGN201V0E4cW50bQ?oc=5",
+       "at": 1798874742,
+       "site": "actualite.cd",
+       "acc": 0
+      },
+      {
+       "title": "RDC : l’Union africaine et l’OMS saluent la pause humanitaire, l’OMS demande six mois de trêve",
+       "media": "DNE Africa",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pOXJXTF9BcUtGcThRZXZ6S0UtZjFTSjRsY0c3WGE4eGpRNDV2M18zSWxrVmNQX1BRc3NnQVprM0p3RDZaSWFqNWV4MDl4c01zX2FRSVh3am9xZFF0c1ljVVdhUUtYd0RfU1hvOGxQMWprU1hTdEJlaA?oc=5",
+       "at": 1798852212,
+       "site": "africa.dailynewsegypt.com",
+       "acc": 0
+      },
+      {
+       "title": "Internationale - Kinshasa et le FRN s’entendent sur une trêve d’un mois",
+       "media": "L'Expression",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTg3TFZSc3Z0ZTF0ZU14VC11dHRDMkRYRTZua012SWxuNDZpSWRCa1VtQ0NFZWdvU256RGxqVzFLa0NvSEEzT2pSVEZhZU1sa0QyNFo2UDZEX3dQMlZNTXpCdER2cVg3SkV2dUVCR1ZIYkdJT0V1U0R3ZE5QcllrVjR1MmZTNXdoZDhfTmQ4VThxRjhqWW04c3dHa1o1ZFk0dGp6OGwzcnB1Zw?oc=5",
+       "at": 1798846858,
+       "site": "lexpressiondz.com",
+       "acc": 0
+      }
+     ],
+     "img": "https://s.rfi.fr/media/display/3c8cd65a-13f2-11ea-8cf5-005056bf7c53/w:1024/p:16x9/Uvira-RDC_0.jpg",
+     "credit": "RFI",
+     "carte": {
+      "p": [
+       "COD"
+      ],
+      "v": [
+       [
+        "Kinshasa",
+        -4.33,
+        15.31
+       ]
+      ]
+     },
+     "neuf": [
+      [
+       1798781882,
+       "RDC : Kinshasa et le groupe armé FRN s'accordent sur une trêve d'un mois"
       ],
       [
        1798868321,
-       "Les démocrates annoncent un texte contre la guerre en Iran dès la semaine prochaine"
+       "Quelques heures après le début de la trêve, les rebelles affirment avoir été attaqués"
       ]
      ],
-     "fil": [],
-     "img": "https://s.france24.com/media/display/995c1b06-068f-11f2-bffa-595a5dbdf734/w:1024/p:16x9/FR-20270102-083633-084008-CS.jpg",
-     "credit": "France 24"
+     "fil": [
+      [
+       1798821497,
+       "RDC : Kinshasa et le groupe armé FRN s'accordent sur une trêve d'un mois"
+      ]
+     ]
+    },
+    {
+     "label": "Soudan",
+     "lead": "L'armée soudanaise a frappé l'Éthiopie pour la première fois, l'escalade redoutée",
+     "sum": "Ces tirs du **29 décembre** répondent, selon Le Monde, à une offensive des paramilitaires **lancée depuis l'Éthiopie**. Les attaques se poursuivent le long de la frontière. Jeudi, des drones ont touché un hôtel de **Gedaref** et tué un caméraman d'Al Jazeera.",
+     "pts": [
+      "Cette offensive ouvre un **troisième front** dans la guerre au Soudan, selon Mediapart.",
+      "Khartoum accuse Addis-Abeba de **soutenir les paramilitaires** des FSR, ce que l'Éthiopie nie.",
+      "Des combats à Gallabat ont fait fuir près de **5 000 personnes**, selon Courrier international."
+     ],
+     "scene": "desert",
+     "fresh": 0,
+     "reach": 16,
+     "arts": [
+      {
+       "title": "Soudan : une attaque de drones vise Gedaref et fait trois morts, dont un caméraman d'Al Jazeera",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
+       "at": 1798680487,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "Un hôtel de Gedaref, dans l'est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones jeudi. La chaîne Al Jazeera rapporte qu'un de ses caméramans, Al-Tayeb Hassan, a été tué dans l'attaque.",
+       "img": "https://s.france24.com/media/display/08626748-81c2-11f0-91b2-005056a97e36/w:1024/p:16x9/000-72DU89J.jpg"
+      },
+      {
+       "title": "Soudan : attaque sur Gedaref près de la frontière éthiopienne, 3 morts, dont un caméraman d'Al Jazeera",
+       "media": "Courrier international",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWDR4aV91cUNGUTNHSENySC1vTTJZOVBpOGlab2E3R3hPMzc1T2RvZFRlVGxyR0xsMU45cERSY2JCSElvRDNpTFlXMW5qQW9jSjJzWnhoVHFzTjN0aldYc0xyZi1NWXBqbTJPWm9YSGZNNGNjMzc0cU84eFRnSi03cU9lN1JpUVZKd2xtSjNyZW1sX1BhUnNjMV9FdTZTeDZBT3JvQ3pnWnBnNGhBREctUGMwa3Z5d2xOdm15Nk5hT2hmeXFxLUZuMTMwdVFFOUhCeWRPVVhHM0pOVlNWLTU2ZU50a1FkMkxiTFJ1RzJ1OXZEdjJMYjVjSg?oc=5",
+       "at": 1798719367,
+       "site": "courrierinternational.com",
+       "acc": 2
+      },
+      {
+       "title": "Un caméraman d’Al-Jazeera tué par un drone au Soudan, en pleine escalade guerrière avec l’Ethiopie",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/un-cameraman-dal-jazeera-tue-par-un-drone-au-soudan-en-pleine-escalade-guerriere-avec-lethiopie-20261231_C5JYQJM2CBCSFPMOABBEXQN2KA/",
+       "at": 1798732560,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "Al-Tayeb Hassan, 41 ans, a été tué dans la nuit de mercredi à ce jeudi 31 décembre dans une frappe sur son hôtel à Gedaref, où il était venu couvrir les conséquences des attaques des paramilitaires RSF le long de la frontière…"
+      },
+      {
+       "title": "Frappe de drones au Soudan sur un hôtel dans une ville près de la frontière éthiopienne, un caméraman tué",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/soudan/frappe-de-drones-au-soudan-sur-un-hotel-dans-une-ville-pres-de-la-frontiere-ethiopienne-un-cameraman-tue-ad6f26ae-04b6-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798686631,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Un hôtel de la ville de Gedaref, dans l’est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, laquelle a aussi tué un caméraman de la chaîne Al Jazeera, alors que Khartoum reproche à l’Éthiopie…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTc4NDEzZTY1ZDEyOWVkMTA2YjU3OWQ4MTkwMWYyYzI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=fe9a882584b43ca98158682659fd4d5470801afc3e019241087301df661c2544"
+      },
+      {
+       "title": "Est du Soudan: attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
+       "media": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9",
+       "at": 1798688347,
+       "site": "rfi.fr",
+       "acc": 1,
+       "desc": "Un caméraman de la chaîne qatarie Al Jazeera a été tué au Soudan, jeudi 31 décembre 2026, dans une attaque de drones sur la ville de Gedaref, dans le sud-est du pays, où Khartoum dénonce des attaques menées par les paramilitaires…",
+       "img": "https://s.rfi.fr/media/display/97afc228-94e9-11ee-995c-005056a97e36/w:1024/p:16x9/000_33YJ3GM.jpg"
+      },
+      {
+       "title": "Soudan : l’escalade des combats fait craindre une contagion régionale",
+       "media": "UN News",
+       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SWUUzWHBmZ3R6MFlQNnBiTFlwdzM3WkVmdEYtR1RGRU9CaHNDcG1ldkJGNFNBLWtFemhqT2Q4NXZiSTN4WFBsUUVPOERHQzdwUEdJQU5iNA?oc=5",
+       "at": 1798744520,
+       "site": "news.un.org",
+       "acc": 0
+      }
+     ],
+     "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan.jpg",
+     "credit": "Mediapart",
+     "carte": {
+      "p": [
+       "SDN",
+       "ETH"
+      ]
+     },
+     "neuf": [
+      [
+       1798526575,
+       "Khartoum accuse l'Éthiopie d'être un « État agresseur », des milliers de civils fuient"
+      ],
+      [
+       1798588938,
+       "La Ligue arabe condamne à l'unanimité l'« agression » éthiopienne au Soudan"
+      ],
+      [
+       1798695456,
+       "Soudan : des drones frappent un hôtel à Gedaref, un caméraman d'Al Jazeera tué"
+      ],
+      [
+       1798713381,
+       "Le Monde rapporte que l'armée soudanaise a visé le sol éthiopien le 29 décembre, une première"
+      ],
+      [
+       1798735030,
+       "L'attaque de drones sur Gedaref a fait trois morts, selon France 24"
+      ],
+      [
+       1798781882,
+       "Le Wall Street Journal révèle une mission secrète ukrainienne au Darfour, aux côtés des paramilitaires"
+      ]
+     ],
+     "fil": [
+      [
+       1798526575,
+       "Khartoum accuse l'Éthiopie d'être un « État agresseur », des milliers de civils fuient"
+      ],
+      [
+       1798648595,
+       "La Ligue arabe condamne à l'unanimité l'« agression » éthiopienne au Soudan"
+      ]
+     ]
+    },
+    {
+     "label": "Génération sans tabac",
+     "lead": "Le Royaume-Uni interdit à vie la vente de tabac aux jeunes nés à partir de 2009",
+     "sum": "La loi est entrée en vigueur **vendredi 1er janvier**. Même après leurs 18 ans, ces jeunes n'auront jamais le droit d'acheter des cigarettes. Le but est de créer la première **génération sans tabac**. Le Royaume-Uni est le **deuxième pays au monde** à adopter cette mesure, après les Maldives. Des associations saluent un tournant majeur.",
+     "pts": [
+      "L'âge légal pour acheter du tabac sera **relevé chaque année**, explique Ouest-France."
+     ],
+     "scene": "parl",
+     "fresh": 1,
+     "reach": 16,
+     "arts": [
+      {
+       "title": "Comment le Royaume-Uni crée une « génération sans tabac » pour éradiquer la cigarette à partir de ce 1er janvier",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/international/article/comment-le-royaume-uni-cree-une-generation-sans-tabac-pour-eradiquer-la-cigarette-a-partir-de-ce-1er-janvier_380559.html",
+       "at": 1798878604,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "Les Britanniques deviennent les deuxièmes dans le monde - après les Maldives - à adopter une telle mesure, saluée comme un tournant majeur par les associations.",
+       "img": "https://focus.huffingtonpost.fr/2026/12/30/30/0/4710/2649/0/0/60/0/875793e_upload-1-rqv5nbtdc73e-afp-20220609-32c74a3-v1-highres-britaintobaccohealthpolitics.jpg"
+      },
+      {
+       "title": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+       "at": 1798834515,
+       "site": "france24.com",
+       "acc": 1,
+       "desc": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
+       "img": "https://s.france24.com/media/display/7c0933e8-058d-11f2-a361-595a5dbdf734/w:1024/p:16x9/9093c53f8e255f53bb864c1218854b005f0a820a.jpg"
+      },
+      {
+       "title": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
+       "at": 1798806361,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac.",
+       "img": "https://img.lemde.fr/2027/01/01/0/0/5097/2548/644/322/60/0/571a644_upload-1-kz0xu1faczcd-afp-20230618-33k867m-v1-highres-britaineconomyretailfoodinflationprices.jpg"
+      },
+      {
+       "title": "Vers une génération sans tabac : concrètement, comment le Royaume-Uni compte-t-il s'y prendre",
+       "media": "TF1 Info",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUktKZmF2bk5wV20tZ0NJLVJUelNVR21lRnZ3bm8tT3lPc1FxU3ZsSzVydk8wZUpSZWpiaXdEMURSWk1NUHlITEt0QTVDcmpONmJ2VDNVb0JCTWYtYnhCNnRXcDZWckhGOEdoekctRTVWNm1zMF90UmRBVDdwbG9XMzlXSXdIeGo5ZlJWdzhTaGh0aFVUOU9OR29HVmlacVUtVnFQNXR1Y0ZrZFg1TXVtTm1QMjJwb1VFM0JzMUkxMF9MdlRqLUw4SnI4TlVERGJuallVT3JEdw?oc=5",
+       "at": 1798822965,
+       "site": "tf1info.fr",
+       "acc": 1
+      },
+      {
+       "title": "Royaume-Uni : une loi pionnière entre en vigueur pour une génération sans tabac",
+       "media": "lecourrier.vn",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWdIVnRuTE00MV9iVktIS2VyV0lIb2pUaGlSbXRrU25teHBqanBpRXJKblpVbWNjYzVKMU1YT1BEUnBOOG0yYTctVUh3SGNfYUo4T3BGVHhRenRGRGE5VkRWREF5SVZORTRGcjhNa1AtNGRCQ0FQUnB6OE5NVU9hVlRyT3ROVjJLY0xETFlHbGVEOFRnS1lsM0ZXOWs1NHQxc0RtTDB3UUFGaFFBVFhDSzBR?oc=5",
+       "at": 1798866000,
+       "site": "lecourrier.vn",
+       "acc": 0
+      },
+      {
+       "title": "Royaume-Uni: la vente de tabac interdite à vie aux générations nées à partir du 1er janvier 2009 et au-delà",
+       "media": "tv5monde",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd0dudHJFUnNiMlVOcGVtVFpTRzVFRjRpd0VoTi1OR3YtVHFCWVVUMkZtQVk5eGlBRExYTnlzUndjWERtQUVxb1QySkJwNWxhN3BRZzU4RjdaVTdnUnF3ZURodFZMb0FyV0lGcFNQREJsVk5PUzZMTmVwemh3bVQzWUtBQXUteXgydTBUX2FZOGlfcXVYdHJPRlp3TXF0dEx4dXJudlR3T09XY081dmJLbVZBZk90UEpGM1lzRjFmWlBiMW5uQmExeE1IV0kyTEhySmVVb2ZLWkp3NXVJekJsUnk2MEl4Z18zcHBGNjJn?oc=5",
+       "at": 1798818089,
+       "site": "information.tv5monde.com",
+       "acc": 1
+      }
+     ],
+     "carte": {
+      "p": [
+       "GBR"
+      ]
+     },
+     "neuf": [
+      [
+       1798886164,
+       "Le Royaume-Uni interdit à vie la vente de tabac aux jeunes nés à partir de 2009"
+      ],
+      [
+       1798886196,
+       "La loi s'applique depuis vendredi, une première en Europe"
+      ]
+     ],
+     "fil": []
     },
     {
      "label": "Tempêtes en Californie",
@@ -844,7 +1261,7 @@ const EDITION={
      ],
      "scene": "tempete",
      "fresh": 0,
-     "reach": 11,
+     "reach": 9,
      "arts": [
       {
        "title": "La Californie passe le jour de l’An sous une puissante tempête, alimentée par El Niño",
@@ -857,13 +1274,24 @@ const EDITION={
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzU1ZWZhMzEyNTRlOWM3OWQwN2YyNmM2MDFjNDAwNjA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a7ee28c1d3ef89d7566588adba85a210d06d187660e8686b21386a635c712311"
       },
       {
-       "title": "Des tempêtes hivernales inondent Los Angeles et ensevelissent la Sierra Nevada de neige",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/video/2027/01/01/des-tempetes-hivernales-inondent-los-angeles-et-ensevelissent-la-sierra-nevada-de-neige",
-       "at": 1798811505,
-       "site": "fr.euronews.com",
+       "title": "La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
+       "at": 1798687219,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Le risque de crues soudaines et d’inondations urbaines « à même de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
+       "img": "https://img.lemde.fr/2026/12/30/684/0/6192/3096/644/322/60/0/9d6b86b_ftp-1-v2t6n62o0j19-a1b51c2d3e7047d98cb528d21cce7b21-2-1db195d9e66044f7809476fc72487a2b.jpg"
+      },
+      {
+       "title": "Inondations, chutes de neige, vent... De violentes tempêtes touchent la Californie",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/inondations-chutes-de-neige-vent-de-violentes-tempetes-touchent-la-californie_AD-202612300348.html",
+       "at": 1798639439,
+       "site": "bfmtv.com",
        "acc": 1,
-       "desc": "De puissantes tempêtes hivernales frappent la Californie, inondent Los Angeles, reportent la Rose Parade et ensevelissent des villes de la Sierra Nevada sous une épaisse neige."
+       "desc": "La semaine va être marquée par de nombreuses intempéries dans plusieurs secteurs de la Californie, jusqu'au Nouvel An. Pluie, chutes abondantes de neige, rafales de vent... Le phénomène est dangereux pour la population. Plusieurs…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ZeAIQJ6NEtXl2DCoVpPRx6RDQOg=/0x106:2048x1258/800x0/images/Une-voiture-prise-dans-des-inondations-a-Kentflied-en-Californie-aux-Etats-Unis-ce-mardi-29-decembre-2026-2408740.jpg"
       },
       {
        "title": "Tornade et coulées de boue : une tempête alimentée par El Niño balaie la Californie",
@@ -876,36 +1304,26 @@ const EDITION={
        "img": "https://focus.courrierinternational.com/2027/01/01/0/0/2716/1446/644/0/60/0/3e0b281_upload-1-jxosvkctvsep-capture-d-e-cran-2027-01-01-a-12-03-44.png"
       },
       {
-       "title": "Pluies, inondations et glissements de terrain : chaos en Californie",
+       "title": "Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
        "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
-       "at": 1798801465,
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-pluies-inondations-et-glissements-de-terrain-la-m%C3%A9t%C3%A9o-s%C3%A8me-le-chaos-en-californie",
+       "at": 1798793779,
        "site": "france24.com",
        "acc": 1,
        "desc": "Des tempêtes alimentées par El Niño ont déjà déversé jeudi plus d'un mois de précipitations dans certaines régions de Californie, avant une nouvelle dégradation attendue dans la nuit du Nouvel An.",
-       "img": "https://s.france24.com/media/display/e155ebac-05cd-11f2-9f1c-595a5dbdf734/w:1024/p:16x9/FR-20270101-101106-101218-CS.jpg"
+       "img": "https://s.france24.com/media/display/35bf1a54-05c1-11f2-b7d5-59ec80bf33d0/w:1024/p:16x9/e0a61ffbef54c9433e5a5577be58882b30780479.jpg"
       },
       {
-       "title": "Pluies, neige, tempêtes... En Californie, les intempéries perturbent le Nouvel An",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/video/pluies-neige-tempetes-en-californie-les-intemperies-perturbent-le-nouvel-an_381220.html",
-       "at": 1798714836,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Plusieurs villes ont reporté ou annulé les festivités de fin d’année en raison d’importantes pluies ayant causé des inondations.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/31/0/0/1920/1080/0/0/60/0/c8d7918_upload-1-hqyznxu67h1k-cap-ecran.png"
-      },
-      {
-       "title": "La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
-       "at": 1798687219,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Le risque de crues soudaines et d’inondations urbaines « à même de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
-       "img": "https://img.lemde.fr/2026/12/30/684/0/6192/3096/644/322/60/0/9d6b86b_ftp-1-v2t6n62o0j19-a1b51c2d3e7047d98cb528d21cce7b21-2-1db195d9e66044f7809476fc72487a2b.jpg"
+       "title": "Californie : tempête, inondations et tornades au Nouvel An",
+       "media": "La Télé",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdHF4WWRuYURmNWF5UGZDSjhQeDM4eGY4ckZCTk5xZHVSbE0tZmxUVzFCNXV1WWVZWFl1dFZEQ01HcEVSYUtXbjg2MDFFUFMwN3kzQ3pxNjEtVVNyc0t4cFdiZmwyVnViQ2wxSnZDVUtXUHJqYTNneXBlQ0RVUTdTejZuRXNISG5mQTdfWmRrYw?oc=5",
+       "at": 1798843860,
+       "site": "latele.ch",
+       "acc": 0
       }
      ],
+     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzU1ZWZhMzEyNTRlOWM3OWQwN2YyNmM2MDFjNDAwNjA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a7ee28c1d3ef89d7566588adba85a210d06d187660e8686b21386a635c712311",
+     "credit": "Ouest-France",
      "carte": {
       "p": [
        "USA"
@@ -949,286 +1367,7 @@ const EDITION={
        1798713381,
        "La Californie sous les inondations, le Nouvel An menacé"
       ]
-     ],
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzU1ZWZhMzEyNTRlOWM3OWQwN2YyNmM2MDFjNDAwNjA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a7ee28c1d3ef89d7566588adba85a210d06d187660e8686b21386a635c712311",
-     "credit": "Ouest-France"
-    },
-    {
-     "label": "Trêve en RDC",
-     "lead": "RDC : la trêve d'un mois déjà fragilisée, les rebelles du FRN dénoncent des attaques",
-     "sum": "Le **Front pour la refondation de la nation** dit avoir été attaqué vendredi, quelques heures après l'entrée en vigueur de la « pause humanitaire ». Elle avait débuté jeudi soir dans **l'est du pays**. Cet accord avec le gouvernement doit permettre d'acheminer l'aide aux civils. La plupart des observateurs **doutent de son efficacité**, selon RFI.",
-     "pts": [
-      "Le FRN est **soutenu par le Rwanda**, rappelle France 24.",
-      "La trêve a été négociée avec la **médiation du Qatar** et des États-Unis. Elle est renouvelable."
-     ],
-     "scene": "paix",
-     "fresh": 0,
-     "reach": 22,
-     "arts": [
-      {
-       "title": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
-       "at": 1798841954,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Dans l'est de la RDC, les rebelles du Front pour la refondation de la nation (FRN) ont dénoncé, vendredi 1er janvier, des attaques subies quelques heures seulement après l'entrée en vigueur de la « pause humanitaire » d'un mois…",
-       "img": "https://s.rfi.fr/media/display/3c8cd65a-13f2-11ea-8cf5-005056bf7c53/w:1024/p:16x9/Uvira-RDC_0.jpg"
-      },
-      {
-       "title": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
-       "at": 1798840657,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "Dans l'est de la République démocratique du Congo, les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda, ont signé un accord de « pause humanitaire » d’un mois renouvelable.. Cet accord a été négocié sous la…",
-       "img": "https://s.france24.com/media/display/e235612c-0629-11f2-ab24-c96e65c7c051/w:1024/p:16x9/DN00025231-VOD-00062291-01.jpg"
-      },
-      {
-       "title": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
-       "at": 1798757692,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs ».",
-       "img": "https://img.lemde.fr/2026/12/08/655/0/6000/3000/644/322/60/0/d9d22fd_ftp-1-76dmnfwhrezo-2026-12-08t191728z-181867074-rc2k3pateoha-rtrmadp-3-congo-security.JPG"
-      },
-      {
-       "title": "Internationale - Kinshasa et le FRN s’entendent sur une trêve d’un mois",
-       "media": "L'Expression",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTg3TFZSc3Z0ZTF0ZU14VC11dHRDMkRYRTZua012SWxuNDZpSWRCa1VtQ0NFZWdvU256RGxqVzFLa0NvSEEzT2pSVEZhZU1sa0QyNFo2UDZEX3dQMlZNTXpCdER2cVg3SkV2dUVCR1ZIYkdJT0V1U0R3ZE5QcllrVjR1MmZTNXdoZDhfTmQ4VThxRjhqWW04c3dHa1o1ZFk0dGp6OGwzcnB1Zw?oc=5",
-       "at": 1798846858,
-       "site": "lexpressiondz.com",
-       "acc": 0
-      },
-      {
-       "title": "RDC : le gouvernement de Kinshasa et FRN annoncent une trêve humanitaire",
-       "media": "Kivu Morning Post",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3lpUEEwWWFmelZDZWs3amhrYXpQMHNHVThzVkFMOFUtWkhYYWFBclBRQk1seGR0eDdEaW5jc29pcXluOGxqcWc3REFjRXhfSG15c0JJRjJmX2tSZTRxV21oaVlpZ1lGV1UyQzVhRlF4X1doZGQ1SlNEWExyZG9tellnTVduR0lUbnhjSDdSTzlSQmJfaF9rT3VUQi1pdEc5M285YXhuRUFGU3NuZGxB?oc=5",
-       "at": 1798809077,
-       "site": "kivumorningpost.com",
-       "acc": 0
-      },
-      {
-       "title": "RDC : une trêve d’un mois pour les secours, mais pas partout où sévit Ebola",
-       "media": "laclepublique.fr",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CS0ZQMEkwT3RkeEVrd2ozZ0xaUExIRzkyWEQwOTR2MFE0cXNLOTJ6cDdpQjdrX0FFREFEeTl1bmNRakpjWUtNMzBBV21VMm9ta2phcFVOSmx5VFFURU1uZlFJVXdJMjNqNGRMZkdyek8tcU9sWTdPeGg3V3NuOEE?oc=5",
-       "at": 1798794826,
-       "site": "laclepublique.fr",
-       "acc": 0
-      }
-     ],
-     "carte": {
-      "p": [
-       "COD"
-      ],
-      "v": [
-       [
-        "Kinshasa",
-        -4.33,
-        15.31
-       ]
-      ]
-     },
-     "neuf": [
-      [
-       1798781882,
-       "RDC : Kinshasa et le groupe armé FRN s'accordent sur une trêve d'un mois"
-      ],
-      [
-       1798868321,
-       "Quelques heures après le début de la trêve, les rebelles affirment avoir été attaqués"
-      ]
-     ],
-     "fil": [
-      [
-       1798821497,
-       "RDC : Kinshasa et le groupe armé FRN s'accordent sur une trêve d'un mois"
-      ]
-     ],
-     "img": "https://s.rfi.fr/media/display/3c8cd65a-13f2-11ea-8cf5-005056bf7c53/w:1024/p:16x9/Uvira-RDC_0.jpg",
-     "credit": "RFI"
-    },
-    {
-     "label": "Gaz russe",
-     "lead": "L'Union européenne n'importe plus de gaz naturel liquéfié russe",
-     "sum": "L'interdiction est entrée en vigueur **vendredi 1er janvier**. Elle vise le gaz transporté **par bateau**, et doit priver Moscou d'un commerce resté lucratif malgré la guerre en Ukraine. Ce gaz représentait encore **15 % des importations** européennes de gaz liquéfié en 2026, selon BFM. Celui qui arrive par gazoduc sera interdit à l'automne.",
-     "pts": [
-      "Les cargaisons russes devraient être redirigées **vers l'Asie**, selon Le Monde.",
-      "Les **États-Unis** devraient combler une grande partie du manque, selon Les Echos.",
-      "La mesure arrive alors que les **stocks européens** de gaz sont bas, selon Ouest-France."
-     ],
-     "scene": "usine",
-     "fresh": 0,
-     "reach": 21,
-     "arts": [
-      {
-       "title": "Guerre en Ukraine : Fin du GNL russe en Europe, la Finlande pointe son ennemi, Moscou et Kiev s’accusent sur la trêve",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4273031-20270101-guerre-ukraine-fin-gnl-russe-europe-finlande-pointe-ennemi-moscou-kiev-accusent-treve?at_medium=display&at_campaign=149",
-       "at": 1798827368,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce vendredi, alors que le conflit rentre dans sa cinquième année, les deux pays s’accusent de ne pas respecter la trêve du Nouvel An et l’Europe arrête le GNL…",
-       "img": "https://img.20mn.fr/CsRj91I5Qwqp1cLpEoxW-Ck/1200x768_cette-photo-prise-le-9-avril-2026-au-terminal-gazier-engie-de-montoir-de-bretagne-montre-le-methanier-gaz-naturel-liquefie-yakov-gakkel-le-navire-de-la-societe-russe-yamal-lng-navigue-sous-pavillon-des-bahamas-le-methanier-yakov-gakkel-provenait-du-port-russe-de-sabetta-et-livrait-du-gnl-a-la-societe-energetique-francaise-engie-a-montoir-de-bretagne-dans-l-ouest-de-la-france-salom-gomis-r004-credit-sebastien-salom-gomis-sipa-2604131254"
-      },
-      {
-       "title": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
-       "media": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
-       "at": 1798820900,
-       "site": "france24.com",
-       "acc": 1,
-       "desc": "L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.",
-       "img": "https://s.france24.com/media/display/76286c78-0600-11f2-a587-c96e65c7c051/w:1024/p:16x9/2026-12-18T162030Z-469277933-RC2ONFA8QS27-RTRMADP-3-AUTOS-EU-BRITAIN-TRADE.jpg"
-      },
-      {
-       "title": "L'Union européenne met fin progressivement à ses importations de GNL russe",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798814083,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Cette nouvelle étape s'inscrit dans un vaste plan de l'UE visant à se sevrer totalement des hydrocarbures russes, RePowerEU.",
-       "img": "https://www.franceinfo.fr/pictures/WiOg1pwSOF9ayMLnV2X1_v97iZE/0x285:5489x3373/432x243/filters:format(jpg)/2027/01/01/6b37a360a6edd543081136.jpg"
-      },
-      {
-       "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
-       "at": 1798806628,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les…",
-       "img": "https://img.lemde.fr/2026/12/23/812/0/5480/2740/644/322/60/0/d17bddd_upload-1-hewxhbk266ae-afp-20230425-33dt9ac-v1-highres-croatiaeconomygasukrainerussia.jpg"
-      },
-      {
-       "title": "« Il y aura un énorme fossé que les Etats-Unis vont combler » : le gaz russe en Europe, c'est (presque) fini",
-       "media": "Les Echos",
-       "url": "https://www.lesechos.fr/monde/europe/il-y-aura-un-enorme-fosse-que-les-etats-unis-vont-combler-le-gaz-russe-en-europe-cest-presque-fini-2270002",
-       "at": 1798796721,
-       "site": "lesechos.fr",
-       "acc": 2,
-       "desc": "Au 1 er janvier entre en vigueur le bannissement du GNL russe dans l'Union européenne. De plus de 12 %, la part de la Russie dans les importations devrait tomber à 6 %. A l'automne, ce sera au tour du gaz importé par gazoduc…",
-       "img": "https://media.lesechos.com/api/v1/images/view/6b3775af5df8c4e5600a16c0/640x360/0220165220539-web-tete.jpg"
-      },
-      {
-       "title": "L'Union européenne met fin à ses importations de gaz naturel liquéfié russe",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20270101-l-union-europ%C3%A9enne-met-fin-%C3%A0-ses-importations-de-gaz-naturel-liqu%C3%A9fi%C3%A9-russe",
-       "at": 1798789220,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Pour certains, c’est une décision qui intervient bien trop tard, pour d’autres, elle est précipitée: depuis ce vendredi 1er janvier, l’Union européenne (UE) n’importe plus de gaz naturel liquéfié russe, dont l’Europe était…",
-       "img": "https://s.rfi.fr/media/display/e9542f0a-934d-11ec-adda-005056bfb2b6/w:1024/p:16x9/GettyImages-1317609890.jpg"
-      }
-     ],
-     "carte": {
-      "p": [
-       "RUS"
-      ]
-     },
-     "neuf": [
-      [
-       1798799819,
-       "L'Union européenne n'importe plus de gaz naturel liquéfié russe"
-      ]
-     ],
-     "fil": [],
-     "img": "https://img.20mn.fr/CsRj91I5Qwqp1cLpEoxW-Ck/1200x768_cette-photo-prise-le-9-avril-2026-au-terminal-gazier-engie-de-montoir-de-bretagne-montre-le-methanier-gaz-naturel-liquefie-yakov-gakkel-le-navire-de-la-societe-russe-yamal-lng-navigue-sous-pavillon-des-bahamas-le-methanier-yakov-gakkel-provenait-du-port-russe-de-sabetta-et-livrait-du-gnl-a-la-societe-energetique-francaise-engie-a-montoir-de-bretagne-dans-l-ouest-de-la-france-salom-gomis-r004-credit-sebastien-salom-gomis-sipa-2604131254",
-     "credit": "20 Minutes"
-    },
-    {
-     "label": "Droits de douane",
-     "lead": "Donald Trump porte à 35 % les droits de douane sur les voitures canadiennes",
-     "sum": "Le président américain a signé jeudi un décret qui relève cette taxe, jusque-là de **25 %**. Elle touche aussi les **camions et les pièces détachées**. Il accuse le Canada d'avoir « profité des États-Unis » pendant des années. Ottawa dénonce des mesures **« totalement injustifiées »** et menace de répliquer.",
-     "pts": [
-      "Cette hausse reste inférieure aux **50 %** annoncés au départ, rappellent Les Echos.",
-      "Le taux tombe à **10 %** pour les constructeurs qui lancent des projets d'usines aux États-Unis avant fin 2027.",
-      "La surtaxe de 15 % sur le **cuivre raffiné** importé entre en vigueur vendredi."
-     ],
-     "scene": "auto",
-     "fresh": 0,
-     "reach": 34,
-     "arts": [
-      {
-       "title": "Concert du Nouvel An : cuivres et orgue",
-       "media": "Le Parisien",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1N6dGVWX19EX1NHQlhRUWc0YkpiM2ZhUldKcWM0bF9OQVExT1p6Yndzb1dUdUx0NUlUeGx3N1FFRWFPUk5GNTlHZkt3amZDa3ZYWFQxTEV1ZUR0QUNSYlVEb1R6ejd4bjdKd3VUMTZBRWVWcHRwc1lHNmE1MVRmVUVJMk5Odm85cWwycGxubnNfZkc3?oc=5",
-       "at": 1798844026,
-       "site": "leparisien.fr",
-       "acc": 2
-      },
-      {
-       "title": "L'effet janvier : l'or et le cuivre pourraient-ils porter les marchés en 2027 ?",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/01/leffet-janvier-lor-et-le-cuivre-pourraient-ils-porter-les-marches-en-2027",
-       "at": 1798790912,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Alors que les marchés abordent la nouvelle année, les tendances saisonnières historiques suggèrent des gains pour l’or et le cuivre, tandis que les valeurs de consommation de base, jugées chères, pourraient connaître un début…"
-      },
-      {
-       "title": "\"Le Canada a profité des États-Unis pendant de très, très nombreuses années\": Donald Trump impose des droits de douane de 35% sur les voitures canadiennes, Ottawa dénonce des mesures \"totalement injustifiées\" et menace de répliquer",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/economie/international/le-canada-a-profite-des-etats-unis-pendant-de-tres-tres-nombreuses-annees-donald-trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-ottawa-denonce-des-mesures-totalement-injustifiees-et-menace-de-repliquer_AD-202701010128.html",
-       "at": 1798789232,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Donald Trump a signé jeudi un décret faisant passer de 25% à 35% sur les droits de douane sur les automobiles, camions et pièces détachées en provenance du Canada, ravivant les tensions commerciales avec le pays voisin.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RzT1F96GfpRksJPYX52-rRPluHU=/0x106:2048x1258/800x0/images/Mark-Carney-Donald-Trump-2344492.jpg"
-      },
-      {
-       "title": "Nouvel An, droits de douane, Cachemire : les informations de la nuit",
-       "media": "Courrier international",
-       "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-nouvel-an-droits-de-douane-cachemire-les-informations-de-la-nuit_299149",
-       "at": 1798779365,
-       "site": "courrierinternational.com",
-       "acc": 2,
-       "img": "https://focus.courrierinternational.com/2027/01/01/0/0/4032/2688/644/0/60/0/370ca55_ftp-1-sjuczj9tz48u-afp-e3rf3nq.jpg"
-      },
-      {
-       "title": "Washington augmente les droits de douane sur les véhicules provenant du Canada ; Ottawa dénonce des mesures « injustifiées »",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
-       "at": 1798768614,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
-       "img": "https://img.lemde.fr/2025/02/02/446/0/5352/2676/644/322/60/0/7419659_ftp-import-images-1-h3kqmwgdjy4b-5918647-01-06.jpg"
-      },
-      {
-       "title": "États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffiné et affole les marchés",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
-       "at": 1798763377,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Donald Trump a annoncé mercredi 30 décembre 2026 des droits de douane en deux vagues, qui commenceront à entrer en vigueur le 1er janvier, concernant les importations de cuivre raffiné aux États-Unis. Depuis l'annonce, les cours…",
-       "img": "https://s.rfi.fr/media/display/070561b8-0577-11f2-a1cd-dda51d11c6f2/w:1024/p:16x9/AFP-20261230-E3M637Z-v1-HighRes-UsPoliticsDiplomacyTrump.jpg"
-      }
-     ],
-     "carte": {
-      "p": [
-       "CAN",
-       "USA"
-      ]
-     },
-     "neuf": [
-      [
-       1798781882,
-       "Cuivre : la surtaxe américaine de 15 % entre en vigueur ce vendredi"
-      ],
-      [
-       1798799819,
-       "Après le cuivre, Donald Trump vise les voitures, camions et pièces venus du Canada"
-      ]
-     ],
-     "fil": [],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RzT1F96GfpRksJPYX52-rRPluHU=/0x106:2048x1258/800x0/images/Mark-Carney-Donald-Trump-2344492.jpg",
-     "credit": "BFM"
+     ]
     },
     {
      "label": "Voitures chinoises",
@@ -1240,16 +1379,15 @@ const EDITION={
      ],
      "scene": "auto",
      "fresh": 0,
-     "reach": 39,
+     "reach": 40,
      "arts": [
       {
-       "title": "Etats-Unis : Donald Trump fait interdire la vente de voitures chinoises pendant quinze ans, Pékin annonce «une riposte»",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/etats-unis-donald-trump-fait-interdire-la-vente-de-voitures-chinoises-pendant-quinze-ans-20261231_2RX3RO5K3VDIRCWU5UGR5DRDWY/",
-       "at": 1798787997,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Le président américain a signé ce jeudi 31 décembre une loi qui interdit l’importation, la fabrication et la vente de ces véhicules, provoquant le courroux de la Chine."
+       "title": "Les Etats-Unis interdisent la vente de voitures chinoises jusqu’en 2042 au moins, Pékin promet de riposter",
+       "media": "L'Express",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLWNpaXdFMk1QLWZJWmZrQTFyWlhyNlJGQTVUVENodjNGZmlSUmVXQ0daQ3dtdUNRTG9Henc5OTNZUk1NdkdOODFqWG92aUdYWjBQOUFGRDhHRXozZWVaQ2I0RUVyMkxhZnpTSnI5dVdmVlhhYnJXeW5oZDJoMUxsUi04WnZ2Z3hpdkxtbGFuV05mejFSc2c1aFhfNjZkVkM2ZTZNN1JZMjVpalBoa28ySHZQSjl4VVU1bjR5d1V0V1ZGVmk2Rl8xTWJUZkNwVVh6aEdKUWVNQjd5MHU4Y2FneWhtekw1c1k2?oc=5",
+       "at": 1798802939,
+       "site": "lexpress.fr",
+       "acc": 2
       },
       {
        "title": "Donald Trump interdit la vente des voitures chinoises aux États-Unis pendant au moins 15 ans: Pékin promet une \"riposte\" contre Washington et l'accuse d'enfreindre les règles de l'OMC",
@@ -1262,44 +1400,44 @@ const EDITION={
        "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/s5W-cnEH5qIl6CNqEgp92clIulM=/636x570:2044x1362/800x0/images/BYD-Cargo-1784043.jpg"
       },
       {
-       "title": "Pékin prévoit une \"riposte\" après l'interdiction de la vente de voitures chinoises aux États-Unis",
+       "title": "La Chine menace de représailles après l'interdiction de la vente de ses voitures aux États-Unis",
        "media": "France 24",
-       "url": "https://www.france24.com/fr/info-en-continu/20270101-p%C3%A9kin-pr%C3%A9voit-une-riposte-apr%C3%A8s-l-interdiction-de-la-vente-de-voitures-chinoises-aux-%C3%A9tats-unis",
+       "url": "https://www.france24.com/fr/%C3%A9co-tech/20270101-la-chine-menace-de-repr%C3%A9sailles-apr%C3%A8s-l-interdiction-de-la-vente-de-ses-voitures-aux-%C3%A9tats-unis",
        "at": 1798782254,
        "site": "france24.com",
        "acc": 1,
-       "desc": "La Chine a annoncé vendredi prévoir \"une riposte\" contre les États-Unis, après l'interdiction par Washington de la vente de voitures chinoises pour au moins 15 ans.",
+       "desc": "Après la signature par Donald Trump d'une loi interdisant la vente de véhicules chinois sur le marché américain jusqu'en 2042, Pékin a promis vendredi une \"riposte\", sans en préciser la nature.",
        "img": "https://s.france24.com/media/display/604468f8-05a6-11f2-a3f5-595a5dbdf734/w:1024/p:16x9/0403b2f15df3c8ec0ff42b6626e8174b78339148.jpg"
-      },
-      {
-       "title": "Les Etats-Unis interdisent la vente de voitures chinoises jusqu’en 2042 au moins, Pékin promet de riposter",
-       "media": "L'Express",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLWNpaXdFMk1QLWZJWmZrQTFyWlhyNlJGQTVUVENodjNGZmlSUmVXQ0daQ3dtdUNRTG9Henc5OTNZUk1NdkdOODFqWG92aUdYWjBQOUFGRDhHRXozZWVaQ2I0RUVyMkxhZnpTSnI5dVdmVlhhYnJXeW5oZDJoMUxsUi04WnZ2Z3hpdkxtbGFuV05mejFSc2c1aFhfNjZkVkM2ZTZNN1JZMjVpalBoa28ySHZQSjl4VVU1bjR5d1V0V1ZGVmk2Rl8xTWJUZkNwVVh6aEdKUWVNQjd5MHU4Y2FneWhtekw1c1k2?oc=5",
-       "at": 1798802939,
-       "site": "lexpress.fr",
-       "acc": 2
-      },
-      {
-       "title": "Etats-Unis : Trump signe une loi interdisant la vente de voitures chinoises pendant 15 ans",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4272969-20261231-etats-unis-trump-signe-loi-interdisant-vente-voitures-chinoises-pendant-15-ans?at_medium=display&at_campaign=149",
-       "at": 1798738739,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Donald Trump a signé une loi interdisant la vente de voitures chinoises aux Etats-Unis jusqu’en 2042 au moins. Cette mesure est destinée à protéger l’industrie automobile américaine qui suscite la colère de Pékin",
-       "img": "https://img.20mn.fr/POWpAKgcThK98k20z0sAyCk/1200x768_le-president-donald-trump-assiste-a-une-reunion-du-bouclier-des-ameriques-dans-son-club-de-mar-a-lago-le-mardi-29-decembre-2026-a-palm-beach-en-floride-ap-photo-alex-brandon-flab118-26364032041392-2612300155"
       },
       {
        "title": "Washington interdit la vente de voitures chinoises jusqu’en 2042, Pékin exprime son «vif mécontentement»",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/flash-eco/projet-de-loi-americain-interdisant-la-vente-de-voitures-chinoises-pekin-exprime-son-vif-mecontentement-20261231",
-       "at": 1798708127,
+       "at": 1798703829,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "Le projet de loi a été adopté le 17 décembre par le Congrès, avec un soutien bipartite écrasant. Il a été signé par Donald Trump cette semaine, selon des législateurs.",
        "img": "https://i.f1g.fr/media/cms/3000x2054_crop/2026/12/31/7423b4049393b062e366284d5729f6d577dd3d569b13adf06bb1a38a534e0f4f.JPG"
+      },
+      {
+       "title": "Trump signe une loi bloquant la vente de voitures chinoises jusqu’en 2042",
+       "media": "20 Minutes",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmViSFpKSzljWDF2bjZFYUd5cmh4QUtqOXRaZkI1SGt3YVlBYmFuYUF6Z3ZqY0R2aVBEajJtd0NMbXVqdUVIQTNxdlpKWGhrT0FHMXdYeno3d0ZIVFoxVnRBVGpsdVptQUFrQnhUbEdHcEIyX1NvcjFRMEpjVXRhYjZtRG9ZSEw1NW5oRTA2Ykh1RmRvdmRVakV0M3R4LWdVLV8ySm8wMGNsY29GRkxLYmVsM2RXZl9kUHFLMEpQRC1PckJjbWo1dkFDd0hua05mclNv?oc=5",
+       "at": 1798738680,
+       "site": "20minutes.fr",
+       "acc": 1
+      },
+      {
+       "title": "Donald Trump interdit la vente de voitures chinoises aux États-Unis : 5 minutes pour comprendre cette loi radicale",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQM0k3NEQwQjBmenVBaTdzSTRXU3BzZmYtLWRWT0RjbFgtYkFWWXpwVjc3aVBjS3ZjdC0tT294UXg5bjcyVUZDcUY3a3JqUUdNZGNhcDdFVE82WmdIRXh0V2Q2Ml9fSVpjSGE2eTgybHFKYW1fVDNFLUJXR0pmdGo4azNxRnZncDR4eUMxWEdqNjdwZ2JodnlBTWlFTEpJcWJKdDZYdnRsSVl2bHMyZW0xN29CRUdNSmdTcnUyUlp6SExOM3g3M2xwN1JLVkVqWjRyZER4ZEdCbXdNQlRUSWhIX0JrbnNsY3V5Y0FGLU5FN0FLYllzRmcxZ0hQTzhoNFFfb1BHZ3RZeHdoLWtsSmJmMFBXeF92YmpXYl9yb05FVTJ5ajJyMFg3YTVLc2M2Zw?oc=5",
+       "at": 1798733526,
+       "site": "leparisien.fr",
+       "acc": 2
       }
      ],
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/s5W-cnEH5qIl6CNqEgp92clIulM=/636x570:2044x1362/800x0/images/BYD-Cargo-1784043.jpg",
+     "credit": "BFM",
      "carte": {
       "p": [
        "USA",
@@ -1329,327 +1467,93 @@ const EDITION={
        1798742933,
        "Washington interdit la vente de voitures chinoises jusqu'en 2042"
       ]
-     ],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/s5W-cnEH5qIl6CNqEgp92clIulM=/636x570:2044x1362/800x0/images/BYD-Cargo-1784043.jpg",
-     "credit": "BFM"
+     ]
     },
     {
-     "label": "Soudan",
-     "lead": "L'armée soudanaise a frappé l'Éthiopie pour la première fois, l'escalade redoutée",
-     "sum": "Ces tirs du **29 décembre** répondent, selon Le Monde, à une offensive des paramilitaires **lancée depuis l'Éthiopie**. Les attaques se poursuivent le long de la frontière. Jeudi, des drones ont touché un hôtel de **Gedaref** et tué un caméraman d'Al Jazeera.",
+     "label": "Gaz russe",
+     "lead": "L'Union européenne n'importe plus de gaz naturel liquéfié russe",
+     "sum": "L'interdiction est entrée en vigueur **vendredi 1er janvier**. Elle vise le gaz transporté **par bateau**, et doit priver Moscou d'un commerce resté lucratif malgré la guerre en Ukraine. Ce gaz représentait encore **15 % des importations** européennes de gaz liquéfié en 2026, selon BFM. Celui qui arrive par gazoduc sera interdit à l'automne.",
      "pts": [
-      "Cette offensive ouvre un **troisième front** dans la guerre au Soudan, selon Mediapart.",
-      "Khartoum accuse Addis-Abeba de **soutenir les paramilitaires** des FSR, ce que l'Éthiopie nie.",
-      "Des combats à Gallabat ont fait fuir près de **5 000 personnes**, selon Courrier international."
+      "Les cargaisons russes devraient être redirigées **vers l'Asie**, selon Le Monde.",
+      "Les **États-Unis** devraient combler une grande partie du manque, selon Les Echos.",
+      "La mesure arrive alors que les **stocks européens** de gaz sont bas, selon Ouest-France."
      ],
-     "scene": "desert",
+     "scene": "usine",
      "fresh": 0,
-     "reach": 16,
+     "reach": 23,
      "arts": [
       {
-       "title": "La frontière avec l’Éthiopie, nouveau front de la guerre au Soudan",
-       "media": "Mediapart",
-       "url": "https://www.mediapart.fr/journal/international/010127/la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan",
-       "at": 1798808929,
-       "site": "mediapart.fr",
+       "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+       "at": 1798883905,
+       "site": "lemonde.fr",
        "acc": 2,
-       "desc": "Les Forces de soutien rapide, opposées à l’armée régulière, ont ouvert un troisième front au Soudan, en pénétrant dans l’est du pays depuis l’Éthiopie. Cette nouvelle offensive terrorise les civils des deux côtés de la frontière…",
-       "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan.jpg"
+       "desc": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les…",
+       "img": "https://img.lemde.fr/2026/12/23/812/0/5480/2740/644/322/60/0/d17bddd_upload-1-hewxhbk266ae-afp-20230425-33dt9ac-v1-highres-croatiaeconomygasukrainerussia.jpg"
       },
       {
-       "title": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+       "title": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
        "media": "France 24",
-       "url": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
-       "at": 1798802335,
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+       "at": 1798820429,
        "site": "france24.com",
        "acc": 1,
-       "img": "https://s.france24.com/media/display/e94be21e-02dd-11f2-a509-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E2ZE364-v1-MidRes-SudanEthiopiaConflict.jpg"
+       "desc": "L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.",
+       "img": "https://s.france24.com/media/display/76286c78-0600-11f2-a587-c96e65c7c051/w:1024/p:16x9/2026-12-18T162030Z-469277933-RC2ONFA8QS27-RTRMADP-3-AUTOS-EU-BRITAIN-TRADE.jpg"
       },
       {
-       "title": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher",
-       "at": 1798762960,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "Une enquête du quotidien américain The Wall Street Journal, publiée mercredi 30 décembre 2026, révèle la présence d'une mission secrète des forces spéciales ukrainiennes au Darfour, dans l'ouest du Soudan. Ces soldats, issus de…",
-       "img": "https://s.rfi.fr/media/display/95be4f7a-3749-11f1-8beb-005056a97e36/w:1024/p:16x9/000-824J3ZR-1.jpg"
-      },
-      {
-       "title": "Un caméraman d’Al-Jazeera tué par un drone au Soudan, en pleine escalade guerrière avec l’Ethiopie",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/international/afrique/un-cameraman-dal-jazeera-tue-par-un-drone-au-soudan-en-pleine-escalade-guerriere-avec-lethiopie-20261231_C5JYQJM2CBCSFPMOABBEXQN2KA/",
-       "at": 1798732566,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Al-Tayeb Hassan, 41 ans, a été tué dans la nuit de mercredi à ce jeudi 31 décembre dans une frappe sur son hôtel à Gedaref, où il était venu couvrir les conséquences des attaques des paramilitaires RSF le long de la frontière…"
-      },
-      {
-       "title": "Le Soudan et l’Ethiopie entraînés dans la spirale de la guerre",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/31/le-soudan-et-l-ethiopie-entraines-dans-la-spirale-de-la-guerre_6826969_3212.html",
-       "at": 1798711602,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Les forces armées du Soudan ont frappé pour la première fois le pays voisin le 29 décembre, après une offensive des forces paramilitaires ennemies lancée depuis l’Ethiopie. Les attaques, qui se poursuivent depuis lors le long de…",
-       "img": "https://img.lemde.fr/2026/12/30/549/0/4000/2000/644/322/60/0/c8ee781_ftp-1-4xtfq7cv0566-afp-e3nk8wg.jpg"
-      },
-      {
-       "title": "Frappe de drones au Soudan sur un hôtel dans une ville près de la frontière éthiopienne, un caméraman tué",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/soudan/frappe-de-drones-au-soudan-sur-un-hotel-dans-une-ville-pres-de-la-frontiere-ethiopienne-un-cameraman-tue-ad6f26ae-04b6-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798686631,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Un hôtel de la ville de Gedaref, dans l’est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, laquelle a aussi tué un caméraman de la chaîne Al Jazeera, alors que Khartoum reproche à l’Éthiopie…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTc4NDEzZTY1ZDEyOWVkMTA2YjU3OWQ4MTkwMWYyYzI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=fe9a882584b43ca98158682659fd4d5470801afc3e019241087301df661c2544"
-      }
-     ],
-     "carte": {
-      "p": [
-       "SDN",
-       "ETH"
-      ]
-     },
-     "neuf": [
-      [
-       1798526575,
-       "Khartoum accuse l'Éthiopie d'être un « État agresseur », des milliers de civils fuient"
-      ],
-      [
-       1798588938,
-       "La Ligue arabe condamne à l'unanimité l'« agression » éthiopienne au Soudan"
-      ],
-      [
-       1798695456,
-       "Soudan : des drones frappent un hôtel à Gedaref, un caméraman d'Al Jazeera tué"
-      ],
-      [
-       1798713381,
-       "Le Monde rapporte que l'armée soudanaise a visé le sol éthiopien le 29 décembre, une première"
-      ],
-      [
-       1798735030,
-       "L'attaque de drones sur Gedaref a fait trois morts, selon France 24"
-      ],
-      [
-       1798781882,
-       "Le Wall Street Journal révèle une mission secrète ukrainienne au Darfour, aux côtés des paramilitaires"
-      ]
-     ],
-     "fil": [
-      [
-       1798526575,
-       "Khartoum accuse l'Éthiopie d'être un « État agresseur », des milliers de civils fuient"
-      ],
-      [
-       1798648595,
-       "La Ligue arabe condamne à l'unanimité l'« agression » éthiopienne au Soudan"
-      ]
-     ],
-     "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-la-frontiere-avec-l-ethiopie-nouveau-front-de-la-guerre-au-soudan.jpg",
-     "credit": "Mediapart"
-    },
-    {
-     "label": "Crans-Montana",
-     "lead": "Crans-Montana : la Suisse rend hommage aux 41 morts de l'incendie, un an après",
-     "sum": "Une **cérémonie officielle** s'est tenue vendredi à Grône, près de la station, devant les plus hautes autorités suisses. Plusieurs centaines de personnes y ont assisté, et des rescapés ont témoigné. Le feu, déclenché par des **bougies incandescentes** au bar Le Constellation, avait aussi fait **115 blessés** lors du Nouvel An 2026.",
-     "pts": [
-      "« Vous avez **droit à la justice** », a dit le président suisse aux proches des victimes.",
-      "Des rescapés et des familles ont accroché des **rubans** devant le bar, au mémorial provisoire.",
-      "Après près de 80 auditions, l'enquête examine encore le rôle des **gérants français** du bar."
-     ],
-     "scene": "bougie",
-     "fresh": 0,
-     "reach": 51,
-     "arts": [
-      {
-       "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
-       "at": 1798869144,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Les familles endeuillées et les rescapés de l'incendie qui a fait 41 morts et 115 blessés lors du réveillon du Nouvel An 2026 ont livré de poignants témoignages devant les plus hautes autorités suisses, à l'occasion d'une…",
-       "img": "https://www.franceinfo.fr/pictures/y-ggvJeukfBdmtWELtqGh9Y9YuI/0x0:9984x5616/432x243/filters:format(jpg)/2027/01/01/6b37bd0a45172400676951.jpg"
-      },
-      {
-       "title": "Incendie de Crans-Montana: un an après le drame, rescapés et proches de victimes se sont réunis devant le Constellation",
+       "title": "L'Europe ferme ses ports au GNL russe: à partir de ce 1er janvier, l'UE interdit officiellement les importations de gaz naturel liquifié depuis la Russie (mais les approvisionnements par gazoduc pourront continuer jusqu’à la fin de l'année)",
        "media": "BFM",
-       "url": "https://www.bfmtv.com/societe/video-incendie-de-crans-montana-un-an-apres-le-drame-rescapes-et-proches-de-victimes-se-sont-reunis-devant-le-constellation_VN-202701010331.html",
-       "at": 1798831472,
+       "url": "https://www.bfmtv.com/economie/entreprises/energie/l-europe-ferme-ses-ports-au-gnl-russe-a-partir-de-ce-1er-janvier-l-ue-interdit-officiellement-les-importations-de-gaz-naturel-liquifie-depuis-la-russie-mais-les-approvisionnements-par-gazoduc-pourront-continuer-jusqu-a-la-fin-de-l-annee_AD-202701010082.html",
+       "at": 1798783680,
        "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Ce 1er janvier 2027, pour les un an de l’incendie de Crans-Montana des rescapés, certains gravement brûlés et des proches de victimes se sont retrouvés devant le constellation. Ils ont pu écrire sur des rubans et les déposer…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9HMpdeyf7uQrmuO-elfHLZXMgFE=/0x0:1280x720/800x0/images/Incendie-de-Crans-Montana-un-an-apres-le-drame-rescapes-et-proches-de-victimes-se-sont-reunis-devant-le-Constellation-2409543.jpg"
+       "desc": "À compter de ce 1er janvier, l'Union européenne interdit les importations de gaz naturel liquéfié depuis la Russie, qui représentait encore 15% de ses importations totales en 2026.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/F6h_7AauL_oCLjlsEU8rfL4EM4w=/0x0:2048x1152/800x0/images/GNL-terminal-Allemagne-Stade-2409331.jpg"
       },
       {
-       "title": "Un an après le drame de Crans-Montana, la Suisse promet justice aux victimes",
+       "title": "Fin du gaz russe en Europe : Moscou perd un marché, Washington gagne du terrain",
        "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/01/lun-an-apres-le-drame-de-crans-montana-la-suisse-promet-justice-aux-victimes",
-       "at": 1798825247,
+       "url": "https://fr.euronews.com/2027/01/01/fin-du-gaz-russe-en-europe-moscou-perd-un-marche-washington-gagne-du-terrain",
+       "at": 1798787432,
        "site": "fr.euronews.com",
        "acc": 1,
-       "desc": "L'incendie du bar Le Constellation s'est déclaré aux premières heures du 1er janvier 2026, alors que des fêtards, surtout des ados et jeunes adultes, célébraient le Nouvel An."
+       "desc": "L'interdiction de l'Union européenne (UE) des importations de gaz naturel liquéfié russe prend pleinement effet ce 1er janvier, mettant fin à un commerce lucratif malgré la guerre contre l'Ukraine. Les consommateurs européens ne…"
       },
       {
-       "title": "Les images de l’hommage aux victimes de l’incendie de Crans-Montana",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/videos/video/2027/01/01/les-images-de-l-hommage-aux-victimes-de-l-incendie-de-crans-montana_6827312_1669088.html",
-       "at": 1798812407,
-       "site": "lemonde.fr",
+       "title": "L’embargo européen sur le GNL russe pourrait coûter des milliards d’euros à Moscou",
+       "media": "Courrier international",
+       "url": "https://www.courrierinternational.com/article/energie-l-embargo-europeen-sur-le-gnl-russe-pourrait-couter-des-milliards-d-euros-a-moscou_298924",
+       "at": 1798646589,
+       "site": "courrierinternational.com",
        "acc": 2,
-       "desc": "Un an après l’incendie qui a fait 41 morts et 115 blessés, une cérémonie d’hommage était organisée à Grône, commune voisine de Crans-Montana.",
-       "img": "https://img.lemde.fr/2027/01/01/323/0/3871/1935/644/322/60/0/48b0199_ftp-1-v7zifugetarz-2027-01-01t104453z-183444106-rc2mjpaftacs-rtrmadp-3-swiss-fire.JPG"
+       "desc": "La Russie, perdra, le 1er janvier 2027, le principal débouché de ses exportations de gaz naturel liquéfié, l’Union européenne. Le média indépendant russe “The Insider” explique pourquoi, contrairement à ce qu’assure Moscou, la…",
+       "img": "https://focus.courrierinternational.com/2026/12/07/0/0/6000/4000/644/0/60/0/4b8f47a_ftp-1-ljjtiuqcfrwa-2026-12-07t104945z-1473890526-rc2ll6ahdmco-rtrmadp-3-norway-government.JPG"
       },
       {
-       "title": "EN IMAGES. « Nos vies ont basculé sans prévenir » : un an après, la Suisse rend hommage aux victimes de l’incendie de Crans-Montana",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/faits-divers/incendie/en-images-nos-vies-ont-bascule-sans-prevenir-un-an-apres-la-suisse-rend-hommage-aux-victimes-de-lincendie-de-crans-montana-99325c4e-05d1-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798804276,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Un hommage aux 41 personnes décédées et 115 blessés étaient organisés ce vendredi 1er janvier 2027, un an après le tragique incendie survenu dans un bar de la station de ski de Crans-Montana, en Suisse. Parmi les quelque 500…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYzQ5NmQ5ZGY3MWJjYWNlNjYzZjM3ZDhlZWYyODQxYzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b7071eb61a4c1a9ed35f82899fb4b4d4edae00e991aa26cb91f79d2d4be11ac3"
-      },
-      {
-       "title": "À Crans-Montana, un an après l’incendie mortel, les habitants se recueillent en pleine nuit et en lumière",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/video/a-crans-montana-un-an-apres-l-incendie-mortel-les-habitants-se-recueillent-en-pleine-nuit-et-en-lumiere_381746.html",
-       "at": 1798803489,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "La station de ski suisse a rendu un hommage lumineux et silencieux aux victimes. À 1 h 26, heure de départ de l’incendie, l’émotion était forte devant le bar Le Constellation.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/01/0/0/1920/1080/0/0/60/0/390c667_upload-1-jojfhurrh9en-crans-montana.jpg"
+       "title": "L’interdiction d’importer du GNL russe dans l’UE entre en vigueur",
+       "media": "L'Echo",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONmJXNGlUT1FjUjl4UXJ2NUhXZS1vbHRuNG1NY3ZYTmhKdUlhZ1IwRThScVNwR1RNUzlnZXcxdy02X1RtaDJOUjI0SEw2eVJ2R09nYldzbXUwUEJXTXE4UndxajBCc1F0YkxUSmhtRWUxTGc0SE9VTld6QUJWSjdzQTFoX2pmSTZnUUtMdFJVSDdON1pJaFE0RW5yV2VUX0tId09Ed2U1ellPY3BnQ0RKVFVFT1NOMG1sN0NpUEhOUk91eVVqWTFxNk5mRUVmVXNt?oc=5",
+       "at": 1798884385,
+       "site": "lecho.be",
+       "acc": 0
       }
      ],
+     "img": "https://img.20mn.fr/CsRj91I5Qwqp1cLpEoxW-Ck/1200x768_cette-photo-prise-le-9-avril-2026-au-terminal-gazier-engie-de-montoir-de-bretagne-montre-le-methanier-gaz-naturel-liquefie-yakov-gakkel-le-navire-de-la-societe-russe-yamal-lng-navigue-sous-pavillon-des-bahamas-le-methanier-yakov-gakkel-provenait-du-port-russe-de-sabetta-et-livrait-du-gnl-a-la-societe-energetique-francaise-engie-a-montoir-de-bretagne-dans-l-ouest-de-la-france-salom-gomis-r004-credit-sebastien-salom-gomis-sipa-2604131254",
+     "credit": "20 Minutes",
      "carte": {
       "p": [
-       "CHE"
-      ],
-      "v": [
-       [
-        "Crans-Montana",
-        46.31,
-        7.48
-       ]
+       "RUS"
       ]
      },
      "neuf": [
-      [
-       1798608971,
-       "Un an après l'incendie de Crans-Montana, l'indemnisation des victimes reste incertaine"
-      ],
-      [
-       1798695456,
-       "Un an après l'incendie de Crans-Montana, l'enquête est encore loin d'être close"
-      ],
-      [
-       1798713381,
-       "Dix-sept personnes sont poursuivies pour homicide par négligence, selon La Croix"
-      ],
-      [
-       1798781882,
-       "L'hommage de la nuit a eu lieu à l'heure exacte du drame, avant la cérémonie officielle de vendredi"
-      ],
       [
        1798799819,
-       "Lors de la cérémonie, le gouvernement du Valais s'engage à ce que « justice soit rendue » aux familles"
-      ],
-      [
-       1798821497,
-       "Le président suisse assure aux familles qu'elles ont « droit à la justice »"
+       "L'Union européenne n'importe plus de gaz naturel liquéfié russe"
       ]
      ],
-     "fil": [
-      [
-       1798648595,
-       "Un an après l'incendie de Crans-Montana, l'indemnisation des victimes reste incertaine"
-      ],
-      [
-       1798742933,
-       "Un an après l'incendie, Crans-Montana se recueille cette nuit pour ses 41 morts"
-      ]
-     ],
-     "img": "https://www.franceinfo.fr/pictures/y-ggvJeukfBdmtWELtqGh9Y9YuI/0x0:9984x5616/432x243/filters:format(jpg)/2027/01/01/6b37bd0a45172400676951.jpg",
-     "credit": "franceinfo"
-    },
-    {
-     "label": "Réseaux sociaux en Grèce",
-     "lead": "La Grèce interdit les réseaux sociaux aux moins de 15 ans, une première dans l'UE",
-     "sum": "La loi s'applique depuis **vendredi 1er janvier**. TikTok, Instagram et Snapchat sont désormais interdits à ces adolescents. Le pays compte sur une **application de vérification d'âge** pour la faire respecter. Son efficacité reste **difficile à prévoir**, souligne La Croix.",
-     "pts": [
-      "En **France**, une interdiction semblable ne s'applique pas ce 1er janvier : elle a été censurée, rappelle JeChange."
-     ],
-     "scene": "ecole",
-     "fresh": 0,
-     "reach": 22,
-     "arts": [
-      {
-       "title": "Grèce : C’est désormais officiel, les réseaux sociaux sont interdits aux moins de 15 ans",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/grece/4272962-20270102-grece-desormais-officiel-reseaux-sociaux-interdits-moins-15-ans?at_medium=display&at_campaign=149",
-       "at": 1798858957,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "La loi, approuvée par le Parlement grec en octobre et entrée en vigueur ce 1er janvier, impose une vérification de l’âge sur les réseaux sociaux et prévoit des sanctions si les entreprises ne s’y conforment pas",
-       "img": "https://img.20mn.fr/sUYGQhNDRwqyjkAtKRpjQyk/1200x768_photos-illustratives-concernant-l-interdiction-des-reseaux-sociaux-en-france-pour-les-moins-de-15-ans-greuezfrancois-0w1a0501-credit-francois-greuez-sipa-2612141408"
-      },
-      {
-       "title": "\"Nous allons voir si c'est efficace\" : la Grèce devient le premier pays européen à interdire les réseaux sociaux au moins de 15 ans",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/nous-allons-voir-si-c-est-efficace-la-grece-devient-le-premier-pays-europeen-a-interdire-les-reseaux-sociaux-au-moins-de-15-ans_8352503.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798815390,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "TikTok, Instagram et Snapchat sont désormais interdits aux moins de 15 ans en Grèce. Le pays compte faire appliquer cette loi grâce à une application de vérification d'âge.",
-       "img": "https://www.franceinfo.fr/pictures/J3LoK1IB0TeW5v6uQg5Soe0Ps9Q/0x281:4300x2700/432x243/filters:format(jpg)/2027/01/01/6b37b3b323fa1121947842.jpg"
-      },
-      {
-       "title": "En Grèce, les réseaux sociaux désormais interdits aux moins de 15 ans, une première dans l’UE",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/en-grece-les-reseaux-sociaux-desormais-interdits-aux-moins-de-15-ans-une-premiere-dans-l-ue-20270101",
-       "at": 1798811343,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Une première au sein de l’Union européenne : depuis le vendredi 1er janvier, la Grèce interdit l’accès aux réseaux sociaux aux moins de quinze ans. Mais la mise en application et l’efficacité de cette loi sont difficiles à…",
-       "img": "https://i.la-croix.com/x/2027/01/01/2625656-trois-jeunes-de-12-ans-consultent-leur-telephone-a.jpg"
-      },
-      {
-       "title": "Grèce : les réseaux sociaux interdits aux moins de 15 ans",
-       "media": "Anadolu Ajansı",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTRRNXplRGhqUUhBVU9QR0UzZmFadDlzdmFmaWhXNHNTRXhCRlFlNU9hSmFQZ1RFUlVBd01vb2NQVnlmVEI5eWwtWUE4MGphZEUwei01UnkwWjZIcXp6R2Q5cHRQeElqRG1BOEZYNkFJMm1KaWpLRnpjLXRxYmVWSUY1Z3l6UGxvelhYUkpWd3p0dEp3dTBGNFlSdi05NTNtYU8xaWxYOEFpc3g2?oc=5",
-       "at": 1798827568,
-       "site": "aa.com.tr",
-       "acc": 0
-      },
-      {
-       "title": "La Grèce interdit les réseaux sociaux aux moins de 15 ans depuis aujourd’hui",
-       "media": "L'Éclaireur Fnac",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTjBpbUd2N3VMcEJINWJNTE5pYzM1NVhfalFtNXA0RE45Y2U4YkxGYUI0OTNsTEtnZWROUjJCWHg4S3JHYWoxNi1TX0Y2NERka1NmS1lEempkV0RWenBBeUdONkVNY2p6UFZOTFdJMkFQVUFqb0pmRm5KMmhWQnFBZlF0OWJCc0dyME8yNFBXMG1wdXNUYWh1NGxIZFVjZ0JxUTFjR2ZfN2dPaFlibC0wTzlXMmd2S0l4TUEw?oc=5",
-       "at": 1798819026,
-       "site": "leclaireur.fnac.com",
-       "acc": 0
-      }
-     ],
-     "carte": {
-      "p": [
-       "GRC"
-      ]
-     },
-     "neuf": [
-      [
-       1798821497,
-       "La Grèce interdit les réseaux sociaux aux moins de 15 ans, une première dans l'UE"
-      ],
-      [
-       1798868321,
-       "La loi prévoit aussi des sanctions contre les réseaux sociaux qui ne vérifient pas l'âge"
-      ]
-     ],
-     "fil": [],
-     "img": "https://img.20mn.fr/sUYGQhNDRwqyjkAtKRpjQyk/1200x768_photos-illustratives-concernant-l-interdiction-des-reseaux-sociaux-en-france-pour-les-moins-de-15-ans-greuezfrancois-0w1a0501-credit-francois-greuez-sipa-2612141408",
-     "credit": "20 Minutes"
+     "fil": []
     }
    ]
   },
@@ -1658,78 +1562,77 @@ const EDITION={
    "themes": [
     {
      "label": "Météo",
-     "lead": "Tempête Éric : la Gironde et les Landes restent en vigilance rouge, l'eau monte",
-     "sum": "Plusieurs **cours d'eau ont débordé** en Nouvelle-Aquitaine et la pluie doit continuer ce samedi. À Langoiran, en Gironde, des habitants ont été **évacués par précaution**. Douze autres départements sont en vigilance orange. La tempête, qui a traversé le pays vendredi, a fait **cinq blessés** et privé d'électricité jusqu'à 550 000 foyers.",
+     "lead": "Tempête Éric : fin de la vigilance rouge, 350 000 foyers encore sans électricité",
+     "sum": "L'alerte rouge aux pluies a été levée samedi matin en **Gironde et dans les Landes**. Mais **13 départements** restent en vigilance orange, pour la pluie, les crues, la neige ou les avalanches. Les coupures de courant, comptées à 8 heures, touchent surtout la **Bourgogne-Franche-Comté**. La tempête a traversé la France vendredi et a fait cinq blessés, dont deux graves.",
      "pts": [
-      "La préfète de Gironde parle de pluies proches d'un **« record centennal »**.",
-      "Entre **500 et 700 arbres** sont tombés sur les voies ferrées, selon la SNCF.",
-      "Dans les Alpes, il est tombé jusqu'à **un mètre de neige**, et le risque d'avalanche augmente."
+      "En Gironde, environ **300 personnes** ont été évacuées, selon ICI. Libération en compte 200.",
+      "Une **personne âgée** a été retrouvée morte chez elle en Gironde. Le lien avec la tempête n'est pas établi.",
+      "Plus de **500 arbres** sont tombés sur les voies. Les trains reprennent progressivement."
      ],
      "scene": "tempete",
      "fresh": 0,
-     "reach": 47,
+     "reach": 53,
      "arts": [
       {
-       "title": "EN DIRECT - Tempête Eric : 350.000 foyers toujours privés d’électricité ce samedi matin, selon Enedis",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102",
-       "at": 1798885683,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/1630c0e65a7113377f680513aae7a589cef2b44af5983b14e55c13a2ffb3bea6.jpg"
-      },
-      {
-       "title": "Une personne âgée retrouvée morte chez elle en Gironde après le passage de la tempête Éric, le lien avec les intempéries pas établi à ce stade",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/une-personne-agee-retrouvee-morte-chez-elle-en-gironde-apres-le-passage-de-la-tempete-eric-le-lien-avec-les-intemperies-pas-etabli-a-ce-stade_AD-202701020137.html",
-       "at": 1798884648,
-       "site": "bfmtv.com",
+       "title": "Tempête Éric : 13 départements en vigilance orange, 350 000 foyers toujours privés d'électricité",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/france/20270102-temp%C3%AAte-eric-fin-de-vigilance-rouge-gironde-landes-13-d%C3%A9partements-orange",
+       "at": 1798877991,
+       "site": "france24.com",
        "acc": 1,
-       "desc": "Ce samedi 2 janvier, les pompiers ont découvert le corps d'une personne âgée, à son domicile dans un village de Gironde. Les circonstances du décès doivent encore être déterminées. Pour l'heure, le lien avec la tempête Éric n'est…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/JluxY7FrBrc53mDZ2r9mDnO8Xnc=/0x238:4000x2488/800x0/images/-114950.jpg"
+       "desc": "La vigilance rouge pluie-inondation dans les Landes et en Gironde, liée au passage de la tempête Éric, a été levée samedi matin par Météo-France, qui maintient encore 13 départements en vigilance orange. Environ 350 000 foyers…",
+       "img": "https://s.france24.com/media/display/f8f3ebb6-0685-11f2-a4aa-dda51d11c6f2/w:1024/p:16x9/AP27001443019158.jpg"
       },
       {
-       "title": "Tempête Éric. Annulations et retards de trains, quelques arbres couchés sur les routes … : le point dans l’est du Maine-et-Loire",
+       "title": "Tempête Éric : cinq blessés, des foyers privés d’électricité, les Landes et la Gironde en vigilance rouge",
        "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-annulations-et-retards-de-trains-quelques-arbres-couches-sur-les-routes-le-point-dans-lest-du-maine-et-loire-ed2b7c6e-068e-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798884205,
+       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-cinq-blesses-des-foyers-prives-delectricite-les-landes-et-la-gironde-en-vigilance-rouge-e9bceec4-066a-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798868533,
        "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "La tempête Éric qui a traversé le Maine-et-Loire pour ce premier jour de l’année 2027 n’a occasionné que des dégâts matériels. Dans la partie est du département, le Saumurois a été légèrement impacté.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMGJiNDQwMDU0MTY5YjkyZThlZTNhNjYyMGM0YTA1ZTE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=436c5eea075bfc73ce4d5a7b86b79903cc1753feb22734c94ce5adbd1ed35106"
+       "desc": "La tempête Éric a fait cinq blessés en France, dont deux graves, vendredi 1er janvier 2027. Ce samedi matin, les Landes et la Gironde restent en vigilance rouge pluie-inondation, et onze départements en orange.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYWI1N2JlM2RiOWE5YmQzZjZhMWZkOTY5ZGIyMzVmMDE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2c073bad0dab8682a3b0ddf614e0614e916d7f1e67608d640517dfa6b99d0125"
       },
       {
-       "title": "DIRECT. Tempête Éric : fin de la vigilance rouge en Gironde et dans les Landes, 13 départements toujours en vigilance orange",
+       "title": "Tempête Eric, 350.000 foyers encore privés d’électricité ce matin",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/societe/4273068-20270102-tempete-eric-cinq-blesses-dont-deux-graves-350-000-foyers-encore-prives-electricite-matin?at_medium=display&at_campaign=149",
+       "at": 1798880220,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "La tempête Éric a fait cinq blessés et plongé des centaines de milliers de foyers dans le noir avant de s’éloigner vers l’Allemagne, laissant 13 départements en vigilance orange ce samedi",
+       "img": "https://img.20mn.fr/BWsxVyD7R82E-YVcIih5VCk/1200x768_02-janvier-2027-bade-wurtemberg-bad-saulgau-les-pompiers-du-service-d-incendie-de-bad-saulgau-coupent-des-arbres-tombes-apres-la-tempete-eric-sur-une-route-dans-une-zone-boisee-photo-thomas-warnack-dpa-ur-newsml-dpa-com-20090101-270102-99-714657-thomas-warnack-dpa-sipa-2701020930"
+      },
+      {
+       "title": "Tempête Éric : après des intempéries d’une ampleur \"inédite\", Météo-France lève la vigilance rouge",
+       "media": "Actu.fr",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVUFZUngzR3hTbXZHSTZvNG1XLWtPRHBwRXVUeXZSRFcxRnRPQnFzOUREaFNxN3IzTEhyV1FleVNuUTRabzZadEc4SFhoQmxIRXpyTnItU29zQWdvLXpMWDFPM3hKZVlqdzF2NEN1cl9ROUFvckxtT3ZUSXVqRmp4OUhRck91eUFjWEJrbmQzMnhjeklRYVFPa0JsZDU0Z1owcU5vYmZZY2t5U1k4emI4aTQxUGd3Rks2bWxpMWFOVVBiQ01TU2lydV9zdw?oc=5",
+       "at": 1798871970,
+       "site": "actu.fr",
+       "acc": 0
+      },
+      {
+       "title": "Tempête Eric : 550 000 foyers privés d’électricité, la Gironde et les Landes toujours en vigilance rouge pour pluies et inondations",
        "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/02/direct-tempete-eric-fin-de-la-vigilance-rouge-en-gironde-et-dans-les-landes-13-departements-toujours-en-vigilance-orange-13728434.php",
-       "at": 1798883013,
+       "url": "https://www.ladepeche.fr/2027/01/02/tempete-eric-550-000-foyers-prives-delectricite-la-gironde-et-les-landes-toujours-en-vigilance-rouge-pour-pluies-et-inondations-13728410.php",
+       "at": 1798872420,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Au lendemain du passage de la tempête Éric, qui a fait cinq blessés en France, treize départements restent en vigilance orange ce samedi 2 janvier. Suivez en direct l’évolution de la situation et les conséquences des...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b38a8efa1e9f835780fed4a/standard/image.jpg?v=1"
+       "desc": "Au lendemain du passage de la tempête Éric, la Gironde et les Landes restent placées en vigilance rouge pour les pluies et inondations ce samedi 2 janvier. Les intempéries ont fait cinq blessés, dont deux graves.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b389d135a638c209d0e1188/standard/image.jpg?v=1"
       },
       {
-       "title": "Les effets de la tempête Éric continuent à se faire sentir dans ces 13 départements",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/les-effets-de-la-tempete-eric-continuent-a-se-faire-sentir-dans-ces-13-departements_382142.html",
-       "at": 1798882326,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "La vigilance rouge puis orange dans les Landes et la Gironde a été levée, mais la Corse et les Alpes restent sous surveillance.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/02/355/248/1606/903/0/0/60/0/3252b8a_upload-1-0pyot8grf4jm-votre-texte-de-paragraphe-5.jpg"
-      },
-      {
-       "title": "Tempête Eric : le Tarn et le Tarn-et-Garonne à leur tour placés en vigilance orange aux crues, les départements alpins en alerte pour neige, verglas et avalanches",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/meteo/tempete-eric-la-corse-passe-en-vigilance-orange-pluie-inondation-comme-la-gironde-et-les-landes-dont-l-alerte-rouge-a-ete-levee_8353304.html#xtor=RSS-3-[lestitres]",
-       "at": 1798881871,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Dans le sud-est de la France, six départements alpins demeurent en vigilance orange pour \"neige-verglas\" et \"avalanches\".",
-       "img": "https://www.franceinfo.fr/pictures/Yt-Y9dBJlvegKROzOkf46txcOKc/0x625:6000x4000/432x243/filters:format(jpg)/2027/01/02/6b38a065ae3e1325268509.jpg"
+       "title": "Tempête Eric : 13 départements toujours en vigilance orange ce samedi, des routes coupées et des évacués en Gironde",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/environnement/climat/tempete-eric-13-departements-toujours-en-vigilance-orange-ce-samedi-des-routes-coupees-et-des-evacues-en-gironde-20270102_X5ERW2OODZAZ3PNLLCYYQQQVFQ/",
+       "at": 1798875480,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessées depuis vendredi, et 200 ont été évacuées."
       }
      ],
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/1630c0e65a7113377f680513aae7a589cef2b44af5983b14e55c13a2ffb3bea6.jpg",
+     "credit": "Le Figaro",
      "carte": {
       "p": [
        "FRA"
@@ -1741,17 +1644,13 @@ const EDITION={
         -0.6
        ],
        [
-        "Mont-de-Marsan",
-        43.89,
-        -0.5
+        "Dijon",
+        47.32,
+        5.04
        ]
       ]
      },
      "neuf": [
-      [
-       1798740420,
-       "Aucun TER ne circulera vendredi dans les Pays de la Loire, et de nombreux TGV y sont supprimés"
-      ],
       [
        1798742933,
        "La vitesse sera abaissée sur les routes des Hauts-de-France et de la Sarthe pendant la tempête"
@@ -1771,6 +1670,10 @@ const EDITION={
       [
        1798868321,
        "Des cours d'eau débordent dans le Sud-Ouest, et la tempête a fait cinq blessés dans le pays"
+      ],
+      [
+       1798886196,
+       "La vigilance rouge est levée et le nombre de foyers sans courant baisse, de 550 000 à 350 000"
       ]
      ],
      "fil": [
@@ -1790,87 +1693,161 @@ const EDITION={
        1798821497,
        "Tempête Éric : Gironde et Landes en vigilance rouge, 400 000 foyers sans électricité"
       ]
+     ]
+    },
+    {
+     "label": "Pompier mort à Longwy",
+     "lead": "Un pompier de 29 ans meurt en luttant contre un incendie à Longwy",
+     "sum": "Ce sergent professionnel intervenait dans un immeuble en feu de cette ville de **Meurthe-et-Moselle**. Le ministre de l'Intérieur, Laurent Nuñez, a annoncé son décès **samedi**. Un autre pompier est **grièvement intoxiqué**, mais sa vie n'est pas en danger. Les deux hommes se seraient retrouvés piégés par les flammes, selon Le Figaro. L'origine du feu n'est pas connue.",
+     "pts": [
+      "L'incendie a touché une **pharmacie**, précise Le Figaro."
      ],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/1630c0e65a7113377f680513aae7a589cef2b44af5983b14e55c13a2ffb3bea6.jpg",
-     "credit": "Le Figaro"
+     "scene": "bougie",
+     "fresh": 1,
+     "reach": 6,
+     "arts": [
+      {
+       "title": "Meurthe-et-Moselle : un sapeur-pompier âgé de 29 ans meurt dans un \"très violent incendie\"",
+       "media": "RTL",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd1MzZGJOQUxucFhWU2xVbnltZ3p1bHlqMzVZdC1kamhjQUhBUGM4anFvNTRieGpFeDlJQ1A2dHhEWVZndnRXejJNNy13NGc1VDJ0enFCVVF2UEwwRU5MeWJ2Z2pyZlVGTWNhUTg2SjlDU3dfZGpGZ1pDRmZheHZTSjBac21Ub3hlckZHdmRJZ2E2aEdJWUlZeGE1a1pyNUZtVFlyUFNFRE83OE1xNUU3ajhPa0N0dG84ZXl6UFBDU0I0eUphU3hJYQ?oc=5",
+       "at": 1798884780,
+       "site": "rtl.fr",
+       "acc": 1
+      },
+      {
+       "title": "Meurthe-et-Moselle : « Il accomplissait son devoir », un sapeur-pompier de 29 ans perd tragiquement la vie dans un violent incendie à Longwy",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOa2JzOVp5WVRrMkptRnVjWmY3clJYdjZTZ1owUU5vcnBiSl9wT3JjUkhQR25JWXlfMi0xaGFkV2Z5ZkFoUWh4WlhvZXJlLTIxY3hnUXdSbEhFNU1rQ1E3d0dHWUNkMHZDaGRHcThlOEJhaENXclhCNWpQRUtQd290cHhDWk54RHhpQXY4MHJneEtKNnN4a2tWMFRVWlRybTYxVHh4SzFzczJobjBoN1VXQXZIejdUbFVMVG5uSV9MNWJEZ2ZFREFhbi0tb2ZvbzNvRUNmOFhPeVNSLVN2TkhDVHd5a0hIeWxtX3NBSXg0WTl3LUhKWmUzNEhnWW4wQ2hPUzFGR3Nqd0hZOWhpMWhWS0ZxZG9STDFhenJwMkhmazJmeEw5bjVhVHpQMGRFS3JSUkVDMmpaYmFBdw?oc=5",
+       "at": 1798884182,
+       "site": "leparisien.fr",
+       "acc": 2
+      },
+      {
+       "title": "Un sapeur-pompier professionnel est mort en Meurthe-et-Moselle lors d'une intervention sur un incendie à Longwy",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/un-sapeur-pompier-professionnel-est-mort-en-meurthe-et-moselle-lors-d-une-intervention-sur-un-incendie-a-longwy_8353391.html#xtor=RSS-3-%5Bfrance%5D",
+       "at": 1798884052,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Un autre sapeur-pompier a été hospitalisé, grièvement intoxiqué lors de la même intervention.",
+       "img": "https://www.franceinfo.fr/pictures/wGewt8-8q8zVE6JLi4E0j5qBCIk/0x162:1600x1062/432x243/filters:format(jpg)/2027/01/02/6b38cabe72bda276338280.jpg"
+      },
+      {
+       "title": "Meurthe-et-Moselle. Un sapeur-pompier professionnel meurt dans l'incendie d'une pharmacie à Longwy",
+       "media": "L'Est Républicain",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNXhmU1ljTVVRZVpPRm9pX2FNVHlsLVZXQzFVMC1FYXVPTGppemVvaHRSTGdiYVJoQTlPaXBxcTJLaGdqV1lrRkNvRVFnLXdIYlpIUkNvZl9uRkdHcXBIVW9ZRG9fdDlEUU1IVzBwOURpekNpVkZFa2VOOHpPSllKWW96bFlMVXpVOEdiaFowRDgzTWNyRi1uZW5qdEkweFU1MzBhc0h5QWd0QjdLWHk1bnIzR3hwcmJ6M3VHSW11V0dubWRZTU9jcExWb01BU01SeHRKS1Z5aw?oc=5",
+       "at": 1798884270,
+       "site": "estrepublicain.fr",
+       "acc": 2
+      },
+      {
+       "title": "Drame à Longwy: Un jeune sapeur-pompier meurt dans l'incendie d'une pharmacie",
+       "media": "RTL Lëtzebuerg",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPenRYR1ZIVHEwdkUzSWtYM0w4UURsN1dMZ04wOW4tWnJjT3Nvb1JPSHI4UkxBbE1yTl85QjFOVVdQUGt0RDRnVzhEcjJocTYzVzVFd2U3b00yYWZMdm00a3dfUm8xQm94b3VNMzVsQnljYkRvdFg3NktoY0xpUkE3Z2dXbEpVTGZ3M1FZOXJfVkl2N1RMbnZGcUNwLWNHeFVlTEhDejJ5LWcxSXc?oc=5",
+       "at": 1798881180,
+       "site": "infos.rtl.lu",
+       "acc": 0
+      },
+      {
+       "title": "Tragédie à Longwy: un pompier de 25 ans meurt dans un incendie",
+       "media": "L'essentiel",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcTZub3FSaTFtTUR0RTRxTjdKWUZrNGhmekF0Ty16T1N6X1pNUVVNV1V0Z21kWXB2Y2V0LUNJQnFtUWlSQ3pzQkRVbE43d2hEODE2R0VuOTNDTm9EXzM2NFNRMnkyRGpDaFg3WXptSkdJbUdIekNFX25fY3BWOE5LOVhxVUpJUWo5Q1hWc1ZtOTN4VUI5NGVYYi1jRHc2SWxSZS1MWlVKWEh1aTVsS2pqT3liTi11Y1puVHJrTldFZjBqNmxzZ3FSV2lJM3B5Mk0?oc=5",
+       "at": 1798881737,
+       "site": "lessentiel.lu",
+       "acc": 0
+      }
+     ],
+     "carte": {
+      "p": [
+       "FRA"
+      ],
+      "v": [
+       [
+        "Longwy",
+        49.52,
+        5.76
+       ]
+      ]
+     },
+     "neuf": [
+      [
+       1798886164,
+       "Un pompier de 29 ans meurt en luttant contre un incendie à Longwy"
+      ],
+      [
+       1798886196,
+       "Le ministre de l'Intérieur a annoncé la mort du sergent samedi matin"
+      ]
+     ],
+     "fil": []
     },
     {
      "label": "Piratage de l'Assemblée",
      "lead": "Cyberattaques : un pirate revendique un vol massif au ministère du Logement",
      "sum": "Il affirme avoir dérobé près de **1,5 milliard de lignes de données**, dont certaines très sensibles, rapporte Le Figaro. Le ministère **n'a pas confirmé** cette fuite. Ce pirate aurait déjà visé l'Assemblée nationale et le cadastre ces derniers jours. Le Premier ministre, Sébastien Lecornu, réunit une **cellule de crise lundi matin**.",
      "pts": [
-      "Jeudi, le site de Bourges a été piraté pour provoquer le ministre de l'Intérieur, **Laurent Nuñez**, né dans cette ville.",
+      "Les données de **13,3 millions de personnes** seraient concernées, selon le pirate.",
       "Le parquet de Paris soupçonne **« un même acteur malveillant »** derrière quatre attaques contre des sites publics.",
       "La sécurité du **vote électronique** va être réexaminée avant la présidentielle."
      ],
      "scene": "parl",
      "fresh": 0,
-     "reach": 27,
+     "reach": 7,
      "arts": [
       {
-       "title": "Face à la multiplication des cyberattaques, comment mieux se protéger?",
-       "media": "RFI",
-       "url": "https://www.rfi.fr/fr/monde/20270102-comment-faire-face-%C3%A0-la-g%C3%A9n%C3%A9ralisation-des-cyberattaques-%C3%A0-travers-le-monde",
-       "at": 1798880818,
-       "site": "rfi.fr",
-       "acc": 1,
-       "desc": "La cybercriminalité fait chaque jour ou presque la une de l'actualité. Plus aucune entreprise ou service public ne semble pouvoir y échapper. Les hackers sont de plus en plus performants, bénéficiant aujourd'hui de la vitesse…",
-       "img": "https://s.rfi.fr/media/display/33cbc2a6-a234-11f1-acc0-005056bfb2b6/w:1024/p:16x9/2026-08-27-j-FMM-archive-Afrique-Cybers%C3%A9curit%C3%A9-Reuters-archive-RFI.jpg"
-      },
-      {
-       "title": "Italie : au moins 12 banques suspendent leurs services en ligne face aux cyberattaques",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/02/italie-au-moins-12-banques-suspendent-leurs-services-en-ligne-face-aux-cyberattaques",
-       "at": 1798879086,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "Les instituts liés au consortium CSE ont décidé, par précaution, de suspendre certaines opérations après l'alerte du gouvernement. Palazzo Chigi a signalé 1 422 incidents informatiques en moins de trois mois."
-      },
-      {
-       "title": "Un pirate revendique une vaste cyberattaque contre le ministère du Logement et de la Ville",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/secteur/high-tech/un-pirate-revendique-une-vaste-cyberattaque-contre-le-ministere-du-logement-et-de-la-ville-20270101",
-       "at": 1798838761,
-       "site": "lefigaro.fr",
+       "title": "Cyberattaques : \"J’ai été ciblé, c’est un peu un défi...\" Laurent Nuñez répond à 0xRuby, qui a revendiqué le piratage du site de Bourges, la ville où le ministre de l'Intérieur est né",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/cyberattaques-jai-ete-cible-cest-un-peu-un-defi-laurent-nunez-repond-a-0xruby-qui-a-revendique-le-piratage-du-site-de-bourges-la-ville-ou-le-ministre-13727235.php",
+       "at": 1798803300,
+       "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Le pirate informatique, qui aurait déjà ciblé le cadastre et l’Assemblée nationale ces derniers jours, affirme avoir dérobé près de 1,5 milliard de lignes de données, dont certaines particulièrement sensibles. Le ministère n’a, à…",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/6f6c9b6204fcda7b54b4feefb88c2b63947cb116f5a7c50d86cd548694062551.jpg"
+       "desc": "Le pirate informatique 0xRuby a interpellé le ministre de l'Intérieur jusque sur le site de sa ville natale. Dans un entretien accordé à Paul Larrouturou pendant la nuit du Nouvel An, Laurent Nuñez a confirmé un vol...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b378ec0b44fd65ebe0e33c3/standard/image.jpg?v=1"
       },
       {
-       "title": "Piratage d’un site de voyeurs et d’un «Tinder pour nazis» : une Allemande déguisée en Power Ranger revendique des cyberattaques éthiques",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/economie/economie-numerique/piratage-dun-site-de-voyeurs-et-dun-tinder-pour-nazis-une-allemande-deguisee-en-power-ranger-revendique-des-cyberattaques-ethiques-20270101_SJECK7DFQNEIDPOESRXGYNU4UQ/",
-       "at": 1798822620,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Celle qui se fait appeler Martha Root a révélé mercredi avoir fait tomber une plateforme où s’échangeaient des vidéos volées de femmes. L’an passé, elle s’en était pris à des sites de suprémacistes blancs."
+       "title": "\"Salut Laurent Nuñez, c’est ici que tu as grandi ?\" : le site de la mairie de Bourges, ville natale du ministre de l'Intérieur, piraté",
+       "media": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOX25XRDZWRUc5ZmdwOFl2VTd1MHpJM2piWEpaUzhsRUJORU44aDBVOG8xR0FTQnluQU95TTJkWDNqdXpPR2ltMzBpX1ktM0w0dU01dFVSOVFRVS11MEtuSGRXbGhvTFZqTXF4SXoyYjZ1azBRUmk5VVlVSHQ5NHI0cmd3SXZHXzNITjlvTjNxVzA0b1Btc183V3NBVnoyZUpJanVSNmo1NGxreEFyYkdPWUpKcW9BOE11OHhPdURnOFc0ZlhUTDJOQmZKZF80Mmh6RkRkYy1vcXEwYmhicGxra3l5cmdPRGo5T0ZveGl1QktZWnZZRk9WRGVtVGhoVjZKaGxUTEptMTJEN0h3TDJmNlgwT1dKaVN4UlhmVHVvZF9DWWhmNk1HMQ?oc=5",
+       "at": 1798797789,
+       "site": "france3-regions.franceinfo.fr",
+       "acc": 1
       },
       {
-       "title": "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798818867,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Cette décision prise \"à titre préventif\" prive temporairement quelque cinq millions d'utilisateurs de leurs accès de services bancaires en ligne.",
-       "img": "https://www.franceinfo.fr/pictures/WuUmg1HN_Ix3PlKhFvEbH5y5r_c/0x421:4500x2953/432x243/filters:format(jpg)/2027/01/01/6b379ffd22ed8435207164.jpg"
+       "title": "Le ministère du Logement a été piraté avec les données de 13,3 millions de personnes",
+       "media": "KultureGeek",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0Y1ajkwRy1NSDRVSklWTmJoa3JHZHdJYXYtcFFtbXFGYktvbmVHUzhFbnQxa2gzenB6VXlWRFhfTWk1Mnhpd244Q3JkV3NOc3UtSWNRME5qOHJxb2NrVFJ3dmNHZDlhRjd3amdnQjE2aC1rMXVnZHpJRlNJYWU3cE9SV0R0NG9HYkZ5ckZ2S253X1RQZGFsZ3pvWQ?oc=5",
+       "at": 1798876800,
+       "site": "kulturegeek.fr",
+       "acc": 0
       },
       {
-       "title": "Appel à témoignages : la multiplication des cyberattaques vous inquiète-t-elle ? En avez-vous déjà été victime ? Racontez-nous",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/cyberattaque/appel-a-temoignages-la-multiplication-des-cyberattaques-vous-inquiete-t-elle-en-avez-vous-deja-ete-victime-racontez-nous-20ed4c02-051e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798808403,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "La fin d’année 2026 a connu une recrudescence des cyberattaques et aucun organisme ou entreprise n’est épargné par les piratages. Même les plus grandes institutions sont vulnérables. Avec chaque jour une nouvelle annonce, ces…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNzk0NDBmMzJhZTY3OGM3YTc0ZmY3ODg1Nzc0ZWFlYjc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ab333b706eb3ce6253d8102c2c8077d6af4b27c29d21f4b86fac43ae2cee6eae"
+       "title": "Ministère du Logement : 0xRuby revendique une fuite massive de 13 millions de données (non confirmée)",
+       "media": "TheSiteOueb",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVnZzRUtod3FVN2NmWUpzWW1iNEg2aVZpaHAyd2p4NHRodGdfYW5lV3p3Y3pSMnRPN2VXcWhLVkdIZEdVTUk5aERncldCRDk1clU2UWhjRUZ4MFlPTHRhVmN0OVUxWkJCa2twY0l4akpEN1Fia0g4VWNSa2NUMWpVX2ZtX01JOVlabTNtMno3ekJNaGd3WFVBRC04LVVoUUlYcXpreGFpZTExc1dZWlJaNjhld0hJNmQ1aU5Qbl9OV0UxTkl2SjNpSXotMVZFTk12eHh4OE00VFBCU0ZJQkN5XzNnWnRrdzYt?oc=5",
+       "at": 1798876527,
+       "site": "thesiteoueb.net",
+       "acc": 0
+      },
+      {
+       "title": "Cyberattaque revendiquée au ministère du Logement : si vous avez demandé un permis de construire, gare au faux agent des impôts",
+       "media": "SeniorActu",
+       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWWN1ZE5uRjZUNXVnY0owVENvbExRSHFIQUFLUTI3LXdiaWNReEdYWUtaQlVuZzU2VHJWbnhKazl0UWNOSFhiS2pSbVlYQXBnYTVRN3JZYmdtblR5UWFYRXdjeU53b0RScFhVcGhtWHZPblpZekNxZkVMMTZIY1VQcmF4eFlFTmRZUXNESm9hZjVuNkYtekRrWTVPQTZsRVQwRTgtbXhlc3NJb2dFdnBuMUpIQWVDdXIzVDNZdFlod21CS0paWVEzOUpnaF9aUUhMMDJURjcxY244WWhSOEI3Q09MQ0Mwb1dScjRadQ?oc=5",
+       "at": 1798874280,
+       "site": "senioractu.com",
+       "acc": 0
+      },
+      {
+       "title": "Le hacker de l'assemblée nationale s'en prend à Jacques Bompard et la Ligue du Sud",
+       "media": "Cyberattaque.org",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWdiNWQ4WXRZZldLWVQwdGpXNmhfTnRTSEJqWXRpZ1RHWVhQbVJJVWFkRzBRbzlrZHlQbzN2VzI1OUVHOWZ2cXVQOThOYmlpVjRLSUxwSXh4YjNyQlF5cXUxTHltTC1sdjhMTHpPZW9pb0dfbXRuVmlNUVZQaGV4SlhqdHpESDM4cEhuOS1qcjY2dG5NY054eW8wME4tenU3UG4xZWREV05zSmJLaXd4cUJMVWpwczMtZzU1Y09xQQ?oc=5",
+       "at": 1798657716,
+       "site": "cyberattaque.org",
+       "acc": 0
       }
      ],
+     "img": "https://s.rfi.fr/media/display/33cbc2a6-a234-11f1-acc0-005056bfb2b6/w:1024/p:16x9/2026-08-27-j-FMM-archive-Afrique-Cybers%C3%A9curit%C3%A9-Reuters-archive-RFI.jpg",
+     "credit": "RFI",
      "neuf": [
-      [
-       1798740420,
-       "L'Assemblée reconnaît que des données de visiteurs ont pu être compromises, mais pas celles des députés"
-      ],
       [
        1798742933,
        "Le parquet de Paris réunit quatre cyberattaques contre des sites publics dans une même enquête"
@@ -1890,6 +1867,10 @@ const EDITION={
       [
        1798868321,
        "Le pirate dit avoir volé 1,5 milliard de lignes de données au ministère du Logement, qui ne confirme pas"
+      ],
+      [
+       1798886196,
+       "Le pirate dit détenir les données de 13,3 millions de personnes, ce que le ministère n'a pas confirmé"
       ]
      ],
      "fil": [
@@ -1905,174 +1886,75 @@ const EDITION={
        1798821497,
        "Cyberattaques : le pirate 0xRuby vise Bourges et provoque le ministre de l'Intérieur"
       ]
-     ],
-     "img": "https://s.rfi.fr/media/display/33cbc2a6-a234-11f1-acc0-005056bfb2b6/w:1024/p:16x9/2026-08-27-j-FMM-archive-Afrique-Cybers%C3%A9curit%C3%A9-Reuters-archive-RFI.jpg",
-     "credit": "RFI"
-    },
-    {
-     "label": "Nuit du Nouvel An",
-     "lead": "Nouvel An : 821 véhicules brûlés en France, moins que l'an dernier, et 552 interpellations",
-     "sum": "Le ministère de l'Intérieur a publié ce bilan vendredi. Les voitures incendiées reculent de **30 % en un an**, contre 1 173 l'an dernier. Mais **50 policiers et gendarmes** ont été blessés, presque deux fois plus. Le ministère décrit une nuit « moins agitée », malgré plusieurs scènes de **violences urbaines graves**.",
-     "pts": [
-      "Plus de **1 100 tirs de mortiers** d'artifice ont été recensés, une nette hausse.",
-      "Près de Mulhouse, un groupe est entré dans **une école et y a mis le feu**. Un homme a été interpellé."
-     ],
-     "scene": "ville",
-     "fresh": 1,
-     "reach": 25,
-     "arts": [
-      {
-       "title": "Moins de voitures brûlées mais davantage de tirs de mortiers pour la nuit du Nouvel An",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/moins-de-voitures-brulees-mais-davantage-de-tirs-de-mortiers-pour-la-nuit-du-nouvel-an_382076.html",
-       "at": 1798835466,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Plus de 1 100 tirs de mortiers d’artifice ont été recensés dans la nuit du Nouvel An, une « hausse significative » par rapport aux années précédentes.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/01/97/0/1024/576/0/0/60/0/e137de0_upload-1-f12c8q6yvk0x-afp-20270101-aa-01012027-3105732-v1-midres-crowdswelcome2027onparischampselysee.jpg"
-      },
-      {
-       "title": "Nouvel An : Le ministère de l’Intérieur recense 821 véhicules incendiés et plus de 550 interpellations",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/faits_divers/4273038-20270101-nouvel-an-ministere-interieur-recense-821-vehicules-incendies-plus-550-interpellations?at_medium=display&at_campaign=149",
-       "at": 1798832391,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "Lors du réveillon du Nouvel An en France, 821 véhicules ont été incendiés et 552 personnes interpellées. Les incendies ont reculé de 30 % en un an, mais les tirs de mortiers d’artifice ont augmenté",
-       "img": "https://img.20mn.fr/nn1P0ddsSFem5UqgsTLYFyk/1200x768_pres-d-une-centaine-de-voiture-incendiees-la-nuit-de-la-saint-sylvestre-dans-le-departement-du-rhone-ici-dans-la-ville-de-givors-le-dimanche-02-janvier-2022-almost-a-hundred-car-fires-on-new-year-s-eve-in-the-rhone-department-here-in-the-city-of-givors-sunday-january-02-2022-doucelinromain-1051821-5922-2201030833-credit-romain-doucelin-sipa-2201030847"
-      },
-      {
-       "title": "821 véhicules incendiés, 552 interpellations... Le ministère de l'Intérieur décrit une Saint-Sylvestre \"moins agitée\" malgré des \"violences urbaines\"",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/821-vehicules-incendies-552-interpellations-le-ministere-de-l-interieur-decrit-une-saint-sylvestre-moins-agitee-malgre-des-violences-urbaines_AN-202701010333.html",
-       "at": 1798831983,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Dans un communiqué publiée ce vendredi 1er janvier, le ministère de l'Intérieur dresse le bilan sécuritaire de la soirée de la Saint-Sylvestre en France. Il souligne \"de bonnes conditions\" dans l'ensemble malgré \"plusieurs scènes…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vNtKij2FaOhzOoHvQj8AHesvSoA=/0x106:2048x1258/800x0/images/Un-officier-de-police-photo-d-illustration-2088070.jpg"
-      },
-      {
-       "title": "Nouvel An : moins de voitures incendiées, 50 policiers et gendarmes blessés... quel est le bilan de la nuit du réveillon d'après les autorités ?",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/nouvel-an-moins-de-voitures-incendiees-50-policiers-et-gendarmes-blesses-quel-est-le-bilan-de-la-nuit-du-reveillon-dapres-les-autorites-13727513.php",
-       "at": 1798829388,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "La nuit de la Saint-Sylvestre en France a vu une baisse des incendies de véhicules, avec 821 voitures brûlées contre 1 173 l'année précédente, selon le ministère de l'Intérieur. Cependant, les violences contre les...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37edefef73fa48ce0dd8e4/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Nouvel an : incendie dans une école en Alsace, CRS blessé à Nice, tirs de mortiers… Quelques débordements pour la nuit de la Saint-Sylvestre",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/faits-divers/nouvel-an-incendie-dans-une-ecole-en-alsace-crs-blesse-a-nice-quelques-debordements-pendant-la-nuit-de-la-saint-sylvestre-2fab7aea-05ee-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798828476,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Plusieurs incidents ont marqué la nuit du Nouvel an. Un incendie s’est notamment déclaré après l’intrusion de plusieurs personnes dans une école près de Mulhouse, tandis qu’à Nice, un CRS a été blessé.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxODUzMDg1YjExMTQ5ZDA0ZDQ4ZTQyNGJjZmRlYTRmNDY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cead262ca8969dfe4e34939835296744086c1210769ae2de0dcb6c15c6f712e2"
-      },
-      {
-       "title": "Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-[lestitres]",
-       "at": 1798828013,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Le nombre de véhicules incendiés est en nette baisse par rapport à l'an dernier (1 173) .En revanche, il est en augmentation pour les interpellations (505) et pour les forces de l'ordre blessées (26).",
-       "img": "https://www.franceinfo.fr/pictures/r51z_OXv4lYdmki5t4_musGxIYE/0x0:8256x4644/432x243/filters:format(jpg)/2027/01/01/6b37f0ae235cc508304744.jpg"
-      }
-     ],
-     "neuf": [
-      [
-       1798868255,
-       "Nouvel An : 821 véhicules brûlés en France, moins que l'an dernier, et 552 interpellations"
-      ],
-      [
-       1798868321,
-       "Les voitures brûlées reculent de 30 %, mais près de deux fois plus de policiers et gendarmes sont blessés"
-      ]
-     ],
-     "fil": [],
-     "img": "https://focus.huffingtonpost.fr/2027/01/01/97/0/1024/576/0/0/60/0/e137de0_upload-1-f12c8q6yvk0x-afp-20270101-aa-01012027-3105732-v1-midres-crowdswelcome2027onparischampselysee.jpg",
-     "credit": "Le HuffPost"
+     ]
     },
     {
      "label": "Présidentielle 2027",
-     "lead": "Le prochain quinquennat pourrait être « le pire », avertit Sébastien Lecornu",
-     "sum": "Le Premier ministre s'exprimait jeudi **pour la première fois** sur l'élection présidentielle, depuis la Guyane, où il passait le réveillon avec les militaires. Il a aussi **défendu le bilan** d'Emmanuel Macron. Le premier tour a lieu le **11 avril**, et le second le 25 avril.",
+     "lead": "Présidentielle : le trésorier de campagne de Bruno Retailleau rallie David Lisnard",
+     "sum": "**Daniel Fasquelle**, maire du Touquet, l'annonce samedi dans Le Figaro. Il appelle le parti Les Républicains à faire « bloc » derrière le maire de Cannes, et demande à son chef, **Bruno Retailleau**, lui-même candidat, de s'engager sans attendre. David Lisnard devance l'ancien Premier ministre **Édouard Philippe** dans les sondages, selon La Dépêche. Le premier tour a lieu le 11 avril.",
      "pts": [
-      "Le maire de Cannes, **David Lisnard**, entre dans le trio de tête des sondages, selon BFM.",
+      "**Xavier Bertrand** pourrait annoncer sa candidature dans les prochains jours, selon La Dépêche.",
       "**Marine Le Pen** (RN) est créditée de 30 à 35 % des voix au premier tour, selon Le Figaro.",
-      "**Jean-Luc Mélenchon** (LFI) progresse dans tous les scénarios du baromètre Ifop de mi-décembre, selon La Dépêche."
+      "Le prochain quinquennat pourrait être **« le pire »**, avertit le Premier ministre, Sébastien Lecornu."
      ],
      "scene": "vote",
      "fresh": 0,
-     "reach": 12,
+     "reach": 6,
      "arts": [
       {
        "title": "« Plus de temps à perdre, faisons bloc derrière David Lisnard… » : Daniel Fasquelle annonce son ralliement en appelant les LR à le suivre",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/elections/presidentielles/plus-de-temps-a-perdre-faisons-bloc-derriere-david-lisnard-daniel-fasquelle-annonce-son-ralliement-en-appelant-les-lr-a-le-suivre-20270102",
-       "at": 1798883322,
+       "at": 1798880052,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "INFO LE FIGARO - Trésorier de la campagne de Bruno Retailleau, le maire du Touquet demande au patron des Républicains de s’engager sans attendre derrière le candidat de Nouvelle Énergie.",
        "img": "https://i.f1g.fr/media/cms/1600x1200_crop/2027/01/01/22680b575221e088651a29ec155973952a8390756e421f430b6ec7b8dd845d03.jpg"
       },
       {
-       "title": "Présidentielle 2027 : comment Gérald Darmanin tente d'aider Édouard Philippe, toujours devancé par David Lisnard dans les sondages",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/02/presidentielle-2027-comment-gerald-darmanin-tente-daider-edouard-philippe-toujours-devance-par-david-lisnard-dans-les-sondages-13727400.php",
-       "at": 1798869666,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Officiellement concentré sur ses fonctions de ministre de la Justice, Gérald Darmanin s’active en coulisses pour faire gagner Édouard Philippe en 2027. Conseils politiques, attaques contre ses rivaux et préparation...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37e403670fa1af5d032cae/standard/image.jpg?v=1"
-      },
-      {
-       "title": "LIGNE ROUGE - Ambition Élysée: David Lisnard, le dynamiteur de la campagne",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-david-lisnard-le-dynamiteur-de-la-campagne_VN-202701010366.html",
-       "at": 1798838506,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Jusqu’où s’arrêtera la progression de David Lisnard dans les sondages ? Quasi inconnu des Français il y a encore quelques mois, le maire de Cannes et président de l’Association des Maires de France se hisse désormais dans le trio…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HcojnLy-lae-5uJNGY_zt2lyL-w=/0x0:1280x720/800x0/images/LIGNE-ROUGE-Ambition-Elysee-David-Lisnard-le-dynamiteur-de-la-campagne-2409559.jpg"
-      },
-      {
-       "title": "« Un punk de droite » : Rémi Lefebvre décrypte la stratégie et le programme de David Lisnard",
-       "media": "L'Humanité",
-       "url": "https://www.humanite.fr/politique/david-lisnard/un-punk-de-droite-remi-lefebvre-decrypte-la-strategie-et-le-programme-de-david-lisnard",
-       "at": 1798815660,
-       "site": "humanite.fr",
-       "acc": 2,
-       "desc": "De son positionnement entre ultralibéralisme conservateur et idées d'extrême droite à sa stratégie numérique virale, comment expliquer la percée soudaine du maire de Cannes dans les sondages ?Rémi Lefebvre, professeur de science…",
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/x480-12.jpeg?w=853"
-      },
-      {
-       "title": "« Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu?at_medium=display&at_campaign=149",
-       "at": 1798802358,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "En visite éclair en Guyane pour le réveillon, le Premier ministre Sébastien Lecornu a défendu le bilan d’Emmanuel Macron, à quatre mois de la présidentielle",
-       "img": "https://img.20mn.fr/sFDs5HmJSfylqX9zUR50dCk/1200x768_le-premier-ministre-francais-sebastien-lecornu-prend-la-parole-lors-d-une-reunion-avec-des-membres-du-9e-regiment-d-infanterie-de-marine-au-camp-lunier-a-maripasoula-en-guyane-francaise-le-jeudi-31-decembre-2026-ronan-lietar-piscine-via-ap-nms812-27001110552820-photo-de-piscine-2701010434"
-      },
-      {
-       "title": "J-100 : le calendrier complet de la présidentielle, des meetings de janvier à de probables législatives",
-       "media": "Le Point",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV2NfN1hLaE93clpHdTZ5M2tkWGxLOE9rNWpJdUNfWXRxZnJKQTlhSUNHcTUyQmlKdERuLXFKbnVfY1R5eGNCMlV3V2RhQUZiNWpOQmxlVFNNQng1TUhwaVhGQTU0LVR6WWhZRXZFc3hTSnVta0NOMEpFaHRDWlJfYk9YRkpVNEhXRWN6aWNpUlB0eHBXcnZrcG9McWMwMFhONzV1NmlFT3Z5ZS1kRzFaNHBINkI3Rk0wOFp0UXZIczVhOVN4dFBNemZFYmRGU0VqNm9B?oc=5",
-       "at": 1798790400,
-       "site": "lepoint.fr",
+       "title": "« David Lisnard a nettement creusé l’écart dans les sondages » : le vice-président des Républicains lâche Bruno Retailleau",
+       "media": "Le Dauphiné Libéré",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSDNXdE54R1YyMlNDbjBySGJIc1Q0Wm5TajRaRFMtaGotTWJsLUNteDI3RlNNQ3pUQnVFMDNpcnM4QU1oMFJDd29BX3pmVXZTZmdCMl9oYjk0elZPcDdJUTQzSERNVzRvQ1VKVUd2RXF6QlBVTGJRLWhxdGZQSTFncWZURHNFeWNqME02NVVlZVNMT3A5My1aYTllTGxJUGt3OUhMQWtxWHFOUy1md2x1SllMRksxWHg0a1lKNGVwRFhsc3hZUjRHZHdjM3VYd3NENF94QUZkT2lVZmxVYkNNUTVPd3dBVU5LREVJWmJXU2lDTVVfR21v?oc=5",
+       "at": 1798881705,
+       "site": "ledauphine.com",
        "acc": 2
+      },
+      {
+       "title": "Présidentielle 2027 : Daniel Fasquelle rallie David Lisnard et interpelle Bruno Retailleau",
+       "media": "Politique Matin",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSEoxOFdSV1k5ZzAyTEE5STUzVXV1T2RUY3JXV29ZdGZnUWstaVVZbzZrcHFITk1HdFFMM0lOZWhhcDRIUV9rQ0dsQktVNWxyNm05dEFjVlJfWHNuRHlUbGloZ2xvbzk2aUFSME04NGdHb091R09FcjFPZXl0cUF2ZXNGTWZ0UVJvVjY2cFh4YndlNkplM3c?oc=5",
+       "at": 1798881296,
+       "site": "politiquematin.fr",
+       "acc": 0
+      },
+      {
+       "title": "Daniel Fasquelle, vice-président LR et trésorier de Retailleau, rallie Lisnard",
+       "media": "Boulevard Voltaire",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbE4wWjI1d3h4ZWExdzV2VHpETHpBNE0zU1dlZU1zSVEzaC1BYTk0NlgwbDlQemc4cmNqTXZ1UHJ2aWtMWHF2NWFlTVBzR2lNdUpWMHpNUFh0am5MaUd2WGtZSldnTGdzZnBKdWY5WmlPOTlUb0JGU0NPNmR0TFpWaVJXS2Ytd0tTNGNLYkk0Z09HeEYtYWF2TUlIY1VJcThpbDd4Uw?oc=5",
+       "at": 1798878926,
+       "site": "bvoltaire.fr",
+       "acc": 0
+      },
+      {
+       "title": "Le ralliement de Daniel Fasquelle à David Lisnard met les Républicains face au choix entre sondages et vote des adhérents",
+       "media": "https://www.parlons-politique.fr/",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMkFrbUNmLUtnVkZkWWZrVkRrSTNMWHd1d0lNZ1Q4X0w3M3Y4Q3YyMFNRbFJsWnFRY2lyYjgydG9RTHNPVWdjMVpZbWRVMlF4em9DVnFWaENNSnVlYmtZQ1J1cHlmZXRDTVQtTkN3WFFIZnY3SDEtQmozb0wydkJvRF8xSno5NDVzYnFyY3Vlem13WTZDeWtqcjVYS3NxSFAwSDJhYjlOTW9wMmdULVFKU3pFX25vS0JNZ081UEVXTUJiamY3MnR0U0dSTDZ5Y0xXcXNiQndBdWFzVFZDa2t4UzdZclJWdUVFNkVqeXJZYklOdGtVQkNpVllPUEVwb2xN?oc=5",
+       "at": 1798871506,
+       "site": "parlons-politique.fr",
+       "acc": 0
+      },
+      {
+       "title": "David Lisnard : le trésorier de campagne de Retailleau, Daniel Fasquelle, le rallie",
+       "media": "Stéphane Larue News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWFweDIzandoTENHRXkwSUpNMks1SlQ5M2FDRGFsbk1kWEw5RGpHLTl5YmcySjlucDBna0FCeHpVNEt3YjJ0c0loZmdCMkRVRTlONGRTZzJfUkFvOUVtS00yVl9QYlBQSDhId3cxN0w3b1hER21BNXoyOUpWcU96STAwZnlQQy11T3NPZ3p1ZmtyUWk4TjU2eEtZT09nWjF3MVljMkItdGRSdw?oc=5",
+       "at": 1798876416,
+       "site": "stephanelarue.com",
+       "acc": 0
       }
      ],
+     "img": "https://i.f1g.fr/media/cms/1600x1200_crop/2027/01/01/22680b575221e088651a29ec155973952a8390756e421f430b6ec7b8dd845d03.jpg",
+     "credit": "Le Figaro",
      "neuf": [
-      [
-       1798695456,
-       "Présidentielle : l'attaque américaine contre Cuba s'invite dans la campagne"
-      ],
       [
        1798713381,
        "Le RN demande un délai plus court entre le second tour et la passation de pouvoir"
@@ -2092,6 +1974,10 @@ const EDITION={
       [
        1798868321,
        "David Lisnard, maire de Cannes, se hisse dans le trio de tête des sondages, selon BFM"
+      ],
+      [
+       1798886196,
+       "Daniel Fasquelle presse Bruno Retailleau de soutenir David Lisnard sans attendre"
       ]
      ],
      "fil": [
@@ -2106,10 +1992,93 @@ const EDITION={
       [
        1798742933,
        "Présidentielle : Marine Le Pen cherche toujours une banque pour sa campagne"
+      ],
+      [
+       1798821497,
+       "Le prochain quinquennat pourrait être « le pire », avertit Sébastien Lecornu"
+      ]
+     ]
+    },
+    {
+     "label": "Nuit du Nouvel An",
+     "lead": "Nouvel An : 821 véhicules brûlés en France, moins que l'an dernier, et 552 interpellations",
+     "sum": "Le ministère de l'Intérieur a publié ce bilan vendredi. Les voitures incendiées reculent de **30 % en un an**, contre 1 173 l'an dernier. Mais **50 policiers et gendarmes** ont été blessés, presque deux fois plus. Le ministère décrit une nuit « moins agitée », malgré plusieurs scènes de **violences urbaines graves**.",
+     "pts": [
+      "Plus de **1 100 tirs de mortiers** d'artifice ont été recensés, une nette hausse.",
+      "Près de Mulhouse, un groupe est entré dans **une école et y a mis le feu**. Un homme a été interpellé."
+     ],
+     "scene": "ville",
+     "fresh": 0,
+     "reach": 28,
+     "arts": [
+      {
+       "title": "Nouvel An : Le ministère de l’Intérieur recense 821 véhicules incendiés et plus de 550 interpellations",
+       "media": "20 Minutes",
+       "url": "https://www.20minutes.fr/faits_divers/4273038-20270101-nouvel-an-ministere-interieur-recense-821-vehicules-incendies-plus-550-interpellations?at_medium=display&at_campaign=149",
+       "at": 1798832340,
+       "site": "20minutes.fr",
+       "acc": 1,
+       "desc": "Lors du réveillon du Nouvel An en France, 821 véhicules ont été incendiés et 552 personnes interpellées. Les incendies ont reculé de 30 % en un an, mais les tirs de mortiers d’artifice ont augmenté",
+       "img": "https://img.20mn.fr/nn1P0ddsSFem5UqgsTLYFyk/1200x768_pres-d-une-centaine-de-voiture-incendiees-la-nuit-de-la-saint-sylvestre-dans-le-departement-du-rhone-ici-dans-la-ville-de-givors-le-dimanche-02-janvier-2022-almost-a-hundred-car-fires-on-new-year-s-eve-in-the-rhone-department-here-in-the-city-of-givors-sunday-january-02-2022-doucelinromain-1051821-5922-2201030833-credit-romain-doucelin-sipa-2201030847"
+      },
+      {
+       "title": "Nouvel An : 821 véhicules incendiés, 552 interpellations et plus de 1 100 tirs de mortiers… le bilan de la Saint-Sylvestre en France",
+       "media": "Midi Libre",
+       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPanZETlNreXJDN1l1YWNZUWdkUWZXR1M3UUZlSGNRQkk4TUxMM2FuYTdMaThmZVgzdXdWd1pNeW13T2N2WV9DTVlOMTIyM2E4SXFiRVNGQWtOR08wRGphQkJEcXN2OXdDS0JuN0loWXoxVkRnUzJnRVlDREtwS241cjFlMWtJYVUyR2RybkQ2WWZoVUJCUWZhOFlzd0h2R0hrRkN0NEhWM1BGRUh0THFZUW80WGYxMGViMlpyRkQyZVkyd3RjME1GWWhfV0ozdVdmM1Q5MmhYbnM0YUxzR2ctMjVXeTd3b1dNclQwd2psbTJDS1lBd2thUm1hZThoN3pYaE1welZwY2c?oc=5",
+       "at": 1798830540,
+       "site": "midilibre.fr",
+       "acc": 2
+      },
+      {
+       "title": "821 véhicules incendiés, 552 interpellations... Le ministère de l'Intérieur décrit une Saint-Sylvestre \"moins agitée\" malgré des \"violences urbaines\"",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/police-justice/821-vehicules-incendies-552-interpellations-le-ministere-de-l-interieur-decrit-une-saint-sylvestre-moins-agitee-malgre-des-violences-urbaines_AN-202701010333.html",
+       "at": 1798831983,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Dans un communiqué publiée ce vendredi 1er janvier, le ministère de l'Intérieur dresse le bilan sécuritaire de la soirée de la Saint-Sylvestre en France. Il souligne \"de bonnes conditions\" dans l'ensemble malgré \"plusieurs scènes…",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vNtKij2FaOhzOoHvQj8AHesvSoA=/0x106:2048x1258/800x0/images/Un-officier-de-police-photo-d-illustration-2088070.jpg"
+      },
+      {
+       "title": "Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-[lestitres]",
+       "at": 1798828013,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Le nombre de véhicules incendiés est en nette baisse par rapport à l'an dernier (1 173) .En revanche, il est en augmentation pour les interpellations (505) et pour les forces de l'ordre blessées (26).",
+       "img": "https://www.franceinfo.fr/pictures/r51z_OXv4lYdmki5t4_musGxIYE/0x0:8256x4644/432x243/filters:format(jpg)/2027/01/01/6b37f0ae235cc508304744.jpg"
+      },
+      {
+       "title": "Bilan du Nouvel An 2027 : moins de voitures brûlées et de violences urbaines que les années précédentes",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPMVFuTEZEUTdXTzl4OHdPRUlDRUFSY0FFTUx4bjdkTkRNeHdrWFJ6MERNNmtzZXpsR3pSLU9DVzBodnVlVnFWc1haU2RoRGFfTEZOZWNkX0ZJMDhfNS1LN2M5M0tIUUtlOXU5aVdKOFF0T0hac2JGUzY2azVfSjRsR3dMczRDNXhNQVpubXlmek4wdzlvajc4TEE5RnJIWnV2dWlpZmlfUWNCaU1LMFVObUc5cmR0VGlPakJaMVN3U0pvV05LTHMwZ0lnUFlkMzlZSWt2cWZwQXhfMUlQb3YxVWZ4bjVVSmt6LXZ2ell0em04QnVUNU5VbjBBVWNrdXRuVV9NZG9qZlVWY0NQWGIw?oc=5",
+       "at": 1798828155,
+       "site": "leparisien.fr",
+       "acc": 2
+      },
+      {
+       "title": "Nouvel an : 821 voitures brûlées et des violences urbaines lors de la nuit du réveillon",
+       "media": "Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQmxKdTFlYnpLRUFaSHd1c1JHN3lubWNzXzdtYy1GVl80dkRkS2tXa2Q4M3gzc0Jta2pmYlZBSHBzVWlCdXE3emxLMTBPWlJXOWZoQ3Fla3RJY3VUbndPV01mVVFqd0hHX0t6cGtvdlYyYTZHM1M0UExsUHZMdGI4eVdZaDJDN2NyTEpmMXhlQS1JUXhPVkVqTEtQendSUFFmYkxQUzNxck1NMDB5cmIwSmtYeWoweFpwdnFrUEt3aHN3VnhZOVFubmdaSjMtYjhr?oc=5",
+       "at": 1798825811,
+       "site": "lefigaro.fr",
+       "acc": 2
+      }
+     ],
+     "img": "https://focus.huffingtonpost.fr/2027/01/01/97/0/1024/576/0/0/60/0/e137de0_upload-1-f12c8q6yvk0x-afp-20270101-aa-01012027-3105732-v1-midres-crowdswelcome2027onparischampselysee.jpg",
+     "credit": "Le HuffPost",
+     "neuf": [
+      [
+       1798868255,
+       "Nouvel An : 821 véhicules brûlés en France, moins que l'an dernier, et 552 interpellations"
+      ],
+      [
+       1798868321,
+       "Les voitures brûlées reculent de 30 %, mais près de deux fois plus de policiers et gendarmes sont blessés"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/1600x1200_crop/2027/01/01/22680b575221e088651a29ec155973952a8390756e421f430b6ec7b8dd845d03.jpg",
-     "credit": "Le Figaro"
+     "fil": []
     },
     {
      "label": "Feu de joie dans l'Oise",
@@ -2122,49 +2091,52 @@ const EDITION={
      ],
      "scene": "bougie",
      "fresh": 0,
-     "reach": 62,
+     "reach": 64,
      "arts": [
       {
-       "title": "\"Les gens couraient et hurlaient\" : 36 blessés après l'explosion d'un feu de joie dans l'Oise",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/les-gens-couraient-et-hurlaient-36-blesses-apres-l-explosion-d-un-feu-de-joie-dans-l-oise_8352848.html#xtor=RSS-3-%5Bfrance%5D",
-       "at": 1798837633,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "La journée du Nouvel An a tourné au drame à Montataire, dans l'Oise. Une explosion a fait 36 blessés parmi les habitants, qui s’étaient réunis autour d’un grand feu. Imprudence ou acte volontaire, les enquêteurs n'excluent pour…",
-       "img": "https://www.franceinfo.fr/pictures/M_j6Kb5IYStIoTpZQuCaM4BGSMY/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b380158c0db8941845353.jpg"
+       "title": "Explosion dans l’Oise à la Saint-Sylvestre : le « feu de joie » de Montataire, tradition à haut risque maintenue malgré les mises en garde",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNQkE0dnEyTDFFcE9JTUhLLU5qRXJ6S0owYURNQ2w1bDVWWE1lM0U4M29WNjcxVE9LeGhEdGhjOUU3eXpHcTdWSzFwaTRiUGJ4WEFBNG5QT1Z3Z2prTDJhMEdyZjRIOGF4ak43RklwMm1rYThOSFRfMlo2dFRLd1NVVkNSOG1qUF8zcC1WcmlianoyLVl3alRMbFRtRDhlUkREUTdNS0JCUXNTYjQ4bW5QczJ1SldNWFZWRU9LY29UVE1DVGc0RjhsV2VZUU16Qk1OUk1zN0hlVkpSTTRhUmNuLTFBNVV4NFJhMEFRQ1ZHZ2N6Q2NyMEhkd2J2dUtEX0dnRlg0TjQtRF9obkltaGNjTnRrNjNPZmJBendpSlF3OGl3ek9pZUlCVlQtWllmN3c?oc=5",
+       "at": 1798878600,
+       "site": "leparisien.fr",
+       "acc": 2
       },
       {
-       "title": "Dans l’Oise à Montataire, ce que l’on sait de cette violente explosion lors d’un feu de Nouvel An",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/france/article/dans-l-oise-a-montataire-ce-que-l-on-sait-de-cette-violente-explosion-lors-d-un-feu-de-nouvel-an_381713.html",
-       "at": 1798812952,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Plus d’une vingtaine de personnes ont été blessées, dont six grièvement. D’importants moyens de secours ont été déployés.",
-       "img": "https://focus.huffingtonpost.fr/2027/01/01/209/0/6000/3375/0/0/60/0/8e9cfe6_upload-1-7dkymnml6bgg-afp-20260811-hl-jmdelage-3253394-v1-highres-fireandrescueservicesandemergencynu.jpg"
+       "title": "Explosion lors d'un feu de joie du Nouvel An dans l'Oise : retour sur une tradition qui perdure depuis 50 ans dans ce quartier de Montataire",
+       "media": "TF1 Info",
+       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxON2Fpa3RQb3lHNm5CYlBibldZMW1ISURFeHdQX1Vnb1dLdVB3WEpEc1NjQ05mTWJ6Vm1ZdGVwY2RsYXczcjB4NEVkbnNkSHdlR2dQS1FEWkZCNlNWajFwNUtPd002RTFXSEdvRTF0TjFNa3BtZEhoMzZBTXNMS0wtd2tFQmQ3ejJnTGVtNTR1N2J3M3M4MVNjQzRTS09RZ2E0WTh4VUJqMmdqU09rQXpRV1BzeG9IZ1gwaHM3SnpOZndrc3Z3U2JBa2szM3RzQU1yY25UbVJJaS1CUERmN1ZzdUpzbjF4ajZuSmM4OWVuUXFvYkpyVEdFcHl2TnI2ODJ3aVFxclZSRXEwZ0l3eTNIU1dR?oc=5",
+       "at": 1798815042,
+       "site": "tf1info.fr",
+       "acc": 1
       },
       {
-       "title": "«C’était atroce»: dans l’Oise, un feu de nouvel an explose, provoquant six blessés graves et endommageant des immeubles",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/societe/ville/oise-un-feu-de-nouvel-an-explose-six-blesses-graves-des-immeubles-endommages-20270101_2QYL5OVVIJF4NJPTULHLBYOCWY/",
-       "at": 1798811450,
-       "site": "liberation.fr",
+       "title": "Explosion à Montataire. \"On a essayé de les dissuader mais sans succès\" : en quoi consiste ce \"feu de joie\" réalisé depuis plus de 50 ans ?",
+       "media": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQX0JJLVpSYXFpRkJERzV0UjJDTUtXWE9TRUJMRTlPNW00QTQ0V3ZzV016ZzJnZ0ZRdnNWRUdxOEE1M00yT1ctRzdlWGx1T2VfODkyOHZZLTRuaFJ1UzBGdmFDNm5uaWJJNmdJWGZHODZVdG1pdm9nNGlINGppRF9vWFktaXRYTDR2akZCTUUwQTRtOUVvNHZsbTc5YkJxYUZNbUlwcUhZa2lBc1oxaHliOWpKTDd5bS1GNUlId3c4N01MSWg3T1hVa3lBQkk2eFB4UGZ2RkZtNzFzNE1qbnBFcGlDZmNqQm90RWQ2MktKdXBiQ1pITEczeUdsdXdUOHF5U3pFOUNVaWJqb2tEYnd6ZC1kMWpqRnFTS2FidmwwTXozR21TYWtWaE93?oc=5",
+       "at": 1798826393,
+       "site": "france3-regions.franceinfo.fr",
+       "acc": 1
+      },
+      {
+       "title": "A Montataire, dans l’Oise, plus de 20 blessés dont six graves à la suite de l’explosion d’un feu de joie pour le réveillon du Nouvel An",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/societe/article/2027/01/01/a-montataire-dans-l-oise-plus-de-vingt-blesses-dont-six-graves-apres-l-explosion-d-un-feu-de-joie-pour-le-reveillon-du-nouvel-an_6827278_3224.html",
+       "at": 1798784646,
+       "site": "lemonde.fr",
        "acc": 2,
-       "desc": "L’explosion survenue dans la nuit du 31 décembre au 1er janvier a eu lieu au milieu de quatre bâtiments. Sans reconnaissance officielle, le «feu de joie» est une tradition depuis une quarantaine d’années dans la commune de…"
+       "desc": "D’importants moyens de secours ont été déployés : plus d’une centaine de pompiers, une centaine de policiers, dont une compagnie républicaine de sécurité, ainsi que deux hélicoptères médicalisés du SAMU.",
+       "img": "https://img.lemde.fr/2026/09/07/82/0/3000/1500/644/322/60/0/d3f36fe_upload-1-73up2uafo9ku-frame-1256.jpg"
       },
       {
-       "title": "Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
-       "at": 1798803562,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "L’origine de l’explosion demeure à ce stade inconnue, selon la préfecture de l’Oise. Une enquête a été ouverte par le parquet de Senlis et «aucune piste n’est écartée».",
-       "img": "https://i.f1g.fr/media/cms/orig/2027/01/01/634e528606c731f12e20920a3568e10e9b043b9fa3fa81e2cb28d3d51a03b978.JPG"
+       "title": "\"On a cru à une bombe\" : la nuit de cauchemar de ces habitants après l’explosion d'un feu de joie dans l'Oise",
+       "media": "Actu.fr",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUkZPZ1JnYU1vNl9nV2hPWG1EbVJzTWt5RWU5aE1zdTkyZG1wNHd5WDdXSEtndzZsTTEwODliSXVnUy02a2Zvc2dHZHJaTzJSMHVJYzdwb3VBSERIc2ZVT3g5VlNWalYwdVpqUVVpWVo2VlFqVjlHWVAwWmhyRUc2ZEtZdHFJMlVYT1drc2JzdHJCdmVET19UM0tjT192WkpGNlRoVllpZ2pXMG83dXIwbXh4UXFaM3psLWJDamMtMW0yYy1EZDNCZ1Z3VmtoanMwQWJrOFpqYmVDamNCUzNneFFKamJhS3M3MEIwLVpBU1ByX0F0OWUxUHVreHI?oc=5",
+       "at": 1798820773,
+       "site": "actu.fr",
+       "acc": 0
       },
       {
-       "title": "Blessés, immeubles endommagés… Ce que l’on sait après l’explosion d’un feu de joie pour le Nouvel an dans l’Oise",
+       "title": "Six blessés graves, immeubles endommagés, enquête ouverte… Ce que l’on sait après l’explosion d’un feu de joie pour le Nouvel an dans l’Oise",
        "media": "Ouest-France",
        "url": "https://www.ouest-france.fr/societe/faits-divers/blesses-immeubles-endommages-ce-que-lon-sait-apres-lexplosion-dun-feu-de-joie-pour-le-nouvel-an-dans-loise-66f889ac-05b2-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
        "at": 1798799688,
@@ -2172,18 +2144,10 @@ const EDITION={
        "acc": 2,
        "desc": "L’explosion d’un feu de joie a fait six blessés graves et 17 blessés légers dans la nuit du 31 décembre au 1er janvier 2027, à Montataire (Oise). Les feux de joie pour le Nouvel an sont une tradition dans la ville, mais ils sont…",
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxNTQ4Mjg2MzQyYmE4ZjE3M2I5NDM5Y2ZmOWJhNGIxYzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=0516b602e95472889db226f4a79944439af4a6d3e39f76970b4c27a11e6ae77a"
-      },
-      {
-       "title": "Blessés graves, fenêtres soufflées... Ce que l'on sait de l'explosion lors d'un feu de joie allumé pour le Nouvel An dans l'Oise",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/blesses-graves-fenetres-soufflees-ce-que-l-on-sait-de-l-explosion-lors-d-un-feu-de-joie-allume-pour-le-nouvel-an-dans-l-oise_AV-202701010174.html",
-       "at": 1798796368,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Peu avant minuit, une violente explosion a retenti à Montataire, près de Creil (Oise), lors de l'allumage d'un feu de joie. Une vingtaine de personnes ont été blessées.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8QoH2ZXU-pXCkdkTzGRCisSvEv8=/0x0:1600x900/800x0/images/Plusieurs-personnes-ont-ete-blessees-dans-une-explosion-lors-d-un-feu-de-joie-dans-la-nuit-de-la-Saint-Sylvestre-dans-l-Oise-2409402.jpg"
       }
      ],
+     "img": "https://www.franceinfo.fr/pictures/M_j6Kb5IYStIoTpZQuCaM4BGSMY/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b380158c0db8941845353.jpg",
+     "credit": "franceinfo",
      "carte": {
       "p": [
        "FRA"
@@ -2210,164 +2174,73 @@ const EDITION={
        "Le bilan grimpe à 36 blessés selon le Courrier picard, et la justice n'écarte aucune piste"
       ]
      ],
-     "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/M_j6Kb5IYStIoTpZQuCaM4BGSMY/0x0:1920x1080/432x243/filters:format(jpg)/2027/01/01/6b380158c0db8941845353.jpg",
-     "credit": "franceinfo"
-    },
-    {
-     "label": "Remaniement",
-     "lead": "Sébastien Lecornu repousse le remaniement du gouvernement à la fin février",
-     "sum": "Le Premier ministre avait envisagé de changer son équipe **ce week-end**, avant la rentrée de l'exécutif lundi, selon Le Figaro. Il attendra finalement la **fin des travaux parlementaires**. Ce remaniement interviendrait alors à environ **six semaines** du premier tour de l'élection présidentielle, prévu le 11 avril.",
-     "pts": [
-      "**Sabrina Roubache**, ministre déléguée à l'Enseignement professionnel et proche d'Emmanuel Macron, a démissionné jeudi."
-     ],
-     "scene": "parl",
-     "fresh": 1,
-     "reach": 12,
-     "arts": [
-      {
-       "title": "Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-[lestitres]",
-       "at": 1798874204,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "La démission de la ministre Sabrina Agresti-Roubache ne va pas entraîner d'autres départs dans l'immédiat.",
-       "img": "https://www.franceinfo.fr/pictures/VjCIlKKICDEppg2pYd3TRNwTehA/0x428:8192x5036/432x243/filters:format(jpg)/2027/01/02/6b389ade8c6c3531835403.jpg"
-      },
-      {
-       "title": "REPLAY. Présidentielle 2027 : le Premier ministre Sébastien Lecornu prépare un remaniement gouvernemental à la fin du mois de février",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/direct-presidentielle-2027-presidentielle-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-avertit-sebastien-lecornu-13727098.php",
-       "at": 1798840006,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Revivez dans ce replay les dernières informations de la campagne de la présidentielle 2027 de ce vendredi 1er janvier 2026 sur Ladepeche.fr.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3749cbf3888e26e2088880/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Un remaniement du gouvernement Lecornu renvoyé à fin février",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/elections/presidentielles/un-remaniement-du-gouvernement-lecornu-renvoye-a-fin-fevrier-20270101",
-       "at": 1798829866,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le chef du gouvernement a envisagé de remanier son gouvernement ce week-end, avant la rentrée de l’exécutif lundi. Il devra finalement patienter.",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/2b2948497ce41c958efd8adba52106b2f02d409aafcb41666c0d74427e1ebcf9.jpg"
-      },
-      {
-       "title": "Le Premier ministre Sébastien Lecornu prépare un remaniement gouvernemental à la fin du mois de février",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/politique/gouvernement/le-premier-ministre-sebastien-lecornu-prepare-un-remaniement-gouvernemental-a-la-fin-du-mois-de-fevrier_AN-202701010312.html",
-       "at": 1798825437,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Le chef du gouvernement Sébastien Lecornu prépare un remaniement à la fin du mois de février, une fois que les travaux parlementaires seront terminés.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/04Qmb5SKTU6Pa5EJ5_PiN4vBXZY=/0x11:2048x1163/800x0/images/Sebastien-Lecornu-a-Vernon-le-4-aout-2026-2345929.jpg"
-      },
-      {
-       "title": "« Le pire quinquennat de la Ve République » sera-t-il « le prochain » ?",
-       "media": "20 Minutes",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSS1HQk16TTZ6WjNzTUtzbTBveHJRRUJWYmtHdFRVWUROeC1zOGtiVGtkRU9obW11MEN1ZWJyREdURjU2NU5odWZHOHMtMkMwdlVaRTZKNktyWFJueF83RnRXTG5IQWRtNWhtdkFpbGtycGRSYkE3WkZxZWN3NWdwVnRhREFrNDN3Y3dWa3RGbHVjdmdPUGtlY240cGNsMkNMR0pMaGZLUlJ6WHFIR3EtZVMzQUFrMGVuRURQNVJNeU9kdw?oc=5",
-       "at": 1798802340,
-       "site": "20minutes.fr",
-       "acc": 1
-      },
-      {
-       "title": "\"On sait ce qu’on perd, pas ce qu’on gagne\" : Sébastien Lecornu défend le bilan d’Emmanuel Macron et estime que le prochain quinquennat pourrait être \"le pire de la Ve République\"",
-       "media": "RTL",
-       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNZVQ1cVdkbDAzaDRtZGptVHF4eXdVWWh0LWJrWW9rc1R6eVBRMjZNZThfT05ZUWo4N3JNT0V5M3ZsNDlkbDlvTlpLd1hZeTVKTmJ3LXVqdTJYZWVUUWhqdmdjRGRVbDhQTW5jbENFWjVrODNzRFJyazFocU9WTkNhdU8wZmZieEFkTmNwZnZLbnpQWjRncGNZVkVxMDlucVptUGVINWZmT0FNb2E2Yk43ZEFYQ3haR2xsQnpUdk9qMGNHdWUybUV1bFp4djZDdzVBVUhvMEdkZi16R2wwUS1WYUQ2R01PdjhjeF83MF9RRmUzRVM3NTQwcjU0TDJBMkljYlNEWV84OElGTTdabUFXRFYweGRiVXIzSFE2RERzUXBGbC1SSHh6V1NzT0pHbGFPMUFuMExpZVp1SEZaWWc?oc=5",
-       "at": 1798784457,
-       "site": "rtl.fr",
-       "acc": 1
-      }
-     ],
-     "neuf": [
-      [
-       1798868255,
-       "Sébastien Lecornu repousse le remaniement du gouvernement à la fin février"
-      ],
-      [
-       1798868321,
-       "Le Premier ministre renonce à remanier son gouvernement ce week-end"
-      ]
-     ],
-     "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/VjCIlKKICDEppg2pYd3TRNwTehA/0x428:8192x5036/432x243/filters:format(jpg)/2027/01/02/6b389ade8c6c3531835403.jpg",
-     "credit": "franceinfo"
+     "fil": []
     },
     {
      "label": "Budget 2027",
      "lead": "La France a un budget pour 2027, mais l'incertitude demeure avant la présidentielle",
      "sum": "Le Premier ministre, Sébastien Lecornu, l'a fait adopter grâce à un **compromis**. Celui-ci repose en partie sur la possibilité de **revenir en arrière**, ce qui nuit à sa crédibilité sur les marchés, analyse Le Monde. C'est la première fois depuis 2024 que le pays dispose d'un budget **au 1er janvier**.",
      "pts": [
+      "Des maires annulent leurs **vœux** par économie. Ils y voient « un cri d'alarme adressé à l'État », selon BFM.",
       "La taxation des **indemnités de licenciement** augmente, y compris rétroactivement, pour environ 40 000 personnes.",
-      "La **TVA sur les chaînes payantes** passe de 10 à 20 %, et des abonnements au football augmentent.",
-      "Le Conseil constitutionnel a censuré **onze mesures**, dont la « taxe lapin »."
+      "La **TVA sur les chaînes payantes** passe de 10 à 20 %, et des abonnements au football augmentent."
      ],
      "scene": "parl",
      "fresh": 0,
      "reach": 29,
      "arts": [
       {
-       "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
-       "at": 1798864210,
-       "site": "lemonde.fr",
+       "title": "Budget 2027 : mission accomplie pour Lecornu",
+       "media": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdFRCRGp1M2pMZ3lZSjRSbTZLNENDZWxGZ0ZqM2xtTERlMTR5SHlvdGY5Yml0elBjdngtM2J3WnhFOGdBb21ndlRva1pucldRYk9JQ1RoR2hMOV9iSEdqeFFVeWxwa1dseFcxX1Y2WDh1RF9WNVNzbXZSUmVnUndOMTdnV0FkMmJteFJwR1BTYTdZd1VVWW9KOGNUZ1J2cXlTTGg3bm1B?oc=5",
+       "at": 1798654899,
+       "site": "lesechos.fr",
+       "acc": 2
+      },
+      {
+       "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du budget de l’Etat, dont la contestée fiscalisation des indemnités de licenciement",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/economie/budget-2027-le-conseil-constitutionnel-valide-lessentiel-du-budget-de-letat-dont-la-contestee-fiscalisation-des-indemnites-de-licenciement-20261230_ODBMNAHS4JGLRKWY3FZMZMMGB4/",
+       "at": 1798657800,
+       "site": "liberation.fr",
        "acc": 2,
-       "desc": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
-       "img": "https://img.lemde.fr/2026/12/16/1013/0/1665/832/644/322/60/0/09dba59_upload-1-ttathvbrpfru-jmug261216013.jpg"
+       "desc": "L’institution, qui avait été saisie de sept recours sur le PLF, notamment sur la rétroactivité de la fiscalisation des indemnités de rupture de contrats de travail, a validé ces mesures dans sa décision rendue ce mercredi 30…"
       },
       {
-       "title": "Après le doublement de la TVA sur les abonnements aux chaînes payantes à partir du 1er janvier, les tarifs de Ligue 1+ et DAZN révisés à la hausse",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html#xtor=RSS-3-[lestitres]",
-       "at": 1798823215,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "L'adoption du budget 2027, le 18 décembre, a acté le passage de 10 à 20% de la TVA sur les abonnements aux chaînes payantes. Ces dernières commencent à réviser leurs tarifs à partir du 1er janvier.",
-       "img": "https://www.franceinfo.fr/pictures/5BR8IdhEYLwGTEI7E6GGJxetd3k/0x122:3150x1893/432x243/filters:format(jpg)/2026/10/08/6ac773bce2354394821580.jpg"
-      },
-      {
-       "title": "Budget 2027 : voici les nouveaux barèmes de l’impôt sur le revenu applicables dès ce 1er janvier 2027",
+       "title": "Budget 2027 : la mesure polémique sur la rétroactivité fiscale des indemnités de licenciement validée par le Conseil constitutionnel",
        "media": "Le Parisien",
-       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMGpZNlhUYTdZalZKTDItbHUtZnN1VTlfYWdKeE9uTk5mVGF0V2J4TFpFRUI5Z1dUcDNlNnVHMU9zZDB4c00tZmU4cEZEd0xrY20zMkxWeHU4MGNfQk0zZEI0WW9jS3B0ZWNSUVNLMVplTXc4WDBMY3BkVXhQSkNZRVdURDJkUjhuRC1rSnl2dmY1SkJHMEVadlFmNjAxQ1FESlVNMDd4VG9iSWV6UFlLZjFzSVJtcjVseExYVnA1ZDlMdlNGblZsM2VCMURfMEo0V0VNamU4VHYxbmdTRlJlTjVMVGh4SFBqbjlRQ0hka2k1aC1venRQRlZIb2FQZlh4a3ZhT1ZHTHJDejV4VjFaSDhRQVZFSDA?oc=5",
-       "at": 1798812806,
+       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxObGdzLTBaV0daMlVaX1RSSHFMRGJJbl9SSW9lbW4wSXpMZlB1aUtuVER6X0wzZUczYnJqZ2p6dXBzZ2o3cXdWVUJ4R3ZpNFdNUlVQeVhISFhVbjdjdmdrUlNMelVJN055OS1GSUdwMGl2dHIwMV9vczItSmFCUzRhSGNwTEpKSzIxUHZEZnFETjZaN2JYUUxKaHdnSzRhQ2ZvcVk4OUlYS1RDOEJseUVUb0NSbVNlbE5UaElMUEY2SWEyc3VrSkpWWi1hNmNzUFRhU2ZoYzRVVHJGeHdnSVIxUXR2VjA0V19qcTdvY0dpc2w3UWNzUjdSR0lGdzJULUxiSjJmVU1DR29uTjFGRnVvdzN4ZzBMcXVJNU9YWk9oQmZpb0RQSkRpc2gzUlJxT2hweXEyM181MS1RQQ?oc=5",
+       "at": 1798664583,
        "site": "leparisien.fr",
        "acc": 2
       },
       {
-       "title": "Budget 2027 : l’État n’aidera plus directement les Régions à former plus d’infirmiers et d’infirmières",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-letat-naidera-plus-directement-les-regions-a-former-plus-dinfirmiers-et-dinfirmieres-6647e942-0500-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798737708,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Le budget 2027, publié au Journal officiel ce 31 décembre, supprime l’aide que l’État versait aux Régions pour aider à financer de nouvelles places dans les Instituts de formation en soins infirmiers (IFSI). Une mesure qui a…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjU2NDA2YTM1ZjQ3YTA1NDBlNjE0OThjYzg0ZjQ1YzQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f16bb50a0a7d8389dcb4ed53596225d360e5cf154c50a0f03b1800e402f628ac"
+       "title": "Budget 2027 : ruptures conventionnelles, taxe lapin… ce qui a été validé (ou censuré) par le Conseil constitutionnel",
+       "media": "Actu.fr",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMl9Jck1JQ1M5bmxuY2w5Q3FjOWdlTDVQMldnZXdmNVlZLWlRLWZfZ3NZSWJWeE1iZDRHUVUycDhsdXdFdUVqSTdTbEE3NktGUkN6azR6Z2pfd1FaOERxRml6Uk9nX1l3THBUUHd0VzRwcV9DSHFTTkhzdmowc3BmU2ZPdXVSajJxUFZXNzNraEF0eTRsREFXaU5HVjl6R3hnMS0zVVVNT0lfLWYxR3BBWEZaQ08wbWtKaXBXaGY4bTVpVDBScGlrQThYRjdsa1lBVk41LVlZQUpFMEFoQ3ppU1Q1Qnk?oc=5",
+       "at": 1798657885,
+       "site": "actu.fr",
+       "acc": 0
       },
       {
-       "title": "Fiscalité des indemnités de rupture de contrat : la taxation pourra être étalée dans le temps",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/fiscalite-des-indemnites-de-rupture-de-contrat-la-taxation-pourra-etre-etalee-dans-le-temps-20261231",
-       "at": 1798733715,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Le premier ministre a demandé à l’administration fiscale de faire «preuve de bienveillance» à l’égard des contribuables confrontés à des difficultés financières.",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/6b1c7417f4d312aeedae8124c3a8797bcafd5702fea559a2b7816147b1469a14.JPG"
+       "title": "Budget 2027 : les textes définitivement adoptés, pari gagné pour Sébastien Lecornu",
+       "media": "TF1 Info",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGVZb2QwSE9PTUpqQUY2WmxHa3c4cFJjX3pXLWdKU2pvT1MxN0tYUFZGaThCc2ZVTzlSU2g2YjdlSXNRazlUY21qOWNxQnNiRXhpNXlPOE1RSUI5eTFQaDUydmxJWUpXOFgtS2JSbno0bG82T0pqTzdsVmJHZVJMdDNSdE95UWU0X2c2VnIzWXJ5OUxoVk1YN3dyZU1JNkhXZ2syVHFxb0h4UQ?oc=5",
+       "at": 1798714513,
+       "site": "tf1info.fr",
+       "acc": 1
       },
       {
-       "title": "Allocations familiales : pourquoi le Conseil constitutionnel a validé le délai d’un an imposé aux étrangers",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/politique/allocations-familiales-pourquoi-le-conseil-constitutionnel-a-valide-le-delai-d-un-an-impose-aux-etrangers-20261231",
-       "at": 1798730463,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "Le Conseil constitutionnel a approuvé, le 30 décembre 2026, un délai de résidence d’un an pour que les étrangers puissent bénéficier de certaines aides, tout en rappelant l’interdiction de leur exclusion excessive. Une précision…",
-       "img": "https://i.la-croix.com/x/2026/12/31/2625499-le-conseil-constitutionnel-a-valide-la-condition-d.jpg"
+       "title": "L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+       "media": "France 24",
+       "url": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP",
+       "at": 1798655859,
+       "site": "france24.com",
+       "acc": 1
       }
      ],
+     "img": "https://img.lemde.fr/2026/12/16/1013/0/1665/832/644/322/60/0/09dba59_upload-1-ttathvbrpfru-jmug261216013.jpg",
+     "credit": "Le Monde",
      "neuf": [
       [
        1798695456,
@@ -2388,6 +2261,10 @@ const EDITION={
       [
        1798868321,
        "La TVA sur les chaînes payantes double depuis vendredi, et les abonnements au football augmentent"
+      ],
+      [
+       1798886196,
+       "Des communes annulent leur cérémonie des vœux pour faire des économies, rapporte BFM"
       ]
      ],
      "fil": [
@@ -2395,9 +2272,7 @@ const EDITION={
        1798742933,
        "Indemnités de licenciement : Matignon demande au fisc de la « bienveillance »"
       ]
-     ],
-     "img": "https://img.lemde.fr/2026/12/16/1013/0/1665/832/644/322/60/0/09dba59_upload-1-ttathvbrpfru-jmug261216013.jpg",
-     "credit": "Le Monde"
+     ]
     },
     {
      "label": "Grève du Samu",
@@ -2409,35 +2284,46 @@ const EDITION={
      ],
      "scene": "hop",
      "fresh": 0,
-     "reach": 24,
+     "reach": 25,
      "arts": [
       {
-       "title": "Plus de 70 sollicitations par heure : encore une nuit très chargée au SAMU de Toulouse, un appel national à la grève est lancé pour lundi dans les services d'urgences",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/plus-de-70-sollicitations-par-heure-encore-une-nuit-tres-chargee-au-samu-de-toulouse-un-appel-national-a-la-greve-est-lance-pour-lundi-dans-les-13727202.php",
-       "at": 1798804242,
-       "site": "ladepeche.fr",
+       "title": "Le Samu-Urgences de France appelle à une grève nationale dès le 4 janvier",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/societe/sante/le-samu-urgences-de-france-appelle-a-une-greve-nationale-des-le-4-janvier-20261231_OT2DH46GKVCMFF7MWZ66FTRYIM/",
+       "at": 1798712470,
+       "site": "liberation.fr",
        "acc": 2,
-       "desc": "Alcool et traumatologie ont encore une fois mobilisé les services d'urgences à Toulouse et dans l'agglomération. Entre minuit et 6 h 30, le centre d'appel du 15 a reçu près de 450 sollicitations, le double d'un week...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b378f078c213fb5360611de/standard/image.jpg?v=1"
+       "desc": "Pointant «l’absence de réponses» du gouvernement sur leurs difficultés, le syndicat d’urgentistes annonce ce jeudi 31 décembre un mouvement «sans limitation de durée»."
       },
       {
-       "title": "\"Tous les ans, on tire la sonnette d'alarme\": le Samu appelle à une grève nationale illimitée à partir du 4 janvier",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-tous-les-ans-on-tire-la-sonnette-d-alarme-le-samu-appelle-a-une-greve-nationale-illimitee-a-partir-du-4-janvier_VN-202701010073.html",
-       "at": 1798782724,
-       "site": "bfmtv.com",
+       "title": "Le Samu-Urgences de France appelle à une grève nationale à partir du 4 janvier 2027, sans limitation de durée",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sante/hopital/le-samu-urgences-de-france-appelle-a-une-greve-nationale-a-partir-du-4-janvier-2027-sans-limitation-de-duree-f7523802-04f6-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798707875,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Le syndicat dénonce l’absence de réponse du gouvernement face à une crise qui menace la sécurité et la continuité des soins. L’augmentation de l’activité des Samu-SAS est de près de 40 % en fin d’année. 633 patients ont dû dormir…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzZhM2M1MGQ0OThiYzZkMzBlNzNlNmY3YzE2NDU0NGE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d382d8e54d2cf55041c7f14d59f5f0594793934d6989119b2f8c4e49abbc8f8b"
+      },
+      {
+       "title": "Le Samu-Urgences de France appelle à une grève nationale «sans limitation de durée» à partir du 4 janvier",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/social/le-samu-urgences-de-france-appelle-a-une-greve-nationale-sans-limitation-de-duree-a-partir-du-4-janvier-20261231",
+       "at": 1798706863,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "«Nous ne faisons pas grève par choix : nous y sommes contraints par l’absence de réponses à des difficultés que nous dénonçons depuis des mois», estime le Samu-Urgences de France.",
+       "img": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/1ad62a266435c9e87ead762a47368dbddf6e5e02d008ebf6be5cd88c9cd280b6.JPG"
+      },
+      {
+       "title": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
+       "media": "Franceinfo",
+       "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-[lestitres]",
+       "at": 1798712440,
+       "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Confronté à une crise chronique faute de moyens financiers, le Samu-Urgences de France appelle à une \"grève nationale\" à partir du 4 janvier et \"sans limitation de durée.\"",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5iBL-POBmH1jmoWryDv8iLD-tXE=/0x0:1280x720/800x0/images/Tous-les-ans-on-tire-la-sonnette-d-alarme-le-Samu-appelle-a-une-greve-nationale-illimitee-a-partir-du-4-janvier-2409333.jpg"
-      },
-      {
-       "title": "\"L’IA leur a dit d’appeler le 15\" : fortement mobilisé par les épidémies, le SAMU est sous haute tension avant une grève nationale",
-       "media": "France 3 Régions",
-       "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMC1Rbi1fRnotYlAxNkd1V2tQc2FUMU5YN1JFYlRFSzBGLWJ3VTRvT2lpVk53RGROTlIwa1FEZGpmUlBvWEJzcmYtWW9XSHpsSmVsTkFGbmZIcEY1VnJ6R2RIcG9ud2VYdjFaWHA3YXNNcXJMQk5kLVh4QVZVRmxJZ1J3V0V0SmtueGtiSmJOOVgwOU94OXhBbUQ4eUc4QlZETmc4bGNUX0liRWJqaXlPVEtWWE8wNlRHVV9Oa3I2aS1KTE9OZmJIa3BWUWU1TlV6ZjFNTUhFbXhoZ0VsUjZrd2tJcnNxa0M2ckNXbjJrYi15RTJpeURtTHhjdDdTLW8tdXA5WWkxLUk3a295RTlQdFNla2RIblRLQ05KSlMzRlpxaGstYVFqaFRvWGpkLUwyMVZwYldFc3BILVUt?oc=5",
-       "at": 1798801954,
-       "site": "france3-regions.franceinfo.fr",
-       "acc": 1
+       "desc": "Dans un communiqué, le syndicat d'urgentistes dénonce une \"crise de trop\" et \"l'absence de réponses\" du gouvernement. Il estimé que \"la qualité, la sécurité comme la continuité des soins sont directement menacées\".",
+       "img": "https://www.franceinfo.fr/pictures/bul3-LRcxqOLtN4quk_dG0dC3qM/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/31/6b362c6733f45102567662.jpg"
       },
       {
        "title": "Le Samu-Urgences de France appelle à une grève nationale le 4 janvier pour réclamer plus de moyens",
@@ -2450,25 +2336,16 @@ const EDITION={
        "img": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_33794KH.jpg?w=1200"
       },
       {
-       "title": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-[lestitres]",
-       "at": 1798713859,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Dans un communiqué, le syndicat d'urgentistes dénonce une \"crise de trop\" et \"l'absence de réponses\" du gouvernement. Il estimé que \"la qualité, la sécurité comme la continuité des soins sont directement menacées\".",
-       "img": "https://www.franceinfo.fr/pictures/bul3-LRcxqOLtN4quk_dG0dC3qM/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/31/6b362c6733f45102567662.jpg"
-      },
-      {
-       "title": "Le Samu-Urgences de France appelle à une grève nationale dès le 4 janvier",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/societe/sante/le-samu-urgences-de-france-appelle-a-une-greve-nationale-des-le-4-janvier-20261231_OT2DH46GKVCMFF7MWZ66FTRYIM/",
-       "at": 1798712374,
-       "site": "liberation.fr",
-       "acc": 2,
-       "desc": "Pointant «l’absence de réponses» du gouvernement sur leurs difficultés, le syndicat d’urgentistes annonce ce jeudi 31 décembre un mouvement «sans limitation de durée»."
+       "title": "\"Sans limitation de durée\" : le syndicat des médecins urgentistes Samu-Urgences de France appelle à une \"grève nationale\" à partir du 4 janvier",
+       "media": "RTL",
+       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVGxsLWcxV1BfamREemdWLVVZZlB0Z2l1azBpcGNLanJldm5tNWYtU0VFWXZzbXNvTFlhNkRySy1wSjh4MWowVlpEbEN3UXI0X1BTVUlwVDFGYVloOXFnX2k2dzVCVWlRXzdnbmphcE1FUTYtWGpqRmR3N3A3bE9Qa19NbVY2N1AyZnlrWjA2RFNxczNvSmoxd0w5NnUtSVpsRXkycW5WdEx4XzJVdmtqSmJXSGZhdlhWRFlUMWZnb2dWR1FBTFByYWgtdUlybE9jdUVKMnBCdHFfejBQTV9KbUlsTE5lQWVzUnM0SUM0V3oxOUlJTmMzZC1vUmwtMUlsc0p0UFVjMERXQQ?oc=5",
+       "at": 1798710900,
+       "site": "rtl.fr",
+       "acc": 1
       }
      ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b378f078c213fb5360611de/standard/image.jpg?v=1",
+     "credit": "La Dépêche",
      "neuf": [
       [
        1798713348,
@@ -2479,62 +2356,21 @@ const EDITION={
        "Le syndicat lance jeudi un appel à la grève nationale « sans limitation de durée »"
       ]
      ],
-     "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b378f078c213fb5360611de/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "fil": []
     },
     {
      "label": "1er janvier 2027",
-     "lead": "Gaz, tabac, APL, stationnement : ce qui change ce vendredi 1er janvier",
-     "sum": "Le prix du gaz augmente de **3,9 %** depuis vendredi, soit environ 12 euros de plus par mois pour les ménages concernés, selon La Dépêche. Les **APL sont gelées**. Le tabac, les timbres et le passe Navigo renchérissent. Se garer juste avant un **passage piéton** devient passible de 135 euros d'amende.",
+     "lead": "Gaz, tabac, TGV, engrais : ce qui change en ce début d'année",
+     "sum": "Les prix des **TGV Inoui** augmentent de 1,5 % en moyenne depuis samedi. Celui du gaz a pris **3,9 %** vendredi, soit environ 12 euros de plus par mois pour les ménages concernés, selon La Dépêche. Les **APL sont gelées**. Le tabac, les timbres et le passe Navigo renchérissent. Se garer juste avant un passage piéton devient passible de 135 euros d'amende.",
      "pts": [
+      "Les particuliers ne peuvent plus acheter ni détenir d'**engrais chimiques**.",
       "Environ **300 000 logements** chauffés à l'électricité ne sont plus classés passoires thermiques, le calcul change.",
-      "Certains **soins sont moins remboursés**, et les pensions de retraite sont revalorisées.",
-      "Les règles du **cumul emploi-retraite** changent."
+      "Certains **soins sont moins remboursés**, et les pensions de retraite sont revalorisées."
      ],
      "scene": "maison",
      "fresh": 0,
      "reach": 73,
      "arts": [
-      {
-       "title": "Comment le Royaume-Uni crée une « génération sans tabac » pour éradiquer la cigarette à partir de ce 1er janvier",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/article/comment-le-royaume-uni-cree-une-generation-sans-tabac-pour-eradiquer-la-cigarette-a-partir-de-ce-1er-janvier_380559.html",
-       "at": 1798878604,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "desc": "Les Britanniques deviennent les deuxièmes dans le monde - après les Maldives - à adopter une telle mesure, saluée comme un tournant majeur par les associations.",
-       "img": "https://focus.huffingtonpost.fr/2026/12/30/30/0/4710/2649/0/0/60/0/875793e_upload-1-rqv5nbtdc73e-afp-20220609-32c74a3-v1-highres-britaintobaccohealthpolitics.jpg"
-      },
-      {
-       "title": "Les jeunes britanniques nés après 2008 ne peuvent plus acheter de cigarettes depuis ce 1er janvier",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/international/europe/video-les-jeunes-britanniques-nes-apres-2008-ne-peuvent-plus-acheter-de-cigarettes-depuis-ce-1er-janvier_VN-202701010343.html",
-       "at": 1798833930,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Les commerces du Royaume-Uni auront désormais l'interdiction de vendre des produits à base de tabac à toute personne née à partir du 1er janvier 2009. C’est une première en Europe. Cette loi a pour objectif de créer…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cpP3vzmXVdS_n8iAl2mOGRczoiA=/0x0:1280x720/800x0/images/Les-jeunes-britanniques-nes-apres-2008-ne-peuvent-plus-acheter-de-cigarettes-depuis-ce-1er-janvier-2409550.jpg"
-      },
-      {
-       "title": "Antidopage : ce qui change en 2027 avec le nouveau code mondial",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/sport/antidopage-ce-qui-change-en-2027-avec-le-nouveau-code-mondial-20270101",
-       "at": 1798814141,
-       "site": "la-croix.com",
-       "acc": 2,
-       "desc": "À partir de ce 1er janvier 2027, une nouvelle version du code mondial antidopage entre en vigueur. En France, cette réforme s’accompagne d’une évolution importante des missions et des pouvoirs de l’Agence française de lutte…",
-       "img": "https://i.la-croix.com/x/2027/01/01/2624813-witold-banka-president-de-l-agence-mondiale-antido.jpg"
-      },
-      {
-       "title": "Le Royaume-Uni interdit la vente de cigarettes aux personnes nées après le 1er janvier 2009",
-       "media": "Euronews",
-       "url": "https://fr.euronews.com/2027/01/01/le-royaume-uni-interdit-la-vente-de-cigarettes-aux-personnes-nees-apres-le-1er-janvier-200",
-       "at": 1798804477,
-       "site": "fr.euronews.com",
-       "acc": 1,
-       "desc": "En 2025, le Royaume-Uni comptait environ 4,9 millions de fumeurs adultes, soit près de 10 % de la population, selon l'Office for National Statistics (ONS)."
-      },
       {
        "title": "Smic, prix du gaz, cadmium… Ce qui change au 1er janvier 2027",
        "media": "L'Humanité",
@@ -2542,20 +2378,56 @@ const EDITION={
        "at": 1798843023,
        "site": "humanite.fr",
        "acc": 2,
-       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200",
-       "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…"
+       "desc": "Hausse de certains tarifs, baisse des remboursements par l’assurance maladie, abattement fiscal pour les retraités raboté… Ces nouveaux changements vont s’opérer au 1er janvier 2027 et ils ne vont pas améliorer le pouvoir de…",
+       "img": "https://www.humanite.fr/wp-content/uploads/2026/12/2027-changements.jpg?w=1200"
+      },
+      {
+       "title": "Frais médicaux, chèque énergie, impôts… Tout ce qui change au 1er janvier 2027",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/france/article/frais-medicaux-cheque-energie-impots-tout-ce-qui-change-au-1er-janvier-2027_380239.html",
+       "at": 1798785004,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "L’année 2027 sera marquée par un important chamboulement politique, mais d’autres changements sont à prévoir, notamment pour le portefeuille des Français.",
+       "img": "https://focus.huffingtonpost.fr/2025/10/16/159/0/4176/2349/0/0/60/0/b44f538_upload-1-hogtxvaphdvk-afp-20240206-hl-rdoucelin-2284865-v1-highres-franceenergycheckclonas.jpg"
+      },
+      {
+       "title": "Impôts, retraites, chômage, gaz… Tout ce qui change au 1er janvier 2027",
+       "media": "Le Point",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0g0ZEhhaWpCZEs1R3M4WHlNTVo2WndscjJ2c3Rmbk1FV0lLN19namN1RnU4c3JUZjA0TE9vLXBta3N3dVZ0N1BFaEEtVmd3VHc3Sy1rZVlMelJ4U2JZSXdBdkZ0aGIyTmc1S19ER1gzaUxLWXM1SFpxNnV5S20tdGtFOFRUX3c5QUdzRUhRTzEtTk5nRGFQUzQtQXFGcWdneEVvdnBXaXRlMkVzUm1NOTBPc3NvUW1vcm1EQ0oxenRHS0dS?oc=5",
+       "at": 1798784100,
+       "site": "lepoint.fr",
+       "acc": 2
       },
       {
        "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
        "media": "Le Monde",
        "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
-       "at": 1798787937,
+       "at": 1798788065,
        "site": "lemonde.fr",
        "acc": 2,
        "desc": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
        "img": "https://img.lemde.fr/2026/11/27/125/0/1500/750/644/322/60/0/41b88e6_upload-1-1lkkynalih8x-money-money.jpg"
+      },
+      {
+       "title": "Fiscalité, transports, santé, logement… Ce qui change au 1er janvier 2027",
+       "media": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV19xRktBTHZ2Yml5QVBGdnpUV3RVMFNoaWFORE01Ul91WkEtMEp6R3o3Y3Z6eFM4c0R3TlBOSGllLXhBN09wdWl1YWZ3cTZsbXlPYzAxT3h4am40SG1MV0FDMUVBNkVQT2dnREE3MDF6ZGM4YXB1anlkUVBjTVhwaWNwNHR0T2JKb2h5S1I5Zy0yczV2WG5XMnBmZDJhZDM5UWM2WmJmS3pRUTdRLURGdGVRc3ZjeTV1U1J6Y285UkRvZw?oc=5",
+       "at": 1798695308,
+       "site": "lesechos.fr",
+       "acc": 2
+      },
+      {
+       "title": "Impôts, retraites, prix du gaz, DPE, santé... Tout ce qui change au 1er janvier 2027",
+       "media": "RTL",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWGJiYnpTZ1BRMnNodVk0MDV2eG05VS1FLXc0eXpiSFRRLWxBS3pEMVYtdHBvS250c2VJMm8xdXc3UDd2SVNKSi03d2dhUVJaTkdVX2hHVk9xSnpFRU9jSTV0aV94ZTBXdFRyNDJ5VThWUTQ5M2tBdGd1akNoNVBGOFNkNnNUcFU5di1tVUpvNER2SllneUdMb0M2akUyeDBXWVNJbkdWczlWeHZUWURFMlhDeF93enZiU0xiMWV6Zm9FSHBHWk1Qc3FQcWttWTRHd3M3S3daREo?oc=5",
+       "at": 1798694100,
+       "site": "rtl.fr",
+       "acc": 1
       }
      ],
+     "img": "https://focus.huffingtonpost.fr/2026/12/30/30/0/4710/2649/0/0/60/0/875793e_upload-1-rqv5nbtdc73e-afp-20220609-32c74a3-v1-highres-britaintobaccohealthpolitics.jpg",
+     "credit": "Le HuffPost",
      "neuf": [
       [
        1798526575,
@@ -2576,6 +2448,10 @@ const EDITION={
       [
        1798799819,
        "Un nouveau calcul sort environ 300 000 logements de la catégorie des passoires thermiques"
+      ],
+      [
+       1798886196,
+       "Les TGV Inoui coûtent 1,5 % de plus en moyenne depuis ce samedi"
       ]
      ],
      "fil": [
@@ -2586,10 +2462,173 @@ const EDITION={
       [
        1798648595,
        "Tabac, gaz, assurances, retraites : ce qui change au 1er janvier"
+      ],
+      [
+       1798742933,
+       "Gaz, tabac, APL, stationnement : ce qui change ce vendredi 1er janvier"
+      ]
+     ]
+    },
+    {
+     "label": "Remaniement",
+     "lead": "Sébastien Lecornu repousse le remaniement du gouvernement à la fin février",
+     "sum": "Le Premier ministre avait envisagé de changer son équipe **ce week-end**, avant la rentrée de l'exécutif lundi, selon Le Figaro. Il attendra finalement la **fin des travaux parlementaires**. Ce remaniement interviendrait alors à environ **six semaines** du premier tour de l'élection présidentielle, prévu le 11 avril.",
+     "pts": [
+      "**Sabrina Roubache**, ministre déléguée à l'Enseignement professionnel et proche d'Emmanuel Macron, a démissionné jeudi."
+     ],
+     "scene": "parl",
+     "fresh": 0,
+     "reach": 17,
+     "arts": [
+      {
+       "title": "Le Premier ministre Sébastien Lecornu prépare un remaniement gouvernemental à la fin du mois de février",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/politique/gouvernement/le-premier-ministre-sebastien-lecornu-prepare-un-remaniement-gouvernemental-a-la-fin-du-mois-de-fevrier_AN-202701010312.html",
+       "at": 1798825437,
+       "site": "bfmtv.com",
+       "acc": 1,
+       "desc": "Le chef du gouvernement Sébastien Lecornu prépare un remaniement à la fin du mois de février, une fois que les travaux parlementaires seront terminés.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/04Qmb5SKTU6Pa5EJ5_PiN4vBXZY=/0x11:2048x1163/800x0/images/Sebastien-Lecornu-a-Vernon-le-4-aout-2026-2345929.jpg"
+      },
+      {
+       "title": "Un remaniement du gouvernement Lecornu renvoyé à fin février",
+       "media": "Le Figaro",
+       "url": "https://www.lefigaro.fr/elections/presidentielles/un-remaniement-du-gouvernement-lecornu-renvoye-a-fin-fevrier-20270101",
+       "at": 1798829567,
+       "site": "lefigaro.fr",
+       "acc": 2,
+       "desc": "Le chef du gouvernement a envisagé de remanier son gouvernement ce week-end, avant la rentrée de l’exécutif lundi. Il devra finalement patienter.",
+       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/01/2b2948497ce41c958efd8adba52106b2f02d409aafcb41666c0d74427e1ebcf9.jpg"
+      },
+      {
+       "title": "Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-[lestitres]",
+       "at": 1798874204,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "La démission de la ministre Sabrina Agresti-Roubache ne va pas entraîner d'autres départs dans l'immédiat.",
+       "img": "https://www.franceinfo.fr/pictures/VjCIlKKICDEppg2pYd3TRNwTehA/0x428:8192x5036/432x243/filters:format(jpg)/2027/01/02/6b389ade8c6c3531835403.jpg"
+      },
+      {
+       "title": "« Le pire quinquennat de la Ve République » sera-t-il « le prochain » ?",
+       "media": "20 Minutes",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSS1HQk16TTZ6WjNzTUtzbTBveHJRRUJWYmtHdFRVWUROeC1zOGtiVGtkRU9obW11MEN1ZWJyREdURjU2NU5odWZHOHMtMkMwdlVaRTZKNktyWFJueF83RnRXTG5IQWRtNWhtdkFpbGtycGRSYkE3WkZxZWN3NWdwVnRhREFrNDN3Y3dWa3RGbHVjdmdPUGtlY240cGNsMkNMR0pMaGZLUlJ6WHFIR3EtZVMzQUFrMGVuRURQNVJNeU9kdw?oc=5",
+       "at": 1798802340,
+       "site": "20minutes.fr",
+       "acc": 1
+      },
+      {
+       "title": "Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/",
+       "at": 1798703700,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "La démission de cette Marseillaise fidèle d’Emmanuel Macron, qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens, est «effective» à partir de ce jeudi 31 décembre."
+      },
+      {
+       "title": "\"On sait ce qu’on perd, pas ce qu’on gagne\" : Sébastien Lecornu défend le bilan d’Emmanuel Macron et estime que le prochain quinquennat pourrait être \"le pire de la Ve République\"",
+       "media": "RTL",
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNZVQ1cVdkbDAzaDRtZGptVHF4eXdVWWh0LWJrWW9rc1R6eVBRMjZNZThfT05ZUWo4N3JNT0V5M3ZsNDlkbDlvTlpLd1hZeTVKTmJ3LXVqdTJYZWVUUWhqdmdjRGRVbDhQTW5jbENFWjVrODNzRFJyazFocU9WTkNhdU8wZmZieEFkTmNwZnZLbnpQWjRncGNZVkVxMDlucVptUGVINWZmT0FNb2E2Yk43ZEFYQ3haR2xsQnpUdk9qMGNHdWUybUV1bFp4djZDdzVBVUhvMEdkZi16R2wwUS1WYUQ2R01PdjhjeF83MF9RRmUzRVM3NTQwcjU0TDJBMkljYlNEWV84OElGTTdabUFXRFYweGRiVXIzSFE2RERzUXBGbC1SSHh6V1NzT0pHbGFPMUFuMExpZVp1SEZaWWc?oc=5",
+       "at": 1798784457,
+       "site": "rtl.fr",
+       "acc": 1
+      }
+     ],
+     "img": "https://www.franceinfo.fr/pictures/VjCIlKKICDEppg2pYd3TRNwTehA/0x428:8192x5036/432x243/filters:format(jpg)/2027/01/02/6b389ade8c6c3531835403.jpg",
+     "credit": "franceinfo",
+     "neuf": [
+      [
+       1798868255,
+       "Sébastien Lecornu repousse le remaniement du gouvernement à la fin février"
+      ],
+      [
+       1798868321,
+       "Le Premier ministre renonce à remanier son gouvernement ce week-end"
       ]
      ],
-     "img": "https://focus.huffingtonpost.fr/2026/12/30/30/0/4710/2649/0/0/60/0/875793e_upload-1-rqv5nbtdc73e-afp-20220609-32c74a3-v1-highres-britaintobaccohealthpolitics.jpg",
-     "credit": "Le HuffPost"
+     "fil": []
+    },
+    {
+     "label": "Michelin",
+     "lead": "Michelin touché par une cyberattaque depuis plusieurs jours",
+     "sum": "Le fabricant français de pneus l'a annoncé **vendredi 1er janvier**. Il a détecté l'incident entre dimanche et lundi derniers. L'attaque touche **une partie de ses systèmes informatiques**. Le groupe promet de tout faire pour en « limiter les conséquences ». Les auteurs de l'attaque **ne sont pas connus**.",
+     "pts": [
+      "Des **perturbations** sont attendues sur ses services et ses applications, selon La Montagne."
+     ],
+     "scene": "usine",
+     "fresh": 0,
+     "reach": 16,
+     "arts": [
+      {
+       "title": "Michelin connaît à son tour une cyberattaque",
+       "media": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjdubHFOVUd6YW5BY05lQVZSWEVPbmpsa3dUZ1dqOUFEQ3dkNW9IcXQwNlBySXhKY1NHOVdiODVlOVAyRVZxaktlRHZMczhGcnRJY0lQa29KX0paME9iSks2ZUdmZGtaWFVCaVJJUm9ScXJ0VUdRenJVbGF3bG1tMjRCai1DMVN3cFFqR0xnaU4yNUg2amY1dHNqN0haUQ?oc=5",
+       "at": 1798816712,
+       "site": "lesechos.fr",
+       "acc": 2
+      },
+      {
+       "title": "Encooore un ! Les systèmes informatiques de Michelin touchés par une cyberattaque",
+       "media": "20 Minutes",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdENlbzlIX3JKNXBva3pXVGpDZHlEaVJQeGlMZDI4RzFmUHE0VGRKYWxIcG9xSGliX1dTYkJVa3VBbGRzY25zN0tINVRSaUhZSW1CR0Vtc1FPeXVtenhpOXZlcWRIUWVXeHJhdE05ZGJ6RlllVThrYzRpbXg5VHNBb09GcDFpUUR0T2EweV91aE56TDR3YmQ0bXlpaVpUbnB2Nll4U3JxblUwcDVfLVdaUw?oc=5",
+       "at": 1798831440,
+       "site": "20minutes.fr",
+       "acc": 1
+      },
+      {
+       "title": "Les systèmes informatiques de Michelin victimes d’une cyberattaque",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/cyberattaque/les-systemes-informatiques-de-michelin-victimes-dune-cyberattaque-8db3988c-0604-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798823569,
+       "site": "ouest-france.fr",
+       "acc": 2,
+       "desc": "Le groupe Michelin a annoncé ce vendredi 1er janvier qu’une cyberattaque touche depuis plusieurs jours ses systèmes informatiques.",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZGY2NTA3ZTU2NGE1ZWJhZTgyNzA1MGNjZDE0NjI2M2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cde2d348aeb9bd0fcef607c41bd507bff2e13c1aa35e863e9d039399a8c58097"
+      },
+      {
+       "title": "Michelin victime d’une cyberattaque : le géant français du pneumatique alerte ses clients sur de possibles perturbations de ses services",
+       "media": "Midi Libre",
+       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOEtSM2RYUk9FOENZNXA3eWxVYVE3UWhKWUFrNDVodTZXYllHNEI2T0J3LVFYM1FxNnRZMWxxWTE1Ry11M2xkUFpLWWVnZGo2X0xOOWF3VFVvNnlEOXNKSTZTTkFTeVRQMmU0V0xFVGp4Mm1fNC1OdW5xaGFqaGlScTBmLXBzaG1EM1lneC0ybFlYQk5TMlRJMk96T2hEb1VNeF9zQ3JTdVhoZDdQQXBRVTZhS21tSGk2NGd4UUJZMFpIUl9DYTNJbG5tLUZ2bTd5aXZvSGZsTEJ0ZGxVUTVSN2JnS0RNR3pJQW5HNks5ZHJPVmxLYl9ObnVmdVJmM1Ytc0VCM2NPMW9lZWVUQUtJ?oc=5",
+       "at": 1798822920,
+       "site": "midilibre.fr",
+       "acc": 2
+      },
+      {
+       "title": "Une partie des systèmes informatiques de Michelin affectée par \"un incident de cybersécurité\"",
+       "media": "ICI",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUHlrdzZhUjhPdURGVHdHdkp3Z0ZES1hXM0FBQzFuMEQ4bnA3ZmVWbVVjV2tYdU1wQU5jdEFmN0x2VUZEUDFkNHdXWDVVMnFtSmpLRkk3YzdRTHF2dXR3TXBoSldyZHBOZEV0a3FzbGMwcF9vUk5vMFNkSTZjU2NORzJ2aFhWRXNIMmtkV2s3TFdDV2NxZDZ4dWJPX0FoZUlMeTk0dkhEVDk3TWFXR2VmMUdNempjemNNLXJicC0tem1OLXRzQ1dEUko1RHZCMk1uVFpUdXozVllPQXpwbm01ZFM1cDhWcnJaLWxYVHVHWmlQMmdtSUlmY29ycElCVlJq?oc=5",
+       "at": 1798823089,
+       "site": "ici.fr",
+       "acc": 1
+      },
+      {
+       "title": "Michelin victime d’une cyberattaque : des perturbations attendues sur ses services et applications",
+       "media": "La Montagne",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWDI5ajVDWTF1WXZ0R2ZaU0JzQndXVWlFLXV3WmdUU1huN241VXdmU3FUWXM3SnRBdU85ZDlwTmVnWTRnVTlWc0lTWlZENDFnSUNTdFZtazdDNU15UGVmdVZCVE9YZHN5djBGUjhPd1JhX1YyckJ0WFo0YlNZUjFBWkVXMlNla253RXhELTZPTEU1VldoZDRvc09ERFhrZ2hoa0dfZzNEVFRKbzVNSEQ5dGhXOUFyQ2JfamlqNXp4RzNLM1FNUDJPRC14bmRpSWZ1WWo2S3p3?oc=5",
+       "at": 1798831860,
+       "site": "lamontagne.fr",
+       "acc": 2
+      }
+     ],
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Zup05DCI3X9TqDCczfleafUXVUk=/0x106:2048x1258/800x0/images/Michelin-2136917.jpg",
+     "credit": "BFM",
+     "neuf": [
+      [
+       1798868255,
+       "Michelin touché par une cyberattaque depuis plusieurs jours"
+      ],
+      [
+       1798868321,
+       "Le fabricant de pneus reconnaît un incident détecté en début de semaine"
+      ],
+      [
+       1798886196,
+       "Des perturbations sont attendues sur les services et les applications du groupe, selon La Montagne"
+      ]
+     ],
+     "fil": []
     },
     {
      "label": "Adolescent tué à Marseille",
@@ -2600,46 +2639,8 @@ const EDITION={
      ],
      "scene": "justice",
      "fresh": 0,
-     "reach": 11,
+     "reach": 10,
      "arts": [
-      {
-       "title": "À Marseille, le corps calciné découvert mercredi est celui d'un adolescent de 15 ans qui a reçu quatre coups de couteau",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/a-marseille-le-corps-calcine-decouvert-mercredi-est-celui-d-un-adolescent-de-15-ans-qui-a-recu-quatre-coups-de-couteau_8352551.html#xtor=RSS-3-[lestitres]",
-       "at": 1798814674,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Le corps avait été découvert mercredi matin par un riverain, à proximité de la cité des Néréides et d'une zone pavillonnaire.",
-       "img": "https://www.franceinfo.fr/pictures/gHk1Hp3NlbTZUeVDwjWOMQqSqGc/0x19:1024x595/432x243/filters:format(jpg)/2027/01/01/6b37bb6432bd3037820016.jpg"
-      },
-      {
-       "title": "Le corps calciné d’un adolescent de 15 ans retrouvé sur un terrain de basket à Marseille, au pied de la cité des Néréides",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/le-corps-calcine-dun-adolescent-de-15-ans-retrouve-sur-un-terrain-de-basket-a-marseille-au-pied-de-la-cite-des-nereides-13727272.php",
-       "at": 1798805402,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Un riverain a fait la découverte mercredi 30 décembre, au pied de la cité des Néréides, dans l'est de Marseille. Le parquet a ouvert une enquête pour assassinat.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3797142cc1847f260c5dbf/standard/image.jpg?v=1"
-      },
-      {
-       "title": "INFO BFMTV. Corps retrouvé carbonisé à Marseille: la victime est un adolescent de 15 ans",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/info-bfmtv-corps-retrouve-carbonise-a-marseille-la-victime-est-un-adolescent-de-15-ans_AN-202701010209.html",
-       "at": 1798802935,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Un riverain a découvert, ce mercredi 30 décembre, un corps carbonisé sur un terrain de basket, dans le 11e arrondissement de Marseille. La victime est un adolescent âgé de 15 ans.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/T-8A9htMV2ZlJI-a6NWWBE3LcMA=/0x106:2048x1258/800x0/images/Police-2386070.jpg"
-      },
-      {
-       "title": "Marseille : le corps calciné retrouvé mercredi au bas d’une cité est celui d’un adolescent de 15 ans",
-       "media": "Sud Ouest",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaFA3YWt2OGJINDIzbWRmWGlhd3NHR01mZjJpZFBzeXVTYWFLUFY2NXdmWWdUakRKLXRFcXJKUXU3WHY0aHA2NVVfY0pfWTVmR3ZpeV8tdkpCMndXNmpXTkhFRnM2M0huaWFpTzVEYzZ6X215VmNEd2hCMTRnOGtsM2U1Q2padjdJRW10aFBNOG9takhVRTdRb2w0SVZDUEl5WjdPQkdJVmpMY1RveDRZYUIwSkh0LW5SSWREY0Jsb3Zwb3h4QzN5a3lfamhhYWNuX2RoenV6NWZ0OHhXWXBlRGhR?oc=5",
-       "at": 1798820401,
-       "site": "sudouest.fr",
-       "acc": 2
-      },
       {
        "title": "Le corps calciné retrouvé mercredi à Marseille est celui d'un adolescent de 15 ans",
        "media": "France 3 Régions",
@@ -2655,8 +2656,46 @@ const EDITION={
        "at": 1798814208,
        "site": "ici.fr",
        "acc": 1
+      },
+      {
+       "title": "Le corps calciné d’un adolescent de 15 ans retrouvé sur un terrain de basket à Marseille, au pied de la cité des Néréides",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/01/le-corps-calcine-dun-adolescent-de-15-ans-retrouve-sur-un-terrain-de-basket-a-marseille-au-pied-de-la-cite-des-nereides-13727272.php",
+       "at": 1798805400,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "Un riverain a fait la découverte mercredi 30 décembre, au pied de la cité des Néréides, dans l'est de Marseille. Le parquet a ouvert une enquête pour assassinat.",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3797142cc1847f260c5dbf/standard/image.jpg?v=1"
+      },
+      {
+       "title": "Marseille : le corps calciné retrouvé mercredi au bas d’une cité est celui d’un adolescent de 15 ans",
+       "media": "Sud Ouest",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaFA3YWt2OGJINDIzbWRmWGlhd3NHR01mZjJpZFBzeXVTYWFLUFY2NXdmWWdUakRKLXRFcXJKUXU3WHY0aHA2NVVfY0pfWTVmR3ZpeV8tdkpCMndXNmpXTkhFRnM2M0huaWFpTzVEYzZ6X215VmNEd2hCMTRnOGtsM2U1Q2padjdJRW10aFBNOG9takhVRTdRb2w0SVZDUEl5WjdPQkdJVmpMY1RveDRZYUIwSkh0LW5SSWREY0Jsb3Zwb3h4QzN5a3lfamhhYWNuX2RoenV6NWZ0OHhXWXBlRGhR?oc=5",
+       "at": 1798820401,
+       "site": "sudouest.fr",
+       "acc": 2
+      },
+      {
+       "title": "À Marseille, le corps calciné découvert mercredi est celui d'un adolescent de 15 ans qui a reçu quatre coups de couteau",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/a-marseille-le-corps-calcine-decouvert-mercredi-est-celui-d-un-adolescent-de-15-ans-qui-a-recu-quatre-coups-de-couteau_8352551.html#xtor=RSS-3-[lestitres]",
+       "at": 1798814674,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Le corps avait été découvert mercredi matin par un riverain, à proximité de la cité des Néréides et d'une zone pavillonnaire.",
+       "img": "https://www.franceinfo.fr/pictures/gHk1Hp3NlbTZUeVDwjWOMQqSqGc/0x19:1024x595/432x243/filters:format(jpg)/2027/01/01/6b37bb6432bd3037820016.jpg"
+      },
+      {
+       "title": "L'adolescent de 15 ans retrouvé brûlé à Marseille avait reçu quatre coups de couteau",
+       "media": "Nice-Matin",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTGNhY1RPTVdJcXQycERyZWJoNE1CaE5sSXRKZHRzRS1XcXRWQm11TFBmMmR5M0lNaEc4UzlXaHFmaFpfdXNJMmFXNERtY0pUTmZSR09Qa0RYZ0NyVW83LXBjSTc1c2J5d0syRzM0NG5xb28ySWY5Q2YyLW53ZWd6SUZnTk5OekRPdjVhUVdLZkdQbDV1ZDg0djBsdmpJaGE1ck9xUnZmTkt6TVlqNEZSOGNpRGhBUXZXM2RabzY1eW9xOUVPUEJjdkJJM18?oc=5",
+       "at": 1798822475,
+       "site": "nicematin.com",
+       "acc": 2
       }
      ],
+     "img": "https://www.franceinfo.fr/pictures/gHk1Hp3NlbTZUeVDwjWOMQqSqGc/0x19:1024x595/432x243/filters:format(jpg)/2027/01/01/6b37bb6432bd3037820016.jpg",
+     "credit": "franceinfo",
      "carte": {
       "p": [
        "FRA"
@@ -2675,9 +2714,7 @@ const EDITION={
        "Marseille : le corps brûlé découvert mercredi est celui d'un adolescent de 15 ans"
       ]
      ],
-     "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/gHk1Hp3NlbTZUeVDwjWOMQqSqGc/0x19:1024x595/432x243/filters:format(jpg)/2027/01/01/6b37bb6432bd3037820016.jpg",
-     "credit": "franceinfo"
+     "fil": []
     },
     {
      "label": "Lycées",
@@ -2689,25 +2726,17 @@ const EDITION={
      ],
      "scene": "ecole",
      "fresh": 0,
-     "reach": 12,
+     "reach": 10,
      "arts": [
       {
        "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\"",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html#xtor=RSS-3-[lestitres]",
-       "at": 1798821712,
+       "at": 1798819713,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "A l'occasion de la rentrée scolaire, la préfecture redoute \"des risques de perturbations des activités scolaires au moyen, notamment, d'actions de blocage des accès des établissements\".",
        "img": "https://www.franceinfo.fr/pictures/TiO3QqiJc7WwVN7cr3oeQQdA92w/0x383:4853x3113/432x243/filters:format(jpg)/2027/01/01/6b37cf51b0e3e844545298.jpg"
-      },
-      {
-       "title": "Les rassemblements interdits près des lycées et universités de Paris",
-       "media": "20 Minutes",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXhiMnhad0YtX3lvd2RHbFhmRDdrRi1QRnBwd19jZjVlQm9oc2x6OXlFQUVjbDZFSERRcFZYR1g3QzFXenRlX05mUE1TVTdycXJZNnAyZllOYTJRQTN2UkM0YjZoek9rVVZ0b040UUYyNmpTWWJXOVNyckRUZHh4c3JtVzBvVEYxVEdlemwxRG9KaUhzLVg2dHdzdkdoN19QQUxFUjgwUlZieC14WDR1U1kzcThJQnlmMTNvazcxay1iLXZ4U0NReVpySEcwaFE?oc=5",
-       "at": 1798822260,
-       "site": "20minutes.fr",
-       "acc": 1
       },
       {
        "title": "Paris : la Préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
@@ -2718,36 +2747,43 @@ const EDITION={
        "acc": 2
       },
       {
-       "title": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/ile-de-france/paris-75000/la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-09342cca-055a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798752291,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Afin d’éviter les débordements et blocages lors de la reprise des cours début janvier, la préfecture de police de Paris a décidé d’interdire « tout rassemblement non déclaré à proximité » de 20 lycées et 15 sites universitaires.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWY5MDIxMTkxNzIyZDhhNWEwZDQ2NTYwZDkzMzg4YjU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=6c377b84ccbb5a97ea67687cb406e9a33813791c5b1924f149b6644aa80a24a6"
-      },
-      {
-       "title": "\"On va être là pour te retrouver\": des enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, figure du mouvement lycéen",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/police-justice/on-va-etre-la-pour-te-retrouver-des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-nathanael-combary-figure-du-mouvement-lyceen_AD-202612310485.html",
-       "at": 1798750227,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Nathanaël Combary, l'une des figures du mouvement lycéen, a indiqué avoir porté plainte à plusieurs reprises après des actes d'intimidation et des menaces de mort à connotation raciste et homophobe. Le parquet de Paris a annoncé…",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/O0zqIl7plSP7qhgiDlxEl3fCzkY=/0x107:2048x1259/800x0/images/Nathanael-Combary-2359457.jpg"
-      },
-      {
        "title": "Paris : la préfecture de police annonce l’interdiction des rassemblements près de lycées et sites universitaires dès lundi",
        "media": "Le Figaro",
        "url": "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-annonce-l-interdiction-des-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-20261231",
-       "at": 1798740010,
+       "at": 1798739000,
        "site": "lefigaro.fr",
        "acc": 2,
        "desc": "À l’occasion de la rentrée du lundi 4 janvier, la préfecture de police de Paris interdit les rassemblements non déclarés aux abords de 20 lycées et 15 sites universitaires de la capitale, jusqu’au vendredi 8 janvier inclus.",
        "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/063cf14e54cfaf73e5a684f4e053b2723df13785a71ae8eeb7e0e99915ce76d4.jpg"
+      },
+      {
+       "title": "Blocages et manifestations des étudiants : à Paris, les rassemblements interdits près des lycées et universités lors de la rentrée",
+       "media": "Libération",
+       "url": "https://www.liberation.fr/societe/education/blocages-et-manifestations-des-etudiants-a-paris-les-rassemblements-interdits-pres-des-lycees-et-universites-lors-de-la-rentree-20261231_LAZW777MT5B7HFYRLRVLPE2GKY/",
+       "at": 1798739340,
+       "site": "liberation.fr",
+       "acc": 2,
+       "desc": "La préfecture de police de Paris a interdit «tout rassemblement non déclaré à proximité» de 20 lycées et 15 sites universitaires de la capitale, dès le lundi 4 janvier, date de la rentrée, et jusqu’au vendredi inclus, selon deux…"
+      },
+      {
+       "title": "Paris : les rassemblements non déclarés interdits près de lycées et d'universités la semaine de la rentrée",
+       "media": "TF1 Info",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWklvTFBxUF9BaXVvUVp4TzQyU0I0LVdRTG5Kal9yeDRWbHNFdGdsVm1JU0VOanJ0ZllNMEx0bWx4aUcyWnQ3eS1LN2ltZGJReDBGcEttbHIwNU5VZExWRGdJNDFHMlk2bDVtaVR0amVKZnhKdEJod05WTERkQ19id3VMd2ZkSWI0dXEzY3I0OHI3bU1sWHVLQWNHNUJ6M1JDYkFMQkY4amhGbllweE1GUnZLZEkxbVZRT1dSV2xOTklXWmkxanNoTldhLTZRRGQ0Q0FJcmlMVG50SUp2blZRUGVFdThza21YcjB4bUtkQnlYUHNVdTZiX3dWYUphdEZY?oc=5",
+       "at": 1798751189,
+       "site": "tf1info.fr",
+       "acc": 1
+      },
+      {
+       "title": "Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
+       "media": "Europe 1",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONG1Nci1RQVRaelJmaHRZUU9RSmh6N1lsclFDOS1IV2ZlNlNHamNINlFfZTNZQVo5STBkOFZHUEdwZ0ppUG1MM2J5T1VTSVlOOGlMWkJVbXZhSmR0OHB4LWUtUEtCdkxWd3ZVdVZaWHpTUWx0a1pSQU1Bc2Z5OUNWU2hURVI0UDFyaGlqQUQ1UW9UeFlnWmV6bXh4YjVobElaU2VDLTlSUTAweFh0amZOX3daaWNBTVlUOEZJUk5XblhVLWhBQUVIalExMWl6QXdTLURhaHpYTmlkQ0xMcjVCd3FiSW5nUWc?oc=5",
+       "at": 1798820880,
+       "site": "europe1.fr",
+       "acc": 1
       }
      ],
+     "img": "https://www.franceinfo.fr/pictures/TiO3QqiJc7WwVN7cr3oeQQdA92w/0x383:4853x3113/432x243/filters:format(jpg)/2027/01/01/6b37cf51b0e3e844545298.jpg",
+     "credit": "franceinfo",
      "carte": {
       "p": [
        "FRA"
@@ -2787,85 +2823,7 @@ const EDITION={
        1798648595,
        "Conseils de discipline : le décret sur les lycées inquiète les syndicats"
       ]
-     ],
-     "img": "https://www.franceinfo.fr/pictures/TiO3QqiJc7WwVN7cr3oeQQdA92w/0x383:4853x3113/432x243/filters:format(jpg)/2027/01/01/6b37cf51b0e3e844545298.jpg",
-     "credit": "franceinfo"
-    },
-    {
-     "label": "Michelin",
-     "lead": "Michelin touché par une cyberattaque depuis plusieurs jours",
-     "sum": "Le fabricant français de pneus l'a annoncé **vendredi 1er janvier**. Il a détecté l'incident entre dimanche et lundi derniers. L'attaque touche **une partie de ses systèmes informatiques**. Le groupe promet de tout faire pour en « limiter les conséquences ». Les auteurs de l'attaque **ne sont pas connus**.",
-     "pts": [],
-     "scene": "usine",
-     "fresh": 0,
-     "reach": 12,
-     "arts": [
-      {
-       "title": "Le groupe promet de tout \"mettre en oeuvre pour limiter les conséquences\": Michelin fait face à un \"incident de cybersécurité\" depuis le début de semaine",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/tech/le-groupe-promet-de-tout-mettre-en-oeuvre-pour-limiter-les-consequences-michelin-fait-face-a-un-incident-de-cybersecurite-depuis-le-debut-de-semaine_AD-202701010302.html",
-       "at": 1798823745,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Le fabricant de pneumatiques a indiqué avoir détecté entre dimanche et lundi dernier un incident affectant une partie de ses systèmes informatiques.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Zup05DCI3X9TqDCczfleafUXVUk=/0x106:2048x1258/800x0/images/Michelin-2136917.jpg"
-      },
-      {
-       "title": "Les systèmes informatiques de Michelin victimes d’une cyberattaque",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/cyberattaque/les-systemes-informatiques-de-michelin-victimes-dune-cyberattaque-8db3988c-0604-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798823569,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Le groupe Michelin a annoncé ce vendredi 1er janvier qu’une cyberattaque touche depuis plusieurs jours ses systèmes informatiques.",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZGY2NTA3ZTU2NGE1ZWJhZTgyNzA1MGNjZDE0NjI2M2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cde2d348aeb9bd0fcef607c41bd507bff2e13c1aa35e863e9d039399a8c58097"
-      },
-      {
-       "title": "Encooore un ! Les systèmes informatiques de Michelin touchés par une cyberattaque",
-       "media": "20 Minutes",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdENlbzlIX3JKNXBva3pXVGpDZHlEaVJQeGlMZDI4RzFmUHE0VGRKYWxIcG9xSGliX1dTYkJVa3VBbGRzY25zN0tINVRSaUhZSW1CR0Vtc1FPeXVtenhpOXZlcWRIUWVXeHJhdE05ZGJ6RlllVThrYzRpbXg5VHNBb09GcDFpUUR0T2EweV91aE56TDR3YmQ0bXlpaVpUbnB2Nll4U3JxblUwcDVfLVdaUw?oc=5",
-       "at": 1798831440,
-       "site": "20minutes.fr",
-       "acc": 1
-      },
-      {
-       "title": "Une partie des systèmes informatiques de Michelin affectée par \"un incident de cybersécurité\"",
-       "media": "ICI",
-       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUHlrdzZhUjhPdURGVHdHdkp3Z0ZES1hXM0FBQzFuMEQ4bnA3ZmVWbVVjV2tYdU1wQU5jdEFmN0x2VUZEUDFkNHdXWDVVMnFtSmpLRkk3YzdRTHF2dXR3TXBoSldyZHBOZEV0a3FzbGMwcF9vUk5vMFNkSTZjU2NORzJ2aFhWRXNIMmtkV2s3TFdDV2NxZDZ4dWJPX0FoZUlMeTk0dkhEVDk3TWFXR2VmMUdNempjemNNLXJicC0tem1OLXRzQ1dEUko1RHZCMk1uVFpUdXozVllPQXpwbm01ZFM1cDhWcnJaLWxYVHVHWmlQMmdtSUlmY29ycElCVlJq?oc=5",
-       "at": 1798823089,
-       "site": "ici.fr",
-       "acc": 1
-      },
-      {
-       "title": "Michelin victime d’une cyberattaque : le géant français du pneumatique alerte ses clients sur de possibles perturbations de ses services",
-       "media": "Midi Libre",
-       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOEtSM2RYUk9FOENZNXA3eWxVYVE3UWhKWUFrNDVodTZXYllHNEI2T0J3LVFYM1FxNnRZMWxxWTE1Ry11M2xkUFpLWWVnZGo2X0xOOWF3VFVvNnlEOXNKSTZTTkFTeVRQMmU0V0xFVGp4Mm1fNC1OdW5xaGFqaGlScTBmLXBzaG1EM1lneC0ybFlYQk5TMlRJMk96T2hEb1VNeF9zQ3JTdVhoZDdQQXBRVTZhS21tSGk2NGd4UUJZMFpIUl9DYTNJbG5tLUZ2bTd5aXZvSGZsTEJ0ZGxVUTVSN2JnS0RNR3pJQW5HNks5ZHJPVmxLYl9ObnVmdVJmM1Ytc0VCM2NPMW9lZWVUQUtJ?oc=5",
-       "at": 1798822920,
-       "site": "midilibre.fr",
-       "acc": 2
-      },
-      {
-       "title": "Michelin connaît à son tour une cyberattaque",
-       "media": "Les Echos",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjdubHFOVUd6YW5BY05lQVZSWEVPbmpsa3dUZ1dqOUFEQ3dkNW9IcXQwNlBySXhKY1NHOVdiODVlOVAyRVZxaktlRHZMczhGcnRJY0lQa29KX0paME9iSks2ZUdmZGtaWFVCaVJJUm9ScXJ0VUdRenJVbGF3bG1tMjRCai1DMVN3cFFqR0xnaU4yNUg2amY1dHNqN0haUQ?oc=5",
-       "at": 1798816712,
-       "site": "lesechos.fr",
-       "acc": 2
-      }
-     ],
-     "neuf": [
-      [
-       1798868255,
-       "Michelin touché par une cyberattaque depuis plusieurs jours"
-      ],
-      [
-       1798868321,
-       "Le fabricant de pneus reconnaît un incident détecté en début de semaine"
-      ]
-     ],
-     "fil": [],
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Zup05DCI3X9TqDCczfleafUXVUk=/0x106:2048x1258/800x0/images/Michelin-2136917.jpg",
-     "credit": "BFM"
+     ]
     },
     {
      "label": "Vœux du président",
@@ -2878,68 +2836,66 @@ const EDITION={
      ],
      "scene": "parl",
      "fresh": 0,
-     "reach": 52,
+     "reach": 50,
      "arts": [
       {
-       "title": "«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231",
-       "at": 1798878228,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Pour sa dernière allocution du Nouvel An, le chef de l’État a dressé un bilan de ses dix années passées au pouvoir. Pas de quoi attendrir ses opposants qui ont fait feu de tout bois.",
-       "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/bbe1770b1cbedc895873c569d1614ad0827e22dae3e445725dfb78dd8336ca32.JPG"
-      },
-      {
-       "title": "Emmanuel Macron : 9,5 millions de téléspectateurs ont écouté les derniers vœux du Président, c'est plus qu'en 2025 mais très loin de son record",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/emmanuel-macron-95-millions-de-telespectateurs-ont-ecoute-les-derniers-voeux-du-president-cest-plus-quen-2025-mais-tres-loin-de-son-record-13727362.php",
-       "at": 1798814848,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Près de 10 millions de Français ont écouté les derniers vœux d'Emmanuel Macron hier soir, quelques heures avant le passage à la nouvelle année, selon les chiffres de Médiamétrie publiés ce vendredi 1er janvier.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37ba13771cbc4f5b0dd610/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
+       "title": "Les derniers vœux d’Emmanuel Macron font réagir la classe politique",
        "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html#xtor=RSS-3-[lestitres]",
-       "at": 1798811807,
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3Y4U0lQSEJ1MW03V2d1Z0FMUTRMa2drY180cjFBTWJSNDJMR04zbzN1NXBpZjFPUXhBVmEza2R4cnpqRU1HejNIa21xY1k1QTlGWUFqdjJyeTB3VzBIOHYwcDdKcWY2NHJvVGFMQlB6aUFDYjNpV195MDlrUVBtcHpiLXRKU1FNWXh6YnJ4VjBkdHJDVkpYUXlRLXRLLWNMZmJ5T0dpTmdISEI0MVB3TjRRaXVuV3dkbnozRUZSXzAzczFIWDBlWDNTNU0?oc=5",
+       "at": 1798833602,
        "site": "franceinfo.fr",
+       "acc": 1
+      },
+      {
+       "title": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
+       "media": "Le Monde",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
+       "at": 1798693218,
+       "site": "lemonde.fr",
+       "acc": 2,
+       "desc": "Le chef de l’Etat adressera, jeudi 31 décembre, un dernier message à la nation. Un rendez-vous délicat pour un président de la République sortant, qui n’exclut pas de se porter candidat à un troisième mandat dans cinq ans.",
+       "img": "https://img.lemde.fr/2026/10/19/386/0/5000/2500/644/322/60/0/862822a_upload-1-2xbupen442dr-2026-10-18-paris-pol-lemonde-17oct-jour-apres-128.JPG"
+      },
+      {
+       "title": "« En dix ans, nous avons changé de monde »… Les derniers voeux d'Emmanuel Macron",
+       "media": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLUpfSmJ5WDNTRlZWTmRWcDNSSUhRU0Q1WF9iTG1obUtlOGJydWdkbjVvVF9WSHF0LWhVa0pNaUdsOU1OOEFTTWI1aXdhWmJ3V1pORjVrb1BuUUltNlRsbG1jVDFlMGRfQ2c3azBRUDREbVB6SFB1MXJvYkJiQjZDSmQ3Rl9aN01SbHE3RGdJa2ZlY2IzWmpwOHJvT1BWLWxkYVlUWlRianFhTDJQdzQ4Y1htOWg4Z3JUOHVveU8ydlUzRkVHYTU1UGs1MDJxQi1hZmZuZWVNOWJXcEliRmY1b0NXcw?oc=5",
+       "at": 1798746504,
+       "site": "lesechos.fr",
+       "acc": 2
+      },
+      {
+       "title": "Présidentielle, réseaux sociaux, bilan... Ce qu'il faut retenir des derniers vœux d'Emmanuel Macron pour l'année 2027",
+       "media": "BFM",
+       "url": "https://www.bfmtv.com/politique/elysee/presidentielle-reseaux-sociaux-bilan-ce-qu-il-faut-retenir-des-derniers-v-ux-d-emmanuel-macron-pour-l-annee-2027_AN-202612310462.html",
+       "at": 1798744814,
+       "site": "bfmtv.com",
        "acc": 1,
-       "desc": "Le passage à la nouvelle année est l'occasion pour les candidats à l'Elysée de s'exprimer sur leurs programmes, à tout juste cent jours du premier tour de l'élection présidentielle.",
-       "img": "https://www.franceinfo.fr/pictures/V7SmHGwuRnT5lKVIqPEkAaPIxZo/0x491:4724x3149/432x243/filters:format(jpg)/2027/01/01/6b377f055debc757189206.jpg"
+       "desc": "Ce jeudi 31 décembre, Emmanuel Macron a présenté ses vœux aux Français depuis l'Élysée, ses derniers en tant que chef de l'État avant l'élection présidentielle. Il est notamment revenu sur ses dix ans de mandat.",
+       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zXOAnQg028XSaW6mRhEttMAfgek=/0x0:1920x1080/800x0/images/Emmanuel-Macron-lors-de-ses-voeux-le-31-decembre-2027-a-Paris-2409257.jpg"
       },
       {
        "title": "Pour les derniers vœux de Macron, une audience moyenne et des héritiers mutiques",
        "media": "Libération",
        "url": "https://www.liberation.fr/politique/pour-les-derniers-voeux-de-macron-une-audience-moyenne-et-des-heritiers-mutiques-20270101_QJI5WM5SZBGHXKUPW64G57HCVQ/",
-       "at": 1798809845,
+       "at": 1798809840,
        "site": "liberation.fr",
        "acc": 2,
        "desc": "Si cet ultime rendez-vous du 31 décembre a suscité des critiques attendues à gauche, elle a laissé de glace bon nombre de figures du macronisme, à commencer par les anciens Premier ministres et candidats à la présidentielle…"
       },
       {
-       "title": "Derniers vœux présidentiels : quand Emmanuel Macron s’inspire de ses prédécesseurs",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/politique/derniers-voux-presidentiels-quand-emmanuel-macron-s-inspire-de-ses-predecesseurs-20270101",
-       "at": 1798808232,
-       "site": "la-croix.com",
+       "title": "Les derniers vœux d’Emmanuel Macron : l’illusion d’un bilan",
+       "media": "Mediapart",
+       "url": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan",
+       "at": 1798753921,
+       "site": "mediapart.fr",
        "acc": 2,
-       "desc": "Emmanuel Macron a prononcé, jeudi 31 décembre 2026, ses derniers vœux aux Français depuis l’Élysée. Le président de la République sortant s’est inspiré du même exercice, incontournable et attendu, chez François Hollande, Jacques…",
-       "img": "https://i.la-croix.com/x/2027/01/01/26259312-emmanuel-macron-lors-de-ses-derniers-voux-presiden.jpg"
-      },
-      {
-       "title": "Vœux d’Emmanuel Macron : « Il ouvre une petite porte d’un avenir politique dans lequel il se voit », souligne le politologue Bruno Cautrès",
-       "media": "Ouest-France",
-       "url": "https://www.ouest-france.fr/politique/emmanuel-macron/vux-demmanuel-macron-il-ouvre-une-petite-porte-dun-avenir-politique-dans-lequel-il-se-voit-souligne-le-politologue-bruno-cautres-c123c6ac-05b8-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-       "at": 1798800243,
-       "site": "ouest-france.fr",
-       "acc": 2,
-       "desc": "Emmanuel Macron a pris la parole pour les vœux du président de la République jeudi 31 décembre. Le chef de l’État est revenu sur ses dix ans d’exercice du pouvoir, exprimé des regrets et souligné le lien qui l’unissait aux…",
-       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxZWQ1NWVkOWI5M2E4NmZjZDY1YmM1NTUyM2MyMGM0N2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8164364f56a84021c083c35ccb601028ab4ea4f1fa17489f71476a81b221e11c"
+       "desc": "Révolte profonde de la jeunesse, perte de boussole diplomatique, fiasco économique et montée de l’extrême droite: les ultimes vœux du président de la République ont dénié le vrai bilan de son double mandat.",
+       "img": "https://static.mediapart.fr/etmagine/default/files/2026/12/31/261228-img-voeux-macron.jpg"
       }
      ],
+     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/bbe1770b1cbedc895873c569d1614ad0827e22dae3e445725dfb78dd8336ca32.JPG",
+     "credit": "Le Figaro",
      "neuf": [
       [
        1798713381,
@@ -2971,147 +2927,44 @@ const EDITION={
        1798742933,
        "Emmanuel Macron prononce à 20 heures ses derniers vœux de président"
       ]
-     ],
-     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/bbe1770b1cbedc895873c569d1614ad0827e22dae3e445725dfb78dd8336ca32.JPG",
-     "credit": "Le Figaro"
-    },
-    {
-     "label": "Interpellation à Nice",
-     "lead": "Nice : un homme de 25 ans en réanimation après son interpellation",
-     "sum": "Il a fait un **arrêt cardiaque** jeudi alors que des policiers municipaux le maîtrisaient **au sol**. Son **pronostic vital est engagé**. Il était soupçonné d'avoir volé un téléphone portable. Le parquet de Nice a ouvert une enquête pour établir les circonstances.",
-     "pts": [],
-     "scene": "justice",
-     "fresh": 0,
-     "reach": 11,
-     "arts": [
-      {
-       "title": "Il aurait refusé \"de se laisser faire\" : suspecté de vol, un homme victime d'un arrêt cardiaque pendant son interpellation par la police municipale",
-       "media": "France 3 Régions",
-       "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOWXZkdnhTbUltZm1uYWlJbjdhMldwXzVhcGRHZEhELW1EcnpLOXdwY0FjN0hVNF9jZUhISF9HRU5aMTdaTDZjMXRCX0pRVi1WVVBSN216V1pjRHRTSmE0QXhtXzBrNTFndEFFaV9ZTW5zNDBvT2tKdXBhT0Jlank4RzFabld2aFRJYzhjdnRQdjhCNE5WMU1hNTJDLTdwaGY0VVFybkNpOTUxRDRRYUxHM3R4WGdGNVZITlYzOFJOS1ctMTdOZkk1V1A0RTNoc1hqTXlMeHhHVGd1bEY4NFh1OUhSUEgwRi1XanpLSzA5bGZlRHN3eEphdnVQSHlQV0xsVVpNNEhtSkgteXFHWTh6MlRSaTFyZ0RQVXhaTWIwbTNfZUdKRllsVXlnMFFObWZNSFI5cFpnaEI0b2Q2dFlIdkl5UVlqYWl5dlNOcll6dkxBU1RJTjBpVHI4YUpydw?oc=5",
-       "at": 1798825046,
-       "site": "france3-regions.franceinfo.fr",
-       "acc": 1
-      },
-      {
-       "title": "\"Help !\" : maintenu au sol par plusieurs policiers, un jeune homme de 25 ans est victime d'un arrêt cardiaque en pleine interpellation à Nice",
-       "media": "Midi Libre",
-       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOMzVmdGVPNWNNUHBYTFp4RWctMElJbW44THdSV0N1NU5jRnNnODl2cUgzX2ZGNUlkSTNtdUdhNWtCUHA5TG54UDhNRHQ1LVZpM2RESEtqQkpiUWdORm8xYmVLaVhkUEl5SzJhd3VDaV9kZFpoTUJhNUpSNmJEX3h4RTFLb2ZJSHBWTVlfajBXX2JPYTFNZ3RndW00cmNZNk9YUFJFUV8zdkxzcDB1bWMxd285RXRFRGxVVC1ka2RTbWZQcjI4Ql9MUWs3UWowcF9wTmNJcTRJT0UzbUhCcmJaRTNfNVRHOWMtUHl1LUF0QTNpUnBhNlQ3SXBWRFpwUDVTYzN1VS1B?oc=5",
-       "at": 1798814340,
-       "site": "midilibre.fr",
-       "acc": 2
-      },
-      {
-       "title": "Nice : un homme hospitalisé en réanimation après une interpellation par la police municipale",
-       "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/nice/nice-un-homme-hospitalise-en-reanimation-apres-une-interpellation-par-la-police-municipale-20261231",
-       "at": 1798757311,
-       "site": "lefigaro.fr",
-       "acc": 2,
-       "desc": "Soupçonné d’avoir dérobé un téléphone portable, le jeune homme de 25 ans a été victime d’un arrêt cardiaque alors qu’il était maîtrisé au sol par des policiers municipaux. Le parquet de Nice a ouvert une enquête.",
-       "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/3f127920292f50d2afbe9c79b82f8418648fa19caa73c0ca8693ecb2f589bf1f.jpg"
-      },
-      {
-       "title": "Nice : Un homme hospitalisé dans un état grave après une interpellation",
-       "media": "20 Minutes",
-       "url": "https://www.20minutes.fr/faits_divers/4272972-20261231-nice-homme-hospitalise-etat-grave-apres-interpellation?at_medium=display&at_campaign=149",
-       "at": 1798743480,
-       "site": "20minutes.fr",
-       "acc": 1,
-       "desc": "A Nice, un homme de 25 ans a fait un arrêt cardiaque jeudi lors de son interpellation par la police municipale. Son pronostic vital est engagé",
-       "img": "https://img.20mn.fr/ojjZx46ORaqTuum0GvlpFSk/1200x768_eric-ciotti-maire-de-nice-a-pris-un-arrete-de-peril-pour-un-immeuble-totalement-insalubre-de-7-etages-4-bis-rue-saint-philippe-a-une-trentaine-de-metres-de-la-promenade-des-anglais-a-nice-depuis-plus-personne-ne-peut-y-acceder-dans-un-etat-deplorable-l-endroit-etait-aussi-frequente-par-des-trafiquants-de-drogue-et-des-squatteurs-les-locataires-ont-ete-reloges-en-urgence-jusqu-a-29-personnes-evacuees-et-13-ont-dormi-dans-un-gymnase-nicois-nice-france-30-04-2026-syspeo-sys-b031-credit-syspeo-sipa-2605021559"
-      },
-      {
-       "title": "Un homme victime d'un arrêt cardiaque lors de son interpellation par la police municipale de Nice, son pronostic vital engagé",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/cote-d-azur/un-homme-victime-d-un-arret-cardiaque-lors-de-son-interpellation-par-la-police-municipale-de-nice-son-pronostic-vital-engage_AN-202612310425.html",
-       "at": 1798738485,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/s4QH1jeVlJDCr4f9qYpo6ioaie0=/0x0:2048x1152/800x0/images/La-police-municipale-de-Nice-le-19-mai-2025-2125412.jpg"
-      },
-      {
-       "title": "Nice : un homme hospitalisé en réanimation après une interpellation par la police municipale",
-       "media": "Le Parisien",
-       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRlMyRDBod2M0LURzbG5HZzBSRjJMRW5sT2pPQ21kTVFVdllZRklvaHAzOFIxQ084X1IyLTNydU9GM0FEVUx6WTB4ekdxYzZXRDlLeVVFd09Zc1J5QVQ4UDFmU0hXYmdYRWUxRWk2MTM5MFh2N1pQN3E2RWRzeGo3bHZTd19SMjhiakM5amNZVnlEc3RkdUtFVGxDeXRwSzJadkVSNWxsVHQyeE1DSlZPc2d4dEJLNktXNmg0RjFnNldjODRabHAyeWRySThqb0R4SnBIT0V2Q0dLZU1sNmphYVloZEhYQy1vSnUydTJIdzY5clg2bTVFX1BFbGM1QU1w?oc=5",
-       "at": 1798741875,
-       "site": "leparisien.fr",
-       "acc": 2
-      }
-     ],
-     "carte": {
-      "p": [
-       "FRA"
-      ],
-      "v": [
-       [
-        "Nice",
-        43.72,
-        7.26
-       ]
-      ]
-     },
-     "neuf": [
-      [
-       1798781882,
-       "Nice : un homme de 25 ans en réanimation après son interpellation"
-      ]
-     ],
-     "fil": [],
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/3f127920292f50d2afbe9c79b82f8418648fa19caa73c0ca8693ecb2f589bf1f.jpg",
-     "credit": "Le Figaro"
+     ]
     },
     {
      "label": "Ventes de voitures",
      "lead": "Voitures neuves : les ventes remontent de 6,55 % en 2026, grâce à l'électrique",
      "sum": "Environ **1,7 million de véhicules** ont été immatriculés en France l'an dernier, selon les chiffres du secteur publiés vendredi. Le marché rebondit après plusieurs années de recul. Les **modèles électriques** tirent la hausse : ils représentent désormais **35 % des immatriculations**, selon Ouest-France.",
      "pts": [
+      "En fin d'année, l'électrique dépasse **la moitié** des achats des particuliers, selon Libération.",
       "Les ventes de voitures électriques ont bondi de **86 %** en un an, selon Le Point.",
-      "La flambée du prix des **carburants** explique en partie ce succès, selon franceinfo.",
-      "**Tesla et les marques chinoises** en ont profité, relève Le Monde."
+      "La flambée du prix des **carburants** explique en partie ce succès, selon franceinfo."
      ],
      "scene": "auto",
      "fresh": 0,
-     "reach": 16,
+     "reach": 17,
      "arts": [
       {
-       "title": "Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électrique",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-[lestitres]",
-       "at": 1798819875,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "desc": "Les modèles électriques ont représenté 35% des ventes globales du marché de l'automobile en France. Leur succès est en partie dû à la flambée des prix de l'essence suite à la guerre au Moyen Orient.",
-       "img": "https://www.franceinfo.fr/pictures/KfqLZNA0NfJx2X5ZPGhEPZ-Gnos/0x106:5059x2952/432x243/filters:format(jpg)/2027/01/01/6b37d0021d9f7769579069.jpg"
+       "title": "Les ventes de voitures neuves en hausse en 2026, les électriques bondissent de 86 %",
+       "media": "Le Point",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdTNodlBXUGdiQUtFVHZGT0w1c3l3bjk1UHFVd1lHbHQ2NVpweUF2VWtOOGJjOEdtTGJjcDlfa2xvZTNvYVNTZnZVQ040YVF1ZTVWNE5VYXRsYmwwYXp2Q1loYmE2d25IVWxfY0xwVndYUXl0MWRrSURYR3hMdFF4X0hCNlQ0RjM0Z1E0TlRtemV0aFoweXN3Vy0tUHRxMjkxSnNuYmRxQzd0ZkRwemZTRm1fNmFCYlV5QzZSWGlHT3Z4aEYxMEtjdEJxN2dib3JNX0RhaUM1SzFmUQ?oc=5",
+       "at": 1798812826,
+       "site": "lepoint.fr",
+       "acc": 2
       },
       {
-       "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
-       "media": "Le Monde",
-       "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
-       "at": 1798803900,
-       "site": "lemonde.fr",
-       "acc": 2,
-       "desc": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
-       "img": "https://img.lemde.fr/2026/12/22/500/0/5999/2999/644/322/60/0/63096c9_upload-1-ofe4cy0dird0-2026-07-15t115531z-1351450077-rc28emarfvur-rtrmadp-3-renault-france.JPG"
+       "title": "\"Une année plutôt dynamique\" : les ventes de voitures neuves ont rebondi de 6,55% en 2026",
+       "media": "TF1 Info",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR25UTld6REVQekc2cjdCSTh1MjYydEhTU0hLdUhqOHI0VXNQbjFyTmduMEYzMHJIb0lUdHdxTnpfMmFNcUZMVS1MNndydWNzM3lOV1pLRTQybU94eFliUG8xcUdfR2wzTXBfY1JVaXFkOVdnOFBuYUlxSlRGdVhHU2M4UjhXNWIteXEyQmtjUFNNcXF0cUtYQTB2WmIxZk5TNklNVHJKRUppXzB3b3RoOVpqNjFsODF5WFBidEgwWnNnQm5o?oc=5",
+       "at": 1798793441,
+       "site": "tf1info.fr",
+       "acc": 1
       },
       {
-       "title": "L'électrique relance le marché automobile français: après plusieurs années de recul, les ventes de voitures neuves bondissent de 6,55% en France en 2026",
-       "media": "BFM",
-       "url": "https://www.bfmtv.com/auto/l-electrique-relance-le-marche-automobile-francais-apres-plusieurs-annees-de-recul-les-ventes-de-voitures-neuves-bondissent-de-6-55-en-france-en-2026_AD-202701010182.html",
-       "at": 1798798177,
-       "site": "bfmtv.com",
-       "acc": 1,
-       "desc": "Selon les professionnels du secteur, les ventes de voitures neuves ont augmenté de 6,55% sur le marché français en 2026, tirées par la dynamique des véhicules électriques.",
-       "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/r-WuAQzSpnIqpQwROFJd1Z5Qn6o=/0x0:2048x1152/800x0/images/Voiture-electrique-2312992.jpg"
-      },
-      {
-       "title": "Les ventes de voitures neuves ont rebondi grâce aux électriques, les marques chinoises de plus en plus plébiscitées",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/les-ventes-de-voitures-neuves-ont-rebondi-grace-aux-electriques-les-marques-chinoises-de-plus-en-plus-plebiscitees-13727185.php",
-       "at": 1798797866,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Après plusieurs années de recul, le marché automobile français retrouve des couleurs en 2026, avec une hausse de 6,55 % des ventes de voitures neuves. Un rebond porté notamment par les véhicules électriques, mais dont...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b377a18721632da3a0fa17e/standard/image.jpg?v=1"
+       "title": "Les ventes de voitures neuves ont augmenté de 6,55% en 2026, l'électrique représente un tiers des immatriculations",
+       "media": "ICI",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWHBfMmwxYXB5dWRpVktiTWUzakpOakJHT05wUVM2LUsyVVVreUhPcVl6SkhMUHNaNEZzMk9BSmhaRUlrdWVfWjdGSkpxOVFEX21wcVI3SERaQ3E3SnhuckFQT09xTzREMW9qc3ZIQy1PUkJpa2ZueWE5c3A0V0tScWRTZVB2NG5lNkZHRFFWaW00amVPT3owLWxHYmljM291Mldwa0I4UTcyeUJpcE1ZNC1yVjlnUWVUXy1MMklod0NTWmhmazhTUWROa0JiZmt6dzZzcDNxaW1RVngxZFZ0R2c1NA?oc=5",
+       "at": 1798812892,
+       "site": "ici.fr",
+       "acc": 1
       },
       {
        "title": "La vente de voitures neuves rebondit en 2026 en France, l’électrique représente désormais un tiers des immatriculations",
@@ -3124,6 +2977,14 @@ const EDITION={
        "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYTY2NzBjZDU0OTdiMDQzNTVlMDZkNDMyOWFjNzdlYjM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=8d055299a89c7f45916223a2453da4f7b08631646df0b10658334f121cab6e2a"
       },
       {
+       "title": "« Un cap a été franchi » : les ventes de voitures neuves ont bondi de 6,55 % en 2026, portées par l’électrique",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOWExtSDhpMGtSZUswSjlzeTJQMnZrQlhEemxIU3BKVGpwRl9KTTVrSDQ3TDl6bXdKR2U5WGpwQTM1NGhkNzhFa2xjM3UzNHF1ZDg1LVVPbTNRUGdwM0prQlBRR21jeUotWm5KLVJ4aXhEWjVEcDExVVRXM1FIQkdJMG0zalI3Mk9IV0ZYbVpiMlF2UkFPWl9naVU2WUx3XzlqVjd1ZXNxSk1qU1NrdERoNHMyU0l2d21oUEZiTkhzWWIwWHJLSkl0bjd2aWt6NjFWbnpaWjl4OHBDWFpkT3lSZWRYa1MwbEpkQUNZS1o5Tm5jdDRhYUlLT041Nlg5el91cnoxdG5XdU45Zw?oc=5",
+       "at": 1798803912,
+       "site": "leparisien.fr",
+       "acc": 2
+      },
+      {
        "title": "Automobile : les ventes de voitures neuves ont rebondi de 6,55 % en 2026",
        "media": "La Croix",
        "url": "https://www.la-croix.com/economie/automobile-les-ventes-de-voitures-neuves-ont-rebondi-de-655-en-2026-20270101",
@@ -3134,6 +2995,8 @@ const EDITION={
        "img": "https://i.la-croix.com/x/2027/01/01/2625884-selon-les-chiffres-devoiles-vendredi-1er-janvier-l.jpg"
       }
      ],
+     "img": "https://www.franceinfo.fr/pictures/KfqLZNA0NfJx2X5ZPGhEPZ-Gnos/0x106:5059x2952/432x243/filters:format(jpg)/2027/01/01/6b37d0021d9f7769579069.jpg",
+     "credit": "franceinfo",
      "neuf": [
       [
        1798799819,
@@ -3142,11 +3005,13 @@ const EDITION={
       [
        1798821497,
        "Les ventes de voitures électriques ont bondi de 86 % en un an, poussées par le prix des carburants"
+      ],
+      [
+       1798886196,
+       "L'électrique dépasse la moitié des achats des particuliers en fin d'année, selon Libération"
       ]
      ],
-     "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/KfqLZNA0NfJx2X5ZPGhEPZ-Gnos/0x106:5059x2952/432x243/filters:format(jpg)/2027/01/01/6b37d0021d9f7769579069.jpg",
-     "credit": "franceinfo"
+     "fil": []
     }
    ]
   },
@@ -3154,140 +3019,97 @@ const EDITION={
    "name": "Toulouse",
    "themes": [
     {
-     "label": "Tempête à Toulouse",
-     "lead": "Tempête Éric : un arbre écrase deux voitures sur une avenue de Toulouse, sans blessé",
-     "sum": "Haut d'une **quinzaine de mètres**, ce tilleul s'est abattu vendredi vers 17 heures sur l'**avenue Jules-Julien**, d'ordinaire très fréquentée. Les deux voitures étaient stationnées. La circulation a été coupée. « À une minute près, je me faisais écraser », raconte un témoin à La Dépêche. Le vent de la **tempête Éric** avait déraciné l'arbre.",
-     "pts": [],
+     "label": "Crues dans la région",
+     "lead": "Crues : le Tarn et le Tarn-et-Garonne en vigilance orange, 27 évacués à Laguépie",
+     "sum": "Les deux départements ont rejoint **samedi matin** la liste des zones sous surveillance, rapporte franceinfo. Dans le Tarn-et-Garonne, **27 personnes** ont été évacuées à Laguépie, selon La Dépêche. Les fortes pluies de la **tempête Éric**, arrivée vendredi, sont en cause. Jusqu'à 90 mm étaient attendus dans les monts de Lacaune, dans le Tarn.",
+     "pts": [
+      "Dans le **Lot-et-Garonne** voisin, des communes sont inondées et une vingtaine de personnes évacuées, selon Sud Ouest."
+     ],
      "scene": "tempete",
-     "fresh": 1,
-     "reach": 4,
-     "arts": [
-      {
-       "title": "VIDÉO. Tempête Eric : \"À une minute près je me faisais écraser\"… petit miracle en ce premier jour de l'année à Toulouse après la chute d'un arbre de 80 ans sur deux voitures",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/video-tempete-eric-a-une-minute-pres-je-me-faisais-ecraser-petit-miracle-en-ce-premier-jour-de-lannee-a-toulouse-apres-la-chute-dun-arbre-sur-deux-13727520.php",
-       "at": 1798878539,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Ce vendredi 1er janvier, vers 17 heures, un tilleul s'est écrasé sur deux voitures stationnées sur l'avenue Jules-Julien à Toulouse, une artère habituellement très fréquentée à cette heure-ci. Aucune personne n'a été...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3801f5bb094e888f09893c/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Tempête Eric. Un arbre s'abat sur plusieurs voitures : aucun blessé n'est à déplorer",
-       "media": "France 3 Régions",
-       "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/tempete-eric-un-arbre-s-abat-sur-plusieurs-voitures-aucun-blesse-n-est-a-deplorer-3474287.html",
-       "at": 1798827424,
-       "site": "france3-regions.franceinfo.fr",
-       "acc": 1,
-       "desc": "Vers 17h ce vendredi 1e janvier 2027, un arbre s'est abattu sur plusieurs véhicules sur une route fréquentée de Toulouse. Heureusement la circulation n'était pas dense en ce jour férié. Aucun blessé n'est à déplorer.",
-       "img": "https://france3-regions.franceinfo.fr/image/n-MU5nL_bi8BxWu8bVNDzIymaz4/930x620/filters:format(webp)/regions/2027/01/01/6b37eb14dcb88511886782.jpg"
-      },
-      {
-       "title": "Tempête Éric : un arbre d'environ 15 m tombe en plein milieu d'une avenue de Toulouse, des voitures écrasées",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/tempete-eric-un-arbre-d-environ-15-m-tombe-en-plein-milieu-d-une-avenue-de-toulouse-des-voitures-ecrasees_65240284.html",
-       "at": 1798826311,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Un arbre d’une quinzaine de mètres, déraciné par la tempête Eric, a chuté sur la route, avenue Jules-Julien, à Toulouse, ce vendredi 1er janvier à 17h, écrasant deux voitures.",
-       "img": "https://static.actu.fr/uploads/2027/01/screenshot-20270101-1851232-censored-1024x557.jpg"
-      },
-      {
-       "title": "Un arbre s'effondre sur une voiture à Toulouse : la circulation coupée avenue Jules Julien",
-       "media": "ICI",
-       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMWNRLVRfbDd2Z3FtN2pnR2NWcTMzOXdWbEdOdk1LdUxJRjFUb1RTYXg5Z0NvY19DdVdodVZVZWpyTjQ3N0x4RzJoZjNNa2xRakNtYjlmd3VzNkpyVU9kdWh5QVJVc0J2ejVhWlA1X3A1bHF0b0t3bDV5SjFtam55V09PS281Rk9VNmI5OU1reDJ6ek13VS1yOXVXRDh5NllvTWdEZDJOOHRlN08zMEdCcGtGeUZaUElXdk8zZU9LWTQ3LXZwTENSckhKRS1QZWZCM1pFTm5qSGZPdWVORU4wdWdIa2xkdw?oc=5",
-       "at": 1798827769,
-       "site": "ici.fr",
-       "acc": 1
-      }
-     ],
-     "neuf": [
-      [
-       1798868255,
-       "Tempête Éric : un arbre écrase deux voitures sur une avenue de Toulouse, sans blessé"
-      ],
-      [
-       1798868321,
-       "Un tilleul déraciné a coupé l'avenue Jules-Julien vendredi en fin d'après-midi"
-      ]
-     ],
-     "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3801f5bb094e888f09893c/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
-    },
-    {
-     "label": "Incendie au centre-ville",
-     "lead": "Toulouse : l'incendie du réveillon serait criminel, un homme en garde à vue",
-     "sum": "Il aurait crié « Dieu va tous vous brûler » depuis sa fenêtre, selon La Dépêche et France 3. Le feu a ravagé **deux étages** d'un petit immeuble du **quartier Matabiau**, jeudi, le soir du réveillon. Deux hommes de **40 et 60 ans** ont été conduits à l'hôpital. Leur état n'est pas précisé.",
-     "pts": [],
-     "scene": "bougie",
      "fresh": 0,
-     "reach": 5,
+     "reach": 11,
      "arts": [
       {
-       "title": "L'incendie survenu lors du réveillon serait d'origine criminelle",
-       "media": "France 3 Régions",
-       "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/l-incendie-survenu-lors-du-reveillon-serait-d-origine-criminelle-3474197.html",
-       "at": 1798819368,
-       "site": "france3-regions.franceinfo.fr",
+       "title": "Tempête Eric : le Tarn et le Tarn-et-Garonne à leur tour placés en vigilance orange aux crues, les départements alpins en alerte pour neige, verglas et avalanches",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/meteo/tempete-eric-la-corse-passe-en-vigilance-orange-pluie-inondation-comme-la-gironde-et-les-landes-dont-l-alerte-rouge-a-ete-levee_8353304.html#xtor=RSS-3-[lestitres]",
+       "at": 1798873792,
+       "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "Un violent incendie s'est déclaré lors du réveillon du 31 décembre 2026 dans un immeuble du quartier Matabiau à Toulouse (Haute-Garonne). Deux hommes ont été hospitalisés et un autre a été interpellé et placé en garde à vue…",
-       "img": "https://france3-regions.franceinfo.fr/image/xjE_VzQUR_LvnvcTDNEO7nWj4sk/930x620/filters:format(webp)/regions/2027/01/01/6b37ca338d14d615606618.jpg"
+       "desc": "Dans le sud-est de la France, six départements alpins demeurent en vigilance orange pour \"neige-verglas\" et \"avalanches\".",
+       "img": "https://www.franceinfo.fr/pictures/Yt-Y9dBJlvegKROzOkf46txcOKc/0x625:6000x4000/432x243/filters:format(jpg)/2027/01/02/6b38a065ae3e1325268509.jpg"
       },
       {
-       "title": "\"Il criait 'Dieu va tous vous brûler !'\" L'incendie qui a ravagé un immeuble et fait deux blessés, à Toulouse, serait d'origine criminelle : un homme interpellé",
+       "title": "Tempête Eric : le Tarn-et-Garonne en vigilance orange aux crues, 27 personnes évacuées à Laguépie",
        "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/il-criait-dieu-va-tous-vous-bruler-lincendie-qui-a-ravage-un-immeuble-et-fait-deux-blesses-a-toulouse-serait-dorigine-criminelle-un-homme-interpelle-13727196.php",
-       "at": 1798801596,
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaFQ1WkJiRFBySGxsTjBvcjhtdTFtOFZXWkRudF9EeXpZVHBTTEhnNWJSZFNiaHBFTXB1WkczcXJrclJ0am8wZFczSkR5UDktZDZrVkNVRFAzRWR2Zkw4cHo2NGNOLTlFOExEa3J2Yi1feHZPUkFxbENfOTVXbFRhZVAwRzRGb0djWlQ4LTVJa1NLRGlVY0pBS0g0VjNCNWtpWGxMQjEyYmdYMm5hUHMwVWdRSnRfc05LSzRJQmVVak1FNWx1bFBEMEVR?oc=5",
+       "at": 1798885620,
        "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "EXCLUSIF. L'incendie qui a ravagé un petit immeuble du quartier Matabiau, à Toulouse, durant la nuit de la Saint-Sylvestre, serait d'origine criminelle. Un homme a été interpellé et placé en garde à vue, après avoir...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b377d2be028a379380f1a5a/standard/image.jpg?v=1"
+       "acc": 2
       },
       {
-       "title": "Nuit du réveillon à Toulouse : un important incendie ravage un immeuble du centre-ville, deux personnes hospitalisées",
+       "title": "Les effets de la tempête Éric continuent à se faire sentir dans ces 13 départements",
+       "media": "Le HuffPost",
+       "url": "https://www.huffingtonpost.fr/france/article/les-effets-de-la-tempete-eric-continuent-a-se-faire-sentir-dans-ces-13-departements_382142.html",
+       "at": 1798874980,
+       "site": "huffingtonpost.fr",
+       "acc": 1,
+       "desc": "La vigilance rouge puis orange dans les Landes et la Gironde a été levée, mais la Corse et les Alpes restent sous surveillance.",
+       "img": "https://focus.huffingtonpost.fr/2027/01/02/355/248/1606/903/0/0/60/0/3252b8a_upload-1-0pyot8grf4jm-votre-texte-de-paragraphe-5.jpg"
+      },
+      {
+       "title": "Tempête Éric : après des intempéries d’une ampleur \"inédite\", Météo-France lève la vigilance rouge",
        "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/nuit-du-reveillon-a-toulouse-un-important-incendie-ravage-un-immeuble-du-centre-ville-deux-personnes-hospitalisees_65239557.html",
-       "at": 1798792336,
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVUFZUngzR3hTbXZHSTZvNG1XLWtPRHBwRXVUeXZSRFcxRnRPQnFzOUREaFNxN3IzTEhyV1FleVNuUTRabzZadEc4SFhoQmxIRXpyTnItU29zQWdvLXpMWDFPM3hKZVlqdzF2NEN1cl9ROUFvckxtT3ZUSXVqRmp4OUhRck91eUFjWEJrbmQzMnhjeklRYVFPa0JsZDU0Z1owcU5vYmZZY2t5U1k4emI4aTQxUGd3Rks2bWxpMWFOVVBiQ01TU2lydV9zdw?oc=5",
+       "at": 1798871970,
        "site": "actu.fr",
-       "acc": 0,
-       "desc": "Un important incendie a ravagé une 200 m² de surface dans un immeuble, à Toulouse, ce jeudi 31 décembre vers 20h. Deux personnes ont été transportées au CHU de Purpan.",
-       "img": "https://static.actu.fr/uploads/2026/12/7b4f9c9cb5986df4f9c9cb598045f9v-1-1024x557.jpg"
-      },
-      {
-       "title": "Un incendie ravage un immeuble à Toulouse pendant la soirée du réveillon : un homme placé en garde à vue",
-       "media": "ICI",
-       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaTROZDdzcEducGMxbG1tSklUNGpELXpWNXIyTkM0RmVfOThiMXFqd2t5LVBpeVRvMkZ3d21zUEFXWWJDaWlJcjgwcWkxY3Z5cjVSZ1VzQm9XU0pkb05iLUYzXzdhRFkxXzZmZ0VJZFZKNXBhYmV5WXBLSFRnMFNzaVZvSjBIdmtNTzJrN09HYkFvOHBfbGY2MFBCeFdYUllDZmZLNjJ3bUd0N0ZWN1pja1hhUXFsY2JQYWRHdi1ueVdWN3lsWS10dWpDRHJuLXo3QWpKMDVrcXhOZ1R2cnZKNDBTY1dXbjVacFpwZnNNaVBJOVJ5NUk0UkltMmk?oc=5",
-       "at": 1798796815,
-       "site": "ici.fr",
-       "acc": 1
-      },
-      {
-       "title": "Toulouse : deux Algériens sans-papiers sauvent trois membres d’une famille d’un incendie",
-       "media": "https://horticulture-abadie-pyrenees.com/",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXMHNjRnlFMHlJUnQzYUZtell6RW9xcWl0aW5ER3BmOEtyeG4xUlpnSEdpSzdteEgteEdTOC1uWkFYVXRsQTZFOUsxY3dELXVMaDdFRXZCUEJGS1Q0YlhUMXlXWjhPVXVmVmllbVlORQ?oc=5",
-       "at": 1798768385,
-       "site": "",
        "acc": 0
+      },
+      {
+       "title": "DIRECT. Tempête Eric : fin de la vigilance rouge en Gironde et dans les Landes, routes coupées, inondations... Le Sud-Ouest sous les eaux ce samedi matin",
+       "media": "Sud Ouest",
+       "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNdEEwbnExYTlKZklpLVdseW1IOUw0RmJzRGYwSDJsczBMUDl5clQtZzNhYVFZOHlWektBU3FKQk9iWVNfRXhmQTZTeDN2X3NWZDN3Y0hUZ1VUQ0xEOXR0b2pOd1VEME53TTVvZkpxZHhsb1BLSHB5ZDZNVkxkdkc4UVFZcDlQWmZzQS1COFhOTW93YlBDMGY5QnNiV0hlRFp6REFOTmJfRkN2NFU2bmlrUFlxcE1CNFc5OFliRGl0VGt3Q0tJQlBRZklCbzFUNGZFV0tUQy12N2drNUtGcnFpQk5BeVNtQTl1cm1zcmc3bk02UHNlelBhcXJ4UGZUSjdCc2oyWUdfQS0wSWJYdVE1LXdlM0E2ZVlkNTQ0d3FCVHR4NC1VZUFiRGQ5WjFxbDdkSUFFWVlhblltT0ZnQUtDMGlRQXRPMVVRTXdfZFo0LUVDSDk4bDl0eEJuWWhvUDFidk1fY2FjSQ?oc=5",
+       "at": 1798870657,
+       "site": "sudouest.fr",
+       "acc": 2
+      },
+      {
+       "title": "Tempête Éric : la vigilance orange aux pluies et inondations est maintenue dans le nord de la région Midi-Pyrénées",
+       "media": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOc29YdHNTT2NoaDJNMXVMN0dSYmdtU1dUdTRTdFNDS3VmNmgycjBnVmdQVkx5eWZyYktoRGYxSklSenNsdExrVVprRGl6TW5PLUgzUE5ZMXY2QVJOVGpBT0I3VXhiQWFIeldJSjBnR18yWFdRQ1pxbUxaRlA4dFRDQmVxS2lKeW5rOUpLbHZCNUk2ZTNuRHQyY2tPS0lsc2Fua0Q5QkhObkdXQzVHc1hTTlVqT0JwMmRRd2xRTVp2NHBjTFVQdjhsMU91bGJQSTBRODVOT0Y5b21mTDA0SzN3RlJwNTZUZ3hSbnRTQUlkU214eWJjcFF5NHo3TU5zY2hWaUdsYjJtd0kzaHJfTGotUG93?oc=5",
+       "at": 1798885355,
+       "site": "france3-regions.franceinfo.fr",
+       "acc": 1
       }
      ],
+     "carte": {
+      "p": [
+       "FRA"
+      ],
+      "v": [
+       [
+        "Albi",
+        43.93,
+        2.15
+       ],
+       [
+        "Laguépie",
+        44.145,
+        1.97
+       ]
+      ]
+     },
      "neuf": [
       [
-       1798781882,
-       "Toulouse : un immeuble du centre-ville ravagé par un incendie la nuit du réveillon"
+       1798886164,
+       "Crues : le Tarn et le Tarn-et-Garonne passent en vigilance orange"
       ],
       [
-       1798799819,
-       "Deux étages de l'immeuble ont été ravagés par les flammes, précise ICI"
-      ],
-      [
-       1798821497,
-       "La piste criminelle est privilégiée et un homme a été interpellé, puis placé en garde à vue"
+       1798886196,
+       "Vingt-sept personnes ont été évacuées à Laguépie, dans le Tarn-et-Garonne"
       ]
      ],
-     "fil": [],
-     "img": "https://france3-regions.franceinfo.fr/image/xjE_VzQUR_LvnvcTDNEO7nWj4sk/930x620/filters:format(webp)/regions/2027/01/01/6b37ca338d14d615606618.jpg",
-     "credit": "France 3 Régions"
+     "fil": []
     },
     {
      "label": "Toulousains écroués",
@@ -3297,28 +3119,18 @@ const EDITION={
       "Le recrutement serait passé par une **messagerie cryptée**."
      ],
      "scene": "justice",
-     "fresh": 1,
-     "reach": 12,
+     "fresh": 0,
+     "reach": 11,
      "arts": [
       {
-       "title": "Trois Toulousains tuent un père de famille innocent : messagerie cryptée, opération d'intimidation, narcotrafic... Quel est le profil du trio écroué pour meurtre en bande organisée ?",
+       "title": "Trois Toulousains tuent un père de famille innocent : messagerie cryptée, opération d'intimidation, narcotrafic... Quel est le profil du trio écroué pour meurtre en bande organisée",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/trois-toulousains-tuent-un-pere-de-famille-innocent-messagerie-cryptee-operation-dintimidation-narcotrafic-quel-est-le-profil-du-trio-ecroue-pour-13727312.php",
-       "at": 1798821003,
+       "at": 1798821000,
        "site": "ladepeche.fr",
        "acc": 2,
        "desc": "Trois Toulousains âgés de 18 à 21 ans ont été écroués pour meurtre en bande organisée, après la mort d'un père de famille, dimanche 27 décembre, fauché par une rafale d'arme automatique dans un quartier populaire de...",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b37b69ef190e70518091581/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Trois jeunes homme originaires de Toulouse mis en examen pour avoir tué un père de famille sur fond de narcotrafic",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/trois-jeunes-homme-originaires-de-toulouse-mis-en-examen-pour-avoir-tue-un-pere-de-famille-sur-fond-de-narcotrafic_65235912.html",
-       "at": 1798708241,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Trois jeunes originaires de Toulouse ont été mis en examen et placés en détention provisoire, ce mercredi 30 décembre 2026, pour avoir ouvert tué un père de famille à Valence.",
-       "img": "https://static.actu.fr/uploads/2026/12/02c7d826d43b6f5c7d826d43bb9c7dv-1024x557.jpg"
       },
       {
        "title": "Homme tué à Valence : trois jeunes de Toulouse recrutés par le narcotrafic pour \"intimider la population\"",
@@ -3331,12 +3143,12 @@ const EDITION={
        "img": "https://france3-regions.franceinfo.fr/image/6JuJmCLHu_VP35CBiUcJUPOM3ZQ/930x620/filters:format(webp)/regions/2026/12/31/6b360ad018bfa419419139.jpg"
       },
       {
-       "title": "Fusillade mortelle dans la Drôme : trois jeunes Toulousains recrutés \"via une messagerie cryptée\"",
-       "media": "L'Opinion Indépendante",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNWdOOGxUNDhYNmV0RXZ0dTMtSnRZZy03aks0bTNxQkhyOHNUejlfMGY2U3hocDkzaU95aHZCSnZORVNpaVlfR0EwVk1qNjQ5dHpoeWdteTkwb1ZsQm90cEJFendWSmpRZnNzblpwVGRXLWdMTGNRSTJ2YmhtbFpFbmM4NmZvZ2g1N24zNks4dXFJUnRwTDF0Z3dycFN5WlNCbnpZTk8tRXJpWjZQRmJRSk1LNFFVcW5OTWxkdXN5M0Q3VkQ4dTd30gHMAUFVX3lxTFByS3lFbW5qYXctVDM3bU9PWTdmTFR1T3F0RFJwNzY1WTEyUWRRTmFKUkZfbGRtaXZXRUswYnBkZDZCdnBLWjNYWE00NFYxcXhmS25PMUJQMXpsVGNxLU1tZFo1bm5xcENJajBrMS1lQzB4MXdNdWFDYV9pQnBIY1cwY2RQNmxQbUptbVpYWWxPbzJTd3k4WGpfMnZ2ZTVoOUhBekctbS1xekRsbVNSZzZYMzZLaFdaYUstNjJQaG1xVmF3cFZDZVFxcHBKOA?oc=5",
-       "at": 1798712100,
-       "site": "lopinion.com",
-       "acc": 1
+       "title": "Père de famille tué à Valence : les tirs à l’arme automatique visaient à « intimider la population » dans un quartier en proie au narcotrafic",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQc09yLV9LbUdLN1RXN3c4TW1UR21KdGgtUkl2SFZZaGJ4Vkl4TW54Z1lYeWRwQVJ3STloNnNwUl81aTJTVkJ6ZnU1UGFYZUQ4T011MmI3UFRjUkJUQmdvWlFGR0JkbWpYcXdITmNRM2N6YWdsRldVWDBUdzN2VFNJamNsemNZSlFDemdSUDBINWxoakZsSkdkZ01hdjRXMnVNRWR5RUEyTG5RSUxBQVY1bVFNOW1VOGQyUm0wR05kQkp3OVMyLXZrSzlFZklsUTVjcGg4ZDZyczJ3Ym9yeTYxMXVEaUtLN2FNVWo5OHhHMFNCbUQyUGpocHJSTVZTZUxreU5SSGthQnR4dFRZODV5V2RKUFlzZmhzU1kyaWU2MU5qSE9iOFNhck90bkFyeEZ3WHctU1EzWnRJbUE?oc=5",
+       "at": 1798650255,
+       "site": "leparisien.fr",
+       "acc": 2
       },
       {
        "title": "Narcotrafic à Valence : un père de famille tué dans une rafale de balles destinées à \"intimider la population\"",
@@ -3347,15 +3159,28 @@ const EDITION={
        "acc": 1
       },
       {
-       "title": "Valence : un père de famille tué lors de tirs visant «l’intimidation de la population», sur fond de narcotrafic",
-       "media": "Libération",
-       "url": "https://www.liberation.fr/societe/police-justice/valence-un-pere-de-famille-tue-lors-de-tirs-visant-lintimidation-de-la-population-sur-fond-de-narcotrafic-20261230_VNR2GOYCZJFYXFJKDEBX6M6DGE/",
-       "at": 1798653960,
-       "site": "liberation.fr",
+       "title": "Homme tué par balles à Valence : les tirs visaient à « intimider la population » sur fond de narcotrafic, selon le procureur",
+       "media": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/faits-divers/homme-tue-par-balles-a-valence-les-tirs-visaient-a-intimider-la-population-sur-fond-de-narcotrafic-selon-le-procureur-8d1f8c9a-0470-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+       "at": 1798653286,
+       "site": "ouest-france.fr",
        "acc": 2,
-       "desc": "Trois hommes âgés de 18 à 21 ans vont être présentés à un juge d’instruction ce mercredi 30 décembre en vue de leur mise en examen, notamment pour meurtre en bande organisée. Le parquet a requis leur placement en détention…"
+       "desc": "Trois hommes ont été interpellés, suspectés d’être les auteurs de tirs qui ont tué un père de famille à Valence, dimanche 27 décembre. D’après le procureur, la fusillade visait à « intimider la population » de ce quartier connu…",
+       "img": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTRkM2E5YjMyNTI1MGEzNjZiY2JlNmUyYmYyMDYwYjg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bfe577869f5f9623991eaab4d34aea7008b2fd53c7e06afcde95d9db1bdd16c2"
+      },
+      {
+       "title": "Les tirs qui ont tué un père de famille à Valence visaient à \"intimider la population\" sur fond de narcotrafic",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html#xtor=RSS-3-%5Bfrance%5D",
+       "at": 1798656124,
+       "site": "franceinfo.fr",
+       "acc": 1,
+       "desc": "Trois jeunes ont été mis en examen pour avoir ouvert le feu dimanche dans le quartier de Fontbarlettes. Ils affirment avoir été recrutés \"via une messagerie cryptée\".",
+       "img": "https://www.franceinfo.fr/pictures/xxkkMuhXAhZgRS_suVrjRXsBEoc/0x270:5184x3186/432x243/filters:format(jpg)/2026/12/30/6b355015f2643881037930.jpg"
       }
      ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b37b69ef190e70518091581/standard/image.jpg?v=1",
+     "credit": "La Dépêche",
      "carte": {
       "p": [
        "FRA"
@@ -3378,33 +3203,79 @@ const EDITION={
        "La Dépêche décrit le profil des trois suspects, recrutés par une messagerie cryptée"
       ]
      ],
-     "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b37b69ef190e70518091581/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "fil": []
+    },
+    {
+     "label": "Incendie au centre-ville",
+     "lead": "Toulouse : l'incendie du réveillon serait criminel, un homme en garde à vue",
+     "sum": "Il aurait crié « Dieu va tous vous brûler » depuis sa fenêtre, selon La Dépêche et France 3. Le feu a ravagé **deux étages** d'un petit immeuble du **quartier Matabiau**, jeudi, le soir du réveillon. Deux hommes de **40 et 60 ans** ont été conduits à l'hôpital. Leur état n'est pas précisé.",
+     "pts": [
+      "Il aurait mis le feu à **son propre appartement**, selon Centre Presse."
+     ],
+     "scene": "bougie",
+     "fresh": 0,
+     "reach": 3,
+     "arts": [
+      {
+       "title": "Nuit du réveillon à Toulouse : un important incendie ravage un immeuble du centre-ville, deux personnes hospitalisées",
+       "media": "Actu.fr",
+       "url": "https://actu.fr/occitanie/toulouse_31555/nuit-du-reveillon-a-toulouse-un-important-incendie-ravage-un-immeuble-du-centre-ville-deux-personnes-hospitalisees_65239557.html",
+       "at": 1798792336,
+       "site": "actu.fr",
+       "acc": 0,
+       "desc": "Un important incendie a ravagé une 200 m² de surface dans un immeuble, à Toulouse, ce jeudi 31 décembre vers 20h. Deux personnes ont été transportées au CHU de Purpan.",
+       "img": "https://static.actu.fr/uploads/2026/12/7b4f9c9cb5986df4f9c9cb598045f9v-1-1024x557.jpg"
+      },
+      {
+       "title": "Un violent incendie ravage un immeuble dans le centre-ville de Toulouse la nuit du réveillon : deux hommes de 40 et 60 ans évacués à l'hôpital",
+       "media": "La Dépêche",
+       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOUldWQndid1BiVGwzeHp6dTE5TUx5aU1UWlNaWTlqWWxTNUd0WDFqNTRDRU5kdmF2TW84aEFxbUMwQ3pJU0NXSGxZMC16QzM1a1E0UFA0amhLN0pRVzBNMkh1bG1XUEpWMm1naUZpMThzWkZPa3lZMXFWWGtCS2FtMUJsVXhrMDNKZGFRTFFuZ19BSVlGM3ltMVI0UWNOZjZIbGdLeWZ2RG9PQlFyQ0ZhVDRQaGU2RGJlWUhMQlVxUUJYOFZsQ2oxbDFxTk85bGd1bXdOQVZEcE5xcl8xM2wwM2VyMHZZOENRODQyMzVrcGY0NmYtM3dCbXNwc0lIT3JrY1JmQmR0S3BqMi03OVE5UFdhSW84R2M?oc=5",
+       "at": 1798756620,
+       "site": "ladepeche.fr",
+       "acc": 2
+      },
+      {
+       "title": "Un incendie ravage un immeuble à Toulouse pendant la soirée du réveillon : un homme placé en garde à vue",
+       "media": "ICI",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaTROZDdzcEducGMxbG1tSklUNGpELXpWNXIyTkM0RmVfOThiMXFqd2t5LVBpeVRvMkZ3d21zUEFXWWJDaWlJcjgwcWkxY3Z5cjVSZ1VzQm9XU0pkb05iLUYzXzdhRFkxXzZmZ0VJZFZKNXBhYmV5WXBLSFRnMFNzaVZvSjBIdmtNTzJrN09HYkFvOHBfbGY2MFBCeFdYUllDZmZLNjJ3bUd0N0ZWN1pja1hhUXFsY2JQYWRHdi1ueVdWN3lsWS10dWpDRHJuLXo3QWpKMDVrcXhOZ1R2cnZKNDBTY1dXbjVacFpwZnNNaVBJOVJ5NUk0UkltMmk?oc=5",
+       "at": 1798796815,
+       "site": "ici.fr",
+       "acc": 1
+      }
+     ],
+     "img": "https://france3-regions.franceinfo.fr/image/xjE_VzQUR_LvnvcTDNEO7nWj4sk/930x620/filters:format(webp)/regions/2027/01/01/6b37ca338d14d615606618.jpg",
+     "credit": "France 3 Régions",
+     "neuf": [
+      [
+       1798781882,
+       "Toulouse : un immeuble du centre-ville ravagé par un incendie la nuit du réveillon"
+      ],
+      [
+       1798799819,
+       "Deux étages de l'immeuble ont été ravagés par les flammes, précise ICI"
+      ],
+      [
+       1798821497,
+       "La piste criminelle est privilégiée et un homme a été interpellé, puis placé en garde à vue"
+      ],
+      [
+       1798886196,
+       "L'homme aurait mis le feu à son propre appartement, selon Centre Presse"
+      ]
+     ],
+     "fil": []
     },
     {
      "label": "Neige en Occitanie",
      "lead": "Neige en Occitanie : des retours de vacances « très difficiles » ce samedi en montagne",
      "sum": "L'avertissement vient de **Météo Pyrénées**. La neige doit tomber **de plus en plus bas** samedi 2 janvier, alors que de nombreux vacanciers reprennent la route. La circulation est déjà perturbée sur certains axes de la région. Vendredi, des **routes étaient fermées** à cause de la neige et du vent de la tempête Éric.",
-     "pts": [
-      "Le **Tarn** était en vigilance jaune vendredi, avec jusqu'à 90 mm de pluie attendus dans les monts de Lacaune."
-     ],
+     "pts": [],
      "scene": "mont",
      "fresh": 0,
-     "reach": 10,
+     "reach": 6,
      "arts": [
       {
-       "title": "VIDÉO. Tempête Eric : \"À une minute près je me faisais écraser\"… petit miracle en ce premier jour de l'année à Toulouse après la chute d'un arbre de 80 ans sur deux voitures",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/video-tempete-eric-a-une-minute-pres-je-me-faisais-ecraser-petit-miracle-en-ce-premier-jour-de-lannee-a-toulouse-apres-la-chute-dun-arbre-sur-deux-13727520.php",
-       "at": 1798878539,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Ce vendredi 1er janvier, vers 17 heures, un tilleul s'est écrasé sur deux voitures stationnées sur l'avenue Jules-Julien à Toulouse, une artère habituellement très fréquentée à cette heure-ci. Aucune personne n'a été...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3801f5bb094e888f09893c/standard/image.jpg?v=1"
-      },
-      {
-       "title": "\"Retours de vacances très difficiles\" : la neige va tomber de plus en plus bas, la circulation perturbée en Occitanie",
+       "title": "Direct \"Retours de vacances très difficiles\" : la neige va tomber de plus en plus bas, la circulation perturbée en Occitanie",
        "media": "Actu.fr",
        "url": "https://actu.fr/occitanie/toulouse_31555/retours-de-vacances-tres-difficiles-la-neige-va-tomber-de-plus-en-plus-bas-la-circulation-perturbee-en-occitanie_65240412.html",
        "at": 1798863361,
@@ -3414,28 +3285,20 @@ const EDITION={
        "img": "https://static.actu.fr/uploads/2027/01/circulation-difficile-rouen-neige-960x640-1-1024x557.jpg"
       },
       {
-       "title": "Retard des rames Oxygène sur la ligne Paris-Limoges-Toulouse: \"Il faut un plan B\" dit le président d'Urgence Ligne POLT",
-       "media": "ICI",
-       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSzFCWXp0bFp0YUw1UDVmbnJaV0VnQktRc3JwOW1Xa0dFQnJjSkRBZkpieS1fUlpfMllhdDh0eGZnMkdlMU5RR3E1c2JwWjhRYmIwTXBxbVl0WV8tREYyMUdJNF85RXR2N0RyTF9OUUFlYzRNT2RESTBkY2E4U0Y3ZU0yZU1naWx3ckhOS3VVSUxUR3NtVmR3Qm0wSERKcy1RaW9rVzUtNDU5N0xHWlJ4RHRJVzNxRTF0Vng2dG9uQ1NjMTJ3TVFmY2JFZVRfc094bWZLLW5sMWtXQ05IU3p6d2E2bGdGTGF1djU5UWdNTDlpWi1kQkVhN3ZJM2w3S3plTDdNYW1TY3BUeXNjYWpyZQ?oc=5",
-       "at": 1798785900,
-       "site": "ici.fr",
-       "acc": 1
+       "title": "CARTE. De la neige au Nouvel An : ces départements en Occitanie qui verront des flocons tomber lors du passage en 2027",
+       "media": "Centre Presse Aveyron",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ3h6WU9FblZNa1lkNzdLRjBrVV9IOEVER3ZnYlFwczBHNUtwMDNGSTZaUVg3aklRQTVxbUpWcUFuZHVsQnN5SHBSbkxQNWVSdHItRjVSdlUtVnBFbElmVWR2QVpraTdlTjhBSUVIbVV0bkUtYzV6OVlUWTcxN0pfc3JfU25odzUwdDdvYV9iaWN1N3ZCbnpaclZWYWlkV01VNHh3dmZYX1RiQXBPWGVoWFpDRTZoLXZqdXgta01SOFBXd0YwQkFvVGZuclY1cFkwQWpwcTdXVnR5NWhXN3JMRnMzOVJnc0haYkItS3ZKc3M2MzdFbDgwX2x3LUVFMl94NFN6eQ?oc=5",
+       "at": 1798659360,
+       "site": "centrepresseaveyron.fr",
+       "acc": 0
       },
       {
-       "title": "Une tempête en France pour le Nouvel An : des rafales et de la neige en Haute-Garonne pour 2027",
-       "media": "L'Opinion Indépendante",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSFFKUTFfdWV3RDVLcW52R0hPVFlnLTN4OXBYZnY3eTdRN3dndEEyUVUxVDZHQkd3R3NUOGtDWS1iUVo4UWVER0t6OUEwRWpZOGEyMVFhc3RVT1Nnem5lZHlsc21MZGlpd0tLa0ZHUDZHWUpEWUpGTldLeVphNW14dXc4U1dhaVNXWWRpNkZWN1YzckNndnB3TDF5aHBmNGc2UHln0gGoAUFVX3lxTE96VmtQYWlmQTAzc0o0WXpFa0dyZHNvS2hfWU1VMnd6TTc2TVdDTlBFTkF5QkFzSjMzSWVVa1V5LXdwcEVwMmJBMG10NXlLcEdxYkRzRWExT2NmUjJhOTZfejBEZE94N0FjRkVkd24yOC1Ec20yTkVfZ1J1bERhNWZWYlA1S2M2VE9TalBIaXl1ZWpmbFFIc3pMRjlDalB1THRTRk9JZ0tnaQ?oc=5",
-       "at": 1798697400,
-       "site": "lopinion.com",
-       "acc": 1
-      },
-      {
-       "title": "Pyrénées, Massif central, Vosges, Jura et Alpes : d’abondantes chutes de neige sont attendues en montagne le 31 décembre et le 1er janvier",
-       "media": "Ouest-France",
-       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQRnI3NjNKaGV2MFpTOGJpamZaODV0cjFmTXZJZkRWOVZRNUJNZFJCZEdWTHBXb1FrNlJuWFdxR1U1WnVYdC1aMGdWUG96WFd5VmRELTc0dmUtSC1ZUEZOMGtFNUVNeWVyM3hPQ1RPZ2kwN1RqWURpN0gxZkI2Yk9heG9Rakhxamg0NG1BTVhIbXFKRU82dm9BZGpTRGZhU2tBNmxKeXlfeGhWYm1GRmVIck9RWmZPZkdIb0t6WmFzdEZWNVZQWDR5VW1CQVItLUdfcG9FN0VVOU8wZHUzTTFrSnEyOHBsSksxdlhKZnNtUko3SnJHWUZjVm9DZFhOMWNHdC1HcmRCZWMwNlZIdjZzRkdDWHNqbjFBcEJsUkhQc0lUaVM3UmxPeWJpQm4?oc=5",
-       "at": 1798649028,
-       "site": "ouest-france.fr",
-       "acc": 2
+       "title": "Rafales de vent, neige à basse altitude : la tempête Eric va secouer l'Occitanie dès le Nouvel An",
+       "media": "Pyrénées FM",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZFY3eWt2eGJ2TVhXTTBicU5iQWhPeGJvclZ1ekNTOUNJMzRMNTRqajViNE9Gam1yMlQwaU5xeDlFYi16bnlUWHJMZGNFaHFXT2Nldm9ZUG1GaWNob19BTWtxMnhPLUpxLUw1cWlCLUhsR3MyalI2UFVTYjUzVkd0Z1lWX1M4MEoxRVQzbmRzbUhXaG5XRXdjWDluRkM5bmY3Y2JJRU9n?oc=5",
+       "at": 1798642417,
+       "site": "pyreneesfm.com",
+       "acc": 0
       },
       {
        "title": "alerte météo: Tempête Eric : vent, fortes pluies et neige en montagne",
@@ -3444,8 +3307,26 @@ const EDITION={
        "at": 1798700488,
        "site": "meteoconsult.fr",
        "acc": 0
+      },
+      {
+       "title": "Météo du Nouvel An, la neige manquait à Noël mais pourrait tomber en plaine le 31 décembre, découvrez les départements concernés",
+       "media": "Journal de l'Economie",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU3R3dkMwRU4temdINVhkNE1aLUhKTEl3VGx2eGxPRWNaOHFQeTBtNjJkYnQtby1GRnZpODdfekxGbDNNckRGUWNZQ2dGSTBRcVpxc0w4TGlhbzJNX0xqamhxZld2NjhLOE9IYndHUnJVRVlVcDFrd1JrOFNOdURQdHNPS1NYNzFyckFYUEVUVWNOWXlTNGwyV1BlZFc2NWZEYk8wWGNXX2FmTkNieGtydWJpQjl5VlNmS09xZV9tRmE4XzROWEtnQjJ0aUREdk1lSDJTTldzVExwdjUtREwyTWxhOWVlSGpwR1gzbmRyRzl4QzQ?oc=5",
+       "at": 1798524044,
+       "site": "journaldeleconomie.fr",
+       "acc": 0
+      },
+      {
+       "title": "Retours de vacances sous la neige ce samedi : jusqu'à 80 cm dans les Alpes, Bison Futé voit rouge, les axes à éviter",
+       "media": "Le Tribunal du Net",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VUm0tcW9OaFBuTnd2OUhpMkNyMlVoNjFrbTlHenpVWk1nVFpHMklNcmhiYWJ2enFiRzhKSjN6cnljTVhTMXZDQkMwVEpGS3podFJ6T2t2MHF1RldXaHJUWHhPaWU4NFktYXh0VWd0VDlJTklwN1NCRTdEWQ?oc=5",
+       "at": 1798873080,
+       "site": "letribunaldunet.fr",
+       "acc": 0
       }
      ],
+     "img": "https://static.actu.fr/uploads/2027/01/circulation-difficile-rouen-neige-960x640-1-1024x557.jpg",
+     "credit": "Actu.fr",
      "neuf": [
       [
        1798735030,
@@ -3477,73 +3358,91 @@ const EDITION={
        1798821497,
        "Neige et vent en Occitanie : des routes fermées ce vendredi 1er janvier"
       ]
-     ],
-     "img": "https://static.actu.fr/uploads/2027/01/circulation-difficile-rouen-neige-960x640-1-1024x557.jpg",
-     "credit": "Actu.fr"
+     ]
     },
     {
-     "label": "Tirs à Bellefontaine",
-     "lead": "Toulouse : un mineur blessé par balle à Bellefontaine le soir du réveillon",
-     "sum": "Il a été touché à la fesse jeudi soir, selon Actu Toulouse. ICI parle d'un **blessé léger**. D'autres tirs ont suivi **vers 2 heures** dans ce quartier : cinq balles ont touché la porte d'un logement. **Deux enquêtes** sont ouvertes. Les auteurs des tirs ne sont pas connus.",
+     "label": "Agressions au couteau",
+     "lead": "Toulouse : deux hommes attaqués au couteau dans un même quartier",
+     "sum": "Les faits se sont produits à quelques heures d'intervalle, rapporte La Dépêche. **Vendredi soir**, un homme de **21 ans** a reçu un coup de couteau dans le dos lors d'une bagarre dans le centre-ville. Il a été conduit aux urgences. L'autre victime a **poursuivi son agresseur** et l'a fait arrêter. Le nom du quartier n'est pas précisé.",
      "pts": [
-      "Une mère de famille a aussi trouvé un **trou de deux centimètres** dans la fenêtre de son balcon.",
-      "La nuit précédente, une voiture occupée par deux personnes avait été **visée par des tirs** à la Reynerie."
+      "Mercredi soir, un jeune homme de **18 ans** avait déjà été blessé au couteau à la joue et au cou, selon Actu Toulouse."
      ],
      "scene": "ville",
+     "fresh": 0,
+     "reach": 1,
+     "arts": [
+      {
+       "title": "Agressions nocturnes au couteau : une victime pourchasse son agresseur, une autre reçoit un coup de lame dans le dos, dans un même quartier de Toulouse",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/02/agressions-nocturnes-au-couteau-une-victime-pourchasse-son-agresseur-une-autre-recoit-un-coup-de-lame-dans-le-dos-dans-un-meme-quartier-de-toulouse-13728437.php",
+       "at": 1798876680,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "À quelques heures d'intervalle, deux hommes ont été la cible d'agressions au couteau dans un même quartier de Toulouse. L'un a pourchassé et fait arrêter son agresseur, l'autre a été évacué aux urgences, vendredi...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b38ab07379e176e7a0deb60/standard/image.jpg?v=1"
+      }
+     ],
+     "neuf": [
+      [
+       1798886164,
+       "Toulouse : deux hommes attaqués au couteau dans un même quartier"
+      ],
+      [
+       1798886196,
+       "Un homme de 21 ans a été blessé dans le dos vendredi soir, lors d'une bagarre au centre-ville"
+      ]
+     ],
+     "fil": []
+    },
+    {
+     "label": "Tempête à Toulouse",
+     "lead": "Tempête Éric : un arbre écrase deux voitures sur une avenue de Toulouse, sans blessé",
+     "sum": "Haut d'une **quinzaine de mètres**, ce tilleul s'est abattu vendredi vers 17 heures sur l'**avenue Jules-Julien**, d'ordinaire très fréquentée. Les deux voitures étaient stationnées. La circulation a été coupée. « À une minute près, je me faisais écraser », raconte un témoin à La Dépêche. Le vent de la **tempête Éric** avait déraciné l'arbre.",
+     "pts": [],
+     "scene": "tempete",
      "fresh": 0,
      "reach": 3,
      "arts": [
       {
-       "title": "Fusillades le soir du réveillon à Toulouse : un mineur blessé par balle au fessier, une porte criblée d'impacts",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/fusillades-le-soir-du-reveillon-a-toulouse-un-mineur-blesse-par-balle-au-fessier-une-porte-criblee-d-impacts_65239837.html",
-       "at": 1798805630,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Pour le réveillon du jeudi 31 décembre à Toulouse, un mineur a été blessé par balle à Bellefontaine avant que d'autres tirs ne surviennent vers 2h. Deux enquêtes ont été ouvertes.",
-       "img": "https://static.actu.fr/uploads/2026/09/bc967c60cd28611a67c60cd2825a67v-1024x557.jpg"
-      },
-      {
-       "title": "Nouvelles fusillades à Toulouse : cinq balles dans la porte chez un homme, une ogive dans la fenêtre d'une mère de famille durant la nuit du réveillon",
+       "title": "Tempête Eric : un arbre chute sur une avenue très passante de Toulouse et écrase deux voitures, par miracle, aucun blessé n’est à déplorer",
        "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/nouvelles-fusillades-a-toulouse-cinq-balles-dans-la-porte-chez-un-homme-une-ogive-dans-la-fenetre-dune-mere-de-famille-durant-la-nuit-du-reveillon-13727121.php",
-       "at": 1798797050,
+       "url": "https://www.ladepeche.fr/2027/01/01/tempete-eric-un-arbre-chute-sur-une-avenue-tres-passante-de-toulouse-et-ecrase-deux-voitures-par-miracle-aucun-blesse-nest-a-deplorer-13727434.php",
+       "at": 1798823880,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Le quartier Bellefontaine, à Toulouse, a été le théâtre de deux fusillades distinctes lors du passage à la nouvelle année. Une femme a découvert un trou de 2 cm dans la fenêtre de son balcon vers 21 heures, tandis...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37763107b71fcd0100d280/standard/image.jpg?v=1"
+       "desc": "Le 1ᵉʳ janvier, un arbre s'est effondré sur l'avenue Jules-Julien à Toulouse, bloquant la circulation. Heureusement, aucun blessé n'est à déplorer, bien qu'une voiture ait été détruite. La chute, causée par la tempête...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37e71ddd13ea120a09bc5c/standard/image.jpg?v=1"
       },
       {
-       "title": "Saint-Sylvestre à Toulouse : des tirs à Bellefontaine, un blessé léger, une porte d'habitation criblée de balles",
+       "title": "Un arbre s'effondre sur une voiture à Toulouse : la circulation coupée avenue Jules Julien",
        "media": "ICI",
-       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNT2NPbjN3SHBLdTBTLS0xXzRaOUdRbVJzYmlTN3JJWkoxNXBaQ2tubzU4V2RPTXFmM1dPckpBN0U1RXNrT3BkeV9jaS1wQVZZM3JGY0NJZnJtTHN6OUh2c1FlT3hMVUlVaEg2ell0eVBkQXV4SVFIdXhSdlFTbjBLUjBlbGpIbHNSR08ycGZReHpDUXlGVWFBSFo5NEEyWm5UOFhWc2lJX0ZrUmVZXzJ4V1FIYmFueFg4MzBSX2ZZRUhDSDd2cHFYaExnaS00OU5QSkNob3A1TmdCd1R3elM2TlhVY0d0Q21HUmVJRC1ZdjZzYlhLUFFpaE5iMjVGQWtObGFyR1BKOE54Zw?oc=5",
-       "at": 1798804109,
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMWNRLVRfbDd2Z3FtN2pnR2NWcTMzOXdWbEdOdk1LdUxJRjFUb1RTYXg5Z0NvY19DdVdodVZVZWpyTjQ3N0x4RzJoZjNNa2xRakNtYjlmd3VzNkpyVU9kdWh5QVJVc0J2ejVhWlA1X3A1bHF0b0t3bDV5SjFtam55V09PS281Rk9VNmI5OU1reDJ6ek13VS1yOXVXRDh5NllvTWdEZDJOOHRlN08zMEdCcGtGeUZaUElXdk8zZU9LWTQ3LXZwTENSckhKRS1QZWZCM1pFTm5qSGZPdWVORU4wdWdIa2xkdw?oc=5",
+       "at": 1798827769,
        "site": "ici.fr",
        "acc": 1
+      },
+      {
+       "title": "Vidéo - Tempête Éric : un arbre de 15 mètres s'abat sur plusieurs voitures à Toulouse",
+       "media": "www.autonews.fr",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON3ZWVkZVb0Y0VXlaMEVubjBNdEN3ZE5XcEx2eDZvSUFYLU5MM2NJaTYxT2M1QWNPY0tOMVF2ZVZoVVh3UUFsUmx5UzFndXNlck1NakVQaWpIUUhESk8teXZEY0dFMENsZ1BLV1pLZW1zTFZ4N1F2U056SW95eFhuRlUwcHFhbzJXa0RSNDduNzdMQmtVb3VpcjVlbWwwNGV4cjFneExnQ3dYYjVPR3JSNUwyX2NPVEk?oc=5",
+       "at": 1798885680,
+       "site": "autonews.fr",
+       "acc": 0
       }
      ],
-     "carte": {
-      "d": "31",
-      "c": [],
-      "q": [
-       "Bellefontaine",
-       43.565,
-       1.398
-      ]
-     },
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b3801f5bb094e888f09893c/standard/image.jpg?v=1",
+     "credit": "La Dépêche",
      "neuf": [
       [
-       1798799819,
-       "Toulouse : deux logements visés par des tirs à Bellefontaine la nuit du réveillon"
+       1798868255,
+       "Tempête Éric : un arbre écrase deux voitures sur une avenue de Toulouse, sans blessé"
       ],
       [
-       1798821497,
-       "Un mineur a été blessé par balle et deux enquêtes sont ouvertes"
+       1798868321,
+       "Un tilleul déraciné a coupé l'avenue Jules-Julien vendredi en fin d'après-midi"
       ]
      ],
-     "fil": [],
-     "img": "https://static.actu.fr/uploads/2026/09/bc967c60cd28611a67c60cd2825a67v-1024x557.jpg",
-     "credit": "Actu.fr"
+     "fil": []
     },
     {
      "label": "Samu 31",
@@ -3555,35 +3454,25 @@ const EDITION={
      ],
      "scene": "hop",
      "fresh": 0,
-     "reach": 6,
+     "reach": 4,
      "arts": [
       {
        "title": "Plus de 70 sollicitations par heure : encore une nuit très chargée au SAMU de Toulouse, un appel national à la grève est lancé pour lundi dans les services d'urgences",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/plus-de-70-sollicitations-par-heure-encore-une-nuit-tres-chargee-au-samu-de-toulouse-un-appel-national-a-la-greve-est-lance-pour-lundi-dans-les-13727202.php",
-       "at": 1798804242,
+       "at": 1798804200,
        "site": "ladepeche.fr",
        "acc": 2,
        "desc": "Alcool et traumatologie ont encore une fois mobilisé les services d'urgences à Toulouse et dans l'agglomération. Entre minuit et 6 h 30, le centre d'appel du 15 a reçu près de 450 sollicitations, le double d'un week...",
        "img": "https://images.ladepeche.fr/api/v1/images/view/6b378f078c213fb5360611de/standard/image.jpg?v=1"
       },
       {
-       "title": "Comas éthyliques, jeunes alcoolisés seuls dans la rue… Une nuit du réveillon \"éprouvante\" pour le Samu, à Toulouse",
-       "media": "Actu.fr",
-       "url": "https://actu.fr/occitanie/toulouse_31555/comas-ethyliques-jeunes-alcoolises-seuls-dans-la-rue-une-nuit-du-reveillon-eprouvante-pour-le-samu-a-toulouse_65239744.html",
-       "at": 1798802956,
-       "site": "actu.fr",
-       "acc": 0,
-       "desc": "Après une soirée tranquille, l’activité du 15 a explosé après minuit en Haute-Garonne. Le directeur du Samu 31, Vincent Bounes, pointe des dossiers très souvent liés à l'alcool.",
-       "img": "https://static.actu.fr/uploads/2026/08/e6c1be1601796cac1be160179aec1bv-1024x557.jpg"
-      },
-      {
-       "title": "Samu de Haute-Garonne : record d'appels et tensions aux urgences en période de crise",
-       "media": "actu-locale.fr",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzZmNkNBVXNqblIteWNxbjZKdVNrODFiQjhKQ0ppYURwc05JZlB1dWU5Qmh4RUhzZjFGdGZuSmM2blRpdW1GaWIzRG0tejc0QTlSUEtZT2ZEeGNhc3VnRjluMUZUTzZtRG5BdEFvVDRHX25wU2RZYjlxR2NCeE1kZ0tLVnhrNHh1YWpCY01ZZmpCc2J3RHhKQmFISkU5QVpjUVZNYTJGb3VWTmZXNmNxdkUxMA?oc=5",
-       "at": 1798866092,
-       "site": "actu-locale.fr",
-       "acc": 0
+       "title": "\"C'est inhumain\" : à Toulouse, le directeur du Samu 31 alerte sur \"un vrai effondrement du système de santé\"",
+       "media": "L'Opinion Indépendante",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVXNCdGdRT2VoeU82V2xSZFB4RnB5UzhiSkdpM25vSXdINTdlSWJUUmNsRTUtZlEzSjZ5aWFHU1FfdlRzTEd0TDliWUdkWldkd1MxaDlHNmxvaFBmc0tzVzZ0NDB4SkZyVnR0UER4aGVVRXZzTHUtXzJXTjM3RldsRUppa0UyWWNWSFBNdE5GTkxYQUFXeWF4alJaQVBfbEszOUpmTjF6NzFPNzl1bm1NemZFb1MzNDFmRGtqc1kxY3RSdFU3SXg2SHBBc2dKVEVPbkxhaWZET2JLZkh3OEgw0gHkAUFVX3lxTE1uRWJpcXJObjMtdTd5eVI1TTZCNlU5NzZWXzVmOHlKQWdUcU50NUtWY1FnTy00OURwMndFUEE5WTlMNW96WDhzb3RVNnlGc0FLVzRiODlpU2JUNWxMcHRhRlp4VWpzWWZsUndGdGRLdzlqdV9LUUJiNzBiczRhUVlwUGNqYVBiaEJtaFFsZXcyMUhQZDZNVmNHMmVWWW5FZVpLQ29qTVU0QTI5VVZseWNKRC05RVZPZUNnd2lwRDNiNlRCU1VMaVowWlJhMjN0UGwySFNzeWlZLXRlZnlxSTNqaVZaaQ?oc=5",
+       "at": 1798622400,
+       "site": "lopinion.com",
+       "acc": 1
       },
       {
        "title": "« C’est impossible à gérer » : le directeur du Samu de Haute-Garonne tire la sonnette d’alarme",
@@ -3595,22 +3484,16 @@ const EDITION={
        "desc": "Le directeur du Samu de Haute-Garonne, Vincent Bounes, alerte sur la saturation du 15 et les difficultés d’accès aux soins. Il réclame davantage de moyens et une réorganisation des urgences pour mieux répartir les prises en…"
       },
       {
-       "title": "Accident de la route, chute, AVC : Immersion avec le SAMU de Toulouse - 100 jours avec les secours le jeudi 7 janvier à 22h30 sur RMC Story - CeSoirTV",
-       "media": "CesoirTV",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0ltQ1NqR1VUUDZCcW5ZcDlDSHRGV3JDSXdYaGt2WGpFQkhOUzBsRE40dXF2Rll3WXliN3RveVoybE13VmViNVdWSWFrOWhXdllwUEFRZFhMRXZVTDBZaGhudm5ZOVNPNVlnN2p2YUFaZkVmdjQ3bVlRdDFQNTdnV09n?oc=5",
-       "at": 1798759386,
-       "site": "",
+       "title": "Samu de Haute-Garonne : record d'appels et tensions aux urgences en période de crise",
+       "media": "actu-locale.fr",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzZmNkNBVXNqblIteWNxbjZKdVNrODFiQjhKQ0ppYURwc05JZlB1dWU5Qmh4RUhzZjFGdGZuSmM2blRpdW1GaWIzRG0tejc0QTlSUEtZT2ZEeGNhc3VnRjluMUZUTzZtRG5BdEFvVDRHX25wU2RZYjlxR2NCeE1kZ0tLVnhrNHh1YWpCY01ZZmpCc2J3RHhKQmFISkU5QVpjUVZNYTJGb3VWTmZXNmNxdkUxMA?oc=5",
+       "at": 1798866092,
+       "site": "actu-locale.fr",
        "acc": 0
-      },
-      {
-       "title": "\"C'est inhumain\" : à Toulouse, le directeur du Samu 31 alerte sur \"un vrai effondrement du système de santé\"",
-       "media": "L'Opinion Indépendante",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVXNCdGdRT2VoeU82V2xSZFB4RnB5UzhiSkdpM25vSXdINTdlSWJUUmNsRTUtZlEzSjZ5aWFHU1FfdlRzTEd0TDliWUdkWldkd1MxaDlHNmxvaFBmc0tzVzZ0NDB4SkZyVnR0UER4aGVVRXZzTHUtXzJXTjM3RldsRUppa0UyWWNWSFBNdE5GTkxYQUFXeWF4alJaQVBfbEszOUpmTjF6NzFPNzl1bm1NemZFb1MzNDFmRGtqc1kxY3RSdFU3SXg2SHBBc2dKVEVPbkxhaWZET2JLZkh3OEgw0gHkAUFVX3lxTE1uRWJpcXJObjMtdTd5eVI1TTZCNlU5NzZWXzVmOHlKQWdUcU50NUtWY1FnTy00OURwMndFUEE5WTlMNW96WDhzb3RVNnlGc0FLVzRiODlpU2JUNWxMcHRhRlp4VWpzWWZsUndGdGRLdzlqdV9LUUJiNzBiczRhUVlwUGNqYVBiaEJtaFFsZXcyMUhQZDZNVmNHMmVWWW5FZVpLQ29qTVU0QTI5VVZseWNKRC05RVZPZUNnd2lwRDNiNlRCU1VMaVowWlJhMjN0UGwySFNzeWlZLXRlZnlxSTNqaVZaaQ?oc=5",
-       "at": 1798622400,
-       "site": "lopinion.com",
-       "acc": 1
       }
      ],
+     "img": "https://static.actu.fr/uploads/2026/08/e6c1be1601796cac1be160179aec1bv-1024x557.jpg",
+     "credit": "Actu.fr",
      "neuf": [
       [
        1798526575,
@@ -3650,9 +3533,7 @@ const EDITION={
        1798742933,
        "Samu de Haute-Garonne : « C'est impossible à gérer », alerte son directeur"
       ]
-     ],
-     "img": "https://static.actu.fr/uploads/2026/08/e6c1be1601796cac1be160179aec1bv-1024x557.jpg",
-     "credit": "Actu.fr"
+     ]
     },
     {
      "label": "Incendie à Mazamet",
@@ -3667,7 +3548,7 @@ const EDITION={
        "title": "Que s'est-il passé à Mazamet ce 1er janvier ? Une femme de 47 ans meurt dans l'incendie d'un immeuble, plusieurs personnes évacuées",
        "media": "La Dépêche",
        "url": "https://www.ladepeche.fr/2027/01/01/que-sest-il-passe-a-mazamet-ce-premier-janvier-une-femme-de-47-ans-meurt-dans-lincendie-dun-immeuble-plusieurs-personnes-evacuees-13727208.php",
-       "at": 1798802774,
+       "at": 1798801920,
        "site": "ladepeche.fr",
        "acc": 2,
        "desc": "L'année 2027 commence d'une manière dramatique à Mazamet. Au petit jour, ce vendredi, un incendie s'est déclaré dans un appartement du centre-ville. L'occupante, une femme de 47 ans, a perdu la vie. Les circonstances...",
@@ -3680,6 +3561,14 @@ const EDITION={
        "at": 1798794912,
        "site": "ici.fr",
        "acc": 1
+      },
+      {
+       "title": "MAZAMET. Une femme meurt dans l'incendie d'un immeuble du centre-ville de Mazamet",
+       "media": "letarnlibre.com",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS0NIdWVNZVU1Z2NpMmcwOHZnQzhReFlYWlpENEMySWpKaXkza0Nfc0Q0bWlmTE1pVlg4Wml1SUgzTUlqMHhwYVlGSUFuNWlzd2JoT2dXSE83cmd0blVJbENBMkgtNURoV2R4T0RwN0tPS0FhS3NRUzFyYUs0RU8xMG1kbEdoTGFYeEJWdHRzYUZoTWoxQnNyQkhGQUo5ZWMzQ1ZMMnN3Mk1Wcy1UYWhrNlFWRGl5TnFqcHU2akFZNHF1dw?oc=5",
+       "at": 1798795020,
+       "site": "letarnlibre.com",
+       "acc": 0
       },
       {
        "title": "Mazamet. Une femme meurt brûlée vive dans l'incendie d'un appartement",
@@ -3696,16 +3585,10 @@ const EDITION={
        "at": 1798798424,
        "site": "stephanelarue.com",
        "acc": 0
-      },
-      {
-       "title": "MAZAMET. Une personne meurt dans l'incendie d'un immeuble du centre-ville de Mazamet",
-       "media": "letarnlibre.com",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWkNobHlmWGJBMkwxU1dGWmpaSzZpVlBETmlCd2dUQ3pwOXhubUk5NnJzUUtKOEQtWnhBNGhkRjNlaE1rTmNqdmpTM1FiVGN5SFRqQ3NQNW1VczBBa2hxQmE3UjlTbkI3dlhBWWQ2SmUtVDhSdnpZMGtpZlRLTGxDaXU5eHF0Y0hSNWVmdlNETnQwYmJNam9XdWRoNGIxYWp1TjZiVUtGSmM1N243cldPRG1STkhRdS11ZVVYNThNZ2pJSUtZU0E?oc=5",
-       "at": 1798795020,
-       "site": "letarnlibre.com",
-       "acc": 0
       }
      ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b378773595bf0750f08ea03/standard/image.jpg?v=1",
+     "credit": "La Dépêche",
      "carte": {
       "p": [
        "FRA"
@@ -3728,102 +3611,97 @@ const EDITION={
        "Les autres occupants de l'immeuble ont été évacués et doivent être relogés"
       ]
      ],
-     "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b378773595bf0750f08ea03/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "fil": []
     },
     {
-     "label": "Nouvel An",
-     "lead": "Haute-Garonne : 71 conducteurs positifs à l'alcool pendant la nuit du Nouvel An",
-     "sum": "La police et la gendarmerie ont contrôlé **1 706 personnes** dans le département, notamment à Toulouse. Elles ont aussi relevé **quatre refus d'obtempérer**, dont un a conduit à une garde à vue. La préfecture en a dressé le bilan vendredi. Les manifestations non déclarées restent **interdites au centre-ville** jusqu'à dimanche 2 heures.",
+     "label": "Tirs à Bellefontaine",
+     "lead": "Toulouse : un mineur blessé par balle à Bellefontaine le soir du réveillon",
+     "sum": "Il a été touché à la fesse jeudi soir, selon Actu Toulouse. ICI parle d'un **blessé léger**. D'autres tirs ont suivi **vers 2 heures** dans ce quartier : cinq balles ont touché la porte d'un logement. **Deux enquêtes** sont ouvertes. Les auteurs des tirs ne sont pas connus.",
      "pts": [
-      "Des **gilets jaunes** avaient annoncé un rassemblement pour ce samedi."
+      "Une mère de famille a aussi trouvé un **trou de deux centimètres** dans la fenêtre de son balcon.",
+      "La nuit précédente, une voiture occupée par deux personnes avait été **visée par des tirs** à la Reynerie."
      ],
-     "scene": "auto",
+     "scene": "ville",
      "fresh": 0,
-     "reach": 4,
+     "reach": 2,
      "arts": [
       {
-       "title": "VIDÉO. Tempête Eric : \"À une minute près je me faisais écraser\"… petit miracle en ce premier jour de l'année à Toulouse après la chute d'un arbre de 80 ans sur deux voitures",
+       "title": "Fusillades le soir du réveillon à Toulouse : un mineur blessé par balle au fessier, une porte criblée d'impacts",
+       "media": "Actu.fr",
+       "url": "https://actu.fr/occitanie/toulouse_31555/fusillades-le-soir-du-reveillon-a-toulouse-un-mineur-blesse-par-balle-au-fessier-une-porte-criblee-d-impacts_65239837.html",
+       "at": 1798805630,
+       "site": "actu.fr",
+       "acc": 0,
+       "desc": "Pour le réveillon du jeudi 31 décembre à Toulouse, un mineur a été blessé par balle à Bellefontaine avant que d'autres tirs ne surviennent vers 2h. Deux enquêtes ont été ouvertes.",
+       "img": "https://static.actu.fr/uploads/2026/09/bc967c60cd28611a67c60cd2825a67v-1024x557.jpg"
+      },
+      {
+       "title": "Nouvelles fusillades à Toulouse : cinq balles dans la porte chez un homme, une ogive dans la fenêtre d'une mère de famille durant la nuit du réveillon",
        "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/video-tempete-eric-a-une-minute-pres-je-me-faisais-ecraser-petit-miracle-en-ce-premier-jour-de-lannee-a-toulouse-apres-la-chute-dun-arbre-sur-deux-13727520.php",
-       "at": 1798878539,
+       "url": "https://www.ladepeche.fr/2027/01/01/nouvelles-fusillades-a-toulouse-cinq-balles-dans-la-porte-chez-un-homme-une-ogive-dans-la-fenetre-dune-mere-de-famille-durant-la-nuit-du-reveillon-13727121.php",
+       "at": 1798797000,
        "site": "ladepeche.fr",
        "acc": 2,
-       "desc": "Ce vendredi 1er janvier, vers 17 heures, un tilleul s'est écrasé sur deux voitures stationnées sur l'avenue Jules-Julien à Toulouse, une artère habituellement très fréquentée à cette heure-ci. Aucune personne n'a été...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b3801f5bb094e888f09893c/standard/image.jpg?v=1"
-      },
+       "desc": "Le quartier Bellefontaine, à Toulouse, a été le théâtre de deux fusillades distinctes lors du passage à la nouvelle année. Une femme a découvert un trou de 2 cm dans la fenêtre de son balcon vers 21 heures, tandis...",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37763107b71fcd0100d280/standard/image.jpg?v=1"
+      }
+     ],
+     "img": "https://static.actu.fr/uploads/2026/09/bc967c60cd28611a67c60cd2825a67v-1024x557.jpg",
+     "credit": "Actu.fr",
+     "carte": {
+      "d": "31",
+      "c": [],
+      "q": [
+       "Bellefontaine",
+       43.565,
+       1.398
+      ]
+     },
+     "neuf": [
+      [
+       1798799819,
+       "Toulouse : deux logements visés par des tirs à Bellefontaine la nuit du réveillon"
+      ],
+      [
+       1798821497,
+       "Un mineur a été blessé par balle et deux enquêtes sont ouvertes"
+      ]
+     ],
+     "fil": []
+    },
+    {
+     "label": "Boom des centenaires",
+     "lead": "La France compte plus de 30 000 centenaires, la nouvelle doyenne vit dans l'Aude",
+     "sum": "Ils n'étaient que **200 en 1950**, selon les projections de l'Insee citées samedi par La Dépêche. Ce sont **surtout des femmes**. Marie-Louise Bresson, résidente d'une maison de retraite audoise, est devenue la **doyenne des Français** après la mort en décembre de Madeleine Dellamonica, à 114 ans. Ce phénomène pose des défis pour les soins et les retraites.",
+     "pts": [
+      "Le **mode de vie** compte davantage que les gènes, explique le gériatre montpelliérain Claude Jeandel."
+     ],
+     "scene": "hop",
+     "fresh": 0,
+     "reach": 1,
+     "arts": [
       {
-       "title": "Nouvel An à Toulouse : alcool, drogue, refus d'obtempérer… Voici ce que révèlent les chiffres des contrôles routiers",
-       "media": "Actu.fr",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDeXVVZk5HamRLMFJ0YzUwV01ja3pvMzQzcUtCUXg0OEU4cXpqOFNPWWZ0RFV2Yy13c3Q3UDBOc3VXUWlsZXM4MFlSeDlCWGhPNHl5VW1CNWtQZzQ5Q21paw?oc=5",
-       "at": 1798821524,
-       "site": "actu.fr",
-       "acc": 0
-      },
-      {
-       "title": "Nouvel An à Toulouse : 7 idées de dernière minute pour réveillonner avec les enfants",
-       "media": "L'Opinion Indépendante",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN0VYckk0ZVItUkpvZWo2R3ZiX3JSX3doQ2wzZWdya1hiVU9zWDJhTG9Fcmg1VHVyRWt4ZElTdThRS1hyNjdMNVU2anh2SE53aGJrUm9aVjluajIySTZ6eTRWQ0tOT0x1RjY3ZEdsUkZYUTZqYVhTV0hsdlZjZC1aODdNdk1SZl9pT0tQYmRYZ0I5LTJvLVVrU1pqWDhSb0Fza1RiZUJvN3lTRW42SnFTSFY2bnAwc1JSZlFqN2FlTlRyLWRHejQ00gHMAUFVX3lxTE1jdHpocHdvd1FOYzBqN1lvSzVBbzlLbk9WZU9HcTJFMFZVVkV3R3lzb3dTblIzMjNYejlTNEc2ZnR0WFNMaVVRcTlXcExpR0JsVE9pbFNxVW82VFlzUnRYcW96YmozQWVoSUpSbG4wbDFzN2ZNOXlZVVhaOUhYeF9EOVFCUWQ3MVBKNGh0blF0T0Itc2hMMVp1aTlhMFhkbnlkWmRoQkhfNlI0NTB4UEt0ZVpJbFNMMWlDQmVvcTgtbHZFamRzUGcwV1pqRQ?oc=5",
-       "at": 1798647780,
-       "site": "lopinion.com",
-       "acc": 1
-      },
-      {
-       "title": "À Toulouse, les concerts du Nouvel An font résonner la langue d’oc",
-       "media": "Le Journal Toulousain",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOUs4VHdRSHhKSVVoTGtlczBFdldPQV95T1h4YnFuU2FPNFVnNnp2N3l2T2dZU25NYmtMVGZMNm8tUmk4bnR6R042b2RrdlByZ3hoUHBBeTVNb2ZCN20xSHoxRHpuRGFEaGttV1IwaVJWdGx5RU9sOXktZmZBdUFuTGM3aVZMYXJtMFpnSjVFWHNFTmJvWV9keWRYZ2ZJYXc3VmNYelhyTW1pRS1CdUpfQ2psMktwdmtDMWJGenMtMTRSVmJRMVpTa2t0cWE0V1F1VUNlWkJXRQ?oc=5",
-       "at": 1798444920,
-       "site": "lejournaltoulousain.fr",
-       "acc": 1
+       "title": "DÉCRYPTAGE. Boom des centenaires en France : \"La société n'est pas prête à faire face\", comment expliquer ce phénomène démographique",
+       "media": "La Dépêche",
+       "url": "https://www.ladepeche.fr/2027/01/02/decryptage-boom-des-centenaires-en-france-la-societe-nest-pas-prete-a-faire-face-comment-expliquer-ce-phenomene-demographique-13695737.php",
+       "at": 1798869600,
+       "site": "ladepeche.fr",
+       "acc": 2,
+       "desc": "En France, le nombre de centenaires a explosé, passant de 200 en 1950 à plus de 30 000 en 2026, selon les projections de l'Insee. Ce phénomène, majoritairement féminin, pose des défis pour les soins et les retraites....",
+       "img": "https://images.ladepeche.fr/api/v1/images/view/6b1aa8bcf086d3061c0821e0/standard/image.jpg?v=1"
       }
      ],
      "neuf": [
       [
-       1798626978,
-       "Le métro de Toulouse circulera toute la nuit du réveillon"
+       1798886164,
+       "La France compte plus de 30 000 centenaires, la nouvelle doyenne vit dans l'Aude"
       ],
       [
-       1798648595,
-       "Métro toute la nuit, vent et horaires modifiés : le Nouvel An à Toulouse"
-      ],
-      [
-       1798695456,
-       "Métro toute la nuit et manifestations encadrées : le Nouvel An à Toulouse"
-      ],
-      [
-       1798735030,
-       "Des gilets jaunes annoncent deux rassemblements, pour le Nouvel An et samedi"
-      ],
-      [
-       1798821497,
-       "La préfecture publie le bilan des contrôles routiers de la nuit du Nouvel An"
-      ],
-      [
-       1798868321,
-       "Le détail des contrôles est connu : 71 alcoolémies positives et quatre refus d'obtempérer"
+       1798886196,
+       "La Dépêche consacre un dossier à ce phénomène et aux défis qu'il pose pour les soins"
       ]
      ],
-     "fil": [
-      [
-       1798526575,
-       "Métro, alcool, sorties : ce qu'il faut savoir pour le 31 décembre à Toulouse"
-      ],
-      [
-       1798648595,
-       "Métro toute la nuit, vent et horaires modifiés : le Nouvel An à Toulouse"
-      ],
-      [
-       1798742933,
-       "Métro toute la nuit et manifestations encadrées : le Nouvel An à Toulouse"
-      ],
-      [
-       1798821497,
-       "Nouvel An à Toulouse : 1 706 conducteurs contrôlés pendant la nuit du réveillon"
-      ]
-     ],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b37d4bfd31a430816064c4c/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "fil": []
     },
     {
      "label": "Déviation de Saint-Béat",
@@ -3847,12 +3725,20 @@ const EDITION={
        "acc": 1
       },
       {
-       "title": "\"Il doit y avoir de l'incompétence\" : après 40 ans d'attente et 142 millions d'euros dépensés, cette déviation en Haute-Garonne ferme au bout de 10 jours",
-       "media": "Marie France, magazine féminin",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOXJCTGg2VGdUNzYxdWdZQkx5NzEwNUlDY1lvMl9YRm8yUGxRRmc2UzZzX2dwMHlMUThtc0hLSWxyalNYRnZEVDVQWDE1ZDVSNWtpcVVVbFkyWm00a2JtamNuYW9TWllkS0hfNy0ta0p2enNvQndOcXVOUHQ2cTdORk44eUs5NGZSUzJERkhVdGlNekIxMWM1R2hnbElmU0VhR2pNcDVzU3NYYjRqd2RSX3FESnQtR1hpaGxmZ3VOek1haERPMnBFVmNYZFc2eWt6OW5TXzdlb19yV0dmWW00eUpnTFpOX0pZbzI1TWNHUWNERmt1eFE?oc=5",
-       "at": 1798824934,
-       "site": "mariefrance.fr",
-       "acc": 0
+       "title": "\"Elle n'a été ouverte que dix jours\" : pourquoi la déviation de Saint-Béat n'est toujours pas opérationnelle",
+       "media": "ICI",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQN21USXYwTkhuT2luTTU2eDZETTBrLXc0QmpUYzRZYTZsM0p1MEZnOTNMVFVTTlJyTmJaZ3lCVGtKV1psZXhCb1JqcW5IbW43WFVyNXJTMlE4VXNFRWJqc0o4Nzg5UnIwSmVDdjdkRmtrcmFSTHB6VjhESFpuLThER3dNWWxHVVlreEVoQWVSZXIweWpSSmcwUHNLbFJjZ0huSUQ2UVVDbWFJWm02RTZXWHBMMlFXaHc0TjVraXJPN2g3bHozblJHdzVSR1ViQzRydFZCQ1BsVVlweXBpblBWSUVkb2JTeldXVGdfaHc0SEZkUy12Vkg5NVg5aHJRV0stWW04WXF3?oc=5",
+       "at": 1798483932,
+       "site": "ici.fr",
+       "acc": 1
+      },
+      {
+       "title": "Quarante ans de combat pour seulement dix jours de fonctionnement : la déviation de Saint-Béat en Haute-Garonne déjà refermée et pas près d'ouvrir",
+       "media": "La Dépêche",
+       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNbTh3ekxnZDBidVN6MkFabFJ3aTZrdjAybE1mMXpOQnM1SUctZXRDaXYycUdVVkN2dkNJZk1MbWtSUDVuenlBeUZmeUZuTGJ4N3BHUWVuMEhqdlFhM2FGbnotdXFDUmlCNV9WZlhPNVBQM2k4YThGVU5HN0xNTlY0cnB5Y1pSVlVpRzNkNDVUV3ZaUmxlOXF0Tk5EcjRGdVFaQkZKTThSVUlsS0hhVGVoTEhGVnc2Sko2bnVJOGxYSDlhRjNGWVVEZzlPTW5kUGxoVjl2UEU5N2pXQUtwbWxnX2FpYUNlZ2xpX2ZnSm9pN2hybTl3N3hTVzh3NVpqcUhzUERydG1aQjJsdmNOM0Y5TXMzSTJYVFhxVTJoQQ?oc=5",
+       "at": 1798618380,
+       "site": "ladepeche.fr",
+       "acc": 2
       },
       {
        "title": "\"Il doit y avoir de l'incompétence\" : ce village envahi par les camions a obtenu une déviation... inutilisable",
@@ -3863,31 +3749,24 @@ const EDITION={
        "acc": 1
       },
       {
-       "title": "Quarante ans de combat pour seulement dix jours de fonctionnement : la déviation de Saint-Béat en Haute-Garonne déjà refermée et pas près d'ouvrir",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/quarante-ans-de-combat-pour-seulement-dix-jours-de-fonctionnement-la-deviation-de-saint-beat-en-haute-garonne-deja-refermee-et-pas-pres-douvrir-13724895.php",
-       "at": 1798622770,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b34bc60e9511944620b3880/standard/image.jpg?v=1"
-      },
-      {
-       "title": "\"Elle n'a été ouverte que dix jours\" : pourquoi la déviation de Saint-Béat n'est toujours pas opérationnelle",
-       "media": "ICI",
-       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQN21USXYwTkhuT2luTTU2eDZETTBrLXc0QmpUYzRZYTZsM0p1MEZnOTNMVFVTTlJyTmJaZ3lCVGtKV1psZXhCb1JqcW5IbW43WFVyNXJTMlE4VXNFRWJqc0o4Nzg5UnIwSmVDdjdkRmtrcmFSTHB6VjhESFpuLThER3dNWWxHVVlreEVoQWVSZXIweWpSSmcwUHNLbFJjZ0huSUQ2UVVDbWFJWm02RTZXWHBMMlFXaHc0TjVraXJPN2g3bHozblJHdzVSR1ViQzRydFZCQ1BsVVlweXBpblBWSUVkb2JTeldXVGdfaHc0SEZkUy12Vkg5NVg5aHJRV0stWW04WXF3?oc=5",
-       "at": 1798483932,
-       "site": "ici.fr",
-       "acc": 1
-      },
-      {
        "title": "\"D'importantes malfaçons\" : à peine ouverte, cette route maudite vers l'Espagne refermée pour plusieurs mois",
        "media": "Actu.fr",
        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVXVFTkdaa2tZSk1XLVRJejExU3d4Z21ZNlRjb21BNEdTa0NDbE42U2FJLUJKNDdqZjE3ZHBPbDJYX3dqTllTYS1QOExEb1JCVEtMdUVLRDhXcHJrNUxoYzFiekpkR0tCMzFnVVRGSWg0SHVLRFhTRW9EX2ZzTUI5aEs0NzNTMC1TWWIyUWVZR3d4UzRTT2d2OERGeVM5bmtIczRERDNKN3B5SzdQZHgyOWk0dVZfWTdJMzFPRndtRWxnZExOZGFoUWJKVWc4Qi11ZTN1Q3UzVnZBb0l3UHRUNzdObWZwVmthd2ZiVWVOQk1pRWZGZU9J?oc=5",
        "at": 1798476718,
        "site": "actu.fr",
        "acc": 0
+      },
+      {
+       "title": "\"Il doit y avoir de l'incompétence\" : après 40 ans d'attente et 142 millions d'euros dépensés, cette déviation en Haute-Garonne ferme au bout de 10 jours",
+       "media": "Marie France, magazine féminin",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOXJCTGg2VGdUNzYxdWdZQkx5NzEwNUlDY1lvMl9YRm8yUGxRRmc2UzZzX2dwMHlMUThtc0hLSWxyalNYRnZEVDVQWDE1ZDVSNWtpcVVVbFkyWm00a2JtamNuYW9TWllkS0hfNy0ta0p2enNvQndOcXVOUHQ2cTdORk44eUs5NGZSUzJERkhVdGlNekIxMWM1R2hnbElmU0VhR2pNcDVzU3NYYjRqd2RSX3FESnQtR1hpaGxmZ3VOek1haERPMnBFVmNYZFc2eWt6OW5TXzdlb19yV0dmWW00eUpnTFpOX0pZbzI1TWNHUWNERmt1eFE?oc=5",
+       "at": 1798824934,
+       "site": "mariefrance.fr",
+       "acc": 0
       }
      ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34bc60e9511944620b3880/standard/image.jpg?v=1",
+     "credit": "La Dépêche",
      "carte": {
       "d": "31",
       "c": [
@@ -3915,9 +3794,7 @@ const EDITION={
        "À Arlos, des habitants racontent le retour des camions au bord de leurs maisons"
       ]
      ],
-     "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b34bc60e9511944620b3880/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "fil": []
     },
     {
      "label": "Voitures et navette",
@@ -3932,22 +3809,20 @@ const EDITION={
      "reach": 3,
      "arts": [
       {
-       "title": "Stationnement payant à Toulouse : pourquoi les trois quarts des PV contestés sont finalement annulés",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2026/12/30/stationnement-payant-a-toulouse-pourquoi-les-trois-quarts-des-pv-contestes-sont-finalement-annules-13723827.php",
-       "at": 1798705675,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Dans 76 % des cas, les PV de stationnement contestés sont annulés par la mairie de Toulouse. Il s’agit de situations où l’usager a pu prouver après coup qu’il avait bien payé ou qu'il avait droit à la gratuité.",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b33cda60556580318003eda/standard/image.jpg?v=1"
-      },
-      {
        "title": "Navette gratuite à Toulouse : Tisséo maintient sa suppression malgré la colère des usagers",
        "media": "L'Opinion Indépendante",
        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2JQTEc1YXYwcFY2OXlKVWtuNDZKeDR5d1d2dnB4cjlwUWt2d2xIekcwVkJYSm5UcUQwVFBnNV9rWUNUcENQSDUwdFdiQzlFOUJKRHJEY3laeGVWdWQ3QVFNcHZyVDU3NzBrYUJsbTVOWW53QUFRN1hNMHZuc2NkSC11ZVRsdWRtNWl2TzFKWWNkY2huLXMtQlQ3cXBXcm1Edk53YUNSQkZkVElobnlpNER2a3IxT2t5czIzNXNYOS0wX3dyM2RhZnZUbWx2N0HSAdQBQVVfeXFMTXppRjYxTXlWNVZRMTVqU1JZaGljYy11RTIzbW5VaTdJODJZTm43WjdEUzc0X2dTSFFDdWdCbl9ySFRaRFVIMWFIOGtSeWJhbTI1Mnc1clJXMU1uWHR0ZEFWLXEwQlM3Wk1sX3ZrRXR0RFZHTWx5NmhkMlRJa0FIWFBlNnJtc3M5Y1Jrc3V1aEQ2cndnbjhKQ0JZN1pkbTBWSnJsb0dYUGJYTHpoNkw2d3Y0a09ZdG5va0xYczVjeWd4bE5TbG0yU1U0WHdBaFlBMkVpcEM?oc=5",
        "at": 1798730640,
        "site": "lopinion.com",
        "acc": 1
+      },
+      {
+       "title": "La suppression de la navette gratuite du centre-ville à Toulouse suscite l'indignation d'une association, Tisséo justifie sa décision",
+       "media": "La Dépêche",
+       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHpxUmthVUVlR0Z3MzBURFJwcHZuOTA5aVQ2c0RRbVdyd2EtSzlTNUdTU2huZm9Md283c1B2ZHowNDlBVks4eDFkMjZLd1ozYUd0S2o2VzcxNjJDSFp3T2xzNEJybEZjenNPUVJWNUM1aUg4OWdNU1FwOEZRLUp5bklfemhZd1VWVXM4a2R3WWRZTUlsd2laQzF2c3RmUjJOT0RPamxiNm9YOUQxX0xudy1hYXlUSGZQZ2JuZ0JfS2IxVnZ5MXVyRVphcDBodkh1bVRxQmtNN1FMdmt0NVZxZlNuZmRSRjEtNWx5T0k3Vjg5WGNfWEcyTlVhTGZKMWhaZXRlRVZ2cnRpWFU?oc=5",
+       "at": 1798607160,
+       "site": "ladepeche.fr",
+       "acc": 2
       },
       {
        "title": "Toulouse : fin de la gratuité du stationnement des voitures électriques le 31 décembre",
@@ -3958,6 +3833,8 @@ const EDITION={
        "acc": 0
       }
      ],
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b33cda60556580318003eda/standard/image.jpg?v=1",
+     "credit": "La Dépêche",
      "neuf": [
       [
        1798608971,
@@ -3968,134 +3845,7 @@ const EDITION={
        "Tisséo confirme la fin de la navette gratuite du centre-ville, malgré la colère des usagers"
       ]
      ],
-     "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b33cda60556580318003eda/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
-    },
-    {
-     "label": "Tugan Sokhiev",
-     "lead": "L'ancien chef du Capitole Tugan Sokhiev dirige à Vienne un concert boycotté par quatre pays",
-     "sum": "Le musicien russe a dirigé vendredi le célèbre **concert du Nouvel An**, en Autriche. Quatre pays ont refusé de le diffuser, selon La Dépêche, dont **l'Ukraine**. Les pays baltes le boycottent aussi, selon ResMusica. Des critiques lui reprochent son silence sur la guerre. Il avait quitté l'**Orchestre national du Capitole** de Toulouse il y a cinq ans.",
-     "pts": [
-      "Le Philharmonique de Vienne **défend son choix** : « La musique nous unit »."
-     ],
-     "scene": "musee",
-     "fresh": 0,
-     "reach": 29,
-     "arts": [
-      {
-       "title": "Concert du Nouvel An à Vienne : le chef russe Tugan Sokhiev au cœur d'une nouvelle polémique, cinq ans après son départ de Toulouse",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/concert-du-nouvel-an-a-vienne-le-chef-russe-tugan-sokhiev-au-coeur-dune-nouvelle-polemique-cinq-ans-apres-son-depart-de-toulouse-13727421.php",
-       "at": 1798820097,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "En dirigeant le prestigieux concert du Nouvel An à Vienne, ce 1er janvier, Tugan Sokhiev s'est retrouvé sous le feu des critiques. Quatre pays ont boycotté sa retransmission, lui reprochant de ne pas condamner...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b37cee7922dcc90f604806e/standard/image.jpg?v=1"
-      },
-      {
-       "title": "L'ancien chef d'orchestre du Capitole dirige le concert du nouvel an à Vienne",
-       "media": "France 3 Régions",
-       "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/l-ancien-chef-d-orchestre-du-capitole-dirige-le-concert-du-nouvel-an-a-vienne-3474083.html",
-       "at": 1798815101,
-       "site": "france3-regions.franceinfo.fr",
-       "acc": 1,
-       "desc": "Le célèbre concert du Nouvel an 2027 fait polémique. La Philharmonie de Vienne (Autriche) a confié la baguette au chef russe Tugan Sokhiev. Une consécration pour l'ancien chef de l'Orchestre National du Capitole de Toulouse mais…",
-       "img": "https://france3-regions.franceinfo.fr/image/j61sXr6CEacU70M4QYjc_v3BfYE/930x620/filters:format(webp)/regions/2027/01/01/6b377eda7efc3217471873.jpg"
-      },
-      {
-       "title": "Un chef russe, un ballet dans l'Académie des sciences, les Petites Chanteuses de Vienne… Voici dix instantanés marquants du prestigieux concert du Nouvel An 2027 à Vienne",
-       "media": "Franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/un-chef-russe-un-ballet-dans-l-academie-des-sciences-les-petites-chanteuses-de-vienne-voici-dix-instantanes-marquants-du-prestigieux-concert-du-nouvel-an-2027-a-vienne_8352389.html#xtor=RSS-3-[lestitres]",
-       "at": 1798817053,
-       "site": "franceinfo.fr",
-       "acc": 1,
-       "img": "https://www.franceinfo.fr/pictures/gyNeDRkINZ2Y0Jn_0XxePe5Uvx8/0x0:1344x756/432x243/filters:format(jpg)/2027/01/01/6b378b5354e8b254055871.jpg",
-       "desc": "Joyeux et enchanteur : le rendez-vous du Musikverein a tenu ses promesses ce vendredi 1er janvier, malgré la controverse qui l'a précédé."
-      },
-      {
-       "title": "Concert du Nouvel An 2027 à Vienne : le choix d’un chef d’orchestre russe crée la polémique",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/culture/concert-du-nouvel-an-2027-a-vienne-le-choix-d-un-chef-dorchestre-russe-cree-la-polemique-20270101",
-       "at": 1798797556,
-       "site": "la-croix.com",
-       "acc": 2,
-       "img": "https://i.la-croix.com/x/2027/01/01/26259152-le-chef-d-orchestre-russe-tugan-sokhiev-lors-du-fe.jpg",
-       "desc": "En faisant appel au chef russe Tugan Sokhiev pour diriger son traditionnel concert du Nouvel An, l’Orchestre philharmonique de Vienne s’attire la colère des Ukrainiens. Une polémique qui rappelle combien sont complexes les…"
-      },
-      {
-       "title": "Les pays baltes boycottent le Concert du Nouvel An à Vienne",
-       "media": "ResMusica",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0ZXQTg3MDhvTHFqbnVvLTFOcUg4X1RtOU16Q3VKZDJZOWt6THk4THRGOGZucTBMSlhvWjhHUFV5aVhkeFBFQk01ZkhYUXJtdkoxMXA2a0w0YUVrZDY2cHFPYWxESWlVZkljbGxqb01aREVUNk9pWm02akNVTEpqblBqTjhfUUJFbnhILUZjMU0xcUVIVjIzU1E1V2MwZw?oc=5",
-       "at": 1798798810,
-       "site": "resmusica.com",
-       "acc": 0
-      },
-      {
-       "title": "« La musique nous unit » : le Philharmonique de Vienne se défend après avoir choisi le chef russe Tugan Sokhiev pour son concert du Nouvel An",
-       "media": "Le Figaro",
-       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdlFPdHVyQzk3dE9kdzFsTGNxMmt0Qld6REdnQnBDQ21rYnY3dG1iSlk2SHZpZlZRaTE3UEt5Tmd0TnFvSFY2YURiWWlINTNWaXZSLUFKcDIycFgxTzhORFFUYWhNZks4OUVwWVlVTmhQQmxzUUVXZFd5bk9NNGxLQ19UcGFUa1FWZkpKZmYzRE5tYURjTlVyeVZUbEJCeVVCUTdPNHNiTVUtTUhINGYtZ1FxS2ZZM2lzY1FDTFVZWjYzblhYNGUxVXFSNWpEZzI2WUkwcGNCNmlVUjZqeS1mR2pSLUt6QkJMdjZjbHJTbUo3dHdTdy1hc3Job1YxOFRCdGc?oc=5",
-       "at": 1798564300,
-       "site": "lefigaro.fr",
-       "acc": 2
-      }
-     ],
-     "neuf": [
-      [
-       1798821497,
-       "L'ancien chef du Capitole Tugan Sokhiev dirige à Vienne un concert boycotté par quatre pays"
-      ]
-     ],
-     "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b37cee7922dcc90f604806e/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
-    },
-    {
-     "label": "Aéronautique en 2027",
-     "lead": "Aéronautique : Toulouse s'attend à une série de premières en 2027",
-     "sum": "Premiers vols, première livraison, premiers largages : la filière toulousaine prépare **plusieurs lancements** cette année, selon La Dépêche. Sont concernés des **bombardiers d'eau**, un avion à décollage vertical, un avion-cargo géant et un **avion régional hybride**. Blagnac et Francazal figurent parmi les sites concernés.",
-     "pts": [],
-     "scene": "avion",
-     "fresh": 0,
-     "reach": 2,
-     "arts": [
-      {
-       "title": "Premiers vols, première livraison, premiers largages... Que nous réserve l'aéronautique au-dessus de Toulouse en 2027 ?",
-       "media": "La Dépêche",
-       "url": "https://www.ladepeche.fr/2027/01/01/premiers-vols-premiere-livraison-premiers-largages-que-nous-reserve-laeronautique-au-dessus-de-toulouse-en-2027-13708487.php",
-       "at": 1798781462,
-       "site": "ladepeche.fr",
-       "acc": 2,
-       "desc": "Bombardiers d'eau, avion à décollage vertical, avion-cargo XL, avion régional hybride : en 2027, la filière aéronautique toulousaine s'apprête à multiplier les premières. De Toulouse-Blagnac à Francazal en passant par...",
-       "img": "https://images.ladepeche.fr/api/v1/images/view/6b24f802710f841f1b0ecde3/standard/image.jpg?v=1"
-      },
-      {
-       "title": "Premiers vols, première livraison, premiers largages... Que nous réserve l'aéronautique au-dessus de Toulouse en 2027 ?",
-       "media": "actu-locale.fr",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONzY3Vm9kcl9jR29FcGd6dmp6aERSR3FNd193b05rZ2lBQWdtZ0tzRG96SUl1dUZjTkoxbmItdXJVbHRGVjd3TUVhTTNqdkRSZGYxSW5GSU5vSURGQUdTa0otd1h6MzRHaHhINnI2ejQ5c2FhMGlDb3RrSE5Ha2VkT2sybWpBaW40LU1BTHJES1VqdndBYWhESWJWWjRhdjRGc2puTnZaZTQta011anE4SVhWZ25rOUFsWXNwMVk4eTl4eTZib1FSSjNCam8zNzF2TmJWdHd1YnRwNms?oc=5",
-       "at": 1798797845,
-       "site": "actu-locale.fr",
-       "acc": 0
-      }
-     ],
-     "carte": {
-      "d": "31",
-      "c": [
-       [
-        "31069",
-        "Blagnac"
-       ]
-      ]
-     },
-     "neuf": [
-      [
-       1798781882,
-       "Aéronautique : Toulouse s'attend à une série de premières en 2027"
-      ]
-     ],
-     "fil": [],
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b24f802710f841f1b0ecde3/standard/image.jpg?v=1",
-     "credit": "La Dépêche"
+     "fil": []
     }
    ]
   }
@@ -4107,15 +3857,20 @@ const EDITION={
  "dossiers": {
   "Iran et États-Unis": {
    "onglet": "I",
-   "titre": "Guerre en Iran : Washington et Israël relancent des bombardements massifs, Téhéran riposte",
-   "resume": "Dans la nuit du 1er au 2 janvier, les États-Unis et Israël ont lancé une **offensive aérienne conjointe** contre l'Iran. Donald Trump dit avoir visé le **guide suprême** Mojtaba Khamenei, dont le sort n'est pas précisé. L'Iran a tiré sur **Israël et des pays du Golfe**. La guerre, commencée fin février 2026, était presque suspendue depuis plusieurs mois. Aucun bilan humain n'est connu.",
+   "titre": "Iran : au moins 25 morts après la reprise des bombardements, toute la région touchée",
+   "resume": "Dans la nuit du 1er au 2 janvier, les États-Unis et Israël ont lancé une **offensive aérienne conjointe** contre l'Iran. Elle a fait au moins **25 morts**, selon la télévision d'État. Le sort du **guide suprême** Mojtaba Khamenei, pris pour cible, est inconnu. L'Iran riposte contre Israël et des pays du Golfe. La guerre a commencé le 28 février 2026 et connaissait une accalmie depuis quelques mois.",
    "decor": "mer",
-   "maj": 1798868321,
+   "maj": 1798886196,
    "chiffres": [
     {
+     "valeur": "25 morts",
+     "texte": "au moins en Iran, premier bilan de la télévision d'État samedi",
+     "source": "L'Humanité"
+    },
+    {
      "valeur": "27 provinces",
-     "texte": "iraniennes au moins visées dans la nuit du 1er au 2 janvier",
-     "source": "CNews"
+     "texte": "iraniennes sur 31 visées dans la nuit, selon le Croissant-Rouge",
+     "source": "L'Humanité"
     },
     {
      "valeur": "44 navires",
@@ -4136,10 +3891,6 @@ const EDITION={
     [
      "2026-12-29",
      "Téhéran confirme avoir reçu une offre américaine de négociations directes"
-    ],
-    [
-     "2026-12-30",
-     "Donald Trump réunit ses conseillers en Floride pour examiner de nouvelles frappes"
     ],
     [
      "2026-12-30",
@@ -4164,6 +3915,14 @@ const EDITION={
     [
      "2027-01-02",
      "Le Figaro annonce la mort de Saïd Jalili, représentant du guide suprême et ancien négociateur du nucléaire"
+    ],
+    [
+     "2027-01-02",
+     "Des drones frappent les ambassades américaines de Riyad et de Bagdad"
+    ],
+    [
+     "2027-01-02",
+     "Les Gardiens de la révolution interdisent aux pétroliers d'accoster aux terminaux du golfe Persique"
     ]
    ],
    "comprendre": [
@@ -4178,9 +3937,9 @@ const EDITION={
      "source": "D'après Le Monde, France 24 et Libération"
     },
     {
-     "question": "Le conflit peut-il s'étendre ?",
-     "texte": "La riposte iranienne touche déjà plusieurs pays du Golfe. Le chercheur David Khalfa juge réel le risque d'une extension géographique. Autour du détroit d'Ormuz, des navires étaient déjà attaqués avant cette reprise.",
-     "source": "D'après Le Figaro et Les Echos"
+     "question": "Quelles conséquences hors d'Iran ?",
+     "texte": "Des tirs iraniens touchent le Golfe, et un homme a été tué à Dubaï. Air France, British Airways et Lufthansa annulent des vols vers la région. Les prix des carburants risquent aussi de remonter : les premiers effets sont attendus lundi 4 janvier, selon BFM.",
+     "source": "D'après franceinfo et BFM"
     }
    ],
    "positions": [
@@ -4191,19 +3950,24 @@ const EDITION={
     },
     {
      "nom": "Téhéran",
-     "texte": "L'Iran jure de « mettre à genoux » ses ennemis et demande une réunion d'urgence du Conseil de sécurité de l'ONU.",
-     "source": "D'après France 24 et BFM"
+     "texte": "L'Iran dément les projets d'assassinat et les armes chimiques dont Washington l'accuse, et demande une réunion d'urgence de l'ONU.",
+     "source": "D'après Le Figaro et L'Humanité"
     },
     {
      "nom": "Les démocrates américains",
      "texte": "Leurs chefs au Congrès réclament la fin « immédiate » de la guerre et préparent un texte contraignant.",
      "source": "D'après Le Figaro"
+    },
+    {
+     "nom": "Pékin",
+     "texte": "La Chine condamne les frappes et estime que les moyens militaires ne permettent pas de résoudre les problèmes.",
+     "source": "D'après L'Humanité"
     }
    ],
    "suite": [
     "Le sort du guide suprême Mojtaba Khamenei, visé par les frappes",
-    "3 janvier : le nouveau Congrès américain, à majorité démocrate, prend ses fonctions",
-    "La semaine prochaine : un texte démocrate pour mettre fin à la guerre, à la Chambre des représentants"
+    "2 janvier : Donald Trump doit s'exprimer à 15 heures, heure de Paris, selon Les Echos",
+    "À partir du 3 janvier : le Congrès à majorité démocrate, qui prépare un texte pour mettre fin à la guerre"
    ],
    "carte": {
     "p": [
@@ -4232,8 +3996,8 @@ const EDITION={
      "at": 1798885742,
      "site": "la-croix.com",
      "acc": 2,
-     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements contre l’Iran, accusant le pays de préparer des assassinats de responsables américains et des attaques chimiques. Les Gardiens de la révolution ont rejeté ces…",
-     "img": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg"
+     "img": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg",
+     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements contre l’Iran, accusant le pays de préparer des assassinats de responsables américains et des attaques chimiques. Les Gardiens de la révolution ont rejeté ces…"
     },
     {
      "title": "DIRECT - Trump relance la guerre en Iran : le sort du Guide suprême Mojtaba Khamenei inconnu",
@@ -4242,8 +4006,8 @@ const EDITION={
      "at": 1798885698,
      "site": "lesechos.fr",
      "acc": 2,
-     "desc": "Des frappes américaines et israéliennes ciblent des hauts responsables du régime iranien et des infrastructures civiles et militaires. Téhéran a répondu et deux ambassades américaines au Moyen-Orient auraient été touchées, à Ryad…",
-     "img": "https://media.lesechos.com/api/v1/images/view/6b38bd5efd78d79fff000911/640x360/0220270069448-web-tete.jpg"
+     "img": "https://media.lesechos.com/api/v1/images/view/6b38bd5efd78d79fff000911/640x360/0220270069448-web-tete.jpg",
+     "desc": "Des frappes américaines et israéliennes ciblent des hauts responsables du régime iranien et des infrastructures civiles et militaires. Téhéran a répondu et deux ambassades américaines au Moyen-Orient auraient été touchées, à Ryad…"
     },
     {
      "title": "DIRECT. Frappes américaines et israéliennes en Iran: l'État hébreu assure avoir visé de \"nombreux dirigeants\" iraniens dont le guide suprême",
@@ -4260,8 +4024,8 @@ const EDITION={
      "at": 1798885445,
      "site": "lefigaro.fr",
      "acc": 2,
-     "desc": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi.",
-     "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2027/01/02/0ad969dc4d1ec5578567366f07b62fcacf8061e398b88f70497faadef562279c.jpg"
+     "img": "https://i.f1g.fr/media/cms/3000x1688_crop/2027/01/02/0ad969dc4d1ec5578567366f07b62fcacf8061e398b88f70497faadef562279c.jpg",
+     "desc": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi."
     },
     {
      "title": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
@@ -4270,8 +4034,8 @@ const EDITION={
      "at": 1798885442,
      "site": "lefigaro.fr",
      "acc": 2,
-     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg",
+     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…"
     },
     {
      "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
@@ -4280,8 +4044,8 @@ const EDITION={
      "at": 1798885395,
      "site": "franceinfo.fr",
      "acc": 1,
-     "desc": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse l'Iran d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". L'Iran a répliqué en lançant des missiles et des drones…",
-     "img": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg"
+     "img": "https://www.franceinfo.fr/pictures/yPe-DcXhrmSt4kTT5ETUgTjYcWE/0x313:6000x3688/432x243/filters:format(jpg)/2027/01/02/6b38c51fd58b2176121554.jpg",
+     "desc": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse l'Iran d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". L'Iran a répliqué en lançant des missiles et des drones…"
     },
     {
      "title": "DIRECT. Guerre en Iran : Donald Trump confirme la reprise des frappes, Téhéran riposte et demande une réunion d'urgence de l'ONU",
@@ -4290,8 +4054,16 @@ const EDITION={
      "at": 1798885354,
      "site": "ladepeche.fr",
      "acc": 2,
-     "desc": "Les États-Unis et Israël ont repris leurs frappes contre l'Iran dans la nuit du vendredi 1er au samedi 2 janvier. Téhéran a riposté en visant plusieurs pays du Moyen-Orient. Suivez l'évolution de la situation en direct.",
-     "img": "https://images.ladepeche.fr/api/v1/images/view/6b389519e762d55b03051dd1/standard/image.jpg?v=1"
+     "img": "https://images.ladepeche.fr/api/v1/images/view/6b389519e762d55b03051dd1/standard/image.jpg?v=1",
+     "desc": "Les États-Unis et Israël ont repris leurs frappes contre l'Iran dans la nuit du vendredi 1er au samedi 2 janvier. Téhéran a riposté en visant plusieurs pays du Moyen-Orient. Suivez l'évolution de la situation en direct."
+    },
+    {
+     "title": "Frappes contre l’Iran : Air France, Lufthansa et British Airways suspendent leurs vols au Moyen-Orient",
+     "media": "La Tribune",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSTI3XzE4QmNteFRIb25hdUc0cnlQNXlZUTQzdmZQeFFzNlc1OVAxZEJPblV1b0hEZUxkYnRRUDJJbHNGcVdjT1NLTGNoNFR6cWhCby05dlE4T19neFhWdHFMQ24yeDc0TFJCd1ktRmtveVczTTlRWFZVeFhHRDdRU2E1Rk9Hem5fZXBtbVBsTTlLS3IwX0pOZ1ZYdWZYbTN0eXA3dzcxbFZTRDF1Y1AyX1p6OFhOVzQ2SlpFTjhCNlJVOWVRWGxiSng1eWg4RTl2QXJhdW8wLXd2Zko1OHRfNHdQUkVLa21NM3FJdWtXWQ?oc=5",
+     "at": 1798885348,
+     "site": "latribune.fr",
+     "acc": 2
     },
     {
      "title": "Les Etats-Unis et Israël frappent à nouveau l’Iran, ce qu’il faut savoir de la reprise de la guerre",
@@ -4300,8 +4072,18 @@ const EDITION={
      "at": 1798885224,
      "site": "huffingtonpost.fr",
      "acc": 1,
-     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements d’envergure contre l’Iran, qui a riposté contre plusieurs pays de la région.",
-     "img": "https://focus.huffingtonpost.fr/2027/01/02/343/0/4118/2316/0/0/60/0/bf1d3d9_upload-1-qz2rmk3dtsoq-afp-20270102-aa-02012027-3106736-v1-highres-karbalatargetedasairstrikeshitfourr.jpg"
+     "img": "https://focus.huffingtonpost.fr/2027/01/02/343/0/4118/2316/0/0/60/0/bf1d3d9_upload-1-qz2rmk3dtsoq-afp-20270102-aa-02012027-3106736-v1-highres-karbalatargetedasairstrikeshitfourr.jpg",
+     "desc": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements d’envergure contre l’Iran, qui a riposté contre plusieurs pays de la région."
+    },
+    {
+     "title": "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-%5Bmonde%5D",
+     "at": 1798885197,
+     "site": "franceinfo.fr",
+     "acc": 1,
+     "img": "https://www.franceinfo.fr/pictures/WuWIEppTf2rnTSsvuqyeN2397Ho/0x281:5416x3328/432x243/filters:format(jpg)/2027/01/02/6b38cefc7d7db209023726.jpg",
+     "desc": "Les frappes israéliennes et américaines ont par ailleurs entraîné la fermeture d'espaces aériens au Moyen-Orient et des dizaines d'annulations et de déroutements de vols."
     },
     {
      "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
@@ -4319,18 +4101,16 @@ const EDITION={
      "at": 1798885043,
      "site": "bfmtv.com",
      "acc": 1,
-     "desc": "La compagnie Air France a annoncé samedi la suspension de ses vols en partance ou à destination de Dubaï, Tel-Aviv, Beyrouth et Riyad après les frappes américano-israéliennes sur l'Iran.",
-     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cQ4V6Hqf9GujubkTrafvKyOni6o=/0x0:1280x720/800x0/images/Frappes-americaines-et-israeliennes-en-Iran-Air-France-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-Moyen-Orient-2409655.jpg"
+     "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/cQ4V6Hqf9GujubkTrafvKyOni6o=/0x0:1280x720/800x0/images/Frappes-americaines-et-israeliennes-en-Iran-Air-France-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-Moyen-Orient-2409655.jpg",
+     "desc": "La compagnie Air France a annoncé samedi la suspension de ses vols en partance ou à destination de Dubaï, Tel-Aviv, Beyrouth et Riyad après les frappes américano-israéliennes sur l'Iran."
     },
     {
-     "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
-     "media": "franceinfo",
-     "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
-     "at": 1798884917,
-     "site": "franceinfo.fr",
-     "acc": 1,
-     "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
-     "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
+     "title": "DIRECT. Guerre au Moyen-Orient : Israël a visé Mojtaba Khamenei et cherche à savoir s’il est mort, riposte de Téhéran sur ses voisins, nombreux vols suspendus... Le point ce samedi",
+     "media": "Sud Ouest",
+     "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOSGlGWUpPWk0xRVNadmVjY2xCbG83T0o3TlBXbFhlRGItTzB5eEloc3lXYWhZR184N1Rsang5Slc1bGk2MHMyUDhtdExLNEM2OWQ1M20tajVfcDFRUUFuOWt1bTZRcmdGZ0NnVmtjSE1HaE5VX252ZFYyUTJTVTdpOElDUFhJTnBZU0ctNFZNVWIxb29hUzJYZE5wOUl5cFlVdm0wM3ViNGplemZkbWZHeG1udm8ya2lmTUVNMFE3OEs4aXlFd1BSWVg3YlhIVDlqR1d6UHd2OUkta1I4dzB1YzRZWUtidDZoZEpCTTY4YzR0VUVkU0Rkam9IQ1RUY3BPOEVYLVJ5Q2hSZW1vSXMtSXZxb1pUUmFJSHRIYlBsT0dMSm5mM3FTektFNjhOZi1UdVVsZWYxQUxuUHVieEVxemRYT3V4VXZCSmZzVVlGTEV6N1J2SWVtcm5TMTVONTViOTkzem1wWkVXSVctZEVneg?oc=5",
+     "at": 1798884800,
+     "site": "sudouest.fr",
+     "acc": 2
     },
     {
      "title": "Frappes israélo-américaines contre l’Iran : la première guerre de Gadi Eisenkot",
@@ -4340,25 +4120,6 @@ const EDITION={
      "site": "liberation.fr",
      "acc": 2,
      "desc": "Les tirs de missiles iraniens se sont succédé dans la nuit de vendredi à samedi dans le ciel d’Israël, en réplique à l’offensive menée par Washington et Tel-Aviv. Le Premier ministre a préparé la population à une longue opération…"
-    },
-    {
-     "title": "Frappes en Iran: Donald Trump essaie «d'inverser un rapport de force défavorable aux États-Unis et à Israël»",
-     "media": "RFI",
-     "url": "https://www.rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-donald-trump-essaie-d-inverser-un-rapport-de-force-d%C3%A9favorable-aux-%C3%A9tats-unis-et-%C3%A0-isra%C3%ABl",
-     "at": 1798884375,
-     "site": "rfi.fr",
-     "acc": 1,
-     "img": "https://s.rfi.fr/media/display/dd5bcdd4-068e-11f2-b23b-595a5dbdf734/w:1024/p:16x9/AFP-20270102-E3TW6WF-v3-HighRes-TopshotUsIranIsraelWar.jpg",
-     "desc": "La guerre est relancée au Moyen-Orient après les attaques israélo-américaines et la riposte de Téhéran dans la région, dans la nuit du vendredi 1er au samedi 2 janvier. Ce sont des frappes deux fois plus puissantes que celles…"
-    },
-    {
-     "title": "DIRECT. Frappes au Moyen-Orient : les États-Unis et Israël disent avoir visé le guide suprême ; l’Iran riposte",
-     "media": "La Croix",
-     "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
-     "at": 1798884272,
-     "site": "la-croix.com",
-     "acc": 2,
-     "img": "https://i.la-croix.com/x/2027/01/02/2626342-les-etats-unis-et-israel-ont-lance-samedi-2-janvie.jpg"
     }
    ],
    "voisins": [
@@ -4407,8 +4168,8 @@ const EDITION={
        "at": 1798884917,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
-       "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
+       "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg",
+       "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties."
       },
       {
        "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
@@ -4417,8 +4178,8 @@ const EDITION={
        "at": 1798884904,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
-       "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
+       "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg",
+       "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties."
       },
       {
        "title": "EN DIRECT - Guerre au Moyen-Orient : deux blessés en Israël, les ambassades américaines à Riyad et Bagdad frappées par des drones",
@@ -4435,32 +4196,28 @@ const EDITION={
      "texte": "Washington a frappé La Havane le 28 décembre. Des élus démocrates préparent une résolution pour empêcher une nouvelle attaque de l'île.",
      "arts": [
       {
-       "title": "Après Cuba, les États-Unis lancent des frappes d’envergure contre l’Iran avec Israël",
-       "media": "Le HuffPost",
-       "url": "https://www.huffingtonpost.fr/international/video/apres-cuba-les-etats-unis-lancent-des-frappes-d-envergure-contre-l-iran-avec-israel_382109.html",
-       "at": 1798871782,
-       "site": "huffingtonpost.fr",
-       "acc": 1,
-       "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg",
-       "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté."
+       "title": "Cuba reconnaît l’existence d’un programme de drones militaires après les frappes américaines",
+       "media": "21News",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVA3MFNjSDM2VVdaNFVubzh4MWt2NFBUejgzNzgyaE5PSWhWSEN2Z3J0cmh1M2JrbmtIYmpvTzhPRHctUXVQNjF2Tk1XTnMtVk9FVjVLWTNzRjl1OVh3MU9sVTZpNE5DaWFDNkxaaWVNZmhlWm85LTZBZlJvUWdKU1BMRkhrM3drN1N3ODVaUXFJTWNxRU1CUzcyYXNyV01LVmdEZWJDXzVNSVBlaENlMFB0SQ?oc=5",
+       "at": 1798884060,
+       "site": "21news.be",
+       "acc": 0
       },
       {
-       "title": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
-       "media": "La Croix",
-       "url": "https://www.la-croix.com/international/frappes-americaines-sur-cuba-pourquoi-l-iran-se-retrouve-t-il-au-cour-de-la-crise-20270101",
-       "at": 1798824454,
-       "site": "la-croix.com",
-       "acc": 2,
-       "img": "https://i.la-croix.com/x/2027/01/01/2626081-le-porte-parole-du-ministere-iranien-des-affaires-.jpg",
-       "desc": "Donald Trump affirme que les armes « très puissantes » qu’il accuse Cuba de produire pourraient venir d’Iran. Alors que Washington envisagerait de lancer de nouvelles frappes sur la République islamique, cette dernière a démenti…"
+       "title": "Etats-Unis : des élus démocrates préparent une procédure de destitution de Donald Trump après les frappes contre l'Iran et Cuba",
+       "media": "Actualités Tunisie Focus",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOelNXQVZ6djItRE5Xa1ZNUThKVkE3VnkyckhmTzEwV2JUdUo4azVlV3MtUUhUM2JtQ3g1dzVIWEl4U0ZvYjZteU1MVmpTWnI0bEdocUpEUEZydkRUc0NSdWIxNzRJRkctd0FuS1hGN0VYbjkzckR0dF9fcE80WmluX01Wdl8tOC04cDQ0Y0FaQUZUWmlwbVpUU3lxTV83VHc3dlNGUFFGUkpJWFFMT096bWV1VVdQUXI2TXNfOWNHcldTQUhWZG8tbzdNMm5PZmJRTTRVb2NPSEl2LXdsR3BfZGFCZ3B2R3dPcVh3VVdaQmFhUDQ5UXNteWVSNkIxODZB?oc=5",
+       "at": 1798881798,
+       "site": "tunisiefocus.com",
+       "acc": 0
       },
       {
-       "title": "États-Unis: après ses frappes sur Cuba, Donald Trump exhume une loi anticommuniste de la Guerre froide",
-       "media": "tv5monde",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT0M1MUZETFVxRi1YTEltTExacWxoYjIxdFhEbmVYZnJua3BISGhJaXB4Q3BBRlBBV19Jd3J3amIxQl91Rm1xVVVQc2JaQzNRN1B0YWxaNzIxcG95SzZTYTUtT2xKeWF4OXpYNkFSSHZSUGd5c3Y5ajdsUF9wdzVpSFdtdUVxckU1bkh2VTAwYl82U3ZJNWkyZHNxVXZKOGpOZ1lxZ3dvS1VzS2NnNkhLQXk4NmszMG5VVHg3QzNBWG9pNE1odXN0VzNEckZyc2kycjRZdjJJRi1yaW50bVQ0ZkxrVXBJRzdUMjZ3?oc=5",
-       "at": 1798823520,
-       "site": "information.tv5monde.com",
-       "acc": 1
+       "title": "Cuba, Iran… Le nouveau Congrès démocrate pourra-t-il empêcher Donald Trump de bombarder à sa guise",
+       "media": "Le Parisien",
+       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOWNTZnhiMUpTZ2NHTUdBZUpHMVBIUTdIeHhBVnRiVlEwSmcxa00zOWxoaGpMbWJ4S3paRlYtM01URE9UV1c5R1lkdlhrbFVfb0taZ3U5RVJRajFlR2NVYXdDODBrbTNvc2xyUDlfUTRncXd6UHdBOXEwUWxpQVB6Z2o3ejFrcVRWdkRBbjRMVGd2REZZVTVkdEZvU0NwaXRNYXJ4d3Z6RzBYaWV2QUVHem9MUGJ5RHhjSTQ5UExYUHkyQzZ2YkEtRFhhaTFnTDkxODdKQnpwaXVyQ0Q3djd0dFI2Vk1kOW0tLXlhYm9TdUpHeUNFZi1EakdCS3JsbUZneTMtYy02N1JxZw?oc=5",
+       "at": 1798873200,
+       "site": "leparisien.fr",
+       "acc": 2
       }
      ]
     }
@@ -4473,7 +4230,7 @@ const EDITION={
    "titre": "Cuba admet avoir fabriqué des drones « défensifs » sur les sites bombardés",
    "resume": "Les États-Unis ont bombardé lundi 28 décembre le **port de La Havane**. Vendredi, Cuba a reconnu qu'elle y fabriquait des **drones**, à usage uniquement « défensif ». Le renseignement américain confirme ce programme, **sans menace imminente** selon Le Figaro. Donald Trump, lui, veut réactiver une loi anticommuniste de 1954 et n'exclut pas de frapper encore.",
    "decor": "ville",
-   "maj": 1798868321,
+   "maj": 1798886196,
    "chiffres": [
     {
      "valeur": "32 bombes",
@@ -4592,6 +4349,14 @@ const EDITION={
    },
    "arts": [
     {
+     "title": "Cuba reconnaît l’existence d’un programme de drones militaires après les frappes américaines",
+     "media": "21News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVA3MFNjSDM2VVdaNFVubzh4MWt2NFBUejgzNzgyaE5PSWhWSEN2Z3J0cmh1M2JrbmtIYmpvTzhPRHctUXVQNjF2Tk1XTnMtVk9FVjVLWTNzRjl1OVh3MU9sVTZpNE5DaWFDNkxaaWVNZmhlWm85LTZBZlJvUWdKU1BMRkhrM3drN1N3ODVaUXFJTWNxRU1CUzcyYXNyV01LVmdEZWJDXzVNSVBlaENlMFB0SQ?oc=5",
+     "at": 1798884060,
+     "site": "21news.be",
+     "acc": 0
+    },
+    {
      "title": "Cuba, fil rouge entre le Vatican et les États-Unis",
      "media": "La Croix",
      "url": "https://www.la-croix.com/religion/cuba-fil-rouge-entre-le-vatican-et-les-etats-unis-20270101",
@@ -4610,6 +4375,14 @@ const EDITION={
      "acc": 1,
      "img": "https://focus.huffingtonpost.fr/2027/01/02/0/0/4200/2362/0/0/60/0/6cf1ad5_upload-1-mn2ua0pp5pm7-afp-20270102-e3tx2nr-v3-highres-topshotusiranisraelwar.jpg",
      "desc": "Donald Trump a indiqué que l’armée avait ciblé le Guide suprême iranien Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution. Téhéran a de son côté annoncé avoir riposté."
+    },
+    {
+     "title": "Cuba : à Nantes (Loire-Atlantique), 13 partis et syndicats appellent à manifester",
+     "media": "Stéphane Larue News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNXzdwbzBsbWJWS2Q5RmdxX1NqZGRoOTBuMmRRaWJXdHNtdEdjUF9UM2l2QnJuX2YtWHBHM2xmbDBOV3JMX3M0Tm8yVGQ1NmdFRVUxUUJoRkNuQU9wVW1IdV9kTnY1cFJxU1JBVldkLXhWamNYdFF5Qk1yUjdjS0x5TzBINk4yWjdlRVZVa1JNLXVIcjI3NlllUE5DVmc1dWZoMGQtQWdn?oc=5",
+     "at": 1798868308,
+     "site": "stephanelarue.com",
+     "acc": 0
     },
     {
      "title": "Frappes américaines à Cuba : depuis Nouméa, Enrique s'inquiète pour sa famille et son pays",
@@ -4690,32 +4463,12 @@ const EDITION={
      "desc": "Le renseignement américain confirme l’existence de ce programme, sans toutefois faire état d’une menace imminente pour les États-Unis."
     },
     {
-     "title": "Cuba reconnaît la fabrication de drones sur les installations bombardées par les États-Unis",
-     "media": "lanouvellerepublique.fr",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNnQ5NEFpVHZsVUFqNzhfRFdfWnl4WjdfSF96NW90ZWRGVTRuYWpraWhNdm40QzBDaGVrc0dTaXRvNThLWDNSUkU2Xy01R2FQbWZvdXUzZXp2NXQ3MGNyaG8wQ3NtY3Jpd09EckNCclJxbWtSVnAwV2dCVlc3MWkyb0NaS0Y3aDhXQUxDV1RFT2NQODcwV2xhNEtLQlFsU21OV05DU1hfMnJTVjY3NEprUWkwSkkxVnJUSmUzLXBvdF9HVHlCOVNhUlFjUUFBQkZXQWFvMVpGa3ozektYSVVPSw?oc=5",
-     "at": 1798825252,
-     "site": "lanouvellerepublique.fr",
-     "acc": 2
-    },
-    {
-     "title": "REPORTAGE. « Ils ne lâcheront le pouvoir que par la force » : à Cuba, les opposants au régime divisés sur l’intervention des États-Unis",
-     "media": "Ouest-France",
-     "url": "https://www.ouest-france.fr/monde/cuba/reportage-ils-ne-lacheront-le-pouvoir-que-par-la-force-a-cuba-les-opposants-au-regime-divises-sur-lintervention-des-etats-unis-650e1284-05bb-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "at": 1798824622,
-     "site": "ouest-france.fr",
-     "acc": 2,
-     "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTBjZTM5NjdlNTdlZjYyYWVmNTQ4MjA4YmFiMjg2ZWM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=855077c23593f5fcf1cfdb990413390cddc2906a48f3c031e2cc715be41eadb5",
-     "desc": "Trois jours après les bombardements américains sur La Havane, certains adversaires du régime communiste espèrent que Washington ira jusqu’à provoquer sa chute. D’autres, victimes de la répression, refusent de voir le sort de leur…"
-    },
-    {
-     "title": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
-     "media": "La Croix",
-     "url": "https://www.la-croix.com/international/frappes-americaines-sur-cuba-pourquoi-l-iran-se-retrouve-t-il-au-cour-de-la-crise-20270101",
-     "at": 1798824454,
-     "site": "la-croix.com",
-     "acc": 2,
-     "img": "https://i.la-croix.com/x/2027/01/01/2626081-le-porte-parole-du-ministere-iranien-des-affaires-.jpg",
-     "desc": "Donald Trump affirme que les armes « très puissantes » qu’il accuse Cuba de produire pourraient venir d’Iran. Alors que Washington envisagerait de lancer de nouvelles frappes sur la République islamique, cette dernière a démenti…"
+     "title": "Frappes américaines à Cuba: l'inquiétude des habitants / La Lituanie prend la tête du Conseil de l'Union européenne / Belgique: Bruxelles bannit les trottinettes en libre-service...",
+     "media": "Le français facile avec RFI",
+     "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPRG1iNng3UVVhUHRPeGxQUXhTNFFoTGlpU0hJdU1mYTdqdThrYmtCaWRkSXhFYlRxTDRfd0FjZ01zeUItWXBJekZfNWVSZjNYMGNYem1UcThPNV8yN1RXQU5qaEVXdDhVU2FLSzNPaTJSNG9hR2wxV0lhUWVYeGtZM242UkVoY1FpbUdITi1OZlh5OWIyVXVxcWI3d3pCRnVYSHJRNjZGNUhLWHRqY2lka0VpUElRYW5NTnVWazNJcXpDM2k3UFdteXMyOTB2eHJUanFqeGRHU29SMVota0VHdUFFVUlwUE1nVWFTUVhaMWVwR29mTFd6U2xRRG8tdlVlaXJRckJVRktvZnZKQUd1T2hBNi1Zdjc5am5IQ1laMVdqbzRtbl81el9ZYUlBbW5ZOFY3SU9uSUFVMVFxbHdRY2lLTmdSYThJT0Y1WVBKc2JEUXZtUzN5YU5OSUxleXJ2QUNjcVY1VlJkUXoyNG9ZODRnX010U0JFTUNUdnRyVFlGQnVKdmcwWGdLbGphVENVQ1E?oc=5",
+     "at": 1798825884,
+     "site": "francaisfacile.rfi.fr",
+     "acc": 0
     }
    ],
    "voisins": [
@@ -4828,18 +4581,18 @@ const EDITION={
   }
  },
  "audio": {
-  "id": "13852cc991",
+  "id": "fbd54b8198",
   "textes": [
    "Bonjour. Voici l'essentiel de l'actualité, ce samedi deux janvier.",
-   "La guerre a repris en Iran. Les États-Unis et Israël ont bombardé massivement le pays cette nuit. Donald Trump dit avoir visé le guide suprême, Mojtaba Khamenei, dont le sort n'est pas précisé. L'Iran a riposté contre Israël et des pays du Golfe. Aucun bilan n'est connu.",
-   "En Ukraine, la trêve du Nouvel An a pris fin vendredi soir. Une alerte aux missiles a ensuite retenti à Kiev. Six civils ont été tués pendant cette pause de quarante-huit heures, selon l'Ukraine.",
-   "À Gaza, au moins dix-huit personnes, dont deux enfants, sont mortes vendredi dans des frappes et des tirs israéliens. C'est le bilan quotidien le plus lourd depuis l'arrivée du Premier ministre Gadi Eisenkot, en décembre.",
-   "En France, la tempête Éric. La Gironde et les Landes restent en vigilance rouge. Plusieurs cours d'eau ont débordé et la pluie doit continuer ce samedi. La tempête a fait cinq blessés en France.",
-   "Un pirate informatique affirme avoir volé une énorme quantité de données au ministère du Logement. Le ministère n'a rien confirmé. Le Premier ministre réunit une cellule de crise lundi matin.",
-   "La nuit du Nouvel An a été un peu plus calme. Huit cent vingt-et-un véhicules ont brûlé, soit trente pour cent de moins que l'an dernier. Mais cinquante policiers et gendarmes ont été blessés, selon le ministère de l'Intérieur.",
-   "À Toulouse maintenant. Un arbre d'une quinzaine de mètres est tombé vendredi sur l'avenue Jules-Julien. Il a écrasé deux voitures en stationnement. Personne n'a été blessé.",
-   "Trois jeunes Toulousains sont en prison, mis en examen pour le meurtre d'un père de famille à Valence, dans la Drôme. Ils disent avoir été recrutés pour intimider les habitants, sur fond de trafic de drogue.",
-   "Et dans les Pyrénées, la neige va tomber de plus en plus bas. Les retours de vacances s'annoncent très difficiles ce samedi en montagne.",
+   "En Iran, les bombardements américains et israéliens ont fait au moins vingt-cinq morts, selon la télévision d'État. Le sort du guide suprême, visé par les frappes, reste inconnu. Téhéran riposte contre Israël et des pays du Golfe. Deux ambassades américaines ont été touchées par des drones.",
+   "Conséquence pour les voyageurs : Air France suspend ses vols vers Dubaï, Tel-Aviv, Beyrouth et Riyad. D'autres compagnies européennes annulent aussi les leurs.",
+   "En Ukraine, la trêve du Nouvel An est terminée. Kiev accuse la Russie de près de dix mille violations en deux jours. Seize civils ont été tués, selon Radio France Internationale. D'autres médias parlent de six morts.",
+   "En France, la tempête Éric s'éloigne. La vigilance rouge est levée en Gironde et dans les Landes. Mais treize départements restent en orange. Ce matin, trois cent cinquante mille foyers étaient encore privés d'électricité, surtout en Bourgogne-Franche-Comté.",
+   "Un pompier de vingt-neuf ans est mort en combattant un incendie à Longwy, en Meurthe-et-Moselle. Un de ses collègues est grièvement intoxiqué, mais sa vie n'est pas en danger.",
+   "À cent jours de l'élection présidentielle, un ralliement à droite. Daniel Fasquelle, trésorier de campagne de Bruno Retailleau, choisit de soutenir David Lisnard, le maire de Cannes.",
+   "À Toulouse maintenant. Deux hommes ont été attaqués au couteau dans un même quartier, à quelques heures d'intervalle. L'un d'eux, âgé de vingt-et-un ans, a été blessé dans le dos vendredi soir.",
+   "Dans la région, le Tarn et le Tarn-et-Garonne sont passés en vigilance orange aux crues. Vingt-sept personnes ont été évacuées dans la commune de Laguépie.",
+   "Et en montagne, la neige tombe de plus en plus bas. Les retours de vacances s'annoncent très difficiles ce samedi.",
    "C'était l'essentiel de l'actualité. Bonne journée, et soyez prudents sur les routes."
   ],
   "local": [
