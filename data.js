@@ -1,7 +1,7 @@
 // Édition générée automatiquement à partir de Google Actualités, résumés rédigés par une IA
 const EDITION={
  "at": 1798886196,
- "maj": 1798886247,
+ "maj": 1798886331,
  "tabs": [
   {
    "name": "International",
@@ -20,20 +20,20 @@ const EDITION={
      "reach": 63,
      "arts": [
       {
-       "title": "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
+       "title": "Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran",
        "media": "Le Figaro",
-       "url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
-       "at": 1798886042,
+       "url": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
+       "at": 1798886297,
        "site": "lefigaro.fr",
        "acc": 2,
-       "desc": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi.",
-       "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/0ab0a6b1b43e960aa73c5b23c7ebf383aea38cb15df06ba3ab21ecf10e4f8d6f.JPG"
+       "desc": "L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump.",
+       "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG"
       },
       {
        "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
        "media": "franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
-       "at": 1798885926,
+       "at": 1798885751,
        "site": "franceinfo.fr",
        "acc": 1,
        "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
@@ -142,7 +142,7 @@ const EDITION={
        "L'Iran et les États-Unis démentent toute action militaire après des explosions inexpliquées"
       ]
      ],
-     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/0ab0a6b1b43e960aa73c5b23c7ebf383aea38cb15df06ba3ab21ecf10e4f8d6f.JPG",
+     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG",
      "credit": "Le Figaro"
     },
     {
@@ -236,8 +236,8 @@ const EDITION={
       ]
      ],
      "fil": [],
-     "img": "https://www.franceinfo.fr/pictures/WuWIEppTf2rnTSsvuqyeN2397Ho/0x281:5416x3328/432x243/filters:format(jpg)/2027/01/02/6b38cefc7d7db209023726.jpg",
-     "credit": "franceinfo"
+     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/0ab0a6b1b43e960aa73c5b23c7ebf383aea38cb15df06ba3ab21ecf10e4f8d6f.JPG",
+     "credit": "Le Figaro"
     },
     {
      "label": "Guerre en Ukraine",
@@ -4271,14 +4271,24 @@ const EDITION={
    },
    "arts": [
     {
-     "title": "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
+     "title": "Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran",
      "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
-     "at": 1798886042,
+     "url": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
+     "at": 1798886297,
      "site": "lefigaro.fr",
      "acc": 2,
-     "desc": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi.",
-     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/0ab0a6b1b43e960aa73c5b23c7ebf383aea38cb15df06ba3ab21ecf10e4f8d6f.JPG"
+     "desc": "L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump.",
+     "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG"
+    },
+    {
+     "title": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
+     "media": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+     "at": 1798886222,
+     "site": "lefigaro.fr",
+     "acc": 2,
+     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
+     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
     },
     {
      "title": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
@@ -4287,18 +4297,8 @@ const EDITION={
      "at": 1798885926,
      "site": "franceinfo.fr",
      "acc": 1,
-     "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
-     "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
-    },
-    {
-     "title": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
-     "media": "Le Figaro",
-     "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-     "at": 1798885862,
-     "site": "lefigaro.fr",
-     "acc": 2,
-     "desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le…",
-     "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
+     "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg",
+     "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties."
     },
     {
      "title": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
@@ -4449,8 +4449,8 @@ const EDITION={
        "at": 1798885926,
        "site": "franceinfo.fr",
        "acc": 1,
-       "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
-       "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
+       "img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg",
+       "desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties."
       },
       {
        "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
@@ -4503,7 +4503,7 @@ const EDITION={
      ]
     }
    ],
-   "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/0ab0a6b1b43e960aa73c5b23c7ebf383aea38cb15df06ba3ab21ecf10e4f8d6f.JPG",
+   "img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG",
    "credit": "Le Figaro"
   },
   "Frappes sur Cuba": {

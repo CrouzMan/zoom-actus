@@ -1,7 +1,35 @@
 {
-"date": 1798886244,
+"date": 1798886326,
 "ville": "31555",
 "articles": [
+{
+"titre": "Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798886297,
+"lien": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
+"google": false,
+"desc": "L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump.",
+"img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG"
+},
+{
+"titre": "Bayonne - Toulouse, Top 14 2026-2027, match en direct le 02-01-2027",
+"media": "L'Équipe",
+"zone": "T",
+"date": 1798886242,
+"lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMUNWNFlHdkFPWnZaOVk2X2JKV3BTUmVIRDI1SFFDUEw1eVhDTVh5eUh2UklMMVZjOWNsWkdGNnUtMFRGWVVTczlVMmZJOVBoMGdUTnUwZDczRDhOOHNORV9ralk0X1dQX2xqYTR5WDJNcUtiMHAtX1VNYmllUGpaeVByUUdFVHE2OHp5WVV4UQ?oc=5",
+"google": true
+},
+{
+"titre": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798886222,
+"lien": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+"google": false,
+"desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite",
+"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
+},
 {
 "titre": "Toulouse - Angers, Ligue 1, match en direct le 02/01/2027",
 "media": "L'Équipe",
@@ -11,11 +39,11 @@
 "google": true
 },
 {
-"titre": "Bayonne - Toulouse, Top 14 2026-2027, match en direct le 02-01-2027",
-"media": "L'Équipe",
+"titre": "Une maison ravagée par les flammes au sud de Toulouse, les pompiers réussissent à éviter la propagation à un logement voisin",
+"media": "ladepeche.fr",
 "zone": "T",
-"date": 1798886181,
-"lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMUNWNFlHdkFPWnZaOVk2X2JKV3BTUmVIRDI1SFFDUEw1eVhDTVh5eUh2UklMMVZjOWNsWkdGNnUtMFRGWVVTczlVMmZJOVBoMGdUTnUwZDczRDhOOHNORV9ralk0X1dQX2xqYTR5WDJNcUtiMHAtX1VNYmllUGpaeVByUUdFVHE2OHp5WVV4UQ?oc=5",
+"date": 1798886160,
+"lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR09WOGYzTHVCMUpTb0lNa3pyUERmRXc3UUthZHFmZ1JnR09kV0FVZ2xvWDV6NjFjX2N0dzg1eDFuMElxMDI1REZKSmpBLW9UTHl6VDE2UXJnZGJ0SlcyeGV5MXNNZlFRR2JYNlhwZG9NLV9lMFVpSE4tQ2dlUFV4cTVmX1dqcmp1Q3FkUl9ZWVRNVHhlREQ0RXFreHRSUWVySUF6V1FQWkRTOUpEcmRmTmt5WC1qWVgwVFZlZi1VZ3RRZW9OOWxrV2NNTTJNTnZ2ZmpaRVJSQ0c4eElsUndoTE5wOS14bW1kc0N6NGJDc2ZzTTNYQ041VFNoNXFtSXdRWkE?oc=5",
 "google": true
 },
 {
@@ -57,26 +85,6 @@
 "img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/b50c69b8722e78b0596125fe617f9d28b63866ee6b4a4dc1e6b7ee58e171ab90.jpg"
 },
 {
-"titre": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
-"media": "franceinfo",
-"zone": "I",
-"date": 1798885926,
-"lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
-"google": false,
-"desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
-"img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
-},
-{
-"titre": "EN DIRECT - Guerre au Moyen-Orient : l’Iran dément les accusations américaines de projets d’assassinat et d’armes chimiques",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798885862,
-"lien": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-"google": false,
-"desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite",
-"img": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/3855223ba25911555dd0da0d9d4285d15f3a7595d3478dfd45c76b8a1c41cc7c.jpg"
-},
-{
 "titre": "« Singin’ in the Rain » au Lido : une comédie musicale joyeuse qui manque parfois un peu de relief",
 "media": "L'Humanité",
 "zone": "",
@@ -85,6 +93,24 @@
 "google": false,
 "desc": "Dernière production de la célèbre salle parisienne, cette adaptation du film \"Chantons sous la pluie\" séduit, sans toutefois parvenir à égaler la qualité des spectacles précédents.",
 "img": "https://www.humanite.fr/wp-content/uploads/2026/12/SITR5_ValentinFolliet.jpg?w=1200"
+},
+{
+"titre": "Acheter une 2 CV à 150 000 euros, est-ce bien raisonnable ?",
+"media": "Le Point",
+"zone": "",
+"date": 1798885800,
+"lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aMllteldYVmZaak1pdHBQMm0zZlpUajdfNFZSLWpwNTZDZUxiRldiYmtkel9GN3BGbVlyUmxld21XRlBfZkJKelgyUmc1SHZtQjN3OTZyZkZZbWxFSHljTmMzbXFMSC1CblhtZ2c1emtZX2hzdzZaS25ybw?oc=5",
+"google": true
+},
+{
+"titre": "DIRECT. Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
+"media": "franceinfo",
+"zone": "I",
+"date": 1798885751,
+"lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
+"google": false,
+"desc": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
+"img": "https://www.franceinfo.fr/pictures/vl4snq4ghqb85g5c1dwUSJAfmx8/0x312:6000x3687/432x243/filters:format(jpg)/2027/01/02/6b38b266b0638083664991.jpg"
 },
 {
 "titre": "EN DIRECT – Guerre au Moyen-Orient : au moins 25 morts en Iran et aucune nouvelle du Guide suprême ciblé par l’attaque américano-israélienne",
@@ -762,16 +788,16 @@
 "google": true,
 "groupe": [
 [
-"British Airways, Lufthansa et maintenant Air France: les bombardements au Moyen-Orient paralysent le trafic aérien international",
-"BFM"
-],
-[
-"Reprise du conflit au Moyen-Orient : les frappes sur l’Iran ont une première répercussion en Belgique",
-"RTL Info"
+"Frappes contre l’Iran : Air France, Lufthansa et British Airways suspendent leurs vols au Moyen-Orient",
+"La Tribune"
 ],
 [
 "Ils devaient rejoindre les Maldives : un avion d'Air France parti de Paris est dérouté en Égypte",
 "Actu.fr"
+],
+[
+"Reprise du conflit au Moyen-Orient : les frappes sur l’Iran ont une première répercussion en Belgique",
+"RTL Info"
 ],
 [
 "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
@@ -836,7 +862,7 @@
 "date": 1798883157,
 "lien": "https://www.humanite.fr/-/-/la-delirante-annonce-de-lattaque-par-donald-trump",
 "google": false,
-"desc": "Sur son réseau social Truth Social, Donald Trump a publié un communiqué qui expose les raisons de la reprise des frappes contre la République islamique d'Iran. Triomphal, il écrit : « Ce soir, les États-Unis ont frappé la République islamique d'Iran lors d'une attaque menée à l'aide de missiles, d'avions et de drones, d'une ampleur rarement vue…",
+"desc": "Sur son réseau social Truth Social, Donald Trump a publié un communiqué qui expose les raisons de la reprise des frappes contre la République islamique d’Iran. Triomphal, il écrit : « Ce soir, les États-Unis ont frappé la République islamique d’Iran lors d’une attaque menée à l’aide de missiles, d’avions et de drones, d’une ampleur rarement vue dans…",
 "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
 },
 {
@@ -1226,16 +1252,6 @@
 "google": false,
 "desc": "Une partie de la gauche française a dénoncé les frappes américano-israéliennes sur l'Iran. Dans un post sur X, Jean-Luc Mélenchon, le leader de la France Insoumise, a écrit : « USA et Israël reprennent leurs activités d’agressions militaires conjointes. Aucune raison militaire ne paraît concernée. La guerre devient plutôt un moyen de stabilisation de la situation politique interne de ces…",
 "img": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672"
-},
-{
-"titre": "Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798881646,
-"lien": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
-"google": false,
-"desc": "L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump.",
-"img": "https://i.f1g.fr/media/cms/orig/2027/01/02/20ac7e8ba7662786a1d128c92d057bbed9a39ee75b1362171d168457cbc10120.JPG"
 },
 {
 "titre": "EN DIRECT, Iran : représailles iraniennes, réactions politiques en cascade, vols annulés… les bombardements israélo-américains secouent tout le Moyen-Orient",
@@ -2161,6 +2177,32 @@
 "date": 1798877318,
 "lien": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOclh2TzlDd1BySjRaNVk4b0RfTXRtVjdVTGJYbEVzQ2tKSjVsZTJSYzM4TlNaWE5VV085cEozTmN5eVo5WFJRZ1ZPRWdBRE82ZnFWTlJseS1STnFzUWNCZXE4b2puX1M0c1k2aGtfRWg4aGl1X2RNdmVFYUlQakZNb2hTX3JHM1FRNlJHTngxQU8wZlJnTnhDUEZvUVA1YUxKLUkybXRuckgtVVFhQ0lXLVhuTDFlbW9TUzI5Vl81LVplQWhDbkdjTVFHNDU2a2RneUNuMVFKV1QtMXJZMTlOcnJhaC1MYUtGeEhIMlBTYU1abFJSVVZSazdMc3U0cHJyN1lCSXhOQWlya2t0UFUtdzc1TXc3Tl8xSkJMS1ExWjRuLXhpVjl0X2hfMzFjVUhnN3U1TFh0QXRuTkY4U2hTUlp4YmtOczF5LXF2VVl5d0V6S2owdXc?oc=5",
 "google": true
+},
+{
+"titre": "Mercato PSG : le nouveau prix fou réclamé par la Juventus pour Kenan Yildiz",
+"media": "Foot Mercato",
+"zone": "",
+"date": 1798877201,
+"lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbnNqT19uczM1bi1iQXNmMElFVl9mUDlCQzRQRXFKUVM2NGIwS3V5bnVKOFFfaC1wbUVmcnZQOEVkWi1objNnWlBMT1JobzVkTjcxQ3ljRTU2SXFvRUZYWjI3TVdsbXlWOGc4dldRakVZeTFVZFlaem1OOTFwUVZxY3JkenJtdWhRYURiU1ZlLUtSREhqQ1BJWTM0TFMxdXBZMDVQOTlBdW9Tc1dOS3hXTzZJaG5jbUxGallsVHk4OA?oc=5",
+"google": true,
+"groupe": [
+[
+"Kenan Yildiz recale Arsenal et ne veut que le PSG !",
+"Foot Mercato"
+],
+[
+"Formé au Bayern, première grosse blessure, fan de Del Piero… 5 choses à savoir sur Kenan Yildiz, l’ailier de la Juventus dans le viseur du PSG",
+"Le Figaro"
+],
+[
+"Mercato : le PSG se lance sur la piste de Kenan Yildiz, ailier de la Juventus",
+"L'Équipe"
+],
+[
+"Mercato PSG. La Juventus Turin repousse une première offre de Paris pour Kenan Yildiz, le club italien espère 120 millions d’euros",
+"Ouest-France"
+]
+]
 },
 {
 "titre": "\"Je suis cachée des autorités\": recherchée depuis des années pour avoir soustrait son enfant, les confidences d’une mère protectrice française",
@@ -3357,20 +3399,20 @@
 "google": true,
 "groupe": [
 [
-"Tempête Éric en Gironde : 58 routes restent fermées, 84 sont inondées",
-"Sud Ouest"
-],
-[
 "Tempête Éric : une personne âgée décède chez elle dans une commune inondée, 13 départements toujours en orange",
 "Orange Actualités"
 ],
 [
-"Une personne âgée retrouvée morte chez elle en Gironde après le passage de la tempête Éric, le lien avec les intempéries pas établi à ce stade",
-"BFM"
+"Gironde : une personne âgée retrouvée morte chez elle, après une nuit d'inondations liée à la tempête Éric",
+"Le Figaro"
 ],
 [
-"Tempête Éric : une personne retrouvée morte chez elle dans un village frappé de plein fouet par les inondations",
-"L’Écho Républicain"
+"Tempête Éric en Gironde : 58 routes restent fermées, 84 sont inondées",
+"Sud Ouest"
+],
+[
+"Une personne âgée retrouvée morte chez elle en Gironde après le passage de la tempête Éric, le lien avec les intempéries pas établi à ce stade",
+"BFM"
 ]
 ]
 },
@@ -4123,8 +4165,8 @@
 "Télé-Loisirs"
 ],
 [
-"LOL, qui rit sort : Muriel Robin \"bousillée\" et au sol, a été sauvée par une magnétiseuse",
-"Yahoo Actualités"
+"Muriel Robin, 71 ans : \"Je me couche tôt, je me lève tôt, je mange et je bois très sainement. Je lis, je fais du sport, je cuisine\"",
+"Grazia"
 ]
 ]
 },
@@ -6450,8 +6492,8 @@
 "Le Figaro"
 ],
 [
-"En Ukraine, la fragile trêve du Nouvel An a pris fin",
-"Yahoo Actualités"
+"Ukraine : 16 civils tués malgré le cessez-le-feu du Nouvel An",
+"Euronews.com"
 ]
 ]
 },
@@ -7468,7 +7510,25 @@
 "zone": "I",
 "date": 1798833094,
 "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFhaRGpCZEYtc1dNZjVoczJhX1ZXUFhkRG0tRktnUy1fMmdYN2JBWnlOS1N6RmpYT29FZTNxckhJWFNzZTF2R2F6U0M5elpRQTl0SUZLOVp1TVRSdUsxbHE0ZGVfaEpFMjNvd1BYeHFNRVRVVGtrNkt1RDA1RHZVR0ZwY24zTUczVjctYkJ5QQ?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"2027, une année électorale qui pourrait changer radicalement le visage politique de l’Europe",
+"Le Monde.fr"
+],
+[
+"L’Europe face au tournant de l’extrême droite : ces scrutins qui feront trembler l’UE en 2027",
+"L'Express"
+],
+[
+"En 2027, plus d’un électeur européen sur deux est appelé aux urnes",
+"Le Grand Continent"
+],
+[
+"Avec des votes en France, en Italie et en Pologne, 2027 s’annonce comme une super année électorale pour toute l’Union européenne",
+"Ouest-France"
+]
+]
 },
 {
 "titre": "Le co-fondateur du groupe Los Lobos, auteur du tube \"La Bamba\", est mort",
@@ -7671,7 +7731,7 @@
 "Voici"
 ],
 [
-"Laeticia Hallyday séparée de Jade et Joy pour le Nouvel An : la veuve de Johnny coincée en France, ses filles s’éclatent seules dans leur bungalow de Los Angeles",
+"Laeticia Hallyday : retard, Joy sur les traces de Johnny, biopic… elle s’apprête à vivre une année 2027 particulièrement éprouvante",
 "Closer"
 ]
 ]
@@ -15118,6 +15178,10 @@
 [
 "À quoi ressemblera l’« échiquier » du Moyen-Orient après 2026 ?",
 "Vietnam.vn"
+],
+[
+"Moyen-Orient 2026 : Un paysage sécuritaire instable.",
+"Vietnam.vn"
 ]
 ]
 },
@@ -16745,7 +16809,21 @@
 "zone": "I",
 "date": 1798802838,
 "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX3ZGa0t0dnF4ODVGclNuOFRpRkY5UkRxZjNtWXRyaWlyWFdfc051Z2FWRFdWYi1NQzFGNEpFNXdoUkdTSmFiUFNtTDdRcElJbWdwRXl4SDBxT3E4bmdsUzh5QTlGeEhvUHZmdWs1bmVaR2gzNGx1NFVmYkRsQVJsWVpZUURFY2djR3V6UGdBRGlSMFVLNjhSSjdPQlF6bnU3X3lDSVR2N1FHeTRzeGV6UVlFWHBTX3Q2NFNUNTBUcXprbDdvbGE0UGN5LWQ4c2VhZHhTUldJZW43WUVRdDBoM1VrdkdwMVNVZjVpNnplRmNtd00?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Avec les “mog battles”, les jeunes hommes britanniques jouent à celui qui se fera le plus mâle",
+"Courrier international"
+],
+[
+"Qu'est-ce que les \"mog battles\", ces concours de beauté de rue qui réunissent des centaines d'ados outre-Manche",
+"TF1 Info"
+],
+[
+"Mog-Off: la police renforce les patrouilles dans le Suffolk",
+"KarloBag.eu"
+]
+]
 },
 {
 "titre": "Résultats élection présidentielle 2027 à Chavenay (78450)",
@@ -22840,7 +22918,7 @@
 "Le Figaro"
 ],
 [
-"Présidentielle 2027 : les candidats présentent leurs voeux pour la nouvelle année",
+"Retour du chômage, boom des agents IA, assurances plus chères : ce que nous réserve l'économie en 2027",
 "Orange Actualités"
 ],
 [
@@ -22848,8 +22926,8 @@
 "franceinfo"
 ],
 [
-"Retour du chômage, boom des agents IA, assurances plus chères : ce que nous réserve l'économie en 2027",
-"L'Express"
+"Gilles Le Gendre – Élections de 2027 : le scrutin décisif pour rendre la France à nouveau gouvernable n’est pas celui qu’on croit",
+"Le Point"
 ]
 ]
 },
@@ -27519,16 +27597,16 @@
 "France 3 Régions"
 ],
 [
-"En direct Météo. Tempête Éric dans les Alpes du Sud : la descente des stations s'annonce chaotique en raison d'un cumul de neige important, le risque avalanche est élevé",
+"« On avait des chaussettes, mais elles ont lâché » : automobilistes et riverains racontent leur journée sous la neige",
 "Le Dauphiné Libéré"
+],
+[
+"Tempête Eric : de fortes chutes de neige ont recouvert Valberg, des voyageurs bloqués près d’Entraunes, la route est fermée",
+"Nice-Matin"
 ],
 [
 "Météo. Des chutes de neige attendues dans le Rhône cette nuit, le département placé en vigilance jaune",
 "Le Progrès"
-],
-[
-"Jusqu’à 10 cm de neige et trois cols fermés : la circulation se complique sur les hauteurs du Puy-de-Dôme ce samedi",
-"La Montagne"
 ]
 ]
 },
@@ -33693,7 +33771,25 @@
 "zone": "I",
 "date": 1798731240,
 "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnRMZnB1bUFDMXZicV9JMTNpUml6aVI5clNjZUxFWG9PMndzR1F4M0JsUHZHa0hfclVxTm1zbTVyRFl1SXAyYXZEQjR0OHlLeVhBZXpGTnBYckFfeWFDZU1fZ3FqRnRLWWZCZERyLUpLUnotRWZjZHNyMk1qNGtucWhrUmJ5aE1IdDhubjFrZGtyUl8wRFo4NnA0VnFsc3JBVUlfVmtjdmFYWEZmNnYw?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
+"Orange Actualités"
+],
+[
+"La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
+"Le Monde.fr"
+],
+[
+"Des tempêtes hivernales inondent Los Angeles et ensevelissent la Sierra Nevada de neige",
+"Yahoo Actualités"
+],
+[
+"Le Tournament of Roses Parade de Pasadena, en Californie, annulé pour le jour de l’An",
+"Zonebourse Suisse"
+]
+]
 },
 {
 "titre": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
@@ -34868,7 +34964,25 @@
 "zone": "I",
 "date": 1798727580,
 "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT0xhQ0NacVN0aFhzLTJCMnR6T1lrSnhXQWI2ZnZ1VzgwWEFBWE5VUkwxWlJseF90Vi1hQlhfVXV6eldZUEU1YmlnVTlSRHpYbzIzU2JSV1RHaWNLUW9OdVRkZG9ydUthblprdmlRREpHaGtHOXQzd1FGSzBRUXBFSGJJaGRxMGlCdElKVEQ1Z1Jub3JZLUZCN0pheDFEUkI2M1ZjWi1TMnh3dFVNQjZoQlNSUldMS0FadnlwNWpGREYxUEp5WGFkVDNSZjJMWDJKYXJLZmhpeDlEei16bkFwU1Q4UjdqVUdQNWEtQ2VWN2xHb1hwZzFSag?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Climat : après un El Niño exceptionnel, la menace d'un nouvel épisode La Niña",
+"Euronews.com"
+],
+[
+"Inondations, glissements de terrain, lacs asséchés: une fin d’année marquée par le «super El Niño»",
+"Le Figaro"
+],
+[
+"En Polynésie, comment les chercheurs qui étudient les coraux se préparent aux conséquences du phénomène El Niño",
+"Ouest-France"
+],
+[
+"En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
+"Le Monde.fr"
+]
+]
 },
 {
 "titre": "Auckland, Sydney... Les images des premières célébrations du Nouvel An 2027 à travers le monde",
@@ -42578,7 +42692,25 @@
 "zone": "I",
 "date": 1798706961,
 "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSXUtSC03Y0RWMEszNm5UQTlINXRtak1JUFI2RnZ0eVJtZzFsaFZDbmZlSUFNNmtCVjNFNWdVc0xyUWUyUTJIQng5LVdMSnNVM2NmTXJkRExqSkdvdDNNS0tacFBrbjdJMlJldGlieFJUOHBvVzQ5U2Q3Rlg5UFdrNGkxMGRZOTNNUUE0NlgwU0ZCdl9KRFlGdE1UXzFQWGhkU3FMbEw2THJ1UWFaVG1kaldDTWZyNXZ2dU5Icjl5bXNtZF9xSUI2cnBwaV9yb0lnT0pBN1RjNkR4ZkEzYm8xblYtQk01NEVhUklzY3N4U1h2VS1QMEhSWA?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Donald Trump oppose son véto à la protection des sites amérindiens",
+"L'Humanité"
+],
+[
+"Donald Trump oppose son veto à une loi protégeant des sites amérindiens",
+"Le Figaro"
+],
+[
+"Le veto de Trump maintient l'exemption d'examen pour les logements financés par l'État fédéral",
+"Lesprom Network"
+],
+[
+"États-Unis : Trump oppose son veto au renforcement des protections des sites autochtones",
+"BENIN WEB TV"
+]
+]
 },
 {
 "titre": "«Au revoir Alexandre!» Alexandre Buccianti, notre correspondant au Caire depuis 41 ans, prend sa retraite",
@@ -62358,34 +62490,6 @@
 "Paris Match"
 ]
 ]
-},
-{
-"titre": "La tempête Eric va aborder la France pour le jour de l'An : à quelle vitesse le vent va-t-il souffler à Toulouse ?",
-"media": "Actu.fr",
-"zone": "T",
-"date": 1798627076,
-"lien": "https://actu.fr/occitanie/toulouse_31555/la-tempete-eric-va-aborder-la-france-pour-le-jour-de-l-an-a-quelle-vitesse-le-vent-va-t-il-souffler-a-toulouse_65232345.html",
-"google": false,
-"desc": "La tempête Eric doit aborder la France le 1er janvier 2027, Météo France prévoit plusieurs jours de vent soutenu à Toulouse et en Occitanie. A quoi faut-il s'attendre?",
-"img": "https://static.actu.fr/uploads/2026/12/vent-boulevard-gare-toulouse-arbre-deracine-gk-2-960x640-1-1024x557.jpg"
-},
-{
-"titre": "La tempête Eric va aborder la France pour le jour de l'An : à quelle vitesse le vent va-t-il souffler à Toulouse ?",
-"media": "Actu.fr",
-"zone": "T",
-"date": 1798627076,
-"lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVDVGcmJHTnJIYXVJbFlwc3YtN0ZnRWJnOUM5cmpKNVJGZTVrWlpNUDhGVm9VRzhETndpRjMyNURIczVwLVVOcUNQaWRveGlPQlM0MWF6Y1VTQ3k4Z25jcUZVSlNKbjJLMGV6enNZZTVGYkNWeThBd2JRckhwNUlpMkl5S1E3bXdtS2FXNlZmYkFvM3VOSjNmNEx5X21zX3p1RmJhRUVITjdVY0x3dk1GVUNuREZPTk9Hc1prREtzaHllbDR5ZDVnNW1ON0Y2S3hxQ0ZRUmx6dlpBUGE4YXRGSU0tSnlTMVhBUFEwRnkxSFV1Z0lxT21hZw?oc=5",
-"google": true
-},
-{
-"titre": "Le Japon interdit les grandes mosquées et la nourriture halal ? Gare au fake",
-"media": "20 Minutes",
-"zone": "",
-"date": 1798627056,
-"lien": "https://www.20minutes.fr/societe/4271486-20261230-japon-interdit-grandes-mosquees-nourriture-halal-gare-fake?at_medium=display&at_campaign=149",
-"google": false,
-"desc": "Selon un contenu viral, le pays du soleil levant a adopté une série de lois anti-islam. C’est totalement faux",
-"img": "https://img.20mn.fr/K18fRG8ET32WHQqGHDj3TSk/1200x768_hyogo-japon"
 }
 ]
 }
