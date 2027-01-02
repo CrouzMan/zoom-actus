@@ -1,7 +1,17 @@
 {
-"date": 1798869448,
+"date": 1798869577,
 "ville": "31555",
 "articles": [
+{
+"titre": "Prévisions du 2 janvier 2027",
+"media": "BFM",
+"zone": "",
+"date": 1798869480,
+"lien": "https://www.bfmtv.com/meteo/video-previsions-du-2-janvier-2027_VN-202701020047.html",
+"google": false,
+"desc": "La météo du jour et du lendemain par l'équipe météo de BFMTV.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/aY9EN3VeztuYPXtJJnAhfqgMy3E=/0x0:1280x720/800x0/images/Previsions-du-2-janvier-2027-2409583.jpg"
+},
 {
 "titre": "Le Mans FC - Lyon. « Je me suis posé énormément de questions » : après la lumière, William Harhouz raconte le temps des doutes",
 "media": "Ouest-France",
@@ -169,20 +179,20 @@
 "google": true,
 "groupe": [
 [
-"DIRECT. Guerre en Iran: les États-Unis et Israël lancent de nouveaux bombardements massifs contre l'Iran (",
-"BFM"
+"EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Tru…",
+"20 Minutes"
 ],
 [
 "Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran",
 "Le Figaro"
 ],
 [
-"« J’avais le devoir absolu d’agir » : Donald Trump et Israël lancent une vaste offensive contre l’Iran",
-"Le Point"
+"Donald Trump s’apprête-t-il à lancer de nouvelles frappes contre l’Iran ?",
+"Le Nouvel Obs"
 ],
 [
-"EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Tru…",
-"20 Minutes"
+"« J’avais le devoir absolu d’agir » : Donald Trump et Israël lancent une vaste offensive contre l’Iran",
+"Le Point"
 ]
 ]
 },
@@ -659,6 +669,14 @@
 "google": false,
 "desc": "Ce dimanche 3 janvier, le RC Lens accueille le Paris SG au stade Bollaert lors de la 15e journée de Ligue 1 (20 h 45). Voici toutes les informations pratiques à retenir sur ce match.",
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMDcyMzExMTcyZTczYjViODE3M2MyMzBiODhjNmY3YTc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=aeee9ae27752c846f3f0b53a60e15db1054cbc1e4d6a41735faacda922ffc845"
+},
+{
+"titre": "Algorithmes, réseaux et infodémies : modéliser la désinformation à grande échelle",
+"media": "Le Point",
+"zone": "",
+"date": 1798865318,
+"lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWkJrMzhPU1Zld3N2NkhabWV5VFNUYl92QWJyaHpCZjd6LVdEbm1VRUVlTS05b3hDUmI4MjI2d08wdXMwN0ktR09PQ3BIc1pSRUFvLUhBZnVsQ2t3NkRBd0N5TFB1NU9udzE2WDVoWXZLSWpFaTFaNHBPU1BkczRqbDA5dGhoTEZ3ZmM3cEI1ckpvYmgxczJvd1VObnJPQjdOb0hlX0VJTVpIZWp2SW9jdVRhMklNNERoTGJKNmJfYXNscW1QRGZLbUNUT2VLV19VSlAyNw?oc=5",
+"google": true
 },
 {
 "titre": "Toulouse - Angers, Ligue 1, match en direct le 02/01/2027",
@@ -1466,6 +1484,14 @@
 "google": true
 },
 {
+"titre": "Bonnac. Premières nouvelles de 2027",
+"media": "ladepeche.fr",
+"zone": "T",
+"date": 1798862940,
+"lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaVhfZzFPTmx0dEp2N1RBeXEtcTBhYWdpejVrLWVMb2JxUlZSa0RoZmF4aWFCX0lZaWlSYnNXTlBWdUhGZExmdzVNNmJkeHhsUUJ1bk16a2tZY19PSkY0RTl1R1dpczhpSS00V1VrQndIaWRPVzQ3R0hkZmR1aXYzUWdn?oc=5",
+"google": true
+},
+{
 "titre": "Vivre sur l’île de Tristan da Cunha, au milieu de nulle part",
 "media": "Courrier international",
 "zone": "I",
@@ -1650,16 +1676,16 @@
 "Le Monde.fr"
 ],
 [
-"DIRECT. Guerre au Moyen-Orient: les États-Unis et Israël lancent de nouveaux bombardements massifs contre l'Iran, Téhéran demande une réunion d'urgence du Conseil de sécurité de l'ONU",
-"BFM"
+"EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Tru…",
+"20 Minutes"
+],
+[
+"Donald Trump s’apprête-t-il à lancer de nouvelles frappes contre l’Iran ?",
+"Le Nouvel Obs"
 ],
 [
 "« J’avais le devoir absolu d’agir » : Donald Trump et Israël lancent une vaste offensive contre l’Iran",
 "Le Point"
-],
-[
-"EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Tru…",
-"20 Minutes"
 ]
 ]
 },
@@ -1807,6 +1833,14 @@
 "google": false,
 "desc": "Hakeem Jeffries annonce un texte contraignant à la Chambre des représentants dès la semaine prochaine. Au Sénat, Chuck Schumer réclame la fin «immédiate» de la guerre, après les nouvelles frappes américaines.",
 "img": "https://i.f1g.fr/media/cms/3000x1998_crop/2027/01/02/3ce576296f6ac202df6c03c164ce1eb67967415eb9df91a58a6613e87431e5c5.jpg"
+},
+{
+"titre": "Un tilleul tombe sur deux voitures avenue Jules-Julien à Toulouse",
+"media": "www.prudencia.media",
+"zone": "T",
+"date": 1798849954,
+"lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ2tQOU9rT1hjSEpEdWotbWdsdUZtcE9SekZJUTF5OXFGZjB6VG5wcUNmRktaa3pHcTBLWGtYZWVBc1RiTkFFeEJjMnhyTnNQc3c3NGtlMnpWT0o5Vlo2TzV3ZXZwbU1aenpqVGdicjU0VV9MaVV5NF9OOTdvUWRzaFhpZE1ZNUEwMWFjMjdXc3dpMHZXd1cxUEY2cjlfSjdLVWFtLXBRbFNRal82VTMtQg?oc=5",
+"google": true
 },
 {
 "titre": "🔴 En direct : les États-Unis et Israël frappent à nouveau l'Iran, Téhéran réplique",
@@ -3248,6 +3282,32 @@
 ]
 },
 {
+"titre": "Le co-fondateur du groupe Los Lobos, auteur du tube \"La Bamba\", est mort",
+"media": "Orange Actualités",
+"zone": "",
+"date": 1798832714,
+"lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMFhULVRaYUFQWVRFdFg4NXdsV044bHBJMEZ6WkNnOXk4VVZlcENZZlRHV0FLYXRTU1VxVm5HNFdfdjQ5MWNFd1lOSl9uU19tUzU0TVRxTjZEUDI4ajVJdXh3WDBwMzdtNTBXNkJXeGJvNVA5VXZDWVdlWWw0ZWtIUFZOMjg4cXhZc3NTbWhISURWOWdGSjVVZjFZSUx0bEgybkJDU0tuMjlWUnBJbTJfUF9rdVlIRzcwRDFJMFkzZklpNWhPWUg4Smd2UEV6TnhZR1E?oc=5",
+"google": true,
+"groupe": [
+[
+"Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
+"Le Monde.fr"
+],
+[
+"Le cofondateur du groupe Los Lobos, auteur du tube La Bamba , est mort",
+"Le Figaro"
+],
+[
+"Mort de Louie Pérez, cofondateur de Los Lobos",
+"RFI"
+],
+[
+"Louie Pérez, cofondateur du groupe Los Lobos et artisan du succès de \"La Bamba\", est mort à 73 ans",
+"Franceinfo"
+]
+]
+},
+{
 "titre": "Dès le premier jour de 2027, les frappes israéliennes font 18 morts à Gaza, dont deux enfants",
 "media": "Le HuffPost",
 "zone": "",
@@ -3643,16 +3703,16 @@
 "Le Monde.fr"
 ],
 [
-"Tempête Éric: vigilance rouge dans les Landes et en Gironde, 12 départements en vigilance orange ce samedi",
-"BFM"
+"Tempête Éric : 550 000 foyers privés d’électricité en France, la Gironde et les Landes toujours en vigilance rouge",
+"Ouest-France"
 ],
 [
-"Tempête Éric : 550 000 foyers privés d’électricité dans le nord-ouest de la France",
-"Orange Actualités"
+"\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter",
+"Franceinfo"
 ],
 [
-"Tempête Éric : alerte rouge fortes pluies, vents violents, et tempête de neige en montagne",
-"La Chaîne Météo"
+"Humour. Le dessin du jour. 2027 : « Merci Eric ! »",
+"L'Est Républicain"
 ]
 ]
 },
@@ -3730,16 +3790,16 @@
 "google": true,
 "groupe": [
 [
+"EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
+"Le Monde.fr"
+],
+[
 "Ukraine-Russie: fin d'une fragile trêve de Nouvel An",
 "Orange Actualités"
 ],
 [
 "Six civils ukrainiens tués par des frappes russes malgré la trêve du nouvel an",
 "Libération"
-],
-[
-"Pour 2027, Zelensky tacle Trump et promet de battre la « poule russe »",
-"20 Minutes"
 ],
 [
 "\"C’est un drôle d’endroit pour passer un réveillon\" : j’ai fêté le Nouvel An à Kiev",
@@ -5806,7 +5866,25 @@
 "zone": "I",
 "date": 1798822808,
 "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNlQ0MDEwb2JER29ZNXJRWHlUaEVGQzJTYi1HU1BSSGtEY0RScUpDZmNkNXVJWUxXbkNTU1lUUi0yUnQxenlLbE1YbzJDWk1oT1NLQnJPSTRBV21jZnpaZ1hXSS1zTnpoZDdjZkI5bEJnV2lqSTc2WlNRM1ExYl9ma1NrSDdpN19KaDVXTmUwb0JzRDEzaWNWZF9kOVJsQmxheml2UVFOdG1KV1dlSDM3Zjh4SHJCVi1mTDd6YW5EWmR0azMyM1lIejFPSjRxZGZYS3JQbDAtUVE2V1Rj?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"« L'idée est de multiplier les solutions de repli » : dans le détroit d'Ormuz, le jeu du chat et de la souris entre les armateurs et les Gardiens de la révolution iraniens",
+"Les Echos"
+],
+[
+"Les gardiens de la révolution iraniens interdisent aux pétroliers d’accoster dans les terminaux du golfe et du golfe d’Oman",
+"Zonebourse Suisse"
+],
+[
+"Détroit d’Ormuz : l’Iran affirme que 13 navires ont heurté des mines ces deux dernières nuits",
+"Le Figaro"
+],
+[
+"Détroit d’Ormuz : des mines navales pour le feu d’artifice du Nouvel An, sept pétroliers en feu",
+"Le Revenu"
+]
+]
 },
 {
 "titre": "Un apéro avec Sabrina Ouazani : « Je me suis toujours battue pour sortir des cases »",
@@ -11622,7 +11700,21 @@
 "zone": "I",
 "date": 1798802838,
 "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX3ZGa0t0dnF4ODVGclNuOFRpRkY5UkRxZjNtWXRyaWlyWFdfc051Z2FWRFdWYi1NQzFGNEpFNXdoUkdTSmFiUFNtTDdRcElJbWdwRXl4SDBxT3E4bmdsUzh5QTlGeEhvUHZmdWs1bmVaR2gzNGx1NFVmYkRsQVJsWVpZUURFY2djR3V6UGdBRGlSMFVLNjhSSjdPQlF6bnU3X3lDSVR2N1FHeTRzeGV6UVlFWHBTX3Q2NFNUNTBUcXprbDdvbGE0UGN5LWQ4c2VhZHhTUldJZW43WUVRdDBoM1VrdkdwMVNVZjVpNnplRmNtd00?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Avec les “mog battles”, les jeunes hommes britanniques jouent à celui qui se fera le plus mâle",
+"Courrier international"
+],
+[
+"Qu'est-ce que les \"mog battles\", ces concours de beauté de rue qui réunissent des centaines d'ados outre-Manche",
+"TF1 Info"
+],
+[
+"Mog-Off: la police renforce les patrouilles dans le Suffolk",
+"KarloBag.eu"
+]
+]
 },
 {
 "titre": "TGV Bordeaux Toulouse : deux appels d’offres avant 2027",
@@ -26535,7 +26627,25 @@
 "zone": "I",
 "date": 1798735907,
 "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVHl2bVA5Vm5SRjZibW9sMEJFX29xUkVvb19tV1JpTHdJNTZpamw4NTcxU1dTWHdObGtUWEFOUGhoNmUxdlNtcUNTeW1kTUZFZ1BvVFBFZUcxeHEya0hRQmx6Sk9leWV1VGg2Zzl1SWZJQmJzdndOcUhCTGg2TnpkWDBuZGduYl8xRThiR0NUZ29aTXhIaDdEb1B0WFdWYXdsSk8tZEhXaW9nS0p5SW1ZdVk5NlVBLTlfaVk3UDJrUUh0ZU1nZ3BEV0VlZ2oyaEw2SDJCaGxVU1BsREVoemUzVnVlaGZSOGcx?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Indonésie : 20 ans de prison requis contre des adolescents dans une affaire de harcèlement",
+"Europe 1"
+],
+[
+"Indonésie: 20 ans de prison requis contre des adolescents pour meurtre",
+"Watson"
+],
+[
+"Présence à la séance d'audience pour le meurtre d'une lycéenne, Sufmi Dasco s'interroge sur la sécurité des enfants à l'école",
+"VOI.ID"
+],
+[
+"Des adolescents écopent de 20 ans de prison pour le meurtre d'une jeune fille",
+"blue News"
+]
+]
 },
 {
 "titre": "Gaza : accusés d’utiliser des Palestiniens comme boucliers humains, trois officiers israéliens ont été entendus par les autorités",
@@ -28434,7 +28544,25 @@
 "zone": "I",
 "date": 1798731240,
 "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnRMZnB1bUFDMXZicV9JMTNpUml6aVI5clNjZUxFWG9PMndzR1F4M0JsUHZHa0hfclVxTm1zbTVyRFl1SXAyYXZEQjR0OHlLeVhBZXpGTnBYckFfeWFDZU1fZ3FqRnRLWWZCZERyLUpLUnotRWZjZHNyMk1qNGtucWhrUmJ5aE1IdDhubjFrZGtyUl8wRFo4NnA0VnFsc3JBVUlfVmtjdmFYWEZmNnYw?oc=5",
-"google": true
+"google": true,
+"groupe": [
+[
+"Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
+"Orange Actualités"
+],
+[
+"La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
+"Le Monde.fr"
+],
+[
+"Des tempêtes hivernales inondent Los Angeles et ensevelissent la Sierra Nevada de neige",
+"Yahoo Actualités"
+],
+[
+"Le Tournament of Roses Parade de Pasadena, en Californie, annulé pour le jour de l’An",
+"Zonebourse Suisse"
+]
+]
 },
 {
 "titre": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",

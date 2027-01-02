@@ -1,5 +1,5 @@
 {
- "date": 1798869448,
+ "date": 1798869577,
  "flux": [
   {
    "media": "franceinfo",
@@ -222,7 +222,7 @@
    "media": "Google Actualités",
    "flux": "https://news.google.com/rss/search?hl=fr&gl=FR&ceid=FR:fr&q=site%3Aici.fr%20%22Toulouse%22%20when%3A2d",
    "resultat": "ok",
-   "articles": 58,
+   "articles": 60,
    "photos": 0
   },
   {
