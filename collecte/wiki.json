@@ -94,5 +94,25 @@
   "credit": "Père Igor, CC BY-SA 3.0, Wikimedia Commons",
   "lien": "https://commons.wikimedia.org/wiki/File:Saint-B%C3%A9at_village_(1).JPG",
   "illus": 1
+ },
+ "Métro de Toulouse": null,
+ "Labège": {
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lab%C3%A8ge_-_L%27%C3%A9glise_Saint-Barth%C3%A9l%C3%A9my_Fa%C3%A7ade_et_vue_g%C3%A9n%C3%A9rale.jpg/960px-Lab%C3%A8ge_-_L%27%C3%A9glise_Saint-Barth%C3%A9l%C3%A9my_Fa%C3%A7ade_et_vue_g%C3%A9n%C3%A9rale.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Didier Descouens, CC BY-SA 4.0, Wikimedia Commons",
+  "lien": "https://commons.wikimedia.org/wiki/File:Lab%C3%A8ge_-_L%27%C3%A9glise_Saint-Barth%C3%A9l%C3%A9my_Fa%C3%A7ade_et_vue_g%C3%A9n%C3%A9rale.jpg",
+  "illus": 1
+ },
+ "Service d'aide médicale urgente (France)": null,
+ "Auzielle": {
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Auzielle_eg_mairie.JPG/960px-Auzielle_eg_mairie.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Jack ma, CC BY-SA 3.0, Wikimedia Commons",
+  "lien": "https://commons.wikimedia.org/wiki/File:Auzielle_eg_mairie.JPG",
+  "illus": 1
+ },
+ "Salle de cinéma": {
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ptuj%2C_city_cinema.jpg/960px-Ptuj%2C_city_cinema.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "credit": "Ajznponar, CC BY-SA 4.0, Wikimedia Commons",
+  "lien": "https://commons.wikimedia.org/wiki/File:Ptuj,_city_cinema.jpg",
+  "illus": 1
  }
 }

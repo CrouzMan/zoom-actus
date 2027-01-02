@@ -12,6 +12,10 @@ const SOURCES=[
 "21news.be"
 ],
 [
+"24 Heures",
+"24heures.ch"
+],
+[
 "ABC Bourse",
 "abcbourse.com"
 ],
@@ -322,6 +326,10 @@ const SOURCES=[
 [
 "Kivu Morning Post",
 "kivumorningpost.com"
+],
+[
+"LaboMaison",
+"labomaison.com"
 ],
 [
 "laclepublique.fr",
@@ -662,6 +670,10 @@ const SOURCES=[
 [
 "La Télé",
 "latele.ch"
+],
+[
+"Unidivers",
+"unidivers.fr"
 ],
 [
 "Univers-Simu.com",
