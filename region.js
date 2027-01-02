@@ -74,9 +74,9 @@ const neige=(z,d)=>{const s=[];for(let y=8;y<d.h;y+=15)for(let w=8+(y%2)*7;w<d.l
 const litPluie=(d,k)=>planche(`region-${d.debut}-${k}.webp`,d,(f,n)=>{if(k*d.col*d.lig+n>=d.n)return;const z=f(),a=new Uint8Array(d.l*d.h);for(let q=0;q<a.length;q++)a[q]=z[q*4];return[a,neige(z,d)]});
 const litVent=(d,v)=>planche(`region-${d.debut}-v.webp`,v,(f,n)=>{if(n>=v.n)return;const z=f(),o=[0,1,2].map(()=>new Uint8Array(v.l*v.h));for(let q=0;q<o[0].length;q++)for(let c=0;c<3;c++)o[c][q]=z[q*4+c];return o});
 async function charge(force){
- if(!force&&Date.now()-lu<6e5&&(vue==='vent'&&D?.vent?VENT:PLUI).n)return;lu=Date.now();const j=++jet;
+ if(!force&&Date.now()-lu<(D&&!D.vent?6e4:6e5)&&(vue==='vent'&&D?.vent?VENT:PLUI).n)return;lu=Date.now();const j=++jet;
  try{const r=await fetch(SRC+'region.json?'+Math.floor(Date.now()/3e5));if(!r.ok)throw 0;const d=await r.json();if(j!==jet)return;if(Date.now()/1e3-d.debut>12*3600)throw 0;
-  if(D?.debut!==d.debut){D=d;if(!dedans()){montre();return}}
+  if(D?.debut!==d.debut||!D.vent!==!d.vent){D=d;if(!dedans()){montre();return}}
   // Chaque carte n'est téléchargée que si on la regarde ; l'ancienne reste affichée en attendant la nouvelle
   if(vue==='vent'&&d.vent){if(VENT.d?.cle!==d.debut){const p=await litVent(d,d.vent);if(j!==jet)return;VENT.monte({...d.vent,cle:d.debut},p)}}
   else if(PLUI.d?.debut!==d.debut||PLUI.n<d.n){const p=await litPluie(d,0);if(j!==jet)return;PLUI.monte(d,p);montre();for(let k=1;k*d.col*d.lig<d.n;k++){const o=await litPluie(d,k);if(j!==jet)return;PLUI.suite(o)}}

@@ -109,8 +109,9 @@ if __name__=="__main__":
             y,x=i//COL*H,i%COL*L;z=np.round(niveau(p)*NIV);P[y:y+H,x:x+L,0]=z*6;P[y:y+H,x:x+L,1]=np.where((n>.5)&(z>0),255,0)
         Image.fromarray(P).save(os.path.join(out,f"region-{int(R[0][0].timestamp())}-{k//G}.webp"),lossless=True,quality=90,method=5)
     O,b,h=C;dv=None
-    try:
-        P,dv=vent(C,R[0][0]);Image.fromarray(P).save(os.path.join(out,f"region-{int(R[0][0].timestamp())}-v.webp"),lossless=True,quality=90,method=5)
-    except Exception as e: print("Vent indisponible :",e)
+    for _ in range(2):   # second essai si le vent ne vient pas du premier coup
+      try:
+        P,v=vent(C,R[0][0]);Image.fromarray(P).save(os.path.join(out,f"region-{int(R[0][0].timestamp())}-v.webp"),lossless=True,quality=90,method=5);dv=v;break
+      except Exception as e: print("Vent indisponible :",e)
     json.dump(dict(vent=dv,debut=int(R[0][0].timestamp()),pas=900,n=len(R),l=L,h=H,col=COL,lig=LIG,ouest=O,haut=round(h,4),seuil=SEUIL,maxi=MAXI,pas6=6*NIV,run=int(rq.timestamp()),run2=int(rh.timestamp()),ville=V["nom"],**fond(C,V["nom"])),open(os.path.join(out,"region.json"),"w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
     print(len(R),"images",[os.path.getsize(os.path.join(out,f))//1024 for f in sorted(os.listdir(out)) if f.startswith("region")],"Ko")

@@ -1,6 +1,6 @@
 # Feuille de route de Zoom Actus
 
-Version actuelle : v3.3 (2 janvier 2027).
+Version actuelle : v3.3.1 (2 janvier 2027).
 
 ## Actus
 - [ ] Éditions des jours précédents
