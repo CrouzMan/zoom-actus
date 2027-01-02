@@ -140,6 +140,10 @@ const SOURCES=[
 "courrierinternational.com"
 ],
 [
+"Courrier picard",
+"courrier-picard.fr"
+],
+[
 "Cridem",
 "cridem.org"
 ],
@@ -194,6 +198,10 @@ const SOURCES=[
 [
 "L'Express",
 "lexpress.fr"
+],
+[
+"L'Expression",
+"lexpressiondz.com"
 ],
 [
 "Le Figaro",
@@ -300,12 +308,20 @@ const SOURCES=[
 "lejournaltoulousain.fr"
 ],
 [
+"Just-InfoDZ",
+"just-infodz.com"
+],
+[
 "Kivu Morning Post",
 "kivumorningpost.com"
 ],
 [
 "laclepublique.fr",
 "laclepublique.fr"
+],
+[
+"lanouvellerepublique.fr",
+"lanouvellerepublique.fr"
 ],
 [
 "Le360 - Le média des actualités du Maroc",
@@ -348,6 +364,10 @@ const SOURCES=[
 "lsi-africa.com"
 ],
 [
+"Marie France, magazine féminin",
+"mariefrance.fr"
+],
+[
 "martinique.franceantilles.fr",
 "martinique.franceantilles.fr"
 ],
@@ -360,6 +380,10 @@ const SOURCES=[
 "vannes.maville.com"
 ],
 [
+"maville.com",
+"villeneuve-d-ascq.maville.com"
+],
+[
 "mediacongo.net",
 "mediacongo.net"
 ],
@@ -370,6 +394,10 @@ const SOURCES=[
 [
 "Mediaterranee",
 "mediaterranee.com"
+],
+[
+"METEO CONSULT",
+"meteoconsult.fr"
 ],
 [
 "Midi Libre",
@@ -450,6 +478,10 @@ const SOURCES=[
 [
 "Ouest-France",
 "ouest-france.fr"
+],
+[
+"Outre-mer La 1ère",
+"la1ere.franceinfo.fr"
 ],
 [
 "Le Parisien",
@@ -622,6 +654,10 @@ const SOURCES=[
 [
 "Le Vif",
 "levif.be"
+],
+[
+"Xinhua - french",
+"french.news.cn"
 ],
 [
 "Yahoo Actualités",

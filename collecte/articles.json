@@ -1,7 +1,15 @@
 {
-"date": 1798868041,
+"date": 1798868382,
 "ville": "31555",
 "articles": [
+{
+"titre": "Tempête Éric : la Gironde et les Landes maintenus en vigilance rouge aux pluies et inondations, 21 départements en vigilance orange",
+"media": "Le Parisien",
+"zone": "F",
+"date": 1798868040,
+"lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPdVdVd0NnWWoxTVpPQVNtNHUxdWE1azBGMTJCNHIyYUxicVhZNDY4d1N5Y1dMcEZDVEpEV1djWnk0Zm5QbV8tLWtFS2pUSVdsWjk3cGxfMEg2R2NMQXBRV0d6b2JJUWtkZ1BZTkoxb0hGaWgyZkxZS1pSRTByckZ6TXU3Yk51SVZaMnhrUUpyckV0QnNZREFBVUQyVVBPTEcxXzQtS2tHdnp4ak1DcHQwVmRoSy1nQm1ubmNyQkpJMU5UdC1QaUJ6a3ZSUGU0S2pQWnRTWWFBYVQ0bUVpMkMta3dscDRwNEg1bUtCcTMxUHBPY2toeG1nMXp2b3dJaXk3TTNtRTJoZk5wSGxJUkNBLVJ4WFZNTUNJbG9lVEZLdXJWOXFpYWZlT0xn?oc=5",
+"google": true
+},
 {
 "titre": "Guerre au Moyen-Orient : Les États-Unis et Israël frappent l’Iran, qui riposte… Le point sur la nuit",
 "media": "Ouest-France",
@@ -11,6 +19,26 @@
 "google": false,
 "desc": "Nouvelles frappes américaine et israélienne sur l’Iran et riposte de Téhéran dans la région, au moins 18 morts à Gaza… Le point sur la nuit du 1er au 2 janvier 2027.",
 "img": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMzJmMmVjMjI3NTg3ZmE1YWMwMGM1YzIwNjFlYTYzZmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cc10ba917485e6965fb8dc50564235c8393c2469228e5de1408a699dfb1fa0ad"
+},
+{
+"titre": "Tempête Éric: 550.000 foyers sont privés d'électricité en France",
+"media": "BFM",
+"zone": "",
+"date": 1798867998,
+"lien": "https://www.bfmtv.com/meteo/video-tempete-eric-550-000-foyers-sont-prives-d-electricite-en-france_VN-202701020055.html",
+"google": false,
+"desc": "12 départements sont placés en vigilance orange, ce samedi 2 janvier, et deux en rouge, les Landes et la Gironde, pour pluie inondation.",
+"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oltq8XKcF_yj2WZwRVfGf0_qAmo=/0x0:1280x720/800x0/images/Tempete-Eric-550-000-foyers-sont-prives-d-electricite-en-France-2409592.jpg"
+},
+{
+"titre": "EN DIRECT - Bombardements en Iran : les frappes vont durer «encore longtemps» selon Trump, alerte aux missiles en Israël",
+"media": "Le Figaro",
+"zone": "",
+"date": 1798867982,
+"lien": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+"google": false,
+"desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite",
+"img": "https://i.f1g.fr/media/cms/3000x1676_crop/2027/01/02/8a612baa4cff3e99c6dd77f3e755a1e0133df0496eec460132818a1d802f3def.jpg"
 },
 {
 "titre": "Pronostic Toulouse Angers : Ligue 1 (02/01/2027) | Analyse IA",
@@ -56,6 +84,36 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2w88sYH_8uCmc-m2cjQ8ukxYY8o=/0x0:1280x720/800x0/images/Tempete-Eric-la-Gironde-et-les-Landes-restent-en-vigilance-rouge-pluie-inondations-2409591.jpg"
 },
 {
+"titre": "Dans le sud du Liban, les restes explosifs de la guerre font peser un danger mortel : « Si je passe un appel, est-ce que je ne risque pas de déclencher la bombe ? »",
+"media": "Le Monde",
+"zone": "I",
+"date": 1798867815,
+"lien": "https://www.lemonde.fr/international/article/2027/01/02/dans-le-sud-du-liban-les-restes-explosifs-de-la-guerre-font-peser-un-danger-mortel-si-je-passe-un-appel-est-ce-que-je-ne-risque-pas-de-declencher-la-bombe_6827458_3210.html",
+"google": false,
+"desc": "Depuis le cessez-le-feu entré en vigueur le 20 juin 2026, 16 accidents liés à des munitions explosives ont été enregistrés, faisant 8 morts et 29 blessés. L’armée libanaise et des ONG sont mobilisées pour déminer et sensibiliser les populations.",
+"img": "https://img.lemde.fr/2026/12/23/1194/0/7159/3579/644/322/60/0/e00a526_upload-1-4tlugarjmgix-dsc-7400-2.jpg"
+},
+{
+"titre": "L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle",
+"media": "Le Monde",
+"zone": "I",
+"date": 1798867812,
+"lien": "https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html",
+"google": false,
+"desc": "« ONU, le multilatéralisme en crise » (2/5). Les Nations unies traversent la crise la plus grave de leur histoire, ce dont les guerres à Gaza et en Ukraine sont les symboles les plus criants. Malgré ce constat douloureux, les défenseurs du droit international ne veulent pas abdiquer, convaincus que les opinions publiques restent plus attachées que les dirigeants aux principes du multilatéralisme.",
+"img": "https://img.lemde.fr/2026/12/31/467/0/4488/2244/644/322/60/0/54a1512_upload-1-ehkoomg3dprc-onuep3.jpg"
+},
+{
+"titre": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+"media": "Le Monde",
+"zone": "I",
+"date": 1798867804,
+"lien": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
+"google": false,
+"desc": "Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’ils n’avaient cessé de battre des records en 2025.",
+"img": "https://img.lemde.fr/2026/12/03/244/0/5602/2801/644/322/60/0/205d279_ftp-1-t2avasmm1bym-afp-d9ct6t3.jpg"
+},
+{
 "titre": "MaPrimeRénov', MaPrimeAdapt': découvrez les nouveaux plafonds de ressources pour 2027",
 "media": "BFM",
 "zone": "",
@@ -66,6 +124,14 @@
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CmYgKJ3D8IJStXFKGxGon18yb6Y=/0x0:2048x1152/800x0/images/Ma-prime-Renov-est-de-retour-dans-quelques-jours-image-d-illustration-2230900.jpg"
 },
 {
+"titre": "Tempête Éric : les Landes et la Gironde toujours en vigilance rouge, fortes pluies dans le Sud-Ouest",
+"media": "ici.fr",
+"zone": "T",
+"date": 1798867785,
+"lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeVMtTXlrODhsNUpEUzVfaGlHNGhfUE9OYjYydTJHUzI2VWZKSUN3Tl9tUkJsR0F4UU11OTlDTnBBRVFjX3ItdTVMMjNBS2d4UmZjZlYwUDE5VHdGUGk1d0lBel9Sdm5QLTRjbmk0UDVUYVpwTEhUcFJ1T3pYX1VEbl9LUmc0VmxCVFZXUkttUFpMQUpJUkhUeUxwcDZQWW9iTENBX1hnVGZ3akRoUG5YNXhaajlOZlo4UHBxNlhUYXJNVTFVT18tdWRRdmZtR3pwU3c?oc=5",
+"google": true
+},
+{
 "titre": "Tempête Éric: vigilance rouge dans les Landes et en Gironde, 12 départements en vigilance orange ce samedi",
 "media": "BFM",
 "zone": "",
@@ -74,16 +140,6 @@
 "google": false,
 "desc": "12 départements sont placés en vigilance orange, ce samedi 2 janvier, et deux en rouge, les Landes et la Gironde, pour pluie inondation.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/rxCnW3ELtSujy4NkC19aS14xB3Y=/0x40:768x472/800x0/images/Un-ruisseau-est-sorti-de-son-lit-a-cause-des-intemperies-causees-par-la-tempete-Eric-a-Paillet-en-Gironde-le-1er-janvier-2027-2409541.jpg"
-},
-{
-"titre": "EN DIRECT - Bombardements en Iran : les frappes vont durer «encore longtemps» selon Trump, alerte aux missiles en Israël",
-"media": "Le Figaro",
-"zone": "",
-"date": 1798867503,
-"lien": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-"google": false,
-"desc": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite",
-"img": "https://i.f1g.fr/media/cms/3000x1676_crop/2027/01/02/8a612baa4cff3e99c6dd77f3e755a1e0133df0496eec460132818a1d802f3def.jpg"
 },
 {
 "titre": "Frappes en Iran: Jean-Luc Mélenchon condamne la reprise des \"activités d'agressions militaires\" d'Israël et des États-Unis",
@@ -156,16 +212,16 @@
 "Le Figaro"
 ],
 [
-"EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Tru…",
-"20 Minutes"
+"DIRECT. Guerre en Iran: les États-Unis et Israël lancent de nouveaux bombardements massifs contre l'Iran (",
+"BFM"
 ],
 [
 "🔴 En direct : les États-Unis et Israël frappent à nouveau l'Iran, Téhéran réplique",
 "France 24"
 ],
 [
-"Donald Trump s’apprête-t-il à lancer de nouvelles frappes contre l’Iran ?",
-"Le Nouvel Obs"
+"EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Tru…",
+"20 Minutes"
 ]
 ]
 },
@@ -254,6 +310,16 @@
 "google": false,
 "desc": "Après le passage au Nouvel An sous les rafales de la tempête Éric, le temps se stabilise pour ce premier week-end de 2027 mais offre peu de réjouissances.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hjNwYLA6OgHLVuJEEa3g-zP2L_A=/0x0:1280x720/800x0/images/Un-temps-moins-agite-mais-des-temperatures-en-baisse-la-meteo-de-ce-samedi-2-janvier-2409582.jpg"
+},
+{
+"titre": "Corée du Sud: les exportations s'envolent grâce à l'essor de l'intelligence artificielle",
+"media": "RFI",
+"zone": "I",
+"date": 1798866119,
+"lien": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle",
+"google": false,
+"desc": "La Corée du Sud profite pleinement de l'essor spectaculaire de l'intelligence artificielle. Dopées par les ventes de puces électroniques dont la demande mondiale ne cesse de progresser, les exportations du pays ont bondi, en 2026, de plus de 68%, leur plus forte progression depuis 53 ans.",
+"img": "https://s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg"
 },
 {
 "titre": "DIRECT. Guerre au Moyen-Orient: les États-Unis et Israël lancent de nouveaux bombardements massifs contre l'Iran, Téhéran demande une réunion d'urgence du Conseil de sécurité de l'ONU",
@@ -2143,16 +2209,20 @@
 "google": true,
 "groupe": [
 [
-"Le Royaume-Uni retire son personnel d'Iran et bascule son ambassade vers un fonctionnement à distance",
-"재경일보"
+"Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+"Le Monde.fr"
 ],
 [
-"Iran : le Royaume-Uni déconseille tout voyage",
-"KarloBag.eu"
+"Iran: Andy Burnham a appelé Trump à considérer \"toutes les alternatives à une action militaire\"",
+"The Times of Israël"
 ],
 [
-"Iran : le Royaume-Uni retire son personnel diplomatique, mais ne ferme pas son ambassade",
-"Politique Matin"
+"Tensions sécuritaires : Londres retire ses diplomates d'Iran, son ambassade opérera à distance",
+"وكالة سوا الإخبارية"
+],
+[
+"EN DIRECT. Iran : les tensions avec Washington",
+"Libnanews"
 ]
 ]
 },
@@ -2438,6 +2508,32 @@
 "google": false,
 "desc": "Le refuge italien \"Canile di rubano\" a posté une vidéo, ce 1er janvier, pour sensibiliser sur les conséquences des feux d'artifice sur les animaux.",
 "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7G42uc63CMtbf0yheNWOmAy7z5g=/0x0:1280x720/800x0/images/Italie-un-refuge-pour-animaux-denonce-les-nuisances-des-feux-d-artifice-2409553.jpg"
+},
+{
+"titre": "EuroMillions : les résultats du vendredi 1er janvier 2026",
+"media": "RTL",
+"zone": "",
+"date": 1798835331,
+"lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3l6dXpIaFpkU1Q5M0pCWUZjTkE4VFVzbHZmTDBoZTl3am9SVllyZThRaEU4bzdSZWhzU0NZaGxwWGN4bmR3b1VfanhyOU5tRTllX04yZ2xwTm1EWHFJZGRQS1JvSEl6cXpreWZOUFVta2swclRCdGJaa3B1bnlsWTVPRm11WTV6NXcyVjA2OTN1Z1loRy10eV94dEpaamFUZVFjNEhIUFA?oc=5",
+"google": true,
+"groupe": [
+[
+"Résultats EuroMillions FDJ : les résultats du tirage du vendredi 1er janvier",
+"20 Minutes"
+],
+[
+"EuroMillions : 25 millions d’euros pour bien démarrer l’année en ce 1er janvier",
+"Dordogne Libre"
+],
+[
+"Tirage de l’Euromillions : voici les numéros gagnants du mardi 29 décembre 2026 et la répartition des gains",
+"La République des Pyrénées"
+],
+[
+"Résultats EuroMillions: le tirage du vendredi 1er janvier 2027",
+"BFM"
+]
+]
 },
 {
 "titre": "Toulouse aurait fait une offre pour Talbi, Dujeux veut le garder à Lorient",
@@ -3823,8 +3919,8 @@
 "Le Parisien"
 ],
 [
-"Crans-Montana : \"Dès le départ, l'affaire est catastrophique\", déclare Jean-Claude Guidicelli, l'avocat corse de victimes",
-"Corse Matin"
+"«Je suis tout le temps en colère» : le témoignage poignant de Kean, gravement brûlée à Crans-Montana il y a un an",
+"CNews"
 ]
 ]
 },
@@ -5614,12 +5710,12 @@
 "Le Dauphiné Libéré"
 ],
 [
-"Les derniers vœux de Macron suivis par 9,5 millions de téléspectateurs",
-"20 Minutes"
+"\"Une situation bien pire qu'il y a dix ans\", estime sur LCI Éric Coquerel après les vœux d'Emmanuel Macron",
+"TF1 Info"
 ],
 [
-"Derniers vœux d’Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
-"Reporterre, le média de l'écologie"
+"« J’y consacrerai toute mon énergie » : réseaux sociaux, budget... Emmanuel Macron, 100 derniers jours pour tenter de doper son bilan",
+"Le Parisien"
 ]
 ]
 },
@@ -7191,12 +7287,8 @@
 "google": true,
 "groupe": [
 [
-"Frais médicaux, chèque énergie, impôts… Tout ce qui change au 1er janvier 2027",
-"Le HuffPost"
-],
-[
-"Hausse du prix du gaz, évolution du DPE, nouveau calcul des loyers impayés, modification des règles du cumul emploi-retraite... Tout ce qui change au 1er janvier",
-"BFM"
+"Thermostat obligatoire dans les logements neufs, hausse du prix du gaz, revalorisation des pensions de retraite… Ce qui change en janvier",
+"Franceinfo"
 ],
 [
 "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
@@ -7205,6 +7297,10 @@
 [
 "Votre pension du 8 janvier n'augmentera pas : la date à laquelle la hausse de 1,8 % arrivera sur votre compte",
 "Capital.fr"
+],
+[
+"Surveillance des PFAS, réduction du cadmium et tirs de loups : tout ce qui change au 1er janvier 2027 sur l’écologie",
+"Vert Le média"
 ]
 ]
 },
@@ -9627,6 +9723,14 @@
 "google": true
 },
 {
+"titre": "Pas de palmiers ni de températures estivales... Ce littoral français plaît pourtant aux vacanciers qui cherchent à partir en plein hiver",
+"media": "Ulysse Travel",
+"zone": "F",
+"date": 1798808400,
+"lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZDB1UDNGRWxGTzNrZ0xlaWVvMFJGcEFqQUs4QjExY1BTVDJLdUZTdjNvbV9BU1FHMnZhQ3B6NmNSTTYxUVJqaGdtcmN0eUJpNzQ0ODluTl9LNXZXQy1NMjkwS01rYkdfLUd2ZXV5SFNFRnJhdVJQZkd4LWZnSUdzWDJnSnpzd2JhS05MMU1LVEZKaGJoelZ1UmRSN1E4b3ZLcXA0MnRPN0FzVjdnWWR1TUQwNXZJRTU2MXJXeTN3VklZQmtNdXExckpLVnozRVlWZlBPcXJYdjVwTnRISVZYWFZocmQxaEZUdjhKLXh3?oc=5",
+"google": true
+},
+{
 "titre": "Chutes de neige: Une ambulance part à la renverse dans le nord du Luxembourg",
 "media": "RTL Lëtzebuerg",
 "zone": "I",
@@ -10180,32 +10284,6 @@
 [
 "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
 "France 24"
-]
-]
-},
-{
-"titre": "Explosion à Montataire dans l’Oise : le bilan passe à 36 blessés, la piste criminelle non écartée",
-"media": "Courrier picard",
-"zone": "",
-"date": 1798805797,
-"lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHNXRTJrZGh0dkdPSXVmT25UUHZic3pvUXRTM0lDTXEyMWhGUEFVYzROdmZNQmhLWFBNeVA5amwxUXphWHlsdzVkNVl2M19XV1U4YmtYeE1sdjR0d0xYM3IxRFY1WW0zNHFiSzRwVFgyVlVhcGlXVkxFVU5qbEkzZjJOSkE0M3lnblJHTFV0dzlnV0JiaC02eVNOX0FWQ3AxdFZXeDRoOVNMSUlob0tZdVV2Q1JNenMtc0NTYjBQcGd2LU5ueWFNY09aWEY?oc=5",
-"google": true,
-"groupe": [
-[
-"\"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
-"franceinfo"
-],
-[
-"Montataire. Feu de la Saint-Sylvestre : le procureur saisit Division de la criminalité organisée et spécialisée",
-"Oise Hebdo"
-],
-[
-"Nouvel An : 20 blessés dont six graves dans l’explosion d’un feu de joie dans l’Oise",
-"Le Figaro"
-],
-[
-"Ce que l’on sait de la terrible déflagration dans l’Oise lors du Nouvel An",
-"20 Minutes"
 ]
 ]
 },
@@ -11770,6 +11848,14 @@
 "img": "https://img.20mn.fr/KrtTNzsBSXKw6ZEzNv3BOCk/1200x768_des-personnes-se-rassemblent-pour-rendre-hommage-devant-un-memorial-temporaire-devant-le-bar-le-constellation-a-crans-montana-pour-commemorer-les-victimes-d-un-incendie-meurtrier-a-crans-montana-en-suisse-le-vendredi-1er-janvier-2027-jean-christophe-bott-keystone-via-ap-keym803-27001093260093-credit-obligatoire-2701010343"
 },
 {
+"titre": "Résultats élection présidentielle 2027 à Fleurey-lès-Faverney (70160)",
+"media": "elections.leparisien.fr",
+"zone": "F",
+"date": 1798801094,
+"lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYTlGam9oU3g2UGNGNDFMal9DSG43TzI0RDNKOE5hcXl1cU5qSktNRjM0M3dSSmIzSkpvSThWODgweTJqUEt0RlM4UEFkbHY2MmVsSzhkV0tRY3J4eGZVald6X3cta3I1c05qcTRwM3lSRjJ6R0RPbFJRY1ZXaDNGenhNU3BjU2tkdS1PRnJZeGZjM3dDX2lRbw?oc=5",
+"google": true
+},
+{
 "titre": "« D'autres otages auraient pu revenir vivants », affirme David Barnea, l'ancien chef du Mossad",
 "media": "i24NEWS",
 "zone": "I",
@@ -12243,7 +12329,7 @@
 "Sud Ouest"
 ],
 [
-"« C’était une famille discrète » : deux agriculteurs de 92 ans et 55 ans retrouvés morts le jour du réveillon",
+"Deux agriculteurs de 92 ans et 55 ans ont été retrouvés morts à leur domicile",
 "La Voix du Nord"
 ],
 [
@@ -13086,6 +13172,14 @@
 "google": false,
 "desc": "Le bouquet final du feu d'artifice a rendu hommage à l'artiste DJ Mehdi, disparu en 2011, en diffusant son titre \"Signatune\", l'un des hymnes de la French Touch.",
 "img": "https://www.franceinfo.fr/pictures/L3k99ZjtFASNudcilqiSC6WuOZ0/0x0:5000x2812/432x243/filters:format(jpg)/2027/01/01/6b375369e89ed435984290.jpg"
+},
+{
+"titre": "Résultats élection présidentielle 2027 à Lavoûte-sur-Loire (43800)",
+"media": "elections.leparisien.fr",
+"zone": "F",
+"date": 1798797394,
+"lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdDlESTE3SWtlMkpBTUVjbkE5d0tKX3R4bUpPUE5YMU9nenJSSy05WGZDZ3RmSkRHb0Zab0N5Ujk3TWh3czY1QTNnY0ZJTkNrWlVmUHNWMjBwYlhyQl9VZ0RGd3BBMzVjRV80UlJIbG5hTkgyNUVsSzAySERxQ0pMMXlPRWRmRzh6aFBNOVhfTl9hNGZC?oc=5",
+"google": true
 },
 {
 "titre": "Incendie dans le Gers : un hangar de 100 m² entièrement détruit par les flammes dans la nuit du Nouvel An à Auch",
@@ -15434,6 +15528,14 @@
 ]
 },
 {
+"titre": "Toulouse FC - ASSE (2024/25, J15) : résumé, buts et stats - Ligue 1 McDonald's",
+"media": "ligue1.com",
+"zone": "T",
+"date": 1798790566,
+"lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uaUM3N2F6UHhyOWNzaERNcHpEREtWb1h4YlpXVjBLWHM0dDd3eE96amNQVlRNVHBOV1ZrMHEtWk1oQVl6Vkh6bWp2RlFrYlhTVjNVd3YwY21VaC01am9FWDdnZ21SNURUOUJBVE1YZC1ERk9rUkM1YVJ3?oc=5",
+"google": true
+},
+{
 "titre": "SOL x Billy Bogard - La Dame de Canton - Paris, 75013 - Sortir à Paris - Le Parisien Etudiant",
 "media": "Le Parisien",
 "zone": "F",
@@ -16151,6 +16253,14 @@
 "zone": "T",
 "date": 1798788521,
 "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVcFlyMkFtaFV3cEVDY0tHbHRhMHRURG9uMkdjalpEalEzV1JFdVAxLVFVVlpKUWFiMkVObmF4RUNBWGhOdUVJeHdORmxIelRXb0E0M01lUTF5dVpHZjJZb0tZTjEyLVU3dnIwa3Z0b3lMVi1YY3JMYUxCRQ?oc=5",
+"google": true
+},
+{
+"titre": "Résultats élection présidentielle 2027 à La Malachère (70190)",
+"media": "elections.leparisien.fr",
+"zone": "F",
+"date": 1798788385,
+"lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXVrY1RfdG0wTzZEZzAxRmVoajQxLU9mRC00LXQ5LXJzTWN0WXNPWU5kbk0zMkVCTWlobFlDN0UtbTJOa3M4SGZRZC1RUFNiRnJGci1teE05YzJ4VnUxY3ZwOEYzWWluVVZXTGdDSEMtTjRIRTRFN0w3N1NVbm9lNlN2emFwTjJiOTR1dEZn?oc=5",
 "google": true
 },
 {
@@ -17139,6 +17249,22 @@
 "img": "https://www.franceinfo.fr/pictures/fGnSqdxByAmdlQ0v-XvBLNxZ574/0x293:5000x3106/432x243/filters:format(jpg)/2026/12/31/6b366df9b6bd6096482154.jpg"
 },
 {
+"titre": "NOCHE LATINA - CASA LOCA - Paris, 75004 - Sortir à Paris - Le Parisien Etudiant",
+"media": "Le Parisien",
+"zone": "F",
+"date": 1798785428,
+"lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS3pCWkNDUkZtX1BCRF8wWUh2LTRTeUZvRXo4QVpVX2taVEtrazJJME5Na3Q2b0RSSzFBWTZSczgxTUtabTRBMy0yck9ySEk3T2pETm5jWERkODBrV2U1WlZaWFg0cHZPNmFmcHJNUUNPU0hkdUVHQnBPNFlRcW9wM29kSWZqUQ?oc=5",
+"google": true
+},
+{
+"titre": "WE LOVE 80 - 90 - CASA LOCA - Paris, 75004 - Sortir à Paris - Le Parisien Etudiant",
+"media": "Le Parisien",
+"zone": "F",
+"date": 1798785384,
+"lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRVBpUXRlVWJOQlUxTU5ma0owR094ZDl3Ti1vV2M5TXZJUGJkNDJObmlLQzZYVDNNYXRBVkRqRDBoQzZPRDd2WVk5Z3NoY3IwY2RoY0V0SHNxNTVscTV1V0pZeDlWNEZMelZOd1puT1ZnMnR2WmdfZHh5RGFuMWM5YTlkQjBRTFU?oc=5",
+"google": true
+},
+{
 "titre": "Ce jeu vidéo qui a changé ma vie : «J’essaie de lui faire comprendre que je suis amoureuse mais en vain»",
 "media": "Libération",
 "zone": "",
@@ -17348,6 +17474,32 @@
 "google": false,
 "desc": "Après une décennie à l’Élysée, le président de la République a présenté ses derniers vœux aux Français.",
 "img": "https://focus.huffingtonpost.fr/2026/12/31/52/0/1024/576/0/0/60/0/f71fd07_upload-1-5lbhlule0l26-afp-20261231-hl-rdoucelin-3431001-v1-midres-francepresidentmacronsnewyearsaddre.jpg"
+},
+{
+"titre": "Explosion à Montataire dans l’Oise : le bilan passe à 36 blessés, la piste criminelle non écartée",
+"media": "Courrier picard",
+"zone": "F",
+"date": 1798784674,
+"lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHNXRTJrZGh0dkdPSXVmT25UUHZic3pvUXRTM0lDTXEyMWhGUEFVYzROdmZNQmhLWFBNeVA5amwxUXphWHlsdzVkNVl2M19XV1U4YmtYeE1sdjR0d0xYM3IxRFY1WW0zNHFiSzRwVFgyVlVhcGlXVkxFVU5qbEkzZjJOSkE0M3lnblJHTFV0dzlnV0JiaC02eVNOX0FWQ3AxdFZXeDRoOVNMSUlob0tZdVV2Q1JNenMtc0NTYjBQcGd2LU5ueWFNY09aWEY?oc=5",
+"google": true,
+"groupe": [
+[
+"Ce que l’on sait de la terrible déflagration dans l’Oise lors du Nouvel An",
+"20 Minutes"
+],
+[
+"Violente explosion lors du Nouvel An, trou qui apparaît dans un jardin... Ce qu'il s'est passé cette semaine dans l'Oise",
+"Actu.fr"
+],
+[
+"\"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
+"Franceinfo"
+],
+[
+"Vêtements en feu, tympans percés, bris de verre : une explosion dans l’Oise fait plus de 20 blessés, dont six en “urgence absolue”",
+"La Montagne"
+]
+]
 },
 {
 "titre": "A Montataire, dans l’Oise, plus de 20 blessés dont six graves à la suite de l’explosion d’un feu de joie pour le réveillon du Nouvel An",
@@ -28420,8 +28572,8 @@
 "Le JSL"
 ],
 [
-"Priorité à la sécurité des piétons, une loi rentre en application ce 1er janvier 2027, des places de stationnement vont disparaître",
-"France 3 Régions"
+"Vosges. À Épinal, la suppression de 50 places relance le débat sur le stationnement",
+"Vosges Matin"
 ],
 [
 "« On avait anticipé depuis trois ans » : avec 90 % des passages piétons sécurisés, cette ville de Maine-et-Loire se la joue plutôt bon élève",
@@ -61023,52 +61175,6 @@
 "lien": "https://www.liberation.fr/societe/sante/spasfon-gaviscon-ozempic-des-centaines-de-medicaments-seront-moins-bien-rembourses-a-partir-du-1er-janvier-20261230_A4PJVOIIP5A7VIGQKBRJELLPXA/",
 "google": false,
 "desc": "Dès vendredi, l’assurance maladie réduira sa prise en charge de nombreux traitements dont le service médical rendu est jugé «faible» ou «modéré». Une mesure d’économies qui risque de peser sur le portefeuille des patients, directement ou via leurs cotisations aux mutuelles."
-},
-{
-"titre": "Cancer du sein : l'arrêté concernant la prise en charge de la dermopigmentation réparatrice paru au Journal officiel",
-"media": "franceinfo",
-"zone": "F",
-"date": 1798609165,
-"lien": "https://www.franceinfo.fr/sante/cancer/cancer-du-sein-l-arrete-concernant-la-prise-en-charge-de-la-dermopigmentation-reparatrice-paru-au-journal-officiel_8349434.html#xtor=RSS-3-[lestitres]",
-"google": false,
-"desc": "Cet arrêté faisait partie des derniers à devoir être publiés, deux ans après le vote de la loi en février 2025 qui vise à améliorer la prise en charge du cancer du sein.",
-"img": "https://www.franceinfo.fr/pictures/YSPrsISBg0g9x11XyeMY8yYJ44U/0x121:4006x2374/432x243/filters:format(jpg)/2026/12/30/6b3498eb94163934540384.jpg"
-},
-{
-"titre": "Cancer du sein : l'arrêté concernant la prise en charge de la dermopigmentation réparatrice paru au Journal officiel",
-"media": "Franceinfo",
-"zone": "",
-"date": 1798609165,
-"lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMmk1VTJ1WUtYbmFTeWV0U3dzQ1Q5WkNIWUczS2l1Z05NT1dDLTdXa0trbjJDYnZfcUJCTmloV1BLMWppNGhQa2psdk5iOHRha1BzZ1dwdWxJUl9POHBncnN0LWJmR0J0blFRWVZGMEk5bjVCT0ZTTUxzekJBa2s5a2x1MEdwOGktS0FKUjZETzAyemxTaDY2YmlkTXNfV1FRTzZTOGc5LUt2bHplaWNSZzhvTC1sRGpWd29QQURhQ1A3WWFVY1ByNGNPemQ5V25DUGJaLXFmd1YySkhRQXI3LVlZZ0FVWi1maEFXWUM3dGVlT1U1RHZXenFR?oc=5",
-"google": true,
-"groupe": [
-[
-"Cancer du sein : se faire redessiner l’aréole par un tatoueur après une reconstruction mammaire sera remboursé",
-"Le Figaro Santé"
-],
-[
-"Cancer du sein : Le tatouage pour se faire redessiner l’aréole du sein va être remboursé par l’Assurance maladie",
-"20 Minutes"
-],
-[
-"Cancer du sein : cette technique de tatouage réparatrice va enfin être remboursée par l’Assurance maladie",
-"Charente Libre"
-],
-[
-"Cancer du sein : se faire redessiner l’aréole par un tatoueur après une reconstruction mammaire va être remboursé",
-"lanouvellerepublique.fr"
-]
-]
-},
-{
-"titre": "DIRECT. Vladimir Poutine évoque les frappes américaines à Cuba lors de son échange téléphonique avec Donald Trump",
-"media": "BFM",
-"zone": "",
-"date": 1798608989,
-"lien": "https://www.bfmtv.com/international/amerique-latine/direct-frappes-americaines-sur-cuba-donald-trump-assure-que-les-etats-unis-menent-des-discussions-extremement-bonnes-avec-le-regime_LN-202612300043.html",
-"google": false,
-"desc": "Deux jours après l'attaque du port de La Havane par les États-Unis sur des sites qualifiés de militaires par Washington, une partie des vols a repris avec l'île. Selon Donald Trump, Marco Rubio échange \"quotidiennement\", voire \"une fois par heure\", à des responsables cubains.",
-"img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8tqmnEHtRrp4FYeSoPJZRX4OfUs=/0x37:768x469/800x0/images/Le-president-russe-Vladimir-Poutine-au-Kremlin-le-14-octobre-2025-a-Moscou-2156514.jpg"
 }
 ]
 }
