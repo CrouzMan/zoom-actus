@@ -37,3 +37,4 @@ jobs:
           fi
           # Nouvelle collecte, puis nouvelle édition écrite par Claude pour cette ville
           gh workflow run actus.yml --ref main -f edition=oui
+          gh workflow run pluie.yml --ref main

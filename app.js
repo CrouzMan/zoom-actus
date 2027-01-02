@@ -22,7 +22,7 @@ let mem={tab:0,seen:[],known:false,look:'dark',tourne:'carte',pince:true,gl:0,vu
 try{const t=localStorage.getItem(MEMO),m=JSON.parse(t||'{}');NEUVE=!t;if(m.light&&!m.look)m.look='light';delete m.light;if(m.max)m.court=m.max;delete m.max;Object.assign(mem,m)}catch{}
 // Ville du troisième onglet et de la météo. Les lecteurs d'avant la v2.6 gardent Toulouse ; les nouveaux choisissent
 const TLS={code:'31555',nom:'Toulouse',lat:43.6045,lon:1.444,dep:'31',departement:'Haute-Garonne'},EV=EDITION.ville||TLS;if(!mem.ville&&!NEUVE)mem.ville=TLS;
-let V=mem.ville||TLS;WX.lieu(V);PLUIE.ville(V);
+let V=mem.ville||TLS;WX.lieu(V);RADAR.ville(V);
 const deV=n=>/^Le /.test(n)?'du '+n.slice(3):/^Les /.test(n)?'des '+n.slice(4):/^[AEIOUYÉÈÊÎÂ]/.test(n)?'d’'+n:'de '+n;let attente=0;
 const aVille=n=>/^Le /.test(n)?'au '+n.slice(3):/^Les /.test(n)?'aux '+n.slice(4):'à '+n,court=n=>n.replace(/^Saint(e?)-/,'St$1-'),lettres=s=>s.normalize('NFD').replace(/œ/g,'oe').toLowerCase().replace(/[^a-z]/g,''),ailleurs=()=>V.code!==EV.code;
 const save=()=>{try{localStorage.setItem(MEMO,JSON.stringify(mem))}catch{}};
@@ -199,7 +199,7 @@ async function vload(){try{const r=await fetch('vigilance.json?'+Date.now(),{cac
 const age=()=>W?Date.now()-W.at:1/0;let wbusy=false;
 function wdraw(){
  $('t3').innerHTML=W?`${WX.icon(W.days[0].kind)}${WX.deg(W.cur.temp)}`:WX.icon('part');$('t3').setAttribute('aria-label',`Météo ${aVille(V.nom)}${W?` : ${WX.TXT[W.days[0].kind]}, ${WX.deg(W.cur.temp)}`:''}`);pill(TL.news);
- $('l3').innerHTML=(W?WX.home(W,P15):`<div class="vide"><p>${wbusy?'Chargement de la météo…':'La météo est injoignable pour le moment.'}</p>${wbusy?'':'<button class="cta" data-wretry>Réessayer</button>'}</div>`)+BAS;$('carte')?.append(PLUIE.el);{const e=$('vigi');if(e)e.innerHTML=etatV()}ajuste();if(W&&W.days[jour])fillDay(jour)}
+ $('l3').innerHTML=(W?WX.home(W,P15):`<div class="vide"><p>${wbusy?'Chargement de la météo…':'La météo est injoignable pour le moment.'}</p>${wbusy?'':'<button class="cta" data-wretry>Réessayer</button>'}</div>`)+BAS;$('carte')?.append(RADAR.el);{const e=$('vigi');if(e)e.innerHTML=etatV()}ajuste();if(W&&W.days[jour])fillDay(jour)}
 // La date du jour occupe toute la largeur
 function ajuste(){const e=$('dj');if(!e)return;e.style.fontSize='20px';const w=e.firstChild.getBoundingClientRect().width,L=e.getBoundingClientRect().width;if(w)e.style.fontSize=Math.min(27,Math.floor(200*L/w-.5)/10)+'px'}
 new ResizeObserver(ajuste).observe(stage);document.fonts?.ready.then(ajuste);
@@ -563,7 +563,7 @@ async function cherche(){
  catch{if(n!==chN)return;const A=GRANDES.filter(v=>lettres(v.nom).startsWith(lettres(q)));villesL(A,A.length?'':'La recherche ne répond pas. Vérifie ta connexion.')}}
 function prend(v){
  const un=!mem.ville,change=v.code!==V.code;mem.ville=V=v;save();fermeV();
- if(change){WX.lieu(V);PLUIE.ville(V);W=null;P15=null;le15=0;jour=0}refait();nomme();wdraw();wload(change);vload();local();if(inSet()){const y=$('s1').scrollTop;fillSet();$('s1').scrollTop=y}
+ if(change){WX.lieu(V);RADAR.ville(V);W=null;P15=null;le15=0;jour=0}refait();nomme();wdraw();wload(change);vload();local();if(inSet()){const y=$('s1').scrollTop;fillSet();$('s1').scrollTop=y}
  if(change&&cle())demandeVille();else if(change&&!un)toast(`Météo réglée sur ${fr(V.nom)}`);
  if(un&&!mem.tuto)setTimeout(visite,500)}
 // La ville part sur GitHub, qui relance la collecte puis Claude : même attente que le bouton de mise à jour
@@ -667,7 +667,7 @@ if(!mem.ville)choisir();else if((mem.tuto||0)<Math.max(...VISITE('').map(e=>e.v|
 // Sans connexion : sw.js garde la dernière édition sur l'iPhone
 if('serviceWorker'in navigator&&document.documentElement.dataset.id!=='__'+'ID__')setTimeout(async()=>{try{
  await navigator.serviceWorker.register('sw.js');const r=await navigator.serviceWorker.ready;
- if(navigator.onLine)r.active.postMessage({type:'garde',id:document.documentElement.dataset.id,fichiers:['scenes','data','sources','carte','meteo','pluie','tuto','plan','app'].map(f=>f+'.js').concat('icone-180.png','icone-192.png','icone-512.png','manifest.webmanifest'),plus:['audio.json','pluie.json','pluie.png','vigilance.json',...(ailleurs()?['local/'+V.dep+'.json']:[]),...Object.keys(today).filter(s=>/^[a-z0-9.-]+$/.test(s)).map(s=>'logos/'+s+'.png')]})}catch{}},2500);
+ if(navigator.onLine)r.active.postMessage({type:'garde',id:document.documentElement.dataset.id,fichiers:['scenes','data','sources','carte','meteo','pluie','region','tuto','plan','app'].map(f=>f+'.js').concat('icone-180.png','icone-192.png','icone-512.png','manifest.webmanifest'),plus:['audio.json','pluie.json','pluie.png','vigilance.json',...(ailleurs()?['local/'+V.dep+'.json']:[]),...Object.keys(today).filter(s=>/^[a-z0-9.-]+$/.test(s)).map(s=>'logos/'+s+'.png')]})}catch{}},2500);
 if(!navigator.onLine)toast('Hors connexion : voici la dernière édition enregistrée');
 
 // Mise à jour : compare l'empreinte de la page à celle du site et recharge si elle a changé

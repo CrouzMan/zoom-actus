@@ -1,0 +1,34 @@
+name: Carte de pluie
+# Météo-France recalcule sa prévision chaque heure, disponible une demi-heure après
+on:
+  schedule:
+    - cron: "38 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [outils/region.py, outils/pluie.py, outils/france.json, .github/workflows/pluie.yml]
+permissions:
+  contents: write
+concurrency:
+  group: pluie
+  cancel-in-progress: true
+jobs:
+  carte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          pip install -q omfiles fsspec numpy pillow opencv-python-headless
+          timeout 200 python3 outils/region.py /tmp/r || { sleep 20; rm -rf /tmp/r; timeout 100 python3 outils/region.py /tmp/r; }
+      # Une branche à part, toujours réduite à un seul enregistrement : l'historique du projet ne grossit pas
+      - run: |
+          cd /tmp/r
+          git init -q -b pluie
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Carte de pluie du $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pluie

@@ -11,6 +11,7 @@ Application web d'actualités pensée pour l'iPhone : trois focus (International
 - `outils/regions.py` : quotidien de référence de chaque département, et sa une pour l'onglet local
 - `plan.js`, `monde.json`, `cartes/` : cartes des lieux. Tracés Natural Earth (domaine public), communes et plan des rues IGN (Licence ouverte)
 - `outils/lieux.py` : lieux de chaque thème ; `outils/fond.sh` et `outils/noms.py` : fond de carte d'un département
+- `region.js`, `outils/region.py`, `.github/workflows/pluie.yml` : carte de pluie détaillée (AROME HD), déposée chaque heure dans la branche `pluie`
 - `outils/collecte.py` : lit les flux RSS publics des médias, garde titres, liens et adresses des photos
 - `outils/enrichir.py` : relie les photos et les liens directs aux articles de l'édition
 - `outils/edition.py`, `outils/construire.py` : textes de l'édition et assemblage de `data.js`

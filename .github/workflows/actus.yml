@@ -74,12 +74,12 @@ jobs:
           # Une des quotidiens régionaux, pour les lecteurs des autres villes ; un journal muet garde sa une précédente
           timeout 100 python3 outils/regions.py site/local || true
           for d in $(python3 -c "import sys;sys.path.insert(0,'outils');import regions;print(*regions.DEP)"); do [ -s site/local/$d.json ] || curl -sf -m 10 -o site/local/$d.json "https://crouzman.github.io/zoom-actus/local/$d.json" || rm -f site/local/$d.json; done
-          cp -r logos index.html app.js scenes.js data.js sources.js carte.js meteo.js pluie.js tuto.js plan.js monde.json cartes sw.js manifest.webmanifest *.png site/
+          cp -r logos index.html app.js scenes.js data.js sources.js carte.js meteo.js pluie.js region.js tuto.js plan.js monde.json cartes sw.js manifest.webmanifest *.png site/
           for f in site/cartes/*.json; do python3 outils/noms.py "$f" || echo "Noms des communes non complétés"; done
           # EasyVoeux : petite application à part, à l'adresse /easyvoeux/
           cp -r easyvoeux site/
           # Empreinte du contenu : l'application la compare à la sienne pour savoir si elle est à jour
-          ID=$(cat index.html app.js scenes.js data.js sources.js carte.js meteo.js pluie.js tuto.js plan.js monde.json cartes/*.json sw.js *.png | sha1sum | cut -c1-10)
+          ID=$(cat index.html app.js scenes.js data.js sources.js carte.js meteo.js pluie.js region.js tuto.js plan.js monde.json cartes/*.json sw.js *.png | sha1sum | cut -c1-10)
           sed -i "s/__ID__/$ID/" site/index.html
           AT=$(grep -m1 -oE '"at": [0-9]+' data.js | grep -oE '[0-9]+')
           echo "{\"id\":\"$ID\",\"le\":$(date +%s),\"at\":$AT,\"claude\":\"$CLAUDE\"}" > site/version.json

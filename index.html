@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" data-version="3.1" data-id="__ID__"><head><meta charset="utf-8">
+<html lang="fr" data-version="3.2" data-id="__ID__"><head><meta charset="utf-8">
 <script>try{const m=JSON.parse(localStorage.getItem("zoom-actu"));if(m.look?m.look==="light"||m.look==="auto"&&matchMedia("(prefers-color-scheme:light)").matches:m.light)document.documentElement.classList.add("light")}catch{}</script>
 <title>Zoom Actus</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -269,6 +269,14 @@ h3{font-weight:700;font-size:16px;margin:17px 0 8px}
 .bout h2{margin:10px 0 6px}.bout .pied{justify-content:center;margin-top:16px}.bout .pts2{display:none}.bout .pied .suiv{color:#0c4a33;padding:0 26px}
 .coche{display:grid;place-items:center;width:66px;height:66px;margin:4px auto 0;border-radius:50%;background:#fff;color:#12694a}.bulle.la .coche{animation:coche .6s var(--spring) .12s both}@keyframes coche{0%{transform:scale(.3);opacity:0}}
 .bravo{position:absolute;left:0;right:0;bottom:calc(26px + env(safe-area-inset-bottom,0px));width:max-content;margin:auto;padding:9px 18px;border-radius:99px;background:#c9f5d4;color:#0c4a22;font-weight:700;font-size:17px;box-shadow:0 6px 22px #0008;opacity:0;transform:translateY(10px);transition:opacity .2s,transform .3s var(--spring)}.bravo.la{opacity:1;transform:none}
+/* pluie détaillée autour de la ville */
+.vues{grid-template-columns:1fr 1fr;margin:0 0 10px}.vues[hidden]{display:none}
+.region .riv{fill:none;stroke:#4a6a92;stroke-width:1.300}.region .depts{fill:none;stroke:#8d97ac80;stroke-width:.7}.region .front{stroke-width:1.300}.light .region .riv{stroke:#a9cbe8}.light .region .depts{stroke:#8b93a380}
+.region.carte .cadre text{font-size:13px;font-weight:600;stroke-width:3px}.region.carte .cadre text.g{font-size:16px;font-weight:800}
+.ici{position:absolute;left:10px;top:10px;padding:6px 11px;border-radius:99px;background:#12131cc4;color:#fff;font-size:14px;font-weight:600}.light .ici{background:#ffffffde;color:#15161f}.region .quand{font-size:14px}.ici:empty{display:none}
+.region .cmd{align-items:flex-start;margin-top:12px}.region .cmd button{margin-top:26px}.rail{position:relative;flex:1;min-width:0}.courbe{display:block;width:calc(100% - 28px);height:30px;margin:0 14px -12px;overflow:visible}.courbe rect{fill:var(--tx)}.rail input{display:block;width:100%}
+.hrs{position:relative;height:16px;margin:-7px 14px 0;font-size:13px;color:var(--mid)}.hrs b{position:absolute;transform:translateX(-50%);font-weight:500;white-space:nowrap}.hrs b:first-child{transform:translateX(-14px)}
+.ech2{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;margin:14px 2px 0;font-size:13px;color:var(--mid)}.ech2 i{height:8px;border-radius:9px}.ech2 .gr{position:relative;height:16px;grid-row:2}.ech2 b{position:absolute;transform:translateX(-50%);font-weight:500}.ech2 small{font-size:13px}.nr{margin:8px 2px 0!important;font-size:14px}
 /* carte du sujet */
 .bplan{position:absolute;z-index:2;right:var(--gut);top:10px;display:flex;align-items:center;gap:6px;height:38px;padding:0 13px 0 10px;border-radius:99px;background:#12131cd9;color:#fff;font-weight:600;font-size:15px}.bplan::after{content:"";position:absolute;inset:-5px}
 #plan{position:absolute;inset:0;z-index:9;display:flex;align-items:flex-end;justify-content:center;visibility:hidden;touch-action:none;transition:visibility 0s .36s;--mer:#171b2b;--sol:#2c3145;--bd:#4b5270;--na:#a9adc2;--h0:#e8764f;--h1:#4f8fe0;--h2:#2fae97;--h3:#b98a3c;--ec:#fff;--ct:#10131f}
@@ -322,5 +330,5 @@ h3{font-weight:700;font-size:16px;margin:17px 0 8px}
 </main>
 <script>
 // Les fichiers portent l'empreinte de la version : l'iPhone ne peut pas resservir d'anciens fichiers
-for(const f of['scenes','data','sources','carte','meteo','pluie','tuto','plan','app'])document.write(`<script src="${f}.js?v=${document.documentElement.dataset.id}"><\/script>`)</script>
+for(const f of['scenes','data','sources','carte','meteo','pluie','region','tuto','plan','app'])document.write(`<script src="${f}.js?v=${document.documentElement.dataset.id}"><\/script>`)</script>
 </body></html>
